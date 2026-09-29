@@ -2,7 +2,9 @@
 
 **מה ישראל שומע באמת** — personal, non-commercial portfolio project that syncs Israel music charts nightly into SQLite.
 
-> Phase 1: **nightly sync pipeline only**. No website / frontend yet.
+> Phase 1: nightly sync pipeline (live).
+> Phase 2: **page against SYNTHETIC fixtures** (parallel to Gate 1 nights).
+> Fixtures are gated — they are **not** what ships after the SQLite swap.
 
 ## Sources
 
@@ -84,12 +86,44 @@ Workflow: `.github/workflows/nightly-sync.yml`
 - `songs` — canonical matched tracks via normalized `match_key`
 - `chart_entries` — ranked rows linked to `songs`
 
+## Phase 2 page (fixtures only)
+
+Vite + React + TypeScript app in `web/`. Loads **synthetic** JSON from `fixtures/` via `web/src/data/source.ts` (swap point for SQLite after Gate 1).
+
+### Run locally
+
+```bash
+cd web
+npm install
+npm run dev
+# → http://127.0.0.1:5173
+```
+
+Production build (no deploy from this ticket):
+
+```bash
+cd web && npm run build && npm run preview
+```
+
+### Fixtures
+
+- Location: `fixtures/` (`page-bundle.json`, `weeks/`, `songs-index.json`)
+- Every payload has `"_synthetic": true` and a `_label` warning
+- Regenerate: `python3 scripts/generate_synthetic_fixtures.py`
+- Design mock: `design/what-israel-really-hears-mock.png`
+- Blend formula + worked example: `notes/RANK_BLEND.md`
+
+Footer and UI banner state clearly that data is הדמיה / SYNTHETIC until Gate 1 swap.
+
 ## Repo layout
 
 ```text
-src/israel_music_charts/   # package
-notes/                     # live verification evidence
-data/charts.sqlite         # synced DB (after first run)
+src/israel_music_charts/   # Phase 1 sync package
+web/                       # Phase 2 Vite/React page (fixtures)
+fixtures/                  # SYNTHETIC chart JSON — not production
+design/                    # visual mock
+notes/                     # verification + RANK_BLEND.md
+data/charts.sqlite         # real synced DB (Gate 1)
 archives/                  # raw HTTP bodies (gitignored)
 .github/workflows/         # nightly cron
 ```
