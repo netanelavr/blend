@@ -1,0 +1,235 @@
+{
+  "apple_music": {
+    "url": "https://rss.applemarketingtools.com/api/v2/il/music/most-played/100/songs.json",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 63461,
+    "title": "Top Songs",
+    "country": "il",
+    "row_count": 100,
+    "sample_rows": [
+      {
+        "rank": 1,
+        "artist": "Ofek Adanek",
+        "title": "נתתי לך בית",
+        "id": "6808296121"
+      },
+      {
+        "rank": 2,
+        "artist": "Odeya",
+        "title": "פאפית",
+        "id": "6809531915"
+      },
+      {
+        "rank": 3,
+        "artist": "Osher Cohen",
+        "title": "דאון",
+        "id": "6802323505"
+      },
+      {
+        "rank": 4,
+        "artist": "Roei Adam",
+        "title": "אבי הטחול",
+        "id": "6780229531"
+      },
+      {
+        "rank": 5,
+        "artist": "Roei Adam",
+        "title": "קילומטר קדימה",
+        "id": "6809775724"
+      }
+    ],
+    "hebrew_ok": true,
+    "verified_at": "2026-09-29T21:33:38+03:00"
+  },
+  "apple_itunes_rss_legacy": {
+    "url": "https://itunes.apple.com/il/rss/topsongs/limit=100/json",
+    "http_status": 200,
+    "bytes": 213036,
+    "row_count": 93,
+    "sample_rows": [
+      {
+        "rank": 1,
+        "artist": "Ofek Adanek",
+        "title": "נתתי לך בית"
+      },
+      {
+        "rank": 2,
+        "artist": "Noam Bettan & כאן - תאגיד השידור הישראלי",
+        "title": "Michelle"
+      },
+      {
+        "rank": 3,
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation"
+      }
+    ],
+    "note": "Legacy iTunes RSS; primary source is Apple Marketing Tools most-played JSON."
+  },
+  "shazam_official_csv": {
+    "url": "https://www.shazam.com/services/charts/csv/top-200/israel",
+    "http_status": 405,
+    "bytes": 434,
+    "ok": false,
+    "error": "Varnish/Fastly Error 54113 — 405 Not allowed (datacenter egress blocked). Confirmed via curl and WebFetch.",
+    "note": "Official CSV URL remains primary in fetcher; automatic fallback to kworb Shazam IL HTML when official fails.",
+    "verified_at": "2026-09-29T21:34:01+03:00"
+  },
+  "shazam_kworb_fallback": {
+    "url": "https://kworb.net/charts/shazam/il.html",
+    "http_status": 200,
+    "bytes": 24026,
+    "title": "Shazam Top Songs - Israel",
+    "row_count": 199,
+    "sample_rows": [
+      {
+        "rank": 2,
+        "artist_title": "Imael Angel - Bad Times (Extended Version)"
+      },
+      {
+        "rank": 3,
+        "artist_title": "Ofek Adanek - נתתי לך בית"
+      },
+      {
+        "rank": 4,
+        "artist_title": "Odeya - פאפית"
+      },
+      {
+        "rank": 5,
+        "artist_title": "Imael Angel - BAD TIMES"
+      },
+      {
+        "rank": 6,
+        "artist_title": "KAROL G, Judeline & rusowsky - BbY WOW"
+      }
+    ],
+    "hebrew_ok": true,
+    "verified_at": "2026-09-29T21:33:40+03:00"
+  },
+  "spotify_kworb": [
+    {
+      "url": "https://kworb.net/spotify/country/il_daily.html",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 86017,
+      "table_count_parser": 1,
+      "tr_tags": 201,
+      "header_guess": [
+        "Pos",
+        "P+",
+        "Artist and Title",
+        "Days",
+        "Pk",
+        "(x?)",
+        "Streams",
+        "Streams+",
+        "7Day",
+        "7Day+",
+        "Total"
+      ],
+      "parsed_data_rows": 200,
+      "sample_rows": [
+        [
+          "1",
+          "=",
+          "Ofek Adanek - נתתי לך בית",
+          "20",
+          "1",
+          "(x9)",
+          "118,592",
+          "+36,087",
+          "724,527",
+          "+56,331",
+          "1,492,799"
+        ],
+        [
+          "2",
+          "=",
+          "Odeya - פאפית",
+          "19",
+          "1",
+          "(x7)",
+          "97,044",
+          "+25,878",
+          "620,194",
+          "+39,064",
+          "1,552,604"
+        ],
+        [
+          "3",
+          "+1",
+          "רואי אדם - אבי הטחול",
+          "96",
+          "1",
+          "(x23)",
+          "74,465",
+          "+24,770",
+          "468,848",
+          "+28,880",
+          "5,125,545"
+        ]
+      ],
+      "has_israel_in_html": true,
+      "title_snip": "Spotify Daily Chart - Israel"
+    },
+    {
+      "url": "https://kworb.net/spotify/country/il_weekly.html",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 74147,
+      "table_count_parser": 1,
+      "tr_tags": 201,
+      "header_guess": [
+        "Pos",
+        "P+",
+        "Artist and Title",
+        "Wks",
+        "Pk",
+        "(x?)",
+        "Streams",
+        "Streams+",
+        "Total"
+      ],
+      "parsed_data_rows": 200,
+      "sample_rows": [
+        [
+          "1",
+          "+2",
+          "Ofek Adanek - נתתי לך בית",
+          "3",
+          "1",
+          "(x1)",
+          "640,902",
+          "+194,332",
+          "1,179,169"
+        ],
+        [
+          "2",
+          "-1",
+          "Odeya - פאפית",
+          "3",
+          "1",
+          "(x1)",
+          "575,713",
+          "+24,214",
+          "1,282,422"
+        ],
+        [
+          "3",
+          "-1",
+          "רואי אדם - אבי הטחול",
+          "13",
+          "1",
+          "(x4)",
+          "454,125",
+          "-28,017",
+          "4,898,665"
+        ]
+      ],
+      "has_israel_in_html": true,
+      "title_snip": "Spotify Weekly Chart - Israel"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+name: Nightly chart sync
+
+on:
+  schedule:
+    # 01:00 UTC ≈ 04:00 IDT / 03:00 IST — after midnight Israel chart refreshes
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Force re-sync even if today's run exists"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      chart_date:
+        description: "Optional chart date YYYY-MM-DD (Israel calendar)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore SQLite + archives cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            data/charts.sqlite
+            archives
+          key: charts-data-${{ github.repository }}-${{ github.run_id }}
+          restore-keys: |
+            charts-data-${{ github.repository }}-
+
+      - name: Run nightly sync
+        env:
+          IMC_FORCE: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
+          IMC_CHART_DATE: ${{ github.event.inputs.chart_date }}
+          PYTHONPATH: src
+        run: |
+          mkdir -p data archives
+          python -m israel_music_charts sync -v
+          python -m israel_music_charts status --limit 10
+
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: charts-sync-${{ github.run_id }}
+          path: |
+            data/charts.sqlite
+            archives
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Commit DB snapshot (optional persistence on default branch)
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Keep only the sqlite DB in-repo for Gate 1 consecutive-run proof; archives stay as artifacts
+          mkdir -p data
+          if [ -f data/charts.sqlite ]; then
+            git add -f data/charts.sqlite
+            if git diff --cached --quiet; then
+              echo "No DB changes to commit"
+            else
+              git commit -m "chore(sync): nightly SQLite snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+              git push
+            fi
+          fi
