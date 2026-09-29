@@ -1,6 +1,11 @@
-import { useMemo, useState } from "react";
-import { getSongById, loadPageBundle } from "./data/source";
-import type { View } from "./types";
+import { useEffect, useState } from "react";
+import {
+  DATA_MODE,
+  getSongById,
+  loadPageBundle,
+  loadPageBundleAsync,
+} from "./data/source";
+import type { PageBundle, View } from "./types";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
 import { ChartTable } from "./components/ChartTable";
@@ -10,14 +15,30 @@ import { SongDetail } from "./components/SongDetail";
 import { Footer } from "./components/Footer";
 
 export default function App() {
-  const bundle = useMemo(() => loadPageBundle(), []);
+  const [bundle, setBundle] = useState<PageBundle>(() => loadPageBundle());
+  const [ready, setReady] = useState(false);
   const [view, setView] = useState<View>({ kind: "home" });
+  const [dataMode, setDataMode] = useState(DATA_MODE);
+
+  useEffect(() => {
+    let cancelled = false;
+    loadPageBundleAsync().then((b) => {
+      if (cancelled) return;
+      setBundle(b);
+      setDataMode(DATA_MODE);
+      setReady(true);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const week = bundle.latest_week;
   const openSong = (songId: string) => setView({ kind: "song", songId });
   const goHome = () => setView({ kind: "home" });
 
-  const song = view.kind === "song" ? getSongById(view.songId) : undefined;
+  const song =
+    view.kind === "song" ? getSongById(view.songId, bundle) : undefined;
 
   return (
     <div className="app-shell">
@@ -39,8 +60,8 @@ export default function App() {
           </section>
         ) : (
           <>
-            <Hero hero={bundle.hero} onOpen={openSong} />
-            <Search onOpen={openSong} />
+            {bundle.hero && <Hero hero={bundle.hero} onOpen={openSong} />}
+            <Search bundle={bundle} onOpen={openSong} />
             <ChartTable rows={week.chart} onOpen={openSong} limit={50} />
             <Sections
               newcomers={bundle.sections.newcomers}
@@ -51,7 +72,7 @@ export default function App() {
           </>
         )}
 
-        <Footer />
+        <Footer dataMode={dataMode} hydrated={ready} />
       </div>
     </div>
   );

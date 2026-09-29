@@ -1,30 +1,71 @@
 /**
  * DATA SOURCE SWAP POINT
  * -----------------------
- * Phase 2 (now): load SYNTHETIC fixtures from /fixtures.
- * After Gate 1: replace `loadPageBundle` to query data/charts.sqlite
- * (or a build-time export from it). Do NOT promote fixtures into data/.
+ * Default (local / preview until Gate 1): SYNTHETIC fixtures from /fixtures.
+ * When the page is served from Vercel with DATABASE_URL and FIXTURES_ONLY≠1,
+ * `loadPageBundleAsync` hits /api/charts/bundle (Postgres-backed blend).
+ *
+ * Sync import `loadPageBundle()` stays fixture-based for Vite SPA offline/dev.
  */
 import type { PageBundle, SongIndexEntry } from "../types";
 import pageBundle from "../../../fixtures/page-bundle.json";
 
-const bundle = pageBundle as PageBundle;
+const fixtureBundle = pageBundle as PageBundle;
 
-if (!bundle._synthetic) {
+if (!fixtureBundle._synthetic) {
   throw new Error("Expected synthetic fixture bundle (_synthetic: true)");
 }
 
-export const DATA_MODE = "SYNTHETIC_FIXTURES" as const;
+export type DataMode = "SYNTHETIC_FIXTURES" | "POSTGRES";
+
+/** Build-time / SSR-less default — fixtures until async hydrate. */
+export let DATA_MODE: DataMode = "SYNTHETIC_FIXTURES";
+
+const forceFixtures =
+  import.meta.env.VITE_FIXTURES_ONLY === "1" ||
+  import.meta.env.VITE_FIXTURES_ONLY === "true";
 
 export function loadPageBundle(): PageBundle {
-  return bundle;
+  DATA_MODE = "SYNTHETIC_FIXTURES";
+  return fixtureBundle;
 }
 
-export function getSongById(songId: string): SongIndexEntry | undefined {
+/**
+ * Prefer live API when not forced to fixtures.
+ * Falls back to synthetic bundle on any failure (local Vite without API, cold preview).
+ */
+export async function loadPageBundleAsync(): Promise<PageBundle> {
+  if (forceFixtures) {
+    return loadPageBundle();
+  }
+  try {
+    const resp = await fetch("/api/charts/bundle", {
+      headers: { Accept: "application/json" },
+    });
+    if (!resp.ok) throw new Error(`bundle HTTP ${resp.status}`);
+    const payload = (await resp.json()) as {
+      mode: DataMode;
+      bundle: PageBundle;
+    };
+    if (!payload?.bundle) throw new Error("empty bundle payload");
+    DATA_MODE = payload.mode;
+    return payload.bundle;
+  } catch {
+    return loadPageBundle();
+  }
+}
+
+export function getSongById(
+  songId: string,
+  bundle: PageBundle = fixtureBundle
+): SongIndexEntry | undefined {
   return bundle.songs_index.find((s) => s.song_id === songId);
 }
 
-export function searchSongs(query: string): SongIndexEntry[] {
+export function searchSongs(
+  query: string,
+  bundle: PageBundle = fixtureBundle
+): SongIndexEntry[] {
   const q = query.trim().toLowerCase();
   if (!q) return [];
   return bundle.songs_index

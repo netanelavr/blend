@@ -1,0 +1,26 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "web/dist",
+  "installCommand": "npm install && npm --prefix web install",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ],
+  "crons": [
+    { "path": "/api/cron/sync-apple", "schedule": "0 1 * * *" },
+    { "path": "/api/cron/sync-shazam", "schedule": "5 1 * * *" },
+    { "path": "/api/cron/sync-spotify", "schedule": "10 1 * * *" }
+  ],
+  "functions": {
+    "api/cron/*.ts": {
+      "maxDuration": 60,
+      "memory": 1024
+    },
+    "api/charts/bundle.ts": {
+      "maxDuration": 15,
+      "includeFiles": "fixtures/**"
+    }
+  }
+}

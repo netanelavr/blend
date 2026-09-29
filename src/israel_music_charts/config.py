@@ -31,7 +31,7 @@ class Settings:
             archive_dir=Path(os.getenv("IMC_ARCHIVE_DIR", str(ROOT / "archives"))),
             user_agent=os.getenv(
                 "IMC_USER_AGENT",
-                "israel-music-charts/0.1 (+https://github.com/netanelavr/israel-music-charts; personal non-commercial)",
+                "chart-pulse/0.2 (+https://github.com/netanelavr/chart-pulse; personal non-commercial)",
             ),
             chart_date=os.getenv("IMC_CHART_DATE") or None,
             force=os.getenv("IMC_FORCE", "0") in {"1", "true", "True", "yes"},

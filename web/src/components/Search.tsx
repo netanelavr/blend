@@ -1,13 +1,15 @@
 import { useMemo, useState } from "react";
 import { searchSongs } from "../data/source";
+import type { PageBundle } from "../types";
 
 interface Props {
+  bundle: PageBundle;
   onOpen: (songId: string) => void;
 }
 
-export function Search({ onOpen }: Props) {
+export function Search({ bundle, onOpen }: Props) {
   const [q, setQ] = useState("");
-  const results = useMemo(() => searchSongs(q), [q]);
+  const results = useMemo(() => searchSongs(q, bundle), [q, bundle]);
 
   return (
     <section className="search-section">

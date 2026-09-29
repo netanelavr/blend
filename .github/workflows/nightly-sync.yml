@@ -1,4 +1,7 @@
-name: Nightly chart sync
+# DEPRECATED as primary sync — prefer Vercel Cron (api/cron/sync-*).
+# Kept optional for Gate 1 consecutive-night SQLite proof / backup.
+# Disable this schedule once Vercel Cron + Postgres + Blob are healthy.
+name: Nightly chart sync (deprecated optional)
 
 on:
   schedule:
@@ -53,6 +56,7 @@ jobs:
         env:
           IMC_FORCE: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
           IMC_CHART_DATE: ${{ github.event.inputs.chart_date }}
+          IMC_USER_AGENT: chart-pulse/0.2 (+https://github.com/netanelavr/chart-pulse; personal non-commercial)
           PYTHONPATH: src
         run: |
           mkdir -p data archives
@@ -75,7 +79,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Keep only the sqlite DB in-repo for Gate 1 consecutive-run proof; archives stay as artifacts
           mkdir -p data
           if [ -f data/charts.sqlite ]; then
             git add -f data/charts.sqlite

@@ -1,0 +1,26 @@
+{
+  "name": "chart-pulse",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Chart Pulse — Israel music charts sync + page (Vercel-first)",
+  "type": "module",
+  "scripts": {
+    "dev:web": "npm --prefix web run dev",
+    "build:web": "npm --prefix web run build",
+    "build": "npm --prefix web install && npm --prefix web run build",
+    "vercel-build": "npm run build"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.1.0",
+    "@vercel/blob": "^2.8.0",
+    "node-html-parser": "^7.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.1",
+    "tsx": "^4.23.15",
+    "typescript": "~5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
