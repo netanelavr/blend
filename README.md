@@ -1,133 +1,49 @@
-# israel-music-charts
+# chart-pulse
 
-**מה ישראל שומע באמת** — personal, non-commercial portfolio project that syncs Israel music charts nightly into SQLite.
+Every night, Israel's musical taste disappears.
 
-> Phase 1: nightly sync pipeline (live).
-> Phase 2: **page against SYNTHETIC fixtures** (parallel to Gate 1 nights).
-> Fixtures are gated — they are **not** what ships after the SQLite swap.
+Spotify shows you today's chart. Shazam shows you this week's. Apple Music shows you right now. Nobody keeps yesterday. chart-pulse does: a nightly archiver that captures what Israel is actually listening to - and a one-page site that turns the archive into a story.
 
-## Sources
+## What it does
 
-| Source | How we fetch | Chart types |
-|--------|----------------|-------------|
-| **Apple Music** | Official Apple Marketing Tools RSS (Israel most-played songs JSON); falls back to iTunes `topsongs` RSS on failure | Daily (top 100) |
-| **Shazam** | Official CSV `…/services/charts/csv/top-200/israel` when reachable; **automatic fallback** to [kworb Shazam IL](https://kworb.net/charts/shazam/il.html) | Daily (top ~200) |
-| **Spotify** | **kworb only** — [daily](https://kworb.net/spotify/country/il_daily.html) + [weekly](https://kworb.net/spotify/country/il_weekly.html) | Daily + weekly (top 200) |
+- **Blended Top-50** - one chart that merges Spotify, Shazam, and Apple Music into a single ranking. Not three tabs. One story.
+- **Movement, not just position** - week-over-week risers and droppers, the week's biggest jump as a hero card, new entries, and the songs that refuse to leave.
+- **Song pages** - pick any song and see its whole life: rank history, peak, weeks on chart, streams where available.
+- **An archive nobody else has** - every night the raw snapshot and the normalized rows are stored. The history starts accumulating from day one and can't be recovered retroactively. Every day without a sync is data lost forever - so the sync runs first, the page second.
 
-### Spotify Developer API — not used
+## Data sources
 
-The Spotify official charts / Developer API path was **abandoned permanently** after repeated **403** responses. This project does **not** call Spotify APIs. Spotify rankings come exclusively from kworb HTML charts.
+| Source | Route | Auth |
+|---|---|---|
+| Apple Music Israel | Official public RSS feed, top 100 | None |
+| Shazam Israel | Unofficial CSV export, top 200 | None |
+| Spotify Israel | kworb.net daily/weekly tables | None |
 
-### Personal / non-commercial
+Free, public routes only. One polite fetch per source per day, no hammering, no retry storms. If a source changes shape, the sync fails loudly and keeps yesterday's data - it never fabricates.
 
-This is a personal portfolio / research sync. Chart data belongs to the respective platforms; raw responses are archived for reproducibility, not redistribution.
+## Architecture
 
-## Verification (2026-09-29, Asia/Jerusalem)
+- **Vercel Cron** runs the nightly sync: fetch, normalize, store.
+- **Vercel Postgres** holds the normalized rows (idempotent upserts keyed on source, date, song).
+- **Vercel Blob** keeps the raw snapshots, exactly as fetched.
+- **The page** reads only from Postgres. Hebrew RTL, dark, mobile-first.
 
-See `notes/VERIFICATION.md` and `notes/source-verification.json`.
+The unglamorous hard part is song identity: the same track appears as "יש לי סוד", "Yesh Li Sod", and "Yesh Li Sod (feat. ...)" across sources. A normalization layer (lowercasing, feat./remix stripping, Hebrew/Latin handling) matches them, and logs what it can't instead of silently merging the wrong songs.
 
-| Endpoint | HTTP | Notes |
-|----------|------|-------|
-| Apple `rss.applemarketingtools.com/.../il/.../100/songs.json` | **200** | 100 rows, Hebrew OK |
-| Shazam official CSV | **405** | Varnish Error 54113 from datacenter egress — fallback used |
-| kworb Shazam IL | **200** | ~200 rows, Hebrew OK |
-| kworb Spotify IL daily/weekly | **200** | 200 rows each, Hebrew OK |
+## Screenshots
 
-## Stack
+(coming soon - the page ships after the sync proves itself on real data)
 
-- Python 3.11+
-- SQLite (`data/charts.sqlite`)
-- Raw responses under `archives/<source>/<daily|weekly>/<YYYY-MM-DD>/`
-- Normalized upserts + cross-source song matching (`match_key`)
-- Idempotent: **one successful fetch per source × chart_type × calendar day** (Asia/Jerusalem date)
-- GitHub Actions nightly cron at **01:00 UTC** (~04:00 IDT / ~03:00 IST)
+## Roadmap
 
-## Quick start (local)
+- More countries (the name is country-agnostic on purpose)
+- Weekly and yearly retrospectives from the accumulated archive
+- Artist-level views
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+## Running it yourself
 
-# One-shot sync for today (Israel calendar)
-PYTHONPATH=src python -m israel_music_charts sync -v
+You need a Vercel project with Postgres and Blob enabled, and three environment variables (`CRON_SECRET` plus the storage credentials Vercel provides). The cron runs once per night; the design assumes one fetch per source per day, which fits comfortably in free-tier limits.
 
-# Inspect runs
-PYTHONPATH=src python -m israel_music_charts status
+## License
 
-# Force re-fetch the same day
-PYTHONPATH=src python -m israel_music_charts sync --force
-
-# Or:
-./scripts/run_sync.sh -v
-```
-
-Optional env vars: copy `.env.example` → `.env`.
-
-## CLI
-
-```text
-python -m israel_music_charts sync [--date YYYY-MM-DD] [--force] [--sources apple,shazam,spotify] [--no-weekly]
-python -m israel_music_charts status [--limit 20]
-```
-
-## GitHub Actions
-
-Workflow: `.github/workflows/nightly-sync.yml`
-
-- Scheduled: `0 1 * * *` (UTC)
-- Manual: **Actions → Nightly chart sync → Run workflow**
-- Uploads SQLite + archives as artifacts
-- Commits updated `data/charts.sqlite` on `main` for consecutive-run proof (Gate 1)
-
-## Schema (SQLite)
-
-- `sync_runs` — idempotent key `(source, chart_type, chart_date)`
-- `songs` — canonical matched tracks via normalized `match_key`
-- `chart_entries` — ranked rows linked to `songs`
-
-## Phase 2 page (fixtures only)
-
-Vite + React + TypeScript app in `web/`. Loads **synthetic** JSON from `fixtures/` via `web/src/data/source.ts` (swap point for SQLite after Gate 1).
-
-### Run locally
-
-```bash
-cd web
-npm install
-npm run dev
-# → http://127.0.0.1:5173
-```
-
-Production build (no deploy from this ticket):
-
-```bash
-cd web && npm run build && npm run preview
-```
-
-### Fixtures
-
-- Location: `fixtures/` (`page-bundle.json`, `weeks/`, `songs-index.json`)
-- Every payload has `"_synthetic": true` and a `_label` warning
-- Regenerate: `python3 scripts/generate_synthetic_fixtures.py`
-- Design mock: `design/what-israel-really-hears-mock.png`
-- Blend formula + worked example: `notes/RANK_BLEND.md`
-
-Footer and UI banner state clearly that data is הדמיה / SYNTHETIC until Gate 1 swap.
-
-## Repo layout
-
-```text
-src/israel_music_charts/   # Phase 1 sync package
-web/                       # Phase 2 Vite/React page (fixtures)
-fixtures/                  # SYNTHETIC chart JSON — not production
-design/                    # visual mock
-notes/                     # verification + RANK_BLEND.md
-data/charts.sqlite         # real synced DB (Gate 1)
-archives/                  # raw HTTP bodies (gitignored)
-.github/workflows/         # nightly cron
-```
-
-## License / reuse
-
-Personal portfolio code. Do not treat archived chart payloads as redistributable datasets.
+MIT
