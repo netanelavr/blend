@@ -70,7 +70,7 @@ export interface ChartRow {
    * Positive = climbing (lower rank numbers). See web/src/lib/metrics.ts.
    */
   rise_velocity: number | null;
-  /** apple_rank − shazam_rank when both present; negative = Apple ranks higher. */
+  /** apple_rank − shazam_rank when both present; negative = Apple Music ranks higher. */
   apple_shazam_gap: number | null;
   _synthetic?: boolean;
 }

@@ -8,7 +8,7 @@ Apple Music shows you right now. Shazam shows you this week’s tags. kworb mirr
 
 - **Blended Top-50** — one chart that merges **Apple Music × Shazam × kworb** into a single ranking. Not three tabs. One story.
 - **Country picker** — major markets (IL default, US, GB, DE, FR, and more). Selection persists in localStorage. Schema is multi-territory ready.
-- **Movement & metrics** — week-over-week ↑↓, weeks on chart, peak, new / re-entry badges, source overlap (A∩S∩K), rise velocity, Apple↔Shazam gap, dominant artists.
+- **Movement & metrics** — week-over-week ↑↓, weeks on chart, peak, new / re-entry badges, source overlap (A∩S∩K), rise velocity, Apple Music↔Shazam gap, dominant artists.
 - **Song pages** — rank history, peak, weeks on chart, and the same metrics when the song is on the current week.
 - **An archive nobody else has** — nightly raw + normalized snapshots. History starts accumulating from day one.
 
