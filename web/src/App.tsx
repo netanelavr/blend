@@ -132,9 +132,6 @@ export default function App() {
   return (
     <div className="app-shell" dir={locale === "he" ? "rtl" : "ltr"}>
       <Analytics />
-      <a className="skip-link" href="#main-content">
-        {t("skipToContent")}
-      </a>
       <div className="app frame">
         <span className="frame-junction frame-tl" aria-hidden />
         <span className="frame-junction frame-tr" aria-hidden />
@@ -148,7 +145,7 @@ export default function App() {
           onHome={goHome}
         />
 
-        <main id="main-content" className="main-content" tabIndex={-1}>
+        <main className="main-content">
         {!ready ? (
           <section className="empty-state">
             <p className="empty-title">{t("noCountryData")}</p>

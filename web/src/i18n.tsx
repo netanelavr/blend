@@ -110,7 +110,6 @@ type Messages = {
   howCalculatedWeights: string;
   lastSync: string;
   lastSyncUnknown: string;
-  skipToContent: string;
   sourceViewEmpty: string;
   sourceViewEmptyBody: string;
   sourcesGroup: string;
@@ -226,7 +225,6 @@ const messages: Record<Locale, Messages> = {
     howCalculatedWeights: "Weights: {weights}.",
     lastSync: "Last sync",
     lastSyncUnknown: "Last sync time isn’t in this export yet.",
-    skipToContent: "Skip to content",
     sourceViewEmpty: "No songs on this source view",
     sourceViewEmptyBody: "Nothing in this week’s export has a rank for that source. Switch back to the combined chart.",
     sourcesGroup: "Sources: {list} ({count}/3)",
@@ -340,7 +338,6 @@ const messages: Record<Locale, Messages> = {
     howCalculatedWeights: "משקלות: {weights}.",
     lastSync: "סנכרון אחרון",
     lastSyncUnknown: "זמן הסנכרון האחרון עדיין לא מופיע בייצוא הזה.",
-    skipToContent: "דלג לתוכן",
     sourceViewEmpty: "אין שירים בתצוגת המקור הזו",
     sourceViewEmptyBody: "בייצוא של השבוע אין דירוג למקור הזה. חזרו למצעד המשולב.",
     sourcesGroup: "מקורות: {list} ({count}/3)",
