@@ -219,24 +219,12 @@ export default function App() {
             ) : null}
           </section>
         ) : view.kind === "song" && song ? (
-          <>
-            {viewingHero ? (
-              <Hero
-                hero={bundle.hero}
-                weekNumber={bundle.latest_week.week}
-                year={bundle.latest_week.year}
-                onOpen={goHome}
-                active
-                actionHint={t("backToChart")}
-              />
-            ) : null}
-            <SongDetail
-              song={song}
-              chartRow={chartRow}
-              onBack={goHome}
-              isWeeklyClimber={viewingHero}
-            />
-          </>
+          <SongDetail
+            song={song}
+            chartRow={chartRow}
+            onBack={goHome}
+            isWeeklyClimber={viewingHero}
+          />
         ) : view.kind === "song" ? (
           <section className="detail" id="song-detail" tabIndex={-1}>
             <button type="button" className="back-btn" onClick={goHome}>

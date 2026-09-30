@@ -1,7 +1,7 @@
 import { usePreferences } from "../i18n";
-import { heLangOnly, weeksOnChartTruth } from "../lib/text";
+import { climbTrajectory, heLangOnly } from "../lib/text";
 import type { ChartRow, SongIndexEntry } from "../types";
-import { ClimbTimeline, weekLabelsFromSong } from "./ClimbTimeline";
+import { ClimbTimeline } from "./ClimbTimeline";
 import { FixturesBanner } from "./FixturesBanner";
 import { SourceBadges } from "./SourceBadges";
 
@@ -23,13 +23,17 @@ export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false }: 
   const { t, locale } = usePreferences();
   const velocity = chartRow?.rise_velocity;
   const gap = chartRow?.apple_shazam_gap;
-  const labels = weekLabelsFromSong(song, song.rank_history.length);
-  const backArrow = locale === "he" ? "→" : "←";
-  const weeks = weeksOnChartTruth({
-    weeks_on_chart: song.weeks_on_chart,
+  const traj = climbTrajectory({
     appearances: song.appearances,
+    rank_history: song.rank_history,
+    weeks_on_chart: song.weeks_on_chart,
   });
+  const backArrow = locale === "he" ? "→" : "←";
+  const weeks = traj.weeks;
+  const weeksWord = weeks === 1 ? t("weekSingular") : t("weeksPlural");
   const firstApp = song.appearances[0];
+  const move = chartRow?.movement ?? null;
+  const placesWord = move === 1 ? t("place") : t("places");
 
   return (
     <section className="detail" id="song-detail" tabIndex={-1} aria-labelledby="song-detail-title">
@@ -59,6 +63,42 @@ export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false }: 
             {chartRow.is_reentry && <span className="pill pill-reentry">{t("reentry")}</span>}
           </div>
         )}
+        {move != null && move !== 0 ? (
+          <p
+            className="detail-move hero-move"
+            dir={locale === "he" ? "rtl" : "ltr"}
+            lang={locale === "he" ? "he" : "en"}
+          >
+            <span className="hero-move-main">
+              {move > 0 ? "▲" : "▼"} <bdi>{Math.abs(move)}</bdi> {placesWord} {t("thisWeek")}
+            </span>
+            {velocity != null && velocity !== 0 ? (
+              <>
+                <span className="hero-move-sep" aria-hidden>
+                  {" "}
+                  ·{" "}
+                </span>
+                <span className="hero-move-meta">
+                  {t("velocity")} <bdi>{formatSigned(velocity, 1)}</bdi>
+                </span>
+              </>
+            ) : null}
+            <span className="hero-move-sep" aria-hidden>
+              {" "}
+              ·{" "}
+            </span>
+            <span className="hero-move-meta">
+              {t("peak")} <bdi>#{song.peak_rank}</bdi>
+            </span>
+            <span className="hero-move-sep" aria-hidden>
+              {" "}
+              ·{" "}
+            </span>
+            <span className="hero-move-meta">
+              <bdi>{weeks}</bdi> {weeksWord}
+            </span>
+          </p>
+        ) : null}
       </div>
 
       <div className="detail-stats detail-stats-wide">
@@ -72,7 +112,7 @@ export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false }: 
         </div>
         <div>
           <div className="stat-val mono">{weeks}</div>
-          <div className="stat-label">{weeks === 1 ? t("weekSingular") : t("weeksPlural")}</div>
+          <div className="stat-label">{weeksWord}</div>
           {firstApp ? (
             <div className="stat-sub mono" dir="ltr">
               {firstApp.year}-W{String(firstApp.week).padStart(2, "0")}
@@ -99,8 +139,8 @@ export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false }: 
 
       <div className="detail-climb-wrap story-ground">
         <ClimbTimeline
-          history={song.rank_history}
-          weekLabels={labels}
+          history={traj.history}
+          weekLabels={traj.weekLabels}
           peakRank={song.peak_rank}
           currentRank={song.latest_rank}
           sourceRanks={chartRow?.source_ranks}

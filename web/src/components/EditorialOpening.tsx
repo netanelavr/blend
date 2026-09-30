@@ -21,8 +21,10 @@ export function EditorialOpening({ onJumpChart, onJumpSearch }: Props) {
   return (
     <section className="editorial-opening editorial-module">
       <h1 className="opening-headline">
-        <span className="opening-headline-text">{headline}</span>
-        <MarkBars className="opening-mark-inline" />
+        <span className="opening-headline-text">
+          {headline}
+          <MarkBars className="opening-mark-inline" />
+        </span>
       </h1>
 
       <p className="opening-meta">

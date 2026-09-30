@@ -63,13 +63,14 @@ export function ClimbTimeline({
   const compact = useCompactClimb();
 
   const width = compact ? 360 : widthProp;
-  const height = compact ? 200 : heightProp;
+  const height = compact ? 220 : heightProp;
   const labelPx = compact ? 11 : 9;
   const markerPx = compact ? 11 : 9;
 
+  /* Reserve real space for peak/current endpoint labels (EN + HE) so they never clip. */
   const pad = compact
-    ? { top: 22, right: 12, bottom: 32, left: 40 }
-    : { top: 18, right: 16, bottom: 28, left: 36 };
+    ? { top: 28, right: 58, bottom: 40, left: 44 }
+    : { top: 24, right: 52, bottom: 34, left: 40 };
   const innerW = width - pad.left - pad.right;
   const innerH = height - pad.top - pad.bottom;
   const n = Math.max(history.length, 1);
@@ -128,6 +129,16 @@ export function ClimbTimeline({
       .replace("{peak}", String(best))
       .replace("{current}", String(latest));
   }, [history, t, weeksOnChart]);
+
+  const labelAnchor = (x: number): "start" | "middle" | "end" => {
+    const leftEdge = pad.left + 8;
+    const rightEdge = width - pad.right - 8;
+    if (x <= leftEdge + 24) return "start";
+    if (x >= rightEdge - 24) return "end";
+    return "middle";
+  };
+  const clampLabelX = (x: number) =>
+    Math.min(Math.max(x, pad.left), width - pad.right);
 
   const activate = (i: number | null) => setActive(i);
 
@@ -206,10 +217,10 @@ export function ClimbTimeline({
 
           {peakPts[0] && (
             <text
-              x={peakPts[0].x}
-              y={(peakPts[0].y ?? 0) - 10}
+              x={clampLabelX(peakPts[0].x)}
+              y={(peakPts[0].y ?? 0) - (currentPt && peakPts[0].i === currentPt.i ? 14 : 12)}
               className="climb-marker-label"
-              textAnchor="middle"
+              textAnchor={labelAnchor(peakPts[0].x)}
               style={{ fontSize: markerPx }}
             >
               {t("peak")} #{peakRank}
@@ -217,10 +228,13 @@ export function ClimbTimeline({
           )}
           {currentPt && currentPt.y != null && (
             <text
-              x={currentPt.x}
-              y={currentPt.y + 16}
+              x={clampLabelX(currentPt.x)}
+              y={
+                currentPt.y +
+                (peakPts[0] && peakPts[0].i === currentPt.i ? 20 : 16)
+              }
               className="climb-marker-label is-current-label"
-              textAnchor="middle"
+              textAnchor={labelAnchor(currentPt.x)}
               style={{ fontSize: markerPx }}
             >
               {t("current")} #{currentRank}
@@ -285,31 +299,27 @@ export function ClimbTimeline({
   );
 }
 
-/** Build week labels from song appearances when history length matches. */
+/** @deprecated Prefer climbTrajectory() — kept for call-site compatibility. */
 export function weekLabelsFromSong(song: SongIndexEntry, historyLen: number): string[] {
   const apps = song.appearances;
   if (!apps.length) {
     return Array.from({ length: historyLen }, (_, i) => `W${i + 1}`);
   }
-  // appearances are chronological; pad/align to history length from the end
-  const labels: string[] = [];
-  const offset = Math.max(0, historyLen - apps.length);
-  for (let i = 0; i < historyLen; i++) {
-    const app = apps[i - offset];
-    if (app) {
-      labels.push(`${app.year}-W${String(app.week).padStart(2, "0")}`);
-    } else {
-      labels.push(`W${i + 1}`);
-    }
-  }
-  return labels;
+  // Only real appearance weeks — never pad with phantom W1 placeholders.
+  return apps.map(
+    (app) => `${app.year}-W${String(app.week).padStart(2, "0")}`
+  );
 }
 
+/** @deprecated Prefer climbTrajectory() — kept for call-site compatibility. */
 export function weekLabelsFromHero(hero: ChartRow, week: number, year: number): string[] {
-  const n = hero.rank_history.length;
+  const weeks =
+    typeof hero.weeks_on_chart === "number" && hero.weeks_on_chart > 0
+      ? hero.weeks_on_chart
+      : Math.min(hero.rank_history.length, 1) || 1;
+  const n = Math.min(weeks, Math.max(hero.rank_history.length, 1));
   return Array.from({ length: n }, (_, i) => {
     const w = week - (n - 1 - i);
-    // simplistic week wrap — fixtures are contiguous short histories
     if (w < 1) return `${year - 1}-W${String(w + 52).padStart(2, "0")}`;
     return `${year}-W${String(w).padStart(2, "0")}`;
   });
