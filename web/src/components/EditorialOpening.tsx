@@ -31,12 +31,6 @@ export function EditorialOpening({
         <MarkDisc className="opening-mark opening-mark-disc" />
       </div>
 
-      <p className="opening-brand">
-        <span className="wordmark-mark" aria-hidden />
-        <span className="opening-brand-name">Signal</span>
-        <span className="opening-brand-line">{t("productLine")}</span>
-      </p>
-
       <h1 className="opening-headline">{headline}</h1>
 
       <p className="opening-meta">
