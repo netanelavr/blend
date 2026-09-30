@@ -401,6 +401,27 @@ button {
   background: var(--accent);
   box-shadow: 0 0 0 4px var(--accent-soft);
   flex-shrink: 0;
+  animation: wordmark-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes wordmark-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 4px var(--accent-soft);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.12);
+    box-shadow: 0 0 0 8px transparent;
+    opacity: 0.85;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wordmark-mark {
+    animation: none;
+  }
 }
 
 .wordmark-stack {
