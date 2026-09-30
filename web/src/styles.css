@@ -2269,6 +2269,15 @@ button {
   min-height: 44px;
   padding-inline: 2px;
 }
+/* song detail: no blue browser ring after programmatic focus (?song= refresh) */
+.detail:focus {
+  outline: none;
+}
+.detail:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .detail-kicker {
   color: var(--faint);
   font-family: var(--font-mono);
