@@ -5,7 +5,7 @@ interface Props {
 
 export function Movement({ movement, isNew }: Props) {
   if (isNew || movement == null) {
-    return <span className="pill pill-new">חדש</span>;
+    return <span className="pill pill-new">New</span>;
   }
   if (movement === 0) {
     return <span className="mov mov-flat">▬</span>;

@@ -35,9 +35,12 @@ export default function App() {
         ) : view.kind === "song" ? (
           <section className="detail">
             <button type="button" className="back-btn" onClick={goHome}>
-              → חזרה למצעד
+              ← Back to chart
             </button>
-            <p>שיר לא נמצא בהדמיה.</p>
+            <div className="empty-state">
+              <p className="empty-title">Song not found</p>
+              <p className="empty-body">This track is not in the current fixture set.</p>
+            </div>
           </section>
         ) : (
           <>

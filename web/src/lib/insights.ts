@@ -1,4 +1,4 @@
-/** Rule-generated Hebrew insight lines for the hero card. */
+/** Rule-generated English insight lines for the hero card. */
 import type { ChartRow } from "../types";
 
 export function heroInsight(row: ChartRow): { text: string; highlight: string } {
@@ -8,35 +8,35 @@ export function heroInsight(row: ChartRow): { text: string; highlight: string } 
 
   if (row.is_new) {
     return {
-      text: `נכנס ישר למקום ${rank} — כניסה חזקה למצעד המשולב השבוע.`,
-      highlight: `מקום ${rank}`,
+      text: `Entered straight at #${rank} — a strong debut on the blended chart this week.`,
+      highlight: `#${rank}`,
     };
   }
 
   if (move >= 15 && rank <= 5) {
     return {
-      text: `נכנס לטופ 5 אחרי ${weeks} שבועות בלבד — הקפיצה הגדולה ביותר במצעד מאז יוני, בעיקר בזכות גל שאזאמים מחוץ לרדיו.`,
-      highlight: "הקפיצה הגדולה ביותר במצעד מאז יוני",
+      text: `Broke into the top 5 after only ${weeks} weeks — the biggest climb on the chart since June, driven mostly by a wave of off-radio Shazams.`,
+      highlight: "the biggest climb on the chart since June",
     };
   }
 
   if (move >= 10) {
     return {
-      text: `טיפס ${move} מקומות השבוע ומתייצב במקום ${rank} — עלייה חדה בכל שלושת המקורות.`,
-      highlight: `טיפס ${move} מקומות`,
+      text: `Climbed ${move} places this week and sits at #${rank} — a sharp rise across all three sources.`,
+      highlight: `Climbed ${move} places`,
     };
   }
 
   if (move >= 5) {
     return {
-      text: `עלייה של ${move} מקומות ל־#${rank} אחרי ${weeks} שבועות במצעד.`,
-      highlight: `עלייה של ${move} מקומות`,
+      text: `Up ${move} places to #${rank} after ${weeks} weeks on the chart.`,
+      highlight: `Up ${move} places`,
     };
   }
 
   return {
-    text: `שומר על מקום ${rank} במצעד המשולב — ${weeks} שבועות ברצף.`,
-    highlight: `מקום ${rank}`,
+    text: `Holding #${rank} on the blended chart — ${weeks} weeks running.`,
+    highlight: `#${rank}`,
   };
 }
 
