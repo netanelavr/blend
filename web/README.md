@@ -1,4 +1,4 @@
-# web — מה ישראל שומע באמת (Phase 2)
+# web — Signal (Phase 2)
 
 Vercel-ready Vite + React page. **No deploy in this phase.**
 

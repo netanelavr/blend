@@ -8,8 +8,8 @@ interface Props {
   className?: string;
 }
 
-const ACCENT = "#2563EB";
-const MUTED = "#A3A3A3";
+const ACCENT = "var(--accent)";
+const MUTED = "var(--muted-2)";
 
 export function Sparkline({
   history,

@@ -1,19 +1,14 @@
+import { usePreferences } from "../i18n";
 import { DATA_MODE } from "../data/source";
 
 export function Footer() {
+  const { t } = usePreferences();
   return (
     <footer className="footer">
-      <p>Updated nightly · Top 50 · Equal weight across three sources</p>
-      <p>Radio is not here yet — that&apos;s part of the story.</p>
-      <p className="footer-sources">
-        Sources: Spotify (kworb) · Shazam · Apple Music — personal / non-commercial
-        blended chart.
-      </p>
-      {DATA_MODE === "SYNTHETIC_FIXTURES" && (
-        <p className="footer-synth">
-          Synthetic fixtures — not a live chart. Will swap to SQLite after Gate 1.
-        </p>
-      )}
+      <p>{t("updatedNightly")} · {t("top50")} · {t("equalWeight")}</p>
+      <p>{t("radioNote")}</p>
+      <p className="footer-sources">{t("sources")}: Spotify (kworb) · Shazam · Apple Music — {t("personalChart")}.</p>
+      {DATA_MODE === "SYNTHETIC_FIXTURES" && <p className="footer-synth">{t("syntheticFixtures")}</p>}
     </footer>
   );
 }

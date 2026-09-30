@@ -1,4 +1,5 @@
 import type { ChartRow } from "../types";
+import { usePreferences } from "../i18n";
 import { heroInsight, splitInsight } from "../lib/insights";
 import { Sparkline } from "./Sparkline";
 
@@ -8,7 +9,8 @@ interface Props {
 }
 
 export function Hero({ hero, onOpen }: Props) {
-  const insight = heroInsight(hero);
+  const { locale, t } = usePreferences();
+  const insight = heroInsight(hero, locale);
   const parts = splitInsight(insight.text, insight.highlight);
   const move = hero.movement ?? 0;
 
@@ -20,11 +22,11 @@ export function Hero({ hero, onOpen }: Props) {
       tabIndex={0}
       onKeyDown={(e) => e.key === "Enter" && onOpen(hero.song_id)}
     >
-      <div className="hero-badge">This week&apos;s climber</div>
+      <div className="hero-badge">{t("thisWeeksClimber")}</div>
       <div className="hero-body">
         <div className="hero-rank-block">
           <div className="hero-rank">#{hero.rank}</div>
-          <div className="hero-rank-label">on the chart</div>
+          <div className="hero-rank-label">{t("onChart")}</div>
         </div>
         <div className="hero-meta">
           <h2 className="hero-title" lang="he" dir="auto">
@@ -34,7 +36,7 @@ export function Hero({ hero, onOpen }: Props) {
             {hero.artist}
           </p>
           <p className="hero-move">
-            ▲ {move} {move === 1 ? "place" : "places"} this week
+            ▲ {move} {move === 1 ? t("place") : t("places")} {t("thisWeek")}
           </p>
           <Sparkline history={hero.rank_history} width={96} height={32} forceAccent />
         </div>

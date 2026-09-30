@@ -1,0 +1,220 @@
+import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+
+export type Locale = "en" | "he";
+export type Theme = "light" | "dark";
+
+type Messages = {
+  productLine: string;
+  blendedChart: string;
+  weeklyChart: string;
+  move: string;
+  week: string;
+  thisWeeksClimber: string;
+  onChart: string;
+  place: string;
+  places: string;
+  thisWeek: string;
+  searchHistory: string;
+  songOrArtist: string;
+  noSongsFound: string;
+  peak: string;
+  wks: string;
+  top: string;
+  song: string;
+  weeks12: string;
+  newOnChart: string;
+  new: string;
+  falling: string;
+  noNewcomers: string;
+  noBigDrops: string;
+  longestRuns: string;
+  noLongRunners: string;
+  weekSingular: string;
+  weeksPlural: string;
+  backToChart: string;
+  songCard: string;
+  syntheticData: string;
+  current: string;
+  rankTrajectory: string;
+  chartAppearances: string;
+  songNotFound: string;
+  notCurrentFixture: string;
+  updatedNightly: string;
+  top50: string;
+  equalWeight: string;
+  radioNote: string;
+  sources: string;
+  personalChart: string;
+  syntheticFixtures: string;
+  lightMode: string;
+  darkMode: string;
+  switchToEnglish: string;
+  switchToHebrew: string;
+  displaySettings: string;
+};
+
+const messages: Record<Locale, Messages> = {
+  en: {
+    productLine: "Israel’s real weekly chart",
+    blendedChart: "Spotify × Shazam × Apple Music — one list",
+    weeklyChart: "Weekly chart",
+    move: "Move",
+    week: "Week",
+    thisWeeksClimber: "This week’s climber",
+    onChart: "on the chart",
+    place: "place",
+    places: "places",
+    thisWeek: "this week",
+    searchHistory: "Search all history",
+    songOrArtist: "Song or artist…",
+    noSongsFound: "No songs found",
+    peak: "Peak",
+    wks: "Wks",
+    top: "Top",
+    song: "Song",
+    weeks12: "12 weeks",
+    newOnChart: "New on the chart",
+    new: "New",
+    falling: "Falling",
+    noNewcomers: "No newcomers this week",
+    noBigDrops: "No big drops this week",
+    longestRuns: "Longest runs",
+    noLongRunners: "No long runners yet",
+    weekSingular: "week",
+    weeksPlural: "weeks",
+    backToChart: "Back to chart",
+    songCard: "Song card",
+    syntheticData: "synthetic data",
+    current: "Current",
+    rankTrajectory: "Rank trajectory",
+    chartAppearances: "Chart appearances",
+    songNotFound: "Song not found",
+    notCurrentFixture: "This track is not in the current fixture set.",
+    updatedNightly: "Updated nightly",
+    top50: "Top 50",
+    equalWeight: "Equal weight across three sources",
+    radioNote: "Radio is not here yet — that’s part of the story.",
+    sources: "Sources",
+    personalChart: "personal / non-commercial blended chart",
+    syntheticFixtures: "Synthetic fixtures — not a live chart. Will swap to SQLite after Gate 1.",
+    lightMode: "Light",
+    darkMode: "Dark",
+    switchToEnglish: "Switch to English",
+    switchToHebrew: "Switch to Hebrew",
+    displaySettings: "Display settings",
+  },
+  he: {
+    productLine: "המצעד השבועי האמיתי של ישראל",
+    blendedChart: "ספוטיפיי × שאזאם × אפל מיוזיק — רשימה אחת",
+    weeklyChart: "מצעד שבועי",
+    move: "שינוי",
+    week: "שבוע",
+    thisWeeksClimber: "הזינוק של השבוע",
+    onChart: "במצעד",
+    place: "מקום",
+    places: "מקומות",
+    thisWeek: "השבוע",
+    searchHistory: "חיפוש בכל ההיסטוריה",
+    songOrArtist: "שיר או אמן…",
+    noSongsFound: "לא נמצאו שירים",
+    peak: "שיא",
+    wks: "שבועות",
+    top: "טופ",
+    song: "שיר",
+    weeks12: "12 שבועות",
+    newOnChart: "חדש במצעד",
+    new: "חדש",
+    falling: "בירידה",
+    noNewcomers: "אין כניסות חדשות השבוע",
+    noBigDrops: "אין ירידות חדות השבוע",
+    longestRuns: "השהייה הארוכה ביותר",
+    noLongRunners: "עדיין אין שהיות ארוכות",
+    weekSingular: "שבוע",
+    weeksPlural: "שבועות",
+    backToChart: "חזרה למצעד",
+    songCard: "כרטיס שיר",
+    syntheticData: "נתוני הדגמה",
+    current: "נוכחי",
+    rankTrajectory: "מסלול דירוג",
+    chartAppearances: "הופעות במצעד",
+    songNotFound: "השיר לא נמצא",
+    notCurrentFixture: "השיר הזה לא נמצא בנתוני ההדגמה הנוכחיים.",
+    updatedNightly: "מתעדכן מדי לילה",
+    top50: "50 המובילים",
+    equalWeight: "משקל שווה לשלושת המקורות",
+    radioNote: "הרדיו עדיין לא כאן — זה חלק מהסיפור.",
+    sources: "מקורות",
+    personalChart: "מצעד משולב אישי ולא מסחרי",
+    syntheticFixtures: "נתוני הדגמה — לא מצעד חי. יוחלפו ב-SQLite אחרי שער 1.",
+    lightMode: "בהיר",
+    darkMode: "כהה",
+    switchToEnglish: "מעבר לאנגלית",
+    switchToHebrew: "מעבר לעברית",
+    displaySettings: "הגדרות תצוגה",
+  },
+};
+
+interface Preferences {
+  locale: Locale;
+  theme: Theme;
+  setLocale: (locale: Locale) => void;
+  toggleLocale: () => void;
+  toggleTheme: () => void;
+  t: (key: keyof Messages) => string;
+}
+
+const PreferencesContext = createContext<Preferences | null>(null);
+
+function stored<T extends string>(key: string, fallback: T, allowed: readonly T[]): T {
+  try {
+    const value = window.localStorage.getItem(key) as T | null;
+    return value && allowed.includes(value) ? value : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+export function PreferencesProvider({ children }: { children: ReactNode }) {
+  const [locale, setLocale] = useState<Locale>(() => stored("chart-pulse-locale", "en", ["en", "he"]));
+  const [theme, setTheme] = useState<Theme>(() => stored("chart-pulse-theme", "light", ["light", "dark"]));
+
+  useEffect(() => {
+    document.documentElement.lang = locale === "he" ? "he" : "en";
+    document.documentElement.dir = locale === "he" ? "rtl" : "ltr";
+    document.documentElement.dataset.theme = theme;
+    try {
+      window.localStorage.setItem("chart-pulse-locale", locale);
+      window.localStorage.setItem("chart-pulse-theme", theme);
+    } catch {
+      // Preferences still work for the current session when storage is unavailable.
+    }
+  }, [locale, theme]);
+
+  const value = useMemo<Preferences>(
+    () => ({
+      locale,
+      theme,
+      setLocale,
+      toggleLocale: () => setLocale((current) => (current === "en" ? "he" : "en")),
+      toggleTheme: () => setTheme((current) => (current === "light" ? "dark" : "light")),
+      t: (key) => messages[locale][key],
+    }),
+    [locale, theme]
+  );
+
+  return <PreferencesContext.Provider value={value}>{children}</PreferencesContext.Provider>;
+}
+
+export function usePreferences() {
+  const value = useContext(PreferencesContext);
+  if (!value) throw new Error("usePreferences must be used inside PreferencesProvider");
+  return value;
+}
+
+export function formatChartDate(date: string, locale: Locale) {
+  return new Intl.DateTimeFormat(locale === "he" ? "he-IL" : "en-GB", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+  }).format(new Date(`${date}T00:00:00`));
+}
