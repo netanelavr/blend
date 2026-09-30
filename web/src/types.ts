@@ -1,6 +1,6 @@
 /** Shared types for the Phase 2 page. Fixtures and future SQLite adapter share these. */
 
-/** Chart sources: Apple Music, Shazam, and kworb (streaming rank tables). */
+/** Chart sources: Apple Music, Shazam, and kworb (Spotify ranks via kworb). */
 export type SourceName = "apple" | "shazam" | "kworb";
 
 /** ISO 3166-1 alpha-2 territory codes supported by the picker. */

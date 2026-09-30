@@ -3,13 +3,13 @@ import type { SourceName } from "../types";
 const SHORT: Record<SourceName, string> = {
   apple: "A",
   shazam: "S",
-  kworb: "K",
+  kworb: "Sp",
 };
 
 const LABEL: Record<SourceName, string> = {
   apple: "Apple",
   shazam: "Shazam",
-  kworb: "kworb",
+  kworb: "Spotify",
 };
 
 interface Props {

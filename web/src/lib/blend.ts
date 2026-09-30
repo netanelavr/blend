@@ -3,7 +3,7 @@
  * Absent source → penalty rank (default 101 for chart_size 100).
  * Lower blended score = better. See notes/RANK_BLEND.md.
  *
- * Sources: Apple Music, Shazam, kworb (equal weight).
+ * Sources: Apple Music, Shazam, kworb/Spotify (equal weight).
  */
 import type { SourceName } from "../types";
 

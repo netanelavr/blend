@@ -47,6 +47,8 @@ type Messages = {
   equalWeight: string;
   radioNote: string;
   sources: string;
+  sourcesList: string;
+  sourcesVia: string;
   personalChart: string;
   syntheticFixtures: string;
   lightMode: string;
@@ -75,7 +77,7 @@ const messages: Record<Locale, Messages> = {
   en: {
     pageTitle: "Signal — the real weekly chart",
     productLine: "The real weekly chart",
-    blendedChart: "Apple × Shazam × kworb — one list",
+    blendedChart: "Apple × Shazam × Spotify — one list",
     weeklyChart: "Weekly chart",
     move: "Move",
     week: "Week",
@@ -115,6 +117,8 @@ const messages: Record<Locale, Messages> = {
     equalWeight: "Equal weight across three sources",
     radioNote: "Radio is not here yet — that’s part of the story.",
     sources: "Sources",
+    sourcesList: "Apple Music · Shazam · Spotify",
+    sourcesVia: "Spotify data via kworb.com",
     personalChart: "personal / non-commercial blended chart",
     syntheticFixtures: "Synthetic fixtures — not a live chart for this territory.",
     lightMode: "Light",
@@ -129,7 +133,7 @@ const messages: Record<Locale, Messages> = {
     dominantArtists: "Dominant artists",
     noDominantArtists: "No dominant artists this week",
     overlap: "Sources",
-    sourcesShort: "A · S · K",
+    sourcesShort: "A · S · Sp",
     velocity: "Velocity",
     velocityHint: "Ranks gained / week over last 4 weeks",
     appleShazamGap: "Apple ↔ Shazam",
@@ -141,7 +145,7 @@ const messages: Record<Locale, Messages> = {
   he: {
     pageTitle: "Signal — המצעד השבועי האמיתי",
     productLine: "המצעד השבועי האמיתי",
-    blendedChart: "אפל × שאזאם × kworb — רשימה אחת",
+    blendedChart: "אפל × שאזאם × ספוטיפיי — רשימה אחת",
     weeklyChart: "מצעד שבועי",
     move: "שינוי",
     week: "שבוע",
@@ -181,6 +185,8 @@ const messages: Record<Locale, Messages> = {
     equalWeight: "משקל שווה לשלושת המקורות",
     radioNote: "הרדיו עדיין לא כאן — זה חלק מהסיפור.",
     sources: "מקורות",
+    sourcesList: "Apple Music · Shazam · Spotify",
+    sourcesVia: "נתוני Spotify דרך kworb.com",
     personalChart: "מצעד משולב אישי ולא מסחרי",
     syntheticFixtures: "נתוני הדגמה — לא מצעד חי לטריטוריה זו.",
     lightMode: "בהיר",
@@ -195,7 +201,7 @@ const messages: Record<Locale, Messages> = {
     dominantArtists: "אמנים דומיננטיים",
     noDominantArtists: "אין אמנים דומיננטיים השבוע",
     overlap: "מקורות",
-    sourcesShort: "A · S · K",
+    sourcesShort: "A · S · Sp",
     velocity: "מהירות",
     velocityHint: "מקומות שעלו בממוצע לשבוע ב-4 השבועות האחרונים",
     appleShazamGap: "אפל ↔ שאזאם",
