@@ -10,6 +10,7 @@ interface Props {
   chartRow?: ChartRow;
   onBack: () => void;
   isWeeklyClimber?: boolean;
+  isBiggestDebut?: boolean;
 }
 
 function formatSigned(n: number | null | undefined, digits?: number): string {
@@ -19,7 +20,7 @@ function formatSigned(n: number | null | undefined, digits?: number): string {
   return body; // includes leading minus for negatives
 }
 
-export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false }: Props) {
+export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false, isBiggestDebut = false }: Props) {
   const { t, locale } = usePreferences();
   const velocity = chartRow?.rise_velocity;
   const gap = chartRow?.apple_shazam_gap;
@@ -44,6 +45,8 @@ export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false }: 
       <p className="detail-kicker">
         {isWeeklyClimber ? (
           <span className="detail-climber-badge">{t("thisWeeksClimber")}</span>
+        ) : isBiggestDebut ? (
+          <span className="detail-climber-badge detail-debut-badge">{t("biggestDebut")}</span>
         ) : (
           t("songCard")
         )}

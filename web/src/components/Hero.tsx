@@ -1,5 +1,6 @@
 import type { ChartRow } from "../types";
 import { getSongById } from "../data/source";
+import type { FeaturedKind } from "../lib/featured";
 import { climbTrajectory, heLangOnly } from "../lib/text";
 import { usePreferences } from "../i18n";
 import { heroInsight, splitInsight } from "../lib/insights";
@@ -8,6 +9,7 @@ import { SourceBadges } from "./SourceBadges";
 
 interface Props {
   hero: ChartRow;
+  kind: FeaturedKind;
   weekNumber: number;
   year: number;
   onOpen: (songId: string) => void;
@@ -17,7 +19,7 @@ interface Props {
   actionHint?: string;
 }
 
-export function Hero({ hero, weekNumber, year, onOpen, active = false, actionHint }: Props) {
+export function Hero({ hero, kind, weekNumber, year, onOpen, active = false, actionHint }: Props) {
   const { locale, t, country } = usePreferences();
   const insight = heroInsight(hero, locale);
   const parts = splitInsight(insight.text, insight.highlight);
@@ -32,23 +34,23 @@ export function Hero({ hero, weekNumber, year, onOpen, active = false, actionHin
   const weeks = traj.weeks;
   const weeksWord = weeks === 1 ? t("weekSingular") : t("weeksPlural");
   const placesWord = move === 1 ? t("place") : t("places");
+  const isClimb = kind === "climb";
+  const kicker = isClimb ? t("thisWeeksClimber") : t("biggestDebut");
 
   const open = () => {
     if (hero.song_id) onOpen(hero.song_id);
   };
 
-  const label = actionHint
-    ? `${t("thisWeeksClimber")}: ${hero.title}. ${actionHint}`
-    : `${t("thisWeeksClimber")}: ${hero.title}`;
+  const label = actionHint ? `${kicker}: ${hero.title}. ${actionHint}` : `${kicker}: ${hero.title}`;
 
   return (
     <section
-      className={`hero editorial-module story-ground${active ? " is-active" : ""}`}
+      className={`hero hero-compact editorial-module story-ground${isClimb ? " is-climb" : " is-debut"}${active ? " is-active" : ""}`}
       aria-label={label}
       aria-pressed={active || undefined}
     >
       <div className="hero-top">
-        <span className="pill pill-primary">{t("thisWeeksClimber")}</span>
+        <span className={`pill ${isClimb ? "pill-primary" : "pill-new"}`}>{kicker}</span>
         <button type="button" className="hero-open-link" onClick={open}>
           {actionHint ?? t("openSong")}
         </button>
@@ -67,10 +69,16 @@ export function Hero({ hero, weekNumber, year, onOpen, active = false, actionHin
             {hero.artist}
           </p>
           <p className="hero-move" dir={locale === "he" ? "rtl" : "ltr"} lang={locale === "he" ? "he" : "en"}>
-            <span className="hero-move-main">
-              ▲ <bdi>{move}</bdi> {placesWord} {t("thisWeek")}
-            </span>
-            {hero.rise_velocity != null && hero.rise_velocity > 0 ? (
+            {isClimb ? (
+              <span className="hero-move-main">
+                ▲ <bdi>{move}</bdi> {placesWord} {t("thisWeek")}
+              </span>
+            ) : (
+              <span className="hero-move-main hero-move-debut">
+                {t("debutAt")} <bdi>#{hero.rank}</bdi>
+              </span>
+            )}
+            {isClimb && hero.rise_velocity != null && hero.rise_velocity > 0 ? (
               <>
                 <span className="hero-move-sep" aria-hidden>
                   {" "}
@@ -102,16 +110,19 @@ export function Hero({ hero, weekNumber, year, onOpen, active = false, actionHin
         </div>
       </div>
 
-      <ClimbTimeline
-        history={traj.history}
-        weekLabels={traj.weekLabels}
-        peakRank={hero.peak_rank}
-        currentRank={hero.rank}
-        sourceRanks={hero.source_ranks}
-        weeksOnChart={weeks}
-        width={640}
-        height={120}
-      />
+      {/* Multi-week climbs only — single-week strip adds height without story. */}
+      {isClimb && weeks > 1 ? (
+        <ClimbTimeline
+          history={traj.history}
+          weekLabels={traj.weekLabels}
+          peakRank={hero.peak_rank}
+          currentRank={hero.rank}
+          sourceRanks={hero.source_ranks}
+          weeksOnChart={weeks}
+          width={640}
+          height={96}
+        />
+      ) : null}
 
       {insight.text ? (
         <p className="hero-insight">

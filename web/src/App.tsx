@@ -3,6 +3,7 @@ import { Analytics } from "@vercel/analytics/react";
 import { getSongById, hasPageBundle, loadPageBundle } from "./data/source";
 import { usePreferences } from "./i18n";
 import { DEFAULT_COUNTRY } from "./types";
+import { pickFeatured } from "./lib/featured";
 import type { ChartSourceView } from "./lib/sources";
 import type { ChartRow, SongIndexEntry, View } from "./types";
 import { ChartTable } from "./components/ChartTable";
@@ -85,6 +86,10 @@ export default function App() {
 
   const bundle = useMemo(() => loadPageBundle(country), [country]);
   const ready = hasPageBundle(country) && bundle != null;
+  const featured = useMemo(
+    () => (ready && bundle ? pickFeatured(bundle.latest_week.chart) : null),
+    [ready, bundle]
+  );
 
   const openSong = (songId: string) => {
     setHighlightSongId(null);
@@ -98,12 +103,12 @@ export default function App() {
   const chartRow =
     view.kind === "song" && ready
       ? bundle.latest_week.chart.find((r) => r.song_id === view.songId) ??
-        (bundle.hero.song_id === view.songId ? bundle.hero : undefined)
+        (featured?.row.song_id === view.songId ? featured.row : undefined)
       : undefined;
   const indexed = view.kind === "song" && ready ? getSongById(country, view.songId) : undefined;
   const song = indexed ?? (chartRow ? songFromChartRow(chartRow) : undefined);
 
-  const heroId = ready ? bundle.hero?.song_id : undefined;
+  const heroId = featured?.row.song_id;
   const viewingHero = view.kind === "song" && heroId != null && view.songId === heroId;
   const heroInChart =
     ready && heroId != null
@@ -223,7 +228,8 @@ export default function App() {
             song={song}
             chartRow={chartRow}
             onBack={goHome}
-            isWeeklyClimber={viewingHero}
+            isWeeklyClimber={viewingHero && featured?.kind === "climb"}
+            isBiggestDebut={viewingHero && featured?.kind === "debut"}
           />
         ) : view.kind === "song" ? (
           <section className="detail" id="song-detail" tabIndex={-1}>
@@ -248,15 +254,18 @@ export default function App() {
               onJumpChart={jumpChart}
               onJumpSearch={jumpSearch}
             />
-            <Hero
-              hero={bundle.hero}
-              weekNumber={bundle.latest_week.week}
-              year={bundle.latest_week.year}
-              onOpen={onHeroActivate}
-              active={highlightSongId === heroId}
-              actionHint={heroInChart ? t("showOnChart") : t("openSongDetail")}
-            />
-            {heroMissingFromChart ? (
+            {featured ? (
+              <Hero
+                hero={featured.row}
+                kind={featured.kind}
+                weekNumber={bundle.latest_week.week}
+                year={bundle.latest_week.year}
+                onOpen={onHeroActivate}
+                active={highlightSongId === heroId}
+                actionHint={heroInChart ? t("showOnChart") : t("openSongDetail")}
+              />
+            ) : null}
+            {featured && heroMissingFromChart ? (
               <section className="empty-state hero-empty" role="status">
                 <p className="empty-title">{t("climberNotOnChart")}</p>
                 <p className="empty-body">{t("climberNotOnChartBody")}</p>
@@ -266,7 +275,7 @@ export default function App() {
               <Search onOpen={openSong} />
             </div>
             <WeekStories
-              climber={bundle.hero}
+              climber={featured?.row ?? bundle.hero}
               newcomers={bundle.sections.newcomers}
               droppers={bundle.sections.droppers}
               onOpen={openSong}

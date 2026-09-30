@@ -237,11 +237,19 @@ def dominant_artists(rows: list[dict[str, Any]], limit: int = 6) -> list[dict[st
 
 
 def pick_hero(chart: list[dict[str, Any]]) -> dict[str, Any]:
+    """Biggest positive climber; else best debut (lowest rank); else chart[0].
+
+    Never treat movement 0 / null as a climb — callers and the web re-check
+    kind so a debut is labeled as debut, not "This week's climber".
+    """
     if not chart:
         raise ValueError("empty chart — cannot pick hero")
     climbers = [r for r in chart if isinstance(r.get("movement"), int) and r["movement"] > 0]
     if climbers:
         return max(climbers, key=lambda r: (r["movement"], -r["rank"]))
+    debuts = [r for r in chart if r.get("is_new")]
+    if debuts:
+        return min(debuts, key=lambda r: r["rank"])
     return chart[0]
 
 

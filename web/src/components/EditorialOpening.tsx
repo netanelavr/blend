@@ -1,4 +1,4 @@
-import { usePreferences } from "../i18n";
+import { listeningCountryName, usePreferences } from "../i18n";
 import { MarkBars } from "./MusicMarks";
 
 interface Props {
@@ -10,8 +10,8 @@ interface Props {
 }
 
 export function EditorialOpening({ onJumpChart, onJumpSearch }: Props) {
-  const { locale, t, country, countryName } = usePreferences();
-  const name = countryName(country);
+  const { locale, t, country } = usePreferences();
+  const name = listeningCountryName(country, locale);
 
   const headline =
     locale === "he"

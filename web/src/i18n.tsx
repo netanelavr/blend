@@ -12,6 +12,8 @@ type Messages = {
   move: string;
   week: string;
   thisWeeksClimber: string;
+  biggestDebut: string;
+  debutAt: string;
   onChart: string;
   place: string;
   places: string;
@@ -127,6 +129,8 @@ const messages: Record<Locale, Messages> = {
     move: "Move",
     week: "Week",
     thisWeeksClimber: "This week’s climber",
+    biggestDebut: "Biggest debut",
+    debutAt: "Opened at",
     onChart: "on the chart",
     place: "place",
     places: "places",
@@ -240,6 +244,8 @@ const messages: Record<Locale, Messages> = {
     move: "שינוי",
     week: "שבוע",
     thisWeeksClimber: "הזינוק של השבוע",
+    biggestDebut: "הבכורה הגדולה",
+    debutAt: "נפתח ב־",
     onChart: "במצעד",
     place: "מקום",
     places: "מקומות",
@@ -362,6 +368,67 @@ interface Preferences {
 const PreferencesContext = createContext<Preferences | null>(null);
 const COUNTRY_CODES = COUNTRIES.map((c) => c.code) as CountryCode[];
 
+/** English listening-copy names — US/UK need the definite article. */
+const LISTENING_NAME_EN: Record<CountryCode, string> = {
+  IL: "Israel",
+  US: "the United States",
+  GB: "the United Kingdom",
+  DE: "Germany",
+  FR: "France",
+  BR: "Brazil",
+  JP: "Japan",
+  KR: "South Korea",
+  AU: "Australia",
+  CA: "Canada",
+  ES: "Spain",
+  IT: "Italy",
+};
+
+/** Hebrew listening-copy names (no article). */
+const LISTENING_NAME_HE: Record<CountryCode, string> = {
+  IL: "ישראל",
+  US: "ארצות הברית",
+  GB: "בריטניה",
+  DE: "גרמניה",
+  FR: "צרפת",
+  BR: "ברזיל",
+  JP: "יפן",
+  KR: "דרום קוריאה",
+  AU: "אוסטרליה",
+  CA: "קנדה",
+  ES: "ספרד",
+  IT: "איטליה",
+};
+
+export function listeningCountryName(code: CountryCode, locale: Locale): string {
+  return locale === "he" ? LISTENING_NAME_HE[code] : LISTENING_NAME_EN[code];
+}
+
+/** Parse ?country=us (lowercase) → CountryCode; invalid/missing → null. */
+export function countryFromLocation(): CountryCode | null {
+  try {
+    const raw = new URLSearchParams(window.location.search).get("country")?.trim();
+    if (!raw) return null;
+    const code = raw.toUpperCase() as CountryCode;
+    return COUNTRY_CODES.includes(code) ? code : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Write ?country=<lowercase> without dropping other params (e.g. song). */
+export function writeCountryUrl(code: CountryCode, replace = true) {
+  try {
+    const url = new URL(window.location.href);
+    url.searchParams.set("country", code.toLowerCase());
+    const next = url.pathname + url.search + url.hash;
+    if (replace) window.history.replaceState({}, "", next);
+    else window.history.pushState({}, "", next);
+  } catch {
+    // ignore
+  }
+}
+
 function stored<T extends string>(key: string, fallback: T, allowed: readonly T[]): T {
   try {
     const value = window.localStorage.getItem(key) as T | null;
@@ -371,12 +438,36 @@ function stored<T extends string>(key: string, fallback: T, allowed: readonly T[
   }
 }
 
+function initialCountry(): CountryCode {
+  const fromUrl = typeof window !== "undefined" ? countryFromLocation() : null;
+  if (fromUrl) return fromUrl;
+  return stored("chart-pulse-country", DEFAULT_COUNTRY, COUNTRY_CODES);
+}
+
 export function PreferencesProvider({ children }: { children: ReactNode }) {
   const [locale, setLocale] = useState<Locale>(() => stored("chart-pulse-locale", "en", ["en", "he"]));
   const [theme, setTheme] = useState<Theme>(() => stored("chart-pulse-theme", "light", ["light", "dark"]));
-  const [country, setCountry] = useState<CountryCode>(() =>
-    stored("chart-pulse-country", DEFAULT_COUNTRY, COUNTRY_CODES)
-  );
+  const [country, setCountryState] = useState<CountryCode>(() => initialCountry());
+
+  const setCountry = (next: CountryCode) => {
+    setCountryState(next);
+    writeCountryUrl(next, true);
+  };
+
+  // Keep ?country= in sync (shareable + reload) without wiping ?song=.
+  useEffect(() => {
+    writeCountryUrl(country, true);
+  }, [country]);
+
+  // Browser back/forward for ?country=
+  useEffect(() => {
+    const onPop = () => {
+      const fromUrl = countryFromLocation();
+      if (fromUrl && fromUrl !== country) setCountryState(fromUrl);
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, [country]);
 
   useEffect(() => {
     const root = document.documentElement;
