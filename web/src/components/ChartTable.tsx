@@ -1,5 +1,5 @@
 import { usePreferences } from "../i18n";
-import { heLangProps } from "../lib/text";
+import { heLangOnly } from "../lib/text";
 import type { ChartRow } from "../types";
 import { Movement } from "./Movement";
 import { SourceBadges } from "./SourceBadges";
@@ -66,10 +66,10 @@ export function ChartTable({ rows, onOpen, limit = 50, highlightSongId = null }:
                   <Movement movement={row.movement} isNew={row.is_new} isReentry={row.is_reentry} />
                 </span>
                 <span className="col-song" role="cell">
-                  <span className="song-title bidi-ellipsis" {...heLangProps(row.title)}>
+                  <span className="song-title bidi-ellipsis" {...heLangOnly(row.title)}>
                     {row.title}
                   </span>
-                  <span className="song-artist bidi-ellipsis" {...heLangProps(row.artist)}>
+                  <span className="song-artist bidi-ellipsis" {...heLangOnly(row.artist)}>
                     {row.artist}
                   </span>
                   <span className="song-meta-row">

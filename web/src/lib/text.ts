@@ -12,3 +12,9 @@ export function heLangProps(text: string): { lang?: "he"; dir: "auto"; className
 export function hasHebrew(text: string): boolean {
   return HEBREW_RE.test(text);
 }
+
+/** lang=he when Hebrew; no dir — keeps LTR list cells start-aligned (no RTL flush). */
+export function heLangOnly(text: string): { lang?: "he" } {
+  return HEBREW_RE.test(text) ? { lang: "he" } : {};
+}
+

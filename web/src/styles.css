@@ -1326,6 +1326,8 @@ button {
   border-radius: var(--radius-card);
   /* overflow visible so sticky head can pin against page scroll */
   box-shadow: 0 0 0 1px var(--line);
+  /* Chart columns stay LTR (# → song → metrics) even when UI locale is RTL */
+  direction: ltr;
 }
 
 .chart-head,
@@ -1389,26 +1391,36 @@ button {
 .col-song {
   display: flex;
   flex-direction: column;
+  align-items: stretch;
   gap: 2px;
   min-width: 0;
+  /* Keep HE/EN rows uniform: title above artist, left-aligned like English */
+  text-align: left;
+}
+
+.song-title,
+.song-artist {
+  /* Force LTR slot so dir/auto or Hebrew script never flush-right the line */
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+  display: block;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .song-title {
   font-weight: 600;
   font-size: 14px;
   color: var(--ink);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .song-artist {
   color: var(--muted);
   font-size: 12px;
   font-weight: 500;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .song-meta-row {
