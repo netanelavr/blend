@@ -9,24 +9,36 @@ interface Props {
 export function Movement({ movement, isNew, isReentry }: Props) {
   const { t } = usePreferences();
   if (isReentry) {
-    return <span className="pill pill-reentry">{t("reentry")}</span>;
+    return (
+      <span className="pill pill-reentry" aria-label={t("reentry")}>
+        {t("reentry")}
+      </span>
+    );
   }
   if (isNew || movement == null) {
-    return <span className="pill pill-new">{t("new")}</span>;
+    return (
+      <span className="pill pill-new" aria-label={t("new")}>
+        {t("new")}
+      </span>
+    );
   }
   if (movement === 0) {
-    return <span className="mov mov-flat">▬</span>;
+    return (
+      <span className="mov mov-flat" aria-label={t("noChange")}>
+        ▬
+      </span>
+    );
   }
   if (movement > 0) {
     return (
-      <span className="mov mov-up">
+      <span className="mov mov-up" aria-label={`${t("up")} ${movement}`}>
         <span className="mov-n">{movement}</span>
         <span aria-hidden>▲</span>
       </span>
     );
   }
   return (
-    <span className="mov mov-down">
+    <span className="mov mov-down" aria-label={`${t("down")} ${Math.abs(movement)}`}>
       <span className="mov-n">{Math.abs(movement)}</span>
       <span aria-hidden>▼</span>
     </span>

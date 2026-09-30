@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any
 
 from israel_music_charts.config import ROOT
+from israel_music_charts.matching import clean_display_text, merge_key
 
 # Frontend SourceName values
 UI_SOURCES = ("apple", "shazam", "kworb")
@@ -45,6 +46,56 @@ def rise_velocity(hist: list[int | None]) -> float | None:
 
 def song_id_for(db_id: int) -> str:
     return f"s{db_id}"
+
+
+def _prefer_display(a: str, b: str) -> str:
+    """Prefer Latin-script / cleaner labels when merging Hebrew↔Latin variants."""
+    a_c = clean_display_text(a or "")
+    b_c = clean_display_text(b or "")
+    if not a_c:
+        return b_c
+    if not b_c:
+        return a_c
+    a_latin = any("a" <= ch.lower() <= "z" for ch in a_c)
+    b_latin = any("a" <= ch.lower() <= "z" for ch in b_c)
+    if a_latin and not b_latin:
+        return a_c
+    if b_latin and not a_latin:
+        return b_c
+    return a_c if len(a_c) <= len(b_c) else b_c
+
+
+def merge_songs_by_alias(by_song: dict[int, dict[str, Any]]) -> dict[int, dict[str, Any]]:
+    """Collapse safe duplicate song rows (e.g. Roei Adam / רואי אדם + same title)."""
+    groups: dict[str, list[int]] = {}
+    for sid, meta in by_song.items():
+        key = merge_key(meta.get("artist") or "", meta.get("title") or "")
+        groups.setdefault(key, []).append(sid)
+
+    out: dict[int, dict[str, Any]] = {}
+    for sids in groups.values():
+        primary = min(sids)  # stable primary id
+        base = dict(by_song[primary])
+        ranks = {s: base["ranks"].get(s) for s in UI_SOURCES}
+        artist = clean_display_text(base.get("artist") or "")
+        title = clean_display_text(base.get("title") or "")
+        for sid in sids:
+            if sid == primary:
+                continue
+            other = by_song[sid]
+            artist = _prefer_display(artist, other.get("artist") or "")
+            title = _prefer_display(title, other.get("title") or "")
+            for src in UI_SOURCES:
+                r = other["ranks"].get(src)
+                prev = ranks.get(src)
+                if r is not None and (prev is None or r < prev):
+                    ranks[src] = r
+        base["artist"] = artist
+        base["title"] = title
+        base["ranks"] = ranks
+        base["song_id"] = primary
+        out[primary] = base
+    return out
 
 
 def _connect(db_path: Path) -> sqlite3.Connection:
@@ -96,8 +147,8 @@ def load_source_ranks_for_date(
             sid,
             {
                 "song_id": sid,
-                "artist": r["canonical_artist"] or r["artist"],
-                "title": r["canonical_title"] or r["title"],
+                "artist": clean_display_text(r["canonical_artist"] or r["artist"] or ""),
+                "title": clean_display_text(r["canonical_title"] or r["title"] or ""),
                 "match_key": r["match_key"],
                 "ranks": {s: None for s in UI_SOURCES},
             },
@@ -190,7 +241,7 @@ def build_page_bundle(
         # Per-date blended charts
         day_charts: list[tuple[str, list[dict[str, Any]]]] = []
         for d in dates:
-            by_song = load_source_ranks_for_date(conn, d)
+            by_song = merge_songs_by_alias(load_source_ranks_for_date(conn, d))
             day_charts.append((d, blend_day(by_song)))
 
         # History tracking across dates
@@ -317,7 +368,10 @@ def build_page_bundle(
                 ).fetchone()
                 if not row:
                     continue
-                meta = {"artist": row["canonical_artist"], "title": row["canonical_title"]}
+                meta = {
+                    "artist": clean_display_text(row["canonical_artist"] or ""),
+                    "title": clean_display_text(row["canonical_title"] or ""),
+                }
             apps = appearances.get(sid, [])
             # Deduplicate appearances by chart_date (same ISO week can have multiple days)
             songs_index.append(

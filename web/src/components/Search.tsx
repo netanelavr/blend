@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { usePreferences } from "../i18n";
 import { searchSongs } from "../data/source";
+import { heLangProps } from "../lib/text";
 
 interface Props {
   onOpen: (songId: string) => void;
@@ -9,7 +10,8 @@ interface Props {
 export function Search({ onOpen }: Props) {
   const { t, country } = usePreferences();
   const [q, setQ] = useState("");
-  const results = useMemo(() => searchSongs(country, q), [country, q]);
+  const trimmed = q.trim();
+  const results = useMemo(() => searchSongs(country, trimmed), [country, trimmed]);
 
   return (
     <section className="search-section">
@@ -22,21 +24,40 @@ export function Search({ onOpen }: Props) {
         value={q}
         onChange={(e) => setQ(e.target.value)}
         autoComplete="off"
+        aria-controls={trimmed ? "search-results" : undefined}
       />
-      {q.trim() && (
-        <ul className="search-results">
-          {results.length === 0 && <li className="search-empty">{t("noSongsFound")}</li>}
-          {results.map((s) => (
-            <li key={s.song_id}>
-              <button type="button" onClick={() => { onOpen(s.song_id); setQ(""); }}>
-                <span className="search-title" lang="he" dir="auto">{s.title}</span>
-                <span className="search-artist" lang="he" dir="auto">{s.artist}</span>
-                <span className="search-meta">{t("peak")} #{s.peak_rank} · {s.weeks_on_chart} {t("weeksPlural")}</span>
-              </button>
+      {trimmed ? (
+        <ul id="search-results" className="search-results" role="listbox" aria-label={t("searchHistory")}>
+          {results.length === 0 ? (
+            <li className="search-empty" role="option" aria-selected="false">
+              <span className="search-empty-title">{t("noSongsFound")}</span>
+              <span className="search-empty-body">{t("noSongsFoundHint")}</span>
             </li>
-          ))}
+          ) : (
+            results.map((s) => (
+              <li key={s.song_id} role="option">
+                <button
+                  type="button"
+                  onClick={() => {
+                    onOpen(s.song_id);
+                    setQ("");
+                  }}
+                >
+                  <span className="search-title bidi-ellipsis" {...heLangProps(s.title)}>
+                    {s.title}
+                  </span>
+                  <span className="search-artist bidi-ellipsis" {...heLangProps(s.artist)}>
+                    {s.artist}
+                  </span>
+                  <span className="search-meta">
+                    {t("peak")} #{s.peak_rank} · {s.weeks_on_chart} {t("weeksPlural")}
+                  </span>
+                </button>
+              </li>
+            ))
+          )}
         </ul>
-      )}
+      ) : null}
     </section>
   );
 }

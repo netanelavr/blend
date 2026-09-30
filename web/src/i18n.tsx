@@ -71,6 +71,14 @@ type Messages = {
   metrics: string;
   loadingChart: string;
   soon: string;
+  showOnChart: string;
+  openSongDetail: string;
+  climberNotOnChart: string;
+  climberNotOnChartBody: string;
+  noSongsFoundHint: string;
+  noChange: string;
+  up: string;
+  down: string;
 };
 
 const messages: Record<Locale, Messages> = {
@@ -141,6 +149,14 @@ const messages: Record<Locale, Messages> = {
     metrics: "Metrics",
     loadingChart: "Loading chart…",
     soon: "Soon",
+    noSongsFoundHint: "Try another song or artist name.",
+    noChange: "No change",
+    up: "Up",
+    down: "Down",
+    showOnChart: "Show on chart",
+    openSongDetail: "Open song",
+    climberNotOnChart: "Climber isn’t on this week’s top 50",
+    climberNotOnChartBody: "The track may have dropped off or isn’t in the live index yet.",
   },
   he: {
     pageTitle: "Signal — המצעד השבועי האמיתי",
@@ -209,6 +225,14 @@ const messages: Record<Locale, Messages> = {
     metrics: "מדדים",
     loadingChart: "טוען מצעד…",
     soon: "בקרוב",
+    showOnChart: "הצג במצעד",
+    openSongDetail: "פתח כרטיס שיר",
+    climberNotOnChart: "הזינוק לא במצעד השבוע",
+    climberNotOnChartBody: "הזינוק של השבוע לא ברשימה הנוכחית. השליטה נשארת גלויה — נסו שוב אחרי עדכון הנתונים.",
+    noSongsFoundHint: "נסו שם שיר או אמן אחר.",
+    noChange: "ללא שינוי",
+    up: "עלייה",
+    down: "ירידה",
   },
 };
 

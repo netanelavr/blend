@@ -7,7 +7,7 @@ const SHORT: Record<SourceName, string> = {
 };
 
 const LABEL: Record<SourceName, string> = {
-  apple: "Apple",
+  apple: "Apple Music",
   shazam: "Shazam",
   kworb: "Spotify",
 };
@@ -20,19 +20,34 @@ interface Props {
 
 export function SourceBadges({ present, ranks, compact }: Props) {
   const all: SourceName[] = ["apple", "shazam", "kworb"];
+  const presentLabels = present.map((s) => LABEL[s]).join(", ") || "none";
   return (
-    <span className={`source-badges${compact ? " source-badges-compact" : ""}`} aria-label={`${present.length}/3`}>
+    <span
+      className={`source-badges${compact ? " source-badges-compact" : ""}`}
+      role="group"
+      aria-label={`Sources: ${presentLabels} (${present.length}/3)`}
+    >
       {all.map((s) => {
         const on = present.includes(s);
         const rank = ranks?.[s];
+        const label = on
+          ? rank != null
+            ? `${LABEL[s]} #${rank}`
+            : `${LABEL[s]} on chart`
+          : `${LABEL[s]} not on chart`;
         return (
           <span
             key={s}
             className={`source-chip${on ? " source-chip-on" : " source-chip-off"}`}
-            title={on ? `${LABEL[s]}${rank != null ? ` #${rank}` : ""}` : `${LABEL[s]} — absent`}
+            title={label}
+            aria-label={label}
           >
-            {SHORT[s]}
-            {!compact && on && rank != null ? <span className="source-chip-rank">{rank}</span> : null}
+            <span aria-hidden="true">{SHORT[s]}</span>
+            {!compact && on && rank != null ? (
+              <span className="source-chip-rank" aria-hidden="true">
+                {rank}
+              </span>
+            ) : null}
           </span>
         );
       })}
