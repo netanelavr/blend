@@ -12,7 +12,7 @@ Nightly archive of what people actually listen to — blended into one Top-50 st
 
 ## What it is
 
-Pulse merges three public charts into a single weekly ranking, with movement, peaks, weeks-on-chart, and source overlap. Israel (**IL**) is live from nightly sync; **US** / **GB** use synthetic fixtures for now. More territories show an empty state until sync covers them.
+Pulse merges three public charts into a single weekly ranking, with movement, peaks, weeks-on-chart, and source overlap. Live from nightly sync: **IL**, **US**, **GB** (Apple Music + Shazam + Spotify/kworb). Other picker territories show an empty state until sync covers them.
 
 | Source | Role |
 |---|---|

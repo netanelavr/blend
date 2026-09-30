@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""STUB — territory-aware sync scaffold (FIXTURES_ONLY gate).
+"""STUB — legacy territory URL preview (prefer real sync).
 
-Real network fetch is disabled while FIXTURES_ONLY=1. This module documents
-the intended per-territory fetch surface for Apple + Shazam + kworb.
+Production sync is country-aware via:
+  python -m israel_music_charts sync --countries IL,US,GB
 
-Usage (future, after Gate 1):
-  python3 scripts/sync_territory_stub.py --country IL
-  python3 scripts/sync_territory_stub.py --country US --sources apple,shazam,kworb
+This stub still refuses network when FIXTURES_ONLY=1 and only prints URL
+templates. Kept for local URL checks; do not use it for production data.
 """
 from __future__ import annotations
 import argparse

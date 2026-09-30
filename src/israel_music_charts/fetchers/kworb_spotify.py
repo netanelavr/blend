@@ -5,9 +5,9 @@ import re
 from bs4 import BeautifulSoup
 
 from israel_music_charts.config import (
-    SPOTIFY_KWORB_DAILY_URL,
-    SPOTIFY_KWORB_WEEKLY_URL,
     Settings,
+    spotify_kworb_daily_url,
+    spotify_kworb_weekly_url,
 )
 from israel_music_charts.fetchers.base import (
     ChartRow,
@@ -31,7 +31,6 @@ def _parse_kworb_spotify(html: str) -> list[ChartRow]:
     if first_row:
         header_cells = [c.get_text(" ", strip=True).lower() for c in first_row.find_all(["th", "td"])]
 
-    # Map column names when present
     def col_idx(*names: str) -> int | None:
         for name in names:
             for i, h in enumerate(header_cells):
@@ -64,7 +63,6 @@ def _parse_kworb_spotify(html: str) -> list[ChartRow]:
         peak = parse_int(cells[idx_peak]) if idx_peak is not None and idx_peak < len(cells) else None
         days = parse_int(cells[idx_days]) if idx_days is not None and idx_days < len(cells) else None
 
-        # Prefer stream link id if present
         external_id = None
         link = tr.find("a", href=True)
         if link and "spotify.com" in link["href"]:
@@ -89,6 +87,7 @@ def _parse_kworb_spotify(html: str) -> list[ChartRow]:
 
 def _fetch(settings: Settings, *, chart_type: str, url: str) -> FetchResult:
     chart_date = resolve_chart_date(settings)
+    country = settings.country.upper()
     resp = http_get(url, settings, accept="text/html")
     raw = resp.content
     archive_raw(
@@ -98,6 +97,7 @@ def _fetch(settings: Settings, *, chart_type: str, url: str) -> FetchResult:
         chart_date=chart_date,
         extension="html",
         body=raw,
+        country=country,
     )
     if resp.status_code != 200:
         return FetchResult(
@@ -109,7 +109,8 @@ def _fetch(settings: Settings, *, chart_type: str, url: str) -> FetchResult:
             raw_content_type=resp.headers.get("Content-Type", ""),
             rows=[],
             source_detail="kworb",
-            error=f"HTTP {resp.status_code}",
+            error=f"HTTP {resp.status_code} url={url}",
+            country=country,
         )
     try:
         rows = _parse_kworb_spotify(raw.decode("utf-8", errors="replace"))
@@ -124,6 +125,7 @@ def _fetch(settings: Settings, *, chart_type: str, url: str) -> FetchResult:
             rows=[],
             source_detail="kworb",
             error=str(exc),
+            country=country,
         )
     return FetchResult(
         source="spotify",
@@ -135,12 +137,21 @@ def _fetch(settings: Settings, *, chart_type: str, url: str) -> FetchResult:
         rows=rows,
         source_detail="kworb",
         error=None if rows else "empty chart",
+        country=country,
     )
 
 
 def fetch_spotify_daily(settings: Settings) -> FetchResult:
-    return _fetch(settings, chart_type="daily", url=SPOTIFY_KWORB_DAILY_URL)
+    return _fetch(
+        settings,
+        chart_type="daily",
+        url=spotify_kworb_daily_url(settings.country),
+    )
 
 
 def fetch_spotify_weekly(settings: Settings) -> FetchResult:
-    return _fetch(settings, chart_type="weekly", url=SPOTIFY_KWORB_WEEKLY_URL)
+    return _fetch(
+        settings,
+        chart_type="weekly",
+        url=spotify_kworb_weekly_url(settings.country),
+    )

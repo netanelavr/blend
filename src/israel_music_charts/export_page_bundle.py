@@ -1,7 +1,7 @@
 """Export SQLite chart snapshots → static PageBundle JSON for the Vite app.
 
-IL-only for now. Internal DB source name ``spotify`` is mapped to frontend
-schema name ``kworb``. Daily runs (apple / shazam / spotify) drive the blend.
+Supports LIVE_COUNTRIES (IL, US, GB). Internal DB source name ``spotify`` is
+mapped to frontend schema name ``kworb``. Daily runs drive the blend.
 """
 from __future__ import annotations
 
@@ -12,7 +12,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from israel_music_charts.config import ROOT
+from israel_music_charts.config import LIVE_COUNTRIES, ROOT
 from israel_music_charts.matching import clean_display_text, merge_key
 
 # Frontend SourceName values
@@ -120,12 +120,13 @@ def merge_songs_by_alias(by_song: dict[int, dict[str, Any]]) -> dict[int, dict[s
 
 
 def _connect(db_path: Path) -> sqlite3.Connection:
-    conn = sqlite3.connect(str(db_path))
-    conn.row_factory = sqlite3.Row
-    return conn
+    # Use shared connect so country-column migration runs before queries.
+    from israel_music_charts.db import connect
+
+    return connect(db_path)
 
 
-def list_chart_dates(conn: sqlite3.Connection) -> list[str]:
+def list_chart_dates(conn: sqlite3.Connection, *, country: str = DEFAULT_COUNTRY) -> list[str]:
     """Dates that have at least one successful daily run for a blend source."""
     rows = conn.execute(
         """
@@ -134,14 +135,16 @@ def list_chart_dates(conn: sqlite3.Connection) -> list[str]:
         WHERE status = 'success'
           AND chart_type = 'daily'
           AND source IN ('apple', 'shazam', 'spotify')
+          AND country = ?
         ORDER BY chart_date
-        """
+        """,
+        (country.upper(),),
     ).fetchall()
     return [r["chart_date"] for r in rows]
 
 
 def load_source_ranks_for_date(
-    conn: sqlite3.Connection, chart_date: str
+    conn: sqlite3.Connection, chart_date: str, *, country: str = DEFAULT_COUNTRY
 ) -> dict[int, dict[str, Any]]:
     """song_db_id → {ui_source: rank, artist, title, match_key}."""
     rows = conn.execute(
@@ -154,10 +157,11 @@ def load_source_ranks_for_date(
         WHERE sr.status = 'success'
           AND sr.chart_type = 'daily'
           AND sr.chart_date = ?
+          AND sr.country = ?
           AND sr.source IN ('apple', 'shazam', 'spotify')
         ORDER BY sr.source, ce.rank
         """,
-        (chart_date,),
+        (chart_date, country.upper()),
     ).fetchall()
 
     by_song: dict[int, dict[str, Any]] = {}
@@ -247,22 +251,26 @@ def build_page_bundle(
     country: str = DEFAULT_COUNTRY,
 ) -> dict[str, Any]:
     country = country.upper()
-    if country != "IL":
+    if country not in LIVE_COUNTRIES:
         raise ValueError(
-            f"Live export currently supports IL only (got {country}). "
-            "Multi-country sync is not enabled yet."
+            f"Live export supports {', '.join(LIVE_COUNTRIES)} (got {country}). "
+            "Sync that territory first, or extend LIVE_COUNTRIES after verifying fetchers."
         )
 
     conn = _connect(db_path)
     try:
-        dates = list_chart_dates(conn)
+        dates = list_chart_dates(conn, country=country)
         if not dates:
-            raise RuntimeError(f"No successful daily sync runs in {db_path}")
+            raise RuntimeError(
+                f"No successful daily sync runs for {country} in {db_path}"
+            )
 
         # Per-date blended charts
         day_charts: list[tuple[str, list[dict[str, Any]]]] = []
         for d in dates:
-            by_song = merge_songs_by_alias(load_source_ranks_for_date(conn, d))
+            by_song = merge_songs_by_alias(
+                load_source_ranks_for_date(conn, d, country=country)
+            )
             day_charts.append((d, blend_day(by_song)))
 
         # History tracking across dates

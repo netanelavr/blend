@@ -6,7 +6,7 @@ import logging
 import sys
 
 from israel_music_charts import __version__
-from israel_music_charts.config import Settings
+from israel_music_charts.config import LIVE_COUNTRIES, Settings, normalize_countries
 from israel_music_charts.db import connect
 from israel_music_charts.sync import run_sync
 
@@ -14,7 +14,7 @@ from israel_music_charts.sync import run_sync
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="israel-music-charts",
-        description="Nightly Israel music charts sync (Apple / Shazam / Spotify-via-kworb).",
+        description="Nightly music charts sync (Apple / Shazam / Spotify-via-kworb).",
     )
     p.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = p.add_subparsers(dest="command", required=True)
@@ -26,6 +26,17 @@ def build_parser() -> argparse.ArgumentParser:
         "--sources",
         help="Comma list: apple,shazam,spotify (alias: kworb→spotify). Default from env / all.",
     )
+    sync.add_argument(
+        "--country",
+        help="Single ISO territory (e.g. IL). Overrides IMC_COUNTRY.",
+    )
+    sync.add_argument(
+        "--countries",
+        help=(
+            "Comma list of territories to sync sequentially "
+            f"(default: IMC_COUNTRIES or {','.join(LIVE_COUNTRIES)})."
+        ),
+    )
     sync.add_argument("--no-weekly", action="store_true", help="Skip Spotify weekly snapshot")
     sync.add_argument("--db", help="SQLite path override")
     sync.add_argument("-v", "--verbose", action="store_true")
@@ -33,16 +44,25 @@ def build_parser() -> argparse.ArgumentParser:
     status = sub.add_parser("status", help="Show recent sync_runs from the DB")
     status.add_argument("--db", help="SQLite path override")
     status.add_argument("--limit", type=int, default=20)
+    status.add_argument("--country", help="Filter by territory code")
 
     export = sub.add_parser(
         "export-page",
-        help="Export live PageBundle JSON from SQLite (IL only; for Vite static import)",
+        help="Export live PageBundle JSON from SQLite (for Vite static import)",
     )
-    export.add_argument("--country", default="IL", help="Territory code (IL only for now)")
+    export.add_argument(
+        "--country",
+        default="IL",
+        help=f"Territory code ({', '.join(LIVE_COUNTRIES)})",
+    )
+    export.add_argument(
+        "--countries",
+        help="Comma list — export each live territory to web/src/data/live/{CC}.json",
+    )
     export.add_argument("--db", help="SQLite path override")
     export.add_argument(
         "--out",
-        help="Output JSON path (default: web/src/data/live/{COUNTRY}.json)",
+        help="Output JSON path (default: web/src/data/live/{COUNTRY}.json); single-country only",
     )
     export.add_argument("-v", "--verbose", action="store_true")
 
@@ -69,6 +89,7 @@ def main(argv: list[str] | None = None) -> int:
 
     settings = Settings.from_env()
     from dataclasses import replace
+    import os
 
     if getattr(args, "chart_date", None):
         settings = replace(settings, chart_date=args.chart_date)
@@ -83,18 +104,45 @@ def main(argv: list[str] | None = None) -> int:
     settings = _apply_common_db(settings, args)
 
     if args.command == "sync":
-        summaries = run_sync(settings)
-        print(json.dumps({"summaries": summaries}, ensure_ascii=False, indent=2))
-        errors = [s for s in summaries if s.get("status") == "error"]
-        return 1 if errors else 0
+        if getattr(args, "country", None) and getattr(args, "countries", None):
+            parser.error("pass --country or --countries, not both")
+        if getattr(args, "country", None):
+            countries = (args.country.upper(),)
+        elif getattr(args, "countries", None):
+            countries = normalize_countries(args.countries)
+        else:
+            # Prefer IMC_COUNTRIES when set; else single IMC_COUNTRY / default IL
+            # for backward-compatible one-territory runs. Shell nightly uses --countries.
+            if os.getenv("IMC_COUNTRIES"):
+                countries = normalize_countries(os.getenv("IMC_COUNTRIES"))
+            else:
+                countries = (settings.country.upper(),)
+
+        all_summaries: list[dict] = []
+        exit_code = 0
+        for cc in countries:
+            cc_settings = replace(settings, country=cc)
+            summaries = run_sync(cc_settings)
+            all_summaries.extend(summaries)
+            if any(s.get("status") == "error" for s in summaries):
+                exit_code = 1
+        print(json.dumps({"countries": list(countries), "summaries": all_summaries}, ensure_ascii=False, indent=2))
+        return exit_code
 
     if args.command == "status":
         conn = connect(settings.db_path)
-        rows = conn.execute(
-            "SELECT id, source, chart_type, chart_date, status, row_count, source_detail, fetched_at, error "
-            "FROM sync_runs ORDER BY id DESC LIMIT ?",
-            (args.limit,),
-        ).fetchall()
+        if getattr(args, "country", None):
+            rows = conn.execute(
+                "SELECT id, country, source, chart_type, chart_date, status, row_count, source_detail, fetched_at, error "
+                "FROM sync_runs WHERE country=? ORDER BY id DESC LIMIT ?",
+                (args.country.upper(), args.limit),
+            ).fetchall()
+        else:
+            rows = conn.execute(
+                "SELECT id, country, source, chart_type, chart_date, status, row_count, source_detail, fetched_at, error "
+                "FROM sync_runs ORDER BY id DESC LIMIT ?",
+                (args.limit,),
+            ).fetchall()
         print(
             json.dumps(
                 {"runs": [dict(r) for r in rows], "db": str(settings.db_path)},
@@ -109,19 +157,26 @@ def main(argv: list[str] | None = None) -> int:
 
         from israel_music_charts.export_page_bundle import export_page_bundle
 
-        out = export_page_bundle(
-            settings.db_path,
-            country=args.country,
-            out_path=Path(args.out) if args.out else None,
-        )
-        # Light summary for CI / humans
-        bundle = json.loads(out.read_text(encoding="utf-8"))
-        top = [
-            {"rank": r["rank"], "title": r["title"], "artist": r["artist"]}
-            for r in bundle["latest_week"]["chart"][:10]
-        ]
-        print(
-            json.dumps(
+        if getattr(args, "countries", None):
+            countries = normalize_countries(args.countries)
+            if args.out:
+                parser.error("--out cannot be combined with --countries")
+        else:
+            countries = (args.country.upper(),)
+
+        results = []
+        for cc in countries:
+            out = export_page_bundle(
+                settings.db_path,
+                country=cc,
+                out_path=Path(args.out) if args.out else None,
+            )
+            bundle = json.loads(out.read_text(encoding="utf-8"))
+            top = [
+                {"rank": r["rank"], "title": r["title"], "artist": r["artist"]}
+                for r in bundle["latest_week"]["chart"][:10]
+            ]
+            results.append(
                 {
                     "out": str(out),
                     "country": bundle["country"],
@@ -136,11 +191,9 @@ def main(argv: list[str] | None = None) -> int:
                         "movement": bundle["hero"].get("movement"),
                     },
                     "top10": top,
-                },
-                ensure_ascii=False,
-                indent=2,
+                }
             )
-        )
+        print(json.dumps(results if len(results) > 1 else results[0], ensure_ascii=False, indent=2))
         return 0
 
     parser.error(f"unknown command {args.command}")

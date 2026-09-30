@@ -1,7 +1,7 @@
 import { DATA_MODE, isSyntheticCountry } from "../data/source";
 import { usePreferences } from "../i18n";
 
-/** Prominent synthetic-fixture notice — hidden for live IL. */
+/** Prominent synthetic-fixture notice — hidden for live territories. */
 export function FixturesBanner({ compact }: { compact?: boolean }) {
   const { t, country } = usePreferences();
   if (!isSyntheticCountry(country)) return null;

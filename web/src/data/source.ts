@@ -1,32 +1,30 @@
 /**
  * DATA SOURCE SWAP POINT
  * -----------------------
- * IL: live PageBundle exported from data/charts.sqlite → web/src/data/live/IL.json
- *     (_synthetic: false). Regenerated after sync via:
- *       python -m israel_music_charts export-page --country IL
- * US / GB: synthetic fixtures under fixtures/countries/{CODE}/ until real sync.
- * Other picker countries: empty (no bundle).
+ * Live PageBundles exported from data/charts.sqlite → web/src/data/live/{CC}.json
+ * (_synthetic: false). Regenerated after sync via:
+ *   python -m israel_music_charts export-page --countries IL,US,GB
+ * Other picker countries: empty (no bundle) until sync covers them.
  */
 import type { CountryCode, PageBundle, SongIndexEntry } from "../types";
 import { DEFAULT_COUNTRY } from "../types";
 import ilLive from "./live/IL.json";
-import usBundle from "../../../fixtures/countries/US/page-bundle.json";
-import gbBundle from "../../../fixtures/countries/GB/page-bundle.json";
+import usLive from "./live/US.json";
+import gbLive from "./live/GB.json";
 
-/** Mixed: IL live from SQLite export; US/GB still synthetic fixtures. */
-export const DATA_MODE = "LIVE_IL" as const;
+/** Live SQLite exports for IL, US, GB. */
+export const DATA_MODE = "LIVE" as const;
 
-/** True only for territories that still ship synthetic fixtures (not IL). */
-export const FIXTURE_COUNTRIES: CountryCode[] = ["US", "GB"];
+/** Territories that still ship synthetic fixtures (none while LIVE covers fixture demos). */
+export const FIXTURE_COUNTRIES: CountryCode[] = [];
 
 const LIVE_BUNDLES: Partial<Record<CountryCode, PageBundle>> = {
   IL: ilLive as PageBundle,
+  US: usLive as PageBundle,
+  GB: gbLive as PageBundle,
 };
 
-const FIXTURE_BUNDLES: Partial<Record<CountryCode, PageBundle>> = {
-  US: usBundle as PageBundle,
-  GB: gbBundle as PageBundle,
-};
+const FIXTURE_BUNDLES: Partial<Record<CountryCode, PageBundle>> = {};
 
 for (const [code, bundle] of Object.entries(LIVE_BUNDLES)) {
   if (bundle && bundle._synthetic) {

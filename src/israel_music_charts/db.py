@@ -11,9 +11,10 @@ PRAGMA foreign_keys = ON;
 
 CREATE TABLE IF NOT EXISTS sync_runs (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
+    country TEXT NOT NULL DEFAULT 'IL',
     source TEXT NOT NULL,
     chart_type TEXT NOT NULL,          -- daily | weekly
-    chart_date TEXT NOT NULL,          -- YYYY-MM-DD (Israel calendar day)
+    chart_date TEXT NOT NULL,          -- YYYY-MM-DD (Asia/Jerusalem calendar day)
     fetched_at TEXT NOT NULL,
     status TEXT NOT NULL,              -- success | skipped | error
     http_status INTEGER,
@@ -21,7 +22,7 @@ CREATE TABLE IF NOT EXISTS sync_runs (
     row_count INTEGER DEFAULT 0,
     error TEXT,
     source_detail TEXT,                -- e.g. apple_rss / shazam_csv / shazam_kworb / kworb
-    UNIQUE(source, chart_type, chart_date)
+    UNIQUE(country, source, chart_type, chart_date)
 );
 
 CREATE TABLE IF NOT EXISTS songs (
@@ -49,8 +50,56 @@ CREATE TABLE IF NOT EXISTS chart_entries (
 );
 
 CREATE INDEX IF NOT EXISTS idx_chart_entries_song ON chart_entries(song_id);
-CREATE INDEX IF NOT EXISTS idx_sync_runs_lookup ON sync_runs(source, chart_type, chart_date);
+CREATE INDEX IF NOT EXISTS idx_sync_runs_lookup
+    ON sync_runs(country, source, chart_type, chart_date);
 """
+
+
+def _table_columns(conn: sqlite3.Connection, table: str) -> list[str]:
+    return [r[1] for r in conn.execute(f"PRAGMA table_info({table})").fetchall()]
+
+
+def migrate_sync_runs_country(conn: sqlite3.Connection) -> None:
+    """Add country column + widen UNIQUE for DBs created before multi-country sync."""
+    cols = _table_columns(conn, "sync_runs")
+    if not cols:
+        return
+    if "country" in cols:
+        return
+
+    conn.executescript(
+        """
+        PRAGMA foreign_keys = OFF;
+        CREATE TABLE sync_runs_migrated (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            country TEXT NOT NULL DEFAULT 'IL',
+            source TEXT NOT NULL,
+            chart_type TEXT NOT NULL,
+            chart_date TEXT NOT NULL,
+            fetched_at TEXT NOT NULL,
+            status TEXT NOT NULL,
+            http_status INTEGER,
+            raw_path TEXT,
+            row_count INTEGER DEFAULT 0,
+            error TEXT,
+            source_detail TEXT,
+            UNIQUE(country, source, chart_type, chart_date)
+        );
+        INSERT INTO sync_runs_migrated(
+            id, country, source, chart_type, chart_date, fetched_at, status,
+            http_status, raw_path, row_count, error, source_detail
+        )
+        SELECT
+            id, 'IL', source, chart_type, chart_date, fetched_at, status,
+            http_status, raw_path, row_count, error, source_detail
+        FROM sync_runs;
+        DROP TABLE sync_runs;
+        ALTER TABLE sync_runs_migrated RENAME TO sync_runs;
+        CREATE INDEX IF NOT EXISTS idx_sync_runs_lookup
+            ON sync_runs(country, source, chart_type, chart_date);
+        PRAGMA foreign_keys = ON;
+        """
+    )
 
 
 def connect(db_path: Path) -> sqlite3.Connection:
@@ -59,6 +108,8 @@ def connect(db_path: Path) -> sqlite3.Connection:
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")
     conn.executescript(SCHEMA)
+    migrate_sync_runs_country(conn)
+    conn.commit()
     return conn
 
 
@@ -80,11 +131,16 @@ def utc_now_iso() -> str:
 
 
 def get_existing_run(
-    conn: sqlite3.Connection, source: str, chart_type: str, chart_date: str
+    conn: sqlite3.Connection,
+    source: str,
+    chart_type: str,
+    chart_date: str,
+    *,
+    country: str = "IL",
 ) -> sqlite3.Row | None:
     cur = conn.execute(
-        "SELECT * FROM sync_runs WHERE source=? AND chart_type=? AND chart_date=?",
-        (source, chart_type, chart_date),
+        "SELECT * FROM sync_runs WHERE country=? AND source=? AND chart_type=? AND chart_date=?",
+        (country.upper(), source, chart_type, chart_date),
     )
     return cur.fetchone()
 
@@ -113,6 +169,7 @@ def upsert_song(
 def insert_run(
     conn: sqlite3.Connection,
     *,
+    country: str,
     source: str,
     chart_type: str,
     chart_date: str,
@@ -123,7 +180,8 @@ def insert_run(
     error: str | None,
     source_detail: str | None,
 ) -> int:
-    existing = get_existing_run(conn, source, chart_type, chart_date)
+    country = country.upper()
+    existing = get_existing_run(conn, source, chart_type, chart_date, country=country)
     now = utc_now_iso()
     if existing:
         conn.execute("DELETE FROM chart_entries WHERE sync_run_id=?", (existing["id"],))
@@ -148,11 +206,12 @@ def insert_run(
     cur = conn.execute(
         """
         INSERT INTO sync_runs(
-            source, chart_type, chart_date, fetched_at, status,
+            country, source, chart_type, chart_date, fetched_at, status,
             http_status, raw_path, row_count, error, source_detail
-        ) VALUES (?,?,?,?,?,?,?,?,?,?)
+        ) VALUES (?,?,?,?,?,?,?,?,?,?,?)
         """,
         (
+            country,
             source,
             chart_type,
             chart_date,

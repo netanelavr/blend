@@ -3,22 +3,17 @@ from __future__ import annotations
 import json
 import time
 
-from israel_music_charts.config import APPLE_MOST_PLAYED_URL, Settings
+from israel_music_charts.config import (
+    apple_itunes_topsongs_url,
+    apple_marketingtools_urls,
+    Settings,
+)
 from israel_music_charts.fetchers.base import (
     ChartRow,
     FetchResult,
     archive_raw,
     http_get,
     resolve_chart_date,
-)
-
-# Canonical Marketing Tools host is occasionally slow/504 from some egress paths.
-# Keep the official URL first; fall back to the long-standing iTunes topsongs RSS.
-ITUNES_TOPSONGS_URL = "https://itunes.apple.com/il/rss/topsongs/limit=100/json"
-APPLE_URLS = (
-    APPLE_MOST_PLAYED_URL,
-    # Same path on the host named in feed.id (sometimes healthier)
-    "https://rss.marketingtools.apple.com/api/v2/il/music/most-played/100/songs.json",
 )
 
 
@@ -69,10 +64,13 @@ def _rows_from_itunes(data: dict) -> list[ChartRow]:
 
 def fetch_apple_daily(settings: Settings) -> FetchResult:
     chart_date = resolve_chart_date(settings)
+    country = settings.country.upper()
     errors: list[str] = []
+    apple_urls = apple_marketingtools_urls(country)
+    itunes_url = apple_itunes_topsongs_url(country)
 
     # Try Marketing Tools JSON (with light retries)
-    for url in APPLE_URLS:
+    for url in apple_urls:
         for attempt in range(1, 3):
             try:
                 resp = http_get(url, settings, accept="application/json")
@@ -88,6 +86,7 @@ def fetch_apple_daily(settings: Settings) -> FetchResult:
                             chart_date=chart_date,
                             extension="json",
                             body=raw,
+                            country=country,
                         )
                         return FetchResult(
                             source="apple",
@@ -98,15 +97,16 @@ def fetch_apple_daily(settings: Settings) -> FetchResult:
                             raw_content_type=resp.headers.get("Content-Type", ""),
                             rows=rows,
                             source_detail="apple_marketingtools_rss",
+                            country=country,
                         )
                 errors.append(f"{url} attempt {attempt}: HTTP {resp.status_code}")
             except Exception as exc:  # noqa: BLE001
                 errors.append(f"{url} attempt {attempt}: {exc}")
             time.sleep(1.5 * attempt)
 
-    # Fallback: iTunes Store topsongs RSS (Israel)
+    # Fallback: iTunes Store topsongs RSS
     try:
-        resp = http_get(ITUNES_TOPSONGS_URL, settings, accept="application/json")
+        resp = http_get(itunes_url, settings, accept="application/json")
         raw = resp.content
         archive_raw(
             settings.archive_dir,
@@ -115,6 +115,7 @@ def fetch_apple_daily(settings: Settings) -> FetchResult:
             chart_date=chart_date,
             extension="json",
             body=raw,
+            country=country,
         )
         if resp.status_code != 200:
             return FetchResult(
@@ -127,6 +128,7 @@ def fetch_apple_daily(settings: Settings) -> FetchResult:
                 rows=[],
                 source_detail="itunes_topsongs_rss",
                 error="; ".join(errors + [f"itunes HTTP {resp.status_code}"]),
+                country=country,
             )
         data = json.loads(raw.decode("utf-8"))
         rows = _rows_from_itunes(data)
@@ -140,6 +142,7 @@ def fetch_apple_daily(settings: Settings) -> FetchResult:
             rows=rows,
             source_detail="itunes_topsongs_rss",
             error=None if rows else "; ".join(errors + ["itunes empty"]),
+            country=country,
         )
     except Exception as exc:  # noqa: BLE001
         return FetchResult(
@@ -152,4 +155,5 @@ def fetch_apple_daily(settings: Settings) -> FetchResult:
             rows=[],
             source_detail="apple_failed",
             error="; ".join(errors + [str(exc)]),
+            country=country,
         )

@@ -15,9 +15,13 @@ on:
           - "false"
           - "true"
       chart_date:
-        description: "Optional chart date YYYY-MM-DD (Israel calendar)"
+        description: "Optional chart date YYYY-MM-DD (Asia/Jerusalem calendar)"
         required: false
         default: ""
+      countries:
+        description: "Comma list of ISO territories (default IL,US,GB)"
+        required: false
+        default: "IL,US,GB"
 
 permissions:
   contents: write
@@ -25,7 +29,7 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -53,16 +57,18 @@ jobs:
         env:
           IMC_FORCE: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
           IMC_CHART_DATE: ${{ github.event.inputs.chart_date }}
+          IMC_COUNTRIES: ${{ github.event.inputs.countries || 'IL,US,GB' }}
           PYTHONPATH: src
         run: |
           mkdir -p data archives
-          python -m israel_music_charts sync -v
-          python -m israel_music_charts status --limit 10
+          python -m israel_music_charts sync --countries "$IMC_COUNTRIES" -v
+          python -m israel_music_charts status --limit 30
 
-      - name: Export live IL PageBundle
+      - name: Export live PageBundles
         env:
+          IMC_COUNTRIES: ${{ github.event.inputs.countries || 'IL,US,GB' }}
           PYTHONPATH: src
-        run: python -m israel_music_charts export-page --country IL
+        run: python -m israel_music_charts export-page --countries "$IMC_COUNTRIES"
 
       - name: Upload artifacts
         if: always()
@@ -76,8 +82,10 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
 
-      - name: Commit DB + live IL JSON snapshot
+      - name: Commit DB + live JSON snapshots
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          IMC_COUNTRIES: ${{ github.event.inputs.countries || 'IL,US,GB' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -85,12 +93,17 @@ jobs:
           if [ -f data/charts.sqlite ]; then
             git add -f data/charts.sqlite
           fi
-          if [ -f web/src/data/live/IL.json ]; then
-            git add web/src/data/live/IL.json
-          fi
+          IFS=',' read -ra CCS <<< "$IMC_COUNTRIES"
+          for cc in "${CCS[@]}"; do
+            cc="$(echo "$cc" | tr '[:lower:]' '[:upper:]' | tr -d '[:space:]')"
+            [ -z "$cc" ] && continue
+            if [ -f "web/src/data/live/${cc}.json" ]; then
+              git add "web/src/data/live/${cc}.json"
+            fi
+          done
           if git diff --cached --quiet; then
             echo "No DB / live JSON changes to commit"
           else
-            git commit -m "chore(sync): nightly SQLite + live IL $(date -u +%Y-%m-%dT%H:%MZ)"
+            git commit -m "chore(sync): nightly SQLite + live ${IMC_COUNTRIES} $(date -u +%Y-%m-%dT%H:%MZ)"
             git push
           fi

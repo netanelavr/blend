@@ -6,7 +6,7 @@ import re
 
 from bs4 import BeautifulSoup
 
-from israel_music_charts.config import SHAZAM_CSV_URL, SHAZAM_KWORB_URL, Settings
+from israel_music_charts.config import Settings, shazam_csv_url, shazam_kworb_url
 from israel_music_charts.fetchers.base import (
     ChartRow,
     FetchResult,
@@ -30,14 +30,12 @@ def _parse_official_csv(text: str) -> list[ChartRow]:
             header_idx = i
             break
     if header_idx is None:
-        # Try whole text as CSV and look for Rank column
         sample = "\n".join(lines[:30])
         raise ValueError(f"Could not find CSV header. Head:\n{sample[:400]}")
 
     reader = csv.DictReader(io.StringIO("\n".join(lines[header_idx:])))
     rows: list[ChartRow] = []
     for rec in reader:
-        # Normalize keys
         keyed = {(k or "").strip().lower(): (v or "").strip() for k, v in rec.items()}
         rank_raw = (
             keyed.get("rank")
@@ -77,7 +75,6 @@ def _parse_kworb_html(html: str) -> list[ChartRow]:
         if not cells or not cells[0].isdigit():
             continue
         rank = int(cells[0])
-        # Typical: Pos | P+ | Artist - Title
         combined = cells[2] if len(cells) >= 3 else cells[-1]
         artist, title = split_artist_title(combined)
         if not title:
@@ -94,13 +91,16 @@ def _parse_kworb_html(html: str) -> list[ChartRow]:
 
 
 def fetch_shazam_daily(settings: Settings) -> FetchResult:
-    """Try official Shazam CSV; fall back to kworb Shazam IL HTML on failure."""
+    """Try official Shazam CSV; fall back to kworb Shazam HTML on failure."""
     chart_date = resolve_chart_date(settings)
+    country = settings.country.upper()
+    csv_url = shazam_csv_url(country)
+    kworb_url = shazam_kworb_url(country)
 
     # --- official CSV ---
     try:
         resp = http_get(
-            SHAZAM_CSV_URL,
+            csv_url,
             settings,
             accept="text/csv,text/plain,application/octet-stream,*/*",
         )
@@ -116,6 +116,7 @@ def fetch_shazam_daily(settings: Settings) -> FetchResult:
                 chart_date=chart_date,
                 extension="csv",
                 body=raw,
+                country=country,
             )
             if rows:
                 return FetchResult(
@@ -127,6 +128,7 @@ def fetch_shazam_daily(settings: Settings) -> FetchResult:
                     raw_content_type=resp.headers.get("Content-Type", ""),
                     rows=rows,
                     source_detail="shazam_official_csv",
+                    country=country,
                 )
             official_error = f"CSV parsed 0 rows (archived {path.name})"
         else:
@@ -138,12 +140,13 @@ def fetch_shazam_daily(settings: Settings) -> FetchResult:
                 chart_date=chart_date,
                 extension="csv.blocked.html",
                 body=raw,
+                country=country,
             )
     except Exception as exc:  # noqa: BLE001 — record and fall back
         official_error = f"official CSV error: {exc}"
 
     # --- kworb fallback ---
-    resp2 = http_get(SHAZAM_KWORB_URL, settings, accept="text/html")
+    resp2 = http_get(kworb_url, settings, accept="text/html")
     raw2 = resp2.content
     archive_raw(
         settings.archive_dir,
@@ -152,6 +155,7 @@ def fetch_shazam_daily(settings: Settings) -> FetchResult:
         chart_date=chart_date,
         extension="html",
         body=raw2,
+        country=country,
     )
     if resp2.status_code != 200:
         return FetchResult(
@@ -163,7 +167,8 @@ def fetch_shazam_daily(settings: Settings) -> FetchResult:
             raw_content_type=resp2.headers.get("Content-Type", ""),
             rows=[],
             source_detail="shazam_kworb_fallback",
-            error=f"{official_error}; kworb HTTP {resp2.status_code}",
+            error=f"{official_error}; kworb HTTP {resp2.status_code} url={kworb_url}",
+            country=country,
         )
 
     try:
@@ -179,6 +184,7 @@ def fetch_shazam_daily(settings: Settings) -> FetchResult:
             rows=[],
             source_detail="shazam_kworb_fallback",
             error=f"{official_error}; kworb parse error: {exc}",
+            country=country,
         )
 
     return FetchResult(
@@ -191,4 +197,5 @@ def fetch_shazam_daily(settings: Settings) -> FetchResult:
         rows=rows,
         source_detail="shazam_kworb_fallback",
         error=None if rows else f"{official_error}; kworb empty",
+        country=country,
     )

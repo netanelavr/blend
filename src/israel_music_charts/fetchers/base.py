@@ -37,6 +37,7 @@ class FetchResult:
     rows: list[ChartRow]
     source_detail: str
     error: str | None = None
+    country: str = "IL"
 
     @property
     def ok(self) -> bool:
@@ -71,8 +72,9 @@ def archive_raw(
     chart_date: str,
     extension: str,
     body: bytes,
+    country: str = "IL",
 ) -> Path:
-    dest_dir = archive_dir / source / chart_type / chart_date
+    dest_dir = archive_dir / country.upper() / source / chart_type / chart_date
     dest_dir.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now(ISRAEL_TZ).strftime("%H%M%S")
     path = dest_dir / f"raw_{stamp}.{extension}"
@@ -81,6 +83,7 @@ def archive_raw(
     latest = dest_dir / f"latest.{extension}"
     latest.write_bytes(body)
     meta = {
+        "country": country.upper(),
         "source": source,
         "chart_type": chart_type,
         "chart_date": chart_date,
