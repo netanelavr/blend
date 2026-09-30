@@ -47,7 +47,6 @@ export function HowCalculated({ bundle }: Props) {
         <p className="how-calculated-sources">
           {t("sources")}: {sourceNames}
         </p>
-        <p className="how-calculated-via">{t("sourcesVia")}</p>
         {generatedAt ? (
           <p className="how-calculated-sync mono" dir="ltr">
             {t("lastSync")}: {formatSyncTimestamp(generatedAt, locale)}

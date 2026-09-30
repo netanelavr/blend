@@ -1677,7 +1677,6 @@ button {
   font-variant-numeric: tabular-nums;
 }
 
-.how-calculated-via,
 .how-calculated-sync {
   color: var(--muted) !important;
 }
@@ -1862,6 +1861,8 @@ button {
   border-radius: var(--radius-card);
   overflow: hidden;
   background: var(--bg-elev);
+  /* Weeks | song | rank stay LTR even when UI locale is RTL */
+  direction: ltr;
 }
 
 .longest-row {
@@ -1871,8 +1872,10 @@ button {
   width: 100%;
   min-height: 52px;
   padding: 10px 14px;
-  text-align: start;
+  text-align: left;
   border-bottom: 1px solid var(--line-soft);
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   transition: background-color var(--ease);
 }
 
@@ -1887,6 +1890,7 @@ button {
   font-size: 1.1rem;
   color: var(--ink);
   letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
 }
 
 .longest-weeks-label {
@@ -1902,12 +1906,16 @@ button {
   min-width: 0;
   display: flex;
   flex-direction: column;
+  align-items: stretch;
   gap: 2px;
+  /* Keep HE/EN rows uniform: title above artist, left-aligned like English */
+  text-align: left;
 }
 
 .longest-rank {
   font-weight: 650;
   color: var(--muted);
+  font-variant-numeric: tabular-nums;
 }
 
 .side-song {
@@ -1916,9 +1924,27 @@ button {
   color: var(--ink);
 }
 
+.longest-text .side-song,
+.longest-text .longest-artist {
+  /* Force LTR slot so Hebrew script never flush-right the line */
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.longest-text .side-song {
+  display: block;
+}
+
 .side-sub {
   color: var(--muted);
   font-size: 0.75rem;
+  text-align: left;
+  min-width: 0;
 }
 
 .side-empty {

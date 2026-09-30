@@ -48,7 +48,6 @@ type Messages = {
   radioNote: string;
   sources: string;
   sourcesList: string;
-  sourcesVia: string;
   personalChart: string;
   syntheticFixtures: string;
   lightMode: string;
@@ -163,7 +162,6 @@ const messages: Record<Locale, Messages> = {
     radioNote: "Radio is not here yet — that’s part of the story.",
     sources: "Sources",
     sourcesList: "Apple Music · Shazam · Spotify (via kworb.com)",
-    sourcesVia: "Spotify ranks via kworb.com",
     personalChart: "personal / non-commercial blended chart",
     syntheticFixtures: "Synthetic fixtures — not a live chart for this territory.",
     lightMode: "Light",
@@ -276,7 +274,6 @@ const messages: Record<Locale, Messages> = {
     radioNote: "הרדיו עדיין לא כאן — זה חלק מהסיפור.",
     sources: "מקורות",
     sourcesList: "Apple Music · Shazam · Spotify (דרך kworb.com)",
-    sourcesVia: "דירוגי Spotify דרך kworb.com",
     personalChart: "מצעד משולב אישי ולא מסחרי",
     syntheticFixtures: "נתוני הדגמה — לא מצעד חי לטריטוריה זו.",
     lightMode: "בהיר",

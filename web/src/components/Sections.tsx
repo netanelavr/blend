@@ -1,5 +1,5 @@
 import { usePreferences } from "../i18n";
-import { heLangProps } from "../lib/text";
+import { heLangOnly } from "../lib/text";
 import type { ChartRow } from "../types";
 
 interface LongestProps {
@@ -32,11 +32,13 @@ export function LongestRuns({ longRunners, onOpen }: LongestProps) {
                   </span>
                 </span>
                 <span className="longest-text">
-                  <span className="side-song" {...heLangProps(r.title)}>
+                  <span className="side-song bidi-ellipsis" {...heLangOnly(r.title)}>
                     {r.title}
                   </span>
                   <span className="side-sub">
-                    <span {...heLangProps(r.artist)}>{r.artist}</span>
+                    <span className="longest-artist bidi-ellipsis" {...heLangOnly(r.artist)}>
+                      {r.artist}
+                    </span>
                     {" · "}
                     {t("peak")} #{r.peak_rank}
                   </span>
