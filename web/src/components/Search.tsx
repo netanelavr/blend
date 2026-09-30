@@ -24,38 +24,42 @@ export function Search({ onOpen }: Props) {
         value={q}
         onChange={(e) => setQ(e.target.value)}
         autoComplete="off"
-        aria-controls={trimmed ? "search-results" : undefined}
+        aria-controls={trimmed && results.length > 0 ? "search-results" : undefined}
       />
-      {trimmed ? (
+      {trimmed && results.length === 0 ? (
+        <div className="search-empty" role="status">
+          <span className="search-empty-title">
+            {t("noSongsFoundFor").replace("{query}", trimmed)}
+          </span>
+          <span className="search-empty-body">{t("noSongsFoundHint")}</span>
+          <button type="button" className="search-clear" onClick={() => setQ("")}>
+            {t("clearSearch")}
+          </button>
+        </div>
+      ) : null}
+      {trimmed && results.length > 0 ? (
         <ul id="search-results" className="search-results" role="listbox" aria-label={t("searchHistory")}>
-          {results.length === 0 ? (
-            <li className="search-empty" role="option" aria-selected="false">
-              <span className="search-empty-title">{t("noSongsFound")}</span>
-              <span className="search-empty-body">{t("noSongsFoundHint")}</span>
+          {results.map((s) => (
+            <li key={s.song_id} role="option">
+              <button
+                type="button"
+                onClick={() => {
+                  onOpen(s.song_id);
+                  setQ("");
+                }}
+              >
+                <span className="search-title bidi-ellipsis" {...heLangProps(s.title)}>
+                  {s.title}
+                </span>
+                <span className="search-artist bidi-ellipsis" {...heLangProps(s.artist)}>
+                  {s.artist}
+                </span>
+                <span className="search-meta">
+                  {t("peak")} #{s.peak_rank} · {s.weeks_on_chart} {t("weeksPlural")}
+                </span>
+              </button>
             </li>
-          ) : (
-            results.map((s) => (
-              <li key={s.song_id} role="option">
-                <button
-                  type="button"
-                  onClick={() => {
-                    onOpen(s.song_id);
-                    setQ("");
-                  }}
-                >
-                  <span className="search-title bidi-ellipsis" {...heLangProps(s.title)}>
-                    {s.title}
-                  </span>
-                  <span className="search-artist bidi-ellipsis" {...heLangProps(s.artist)}>
-                    {s.artist}
-                  </span>
-                  <span className="search-meta">
-                    {t("peak")} #{s.peak_rank} · {s.weeks_on_chart} {t("weeksPlural")}
-                  </span>
-                </button>
-              </li>
-            ))
-          )}
+          ))}
         </ul>
       ) : null}
     </section>

@@ -32,6 +32,7 @@ export function DominantArtists({ artists }: Props) {
               </span>
             </span>
           ))}
+          <span className="dominant-strip-peek" aria-hidden />
         </div>
       )}
     </section>

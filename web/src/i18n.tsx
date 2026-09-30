@@ -93,6 +93,10 @@ type Messages = {
   climbSummaryEmpty: string;
   fixturesBannerKicker: string;
   openSong: string;
+  switchToIsrael: string;
+  noSongsFoundFor: string;
+  clearSearch: string;
+  backToChartCta: string;
 };
 
 const messages: Record<Locale, Messages> = {
@@ -185,6 +189,10 @@ const messages: Record<Locale, Messages> = {
     climbSummaryEmpty: "No rank history in this fixture",
     fixturesBannerKicker: "Synthetic fixtures",
     openSong: "Open song",
+    switchToIsrael: "View Israel chart",
+    noSongsFoundFor: "No results for “{query}”.",
+    clearSearch: "Clear search",
+    backToChartCta: "Back to chart",
   },
   he: {
     pageTitle: "Signal — המצעד השבועי האמיתי",
@@ -275,6 +283,10 @@ const messages: Record<Locale, Messages> = {
     climbSummaryEmpty: "אין היסטוריית דירוג בנתוני ההדגמה",
     fixturesBannerKicker: "נתוני הדגמה",
     openSong: "לפתיחת השיר",
+    switchToIsrael: "למצעד ישראל",
+    noSongsFoundFor: "אין תוצאות עבור ”{query}”.",
+    clearSearch: "נקה חיפוש",
+    backToChartCta: "חזרה למצעד",
   },
 };
 
@@ -310,9 +322,10 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
   );
 
   useEffect(() => {
-    document.documentElement.lang = locale === "he" ? "he" : "en";
-    document.documentElement.dir = locale === "he" ? "rtl" : "ltr";
-    document.documentElement.dataset.theme = theme;
+    const root = document.documentElement;
+    root.lang = locale === "he" ? "he" : "en";
+    root.dir = locale === "he" ? "rtl" : "ltr";
+    root.dataset.theme = theme;
     document.title = messages[locale].pageTitle;
     try {
       window.localStorage.setItem("chart-pulse-locale", locale);
@@ -320,6 +333,16 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
       window.localStorage.setItem("chart-pulse-country", country);
     } catch {
       // Preferences still work for the current session when storage is unavailable.
+    }
+    // After theme tokens apply, lift the one-frame transition suppress from toggleTheme.
+    if (root.classList.contains("theme-switching")) {
+      void root.offsetHeight;
+      const id = window.requestAnimationFrame(() => {
+        window.requestAnimationFrame(() => {
+          root.classList.remove("theme-switching");
+        });
+      });
+      return () => window.cancelAnimationFrame(id);
     }
   }, [locale, theme, country]);
 
@@ -331,7 +354,10 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
       setLocale,
       setCountry,
       toggleLocale: () => setLocale((current) => (current === "en" ? "he" : "en")),
-      toggleTheme: () => setTheme((current) => (current === "light" ? "dark" : "light")),
+      toggleTheme: () => {
+        document.documentElement.classList.add("theme-switching");
+        setTheme((current) => (current === "light" ? "dark" : "light"));
+      },
       t: (key) => messages[locale][key],
       countryName: (code) => {
         const meta = COUNTRIES.find((c) => c.code === code);

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Analytics } from "@vercel/analytics/react";
 import { getSongById, hasPageBundle, loadPageBundle } from "./data/source";
 import { usePreferences } from "./i18n";
+import { DEFAULT_COUNTRY } from "./types";
 import type { ChartRow, SongIndexEntry, View } from "./types";
 import { ChartTable } from "./components/ChartTable";
 import { DominantArtists } from "./components/DominantArtists";
@@ -31,7 +32,7 @@ function songFromChartRow(row: ChartRow): SongIndexEntry {
 }
 
 export default function App() {
-  const { locale, t, country } = usePreferences();
+  const { locale, t, country, setCountry } = usePreferences();
   const [view, setView] = useState<View>({ kind: "home" });
   /** Chart-row highlight (e.g. after jumping from the weekly climber). */
   const [highlightSongId, setHighlightSongId] = useState<string | null>(null);
@@ -145,6 +146,15 @@ export default function App() {
           <section className="empty-state">
             <p className="empty-title">{t("noCountryData")}</p>
             <p className="empty-body">{t("noCountryDataBody")}</p>
+            {country !== DEFAULT_COUNTRY ? (
+              <button
+                type="button"
+                className="btn-pill btn-primary empty-cta"
+                onClick={() => setCountry(DEFAULT_COUNTRY)}
+              >
+                {t("switchToIsrael")}
+              </button>
+            ) : null}
           </section>
         ) : view.kind === "song" && song ? (
           <>
@@ -173,6 +183,9 @@ export default function App() {
             <div className="empty-state">
               <p className="empty-title">{t("songNotFound")}</p>
               <p className="empty-body">{t("notCurrentFixture")}</p>
+              <button type="button" className="btn-pill btn-primary empty-cta" onClick={goHome}>
+                {t("backToChartCta")}
+              </button>
             </div>
           </section>
         ) : (

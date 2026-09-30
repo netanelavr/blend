@@ -54,6 +54,7 @@ export function WeekStories({ climber, newcomers, droppers, onOpen }: Props) {
       </div>
 
       <div
+        key={story}
         className="story-panel"
         role="tabpanel"
         id={`story-panel-${story}`}
