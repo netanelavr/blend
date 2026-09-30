@@ -7,6 +7,7 @@ interface Props {
   value: ChartSourceView;
   onChange: (view: ChartSourceView) => void;
   sources?: SourceName[];
+  labelledBy?: string;
 }
 
 function viewLabel(
@@ -19,17 +20,25 @@ function viewLabel(
   return t("sourceSpotify");
 }
 
-export function SourceFilter({ value, onChange, sources }: Props) {
+export function SourceFilter({ value, onChange, sources, labelledBy }: Props) {
   const { t } = usePreferences();
-  const groupId = useId();
+  const fallbackId = useId();
+  const groupId = labelledBy ?? fallbackId;
   const available = new Set<SourceName>(sources ?? ["apple", "shazam", "kworb"]);
   const views = CHART_SOURCE_VIEWS.filter((v) => v === "combined" || available.has(v));
 
   return (
-    <div className="source-filter" role="group" aria-labelledby={groupId}>
-      <span id={groupId} className="source-filter-label">
-        {t("sourceFilter")}
-      </span>
+    <div
+      className="source-filter"
+      role="group"
+      aria-labelledby={labelledBy ? groupId : undefined}
+      aria-label={labelledBy ? undefined : t("sourceFilter")}
+    >
+      {!labelledBy ? (
+        <span id={fallbackId} className="source-filter-label visually-hidden">
+          {t("sourceFilter")}
+        </span>
+      ) : null}
       <div className="source-filter-track">
         {views.map((view) => {
           const selected = value === view;

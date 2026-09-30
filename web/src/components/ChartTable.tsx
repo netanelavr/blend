@@ -58,8 +58,18 @@ export function ChartTable({
             : title}
         </h2>
         <div className="chart-trust-bar">
-          <SourceFilter value={sourceView} onChange={onSourceViewChange} sources={sources} />
-          <HowCalculated bundle={bundle} />
+          <p className="source-filter-label" id="chart-source-filter-label">
+            {t("sourceFilter")}
+          </p>
+          <div className="chart-trust-controls">
+            <SourceFilter
+              value={sourceView}
+              onChange={onSourceViewChange}
+              sources={sources}
+              labelledBy="chart-source-filter-label"
+            />
+            <HowCalculated bundle={bundle} />
+          </div>
         </div>
         {singleSource ? (
           <p className="chart-view-note" role="note">
