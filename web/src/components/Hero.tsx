@@ -71,37 +71,36 @@ export function Hero({ hero, kind, weekNumber, year, onOpen, active = false, act
           <p className="hero-move" dir={locale === "he" ? "rtl" : "ltr"} lang={locale === "he" ? "he" : "en"}>
             {isClimb ? (
               <span className="hero-move-main">
-                ▲ <bdi>{move}</bdi> {placesWord} {t("thisWeek")}
+                ▲ <bdi dir="ltr">{move}</bdi> {placesWord} {t("thisWeek")}
               </span>
             ) : (
               <span className="hero-move-main hero-move-debut">
-                {t("debutAt")} <bdi>#{hero.rank}</bdi>
+                {t("debutAt")} <bdi dir="ltr">#{hero.rank}</bdi>
               </span>
             )}
             {isClimb && hero.rise_velocity != null && hero.rise_velocity > 0 ? (
-              <>
+              <span className="hero-move-meta">
                 <span className="hero-move-sep" aria-hidden>
                   {" "}
                   ·{" "}
                 </span>
-                <span className="hero-move-meta">
-                  {t("velocity")} <bdi>+{hero.rise_velocity.toFixed(1)}</bdi>
-                </span>
-              </>
+                {t("velocity")}{" "}
+                <bdi dir="ltr">+{hero.rise_velocity.toFixed(1)}</bdi>
+              </span>
             ) : null}
-            <span className="hero-move-sep" aria-hidden>
-              {" "}
-              ·{" "}
+            <span className="hero-move-meta">
+              <span className="hero-move-sep" aria-hidden>
+                {" "}
+                ·{" "}
+              </span>
+              {t("peak")} <bdi dir="ltr">#{hero.peak_rank}</bdi>
             </span>
             <span className="hero-move-meta">
-              {t("peak")} <bdi>#{hero.peak_rank}</bdi>
-            </span>
-            <span className="hero-move-sep" aria-hidden>
-              {" "}
-              ·{" "}
-            </span>
-            <span className="hero-move-meta">
-              <bdi>{weeks}</bdi> {weeksWord}
+              <span className="hero-move-sep" aria-hidden>
+                {" "}
+                ·{" "}
+              </span>
+              <bdi dir="ltr">{weeks}</bdi> {weeksWord}
             </span>
           </p>
           <div className="hero-chips">

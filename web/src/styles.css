@@ -857,6 +857,8 @@ button {
 
 .hero-move-main {
   color: var(--up);
+  /* Keep ▲ N places / debut phrase intact; wrap between items only */
+  white-space: nowrap;
 }
 
 .hero-move-debut {
@@ -867,6 +869,8 @@ button {
 .hero-move-meta {
   color: var(--muted);
   font-weight: 550;
+  /* Velocity/peak/weeks as atomic items — no mid-number or hanging · */
+  white-space: nowrap;
 }
 
 .hero-move-sep {
@@ -2323,6 +2327,12 @@ button {
 .hero-velocity bdi,
 .mov-n,
 .side-sub bdi {
+  unicode-bidi: isolate;
+}
+
+/* Climber move numerics: force LTR isolate so +10.0 / #rank never reorder or split in HE */
+.hero-move bdi {
+  direction: ltr;
   unicode-bidi: isolate;
 }
 
