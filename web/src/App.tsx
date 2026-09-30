@@ -3,6 +3,7 @@ import { Analytics } from "@vercel/analytics/react";
 import { getSongById, hasPageBundle, loadPageBundle } from "./data/source";
 import { usePreferences } from "./i18n";
 import { DEFAULT_COUNTRY } from "./types";
+import type { ChartSourceView } from "./lib/sources";
 import type { ChartRow, SongIndexEntry, View } from "./types";
 import { ChartTable } from "./components/ChartTable";
 import { DominantArtists } from "./components/DominantArtists";
@@ -36,10 +37,12 @@ export default function App() {
   const [view, setView] = useState<View>({ kind: "home" });
   /** Chart-row highlight (e.g. after jumping from the weekly climber). */
   const [highlightSongId, setHighlightSongId] = useState<string | null>(null);
+  const [sourceView, setSourceView] = useState<ChartSourceView>("combined");
 
   useEffect(() => {
     setView({ kind: "home" });
     setHighlightSongId(null);
+    setSourceView("combined");
   }, [country]);
 
   const bundle = useMemo(() => loadPageBundle(country), [country]);
@@ -228,6 +231,9 @@ export default function App() {
                 onOpen={openSong}
                 limit={50}
                 highlightSongId={highlightSongId}
+                sourceView={sourceView}
+                onSourceViewChange={setSourceView}
+                bundle={bundle}
               />
             </div>
             <LongestRuns longRunners={bundle.sections.long_runners} onOpen={openSong} />

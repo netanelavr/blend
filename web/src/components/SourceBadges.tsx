@@ -1,16 +1,6 @@
+import { SOURCE_LABEL, SOURCE_SHORT } from "../lib/sources";
+import { SOURCES } from "../lib/blend";
 import type { SourceName } from "../types";
-
-const SHORT: Record<SourceName, string> = {
-  apple: "A",
-  shazam: "S",
-  kworb: "Sp",
-};
-
-const LABEL: Record<SourceName, string> = {
-  apple: "Apple Music",
-  shazam: "Shazam",
-  kworb: "Spotify",
-};
 
 interface Props {
   present: SourceName[];
@@ -19,30 +9,30 @@ interface Props {
 }
 
 export function SourceBadges({ present, ranks, compact }: Props) {
-  const all: SourceName[] = ["apple", "shazam", "kworb"];
-  const presentLabels = present.map((s) => LABEL[s]).join(", ") || "none";
+  const presentLabels = present.map((s) => SOURCE_LABEL[s]).join(", ") || "none";
   return (
     <span
       className={`source-badges${compact ? " source-badges-compact" : ""}`}
       role="group"
       aria-label={`Sources: ${presentLabels} (${present.length}/3)`}
     >
-      {all.map((s) => {
+      {SOURCES.map((s) => {
         const on = present.includes(s);
         const rank = ranks?.[s];
         const label = on
           ? rank != null
-            ? `${LABEL[s]} #${rank}`
-            : `${LABEL[s]} on chart`
-          : `${LABEL[s]} not on chart`;
+            ? `${SOURCE_LABEL[s]} #${rank}`
+            : `${SOURCE_LABEL[s]} on chart`
+          : `${SOURCE_LABEL[s]} not on chart`;
         return (
           <span
             key={s}
             className={`source-chip${on ? " source-chip-on" : " source-chip-off"}`}
             title={label}
             aria-label={label}
+            data-source={s}
           >
-            <span aria-hidden="true">{SHORT[s]}</span>
+            <span aria-hidden="true">{SOURCE_SHORT[s]}</span>
             {!compact && on && rank != null ? (
               <span className="source-chip-rank" aria-hidden="true">
                 {rank}

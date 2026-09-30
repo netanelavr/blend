@@ -1,8 +1,11 @@
 import { usePreferences } from "../i18n";
+import { chartRowsForView, SOURCE_LABEL, type ChartSourceView } from "../lib/sources";
 import { heLangOnly } from "../lib/text";
-import type { ChartRow } from "../types";
+import type { ChartRow, PageBundle, SourceName } from "../types";
+import { HowCalculated } from "./HowCalculated";
 import { Movement } from "./Movement";
 import { SourceBadges } from "./SourceBadges";
+import { SourceFilter } from "./SourceFilter";
 import { Sparkline } from "./Sparkline";
 
 interface Props {
@@ -10,6 +13,9 @@ interface Props {
   onOpen: (songId: string) => void;
   limit?: number;
   highlightSongId?: string | null;
+  sourceView: ChartSourceView;
+  onSourceViewChange: (view: ChartSourceView) => void;
+  bundle: PageBundle;
 }
 
 function formatVelocity(v: number | null): string {
@@ -18,19 +24,49 @@ function formatVelocity(v: number | null): string {
   return `${sign}${v.toFixed(1)}`;
 }
 
-export function ChartTable({ rows, onOpen, limit = 50, highlightSongId = null }: Props) {
+function chartTitle(
+  view: ChartSourceView,
+  t: (key: "blendedChart" | "sourceChartTitle") => string
+): string {
+  if (view === "combined") return t("blendedChart");
+  return t("sourceChartTitle").replace("{source}", SOURCE_LABEL[view]);
+}
+
+export function ChartTable({
+  rows,
+  onOpen,
+  limit = 50,
+  highlightSongId = null,
+  sourceView,
+  onSourceViewChange,
+  bundle,
+}: Props) {
   const { t } = usePreferences();
-  const slice = rows.slice(0, limit);
+  const viewed = chartRowsForView(rows, sourceView);
+  const slice = viewed.slice(0, limit);
+  const title = chartTitle(sourceView, t);
+  const sources = (bundle.latest_week.sources ?? ["apple", "shazam", "kworb"]) as SourceName[];
+  const singleSource = sourceView !== "combined";
+
   return (
     <section className="chart-section editorial-module" aria-labelledby="chart-title">
-      <header className="module-head">
+      <header className="module-head chart-module-head">
         <p className="section-eyebrow">{t("top50")}</p>
         <h2 id="chart-title" className="module-title">
-          {t("blendedChart")} — {t("top")} {Math.min(limit, rows.length)}
+          {title} — {t("top")} {Math.min(limit, viewed.length)}
         </h2>
+        <div className="chart-trust-bar">
+          <SourceFilter value={sourceView} onChange={onSourceViewChange} sources={sources} />
+          <HowCalculated bundle={bundle} />
+        </div>
+        {singleSource ? (
+          <p className="chart-view-note" role="note">
+            {t("sourceViewNote")}
+          </p>
+        ) : null}
       </header>
       <div className="chart-scroll">
-        <div className="chart-table" role="table" aria-label={t("blendedChart")}>
+        <div className="chart-table" role="table" aria-label={title}>
           <div className="chart-head" role="row">
             <span role="columnheader">#</span>
             <span role="columnheader">{t("move")}</span>
@@ -63,7 +99,13 @@ export function ChartTable({ rows, onOpen, limit = 50, highlightSongId = null }:
                   {row.rank}
                 </span>
                 <span className="col-mov" role="cell">
-                  <Movement movement={row.movement} isNew={row.is_new} isReentry={row.is_reentry} />
+                  {singleSource ? (
+                    <span className="mov mov-flat" title={t("sourceViewMoveHint")}>
+                      —
+                    </span>
+                  ) : (
+                    <Movement movement={row.movement} isNew={row.is_new} isReentry={row.is_reentry} />
+                  )}
                 </span>
                 <span className="col-song" role="cell">
                   <span className="song-title bidi-ellipsis" {...heLangOnly(row.title)}>

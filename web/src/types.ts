@@ -124,6 +124,8 @@ export interface PageBundle {
   manifest: {
     gate: string;
     country: CountryCode;
+    /** ISO timestamp from export/sync when present (live IL + fixtures). */
+    generated_at?: string;
     latest: { year: number; week: number; chart_date: string; hero_song_id: string };
     blend_formula: {
       name: string;

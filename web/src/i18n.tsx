@@ -97,6 +97,19 @@ type Messages = {
   noSongsFoundFor: string;
   clearSearch: string;
   backToChartCta: string;
+  sourceFilter: string;
+  sourceViewCombined: string;
+  sourceAppleMusic: string;
+  sourceShazam: string;
+  sourceSpotify: string;
+  sourceChartTitle: string;
+  sourceViewNote: string;
+  sourceViewMoveHint: string;
+  howCalculated: string;
+  howCalculatedFormula: string;
+  howCalculatedWeights: string;
+  lastSync: string;
+  lastSyncUnknown: string;
 };
 
 const messages: Record<Locale, Messages> = {
@@ -193,6 +206,19 @@ const messages: Record<Locale, Messages> = {
     noSongsFoundFor: "No results for “{query}”.",
     clearSearch: "Clear search",
     backToChartCta: "Back to chart",
+    sourceFilter: "Chart view",
+    sourceViewCombined: "Combined",
+    sourceAppleMusic: "Apple Music",
+    sourceShazam: "Shazam",
+    sourceSpotify: "Spotify",
+    sourceChartTitle: "{source} chart",
+    sourceViewNote: "Showing this week’s ranks from one source. Move and 12-week spark use the blended archive (per-source history isn’t exported yet).",
+    sourceViewMoveHint: "Week-over-week move is blended-only for now",
+    howCalculated: "How it’s calculated",
+    howCalculatedFormula: "score = rank/{size} if on chart, else {penalty}/{size}; blend = mean(Apple Music, Shazam, Spotify); sort ascending; top {top}.",
+    howCalculatedWeights: "Weights: {weights}.",
+    lastSync: "Last sync",
+    lastSyncUnknown: "Last sync time isn’t in this export yet.",
   },
   he: {
     pageTitle: "Pulse — המצעד השבועי האמיתי",
@@ -287,6 +313,19 @@ const messages: Record<Locale, Messages> = {
     noSongsFoundFor: "אין תוצאות עבור ”{query}”.",
     clearSearch: "נקה חיפוש",
     backToChartCta: "חזרה למצעד",
+    sourceFilter: "תצוגת מצעד",
+    sourceViewCombined: "משולב",
+    sourceAppleMusic: "Apple Music",
+    sourceShazam: "Shazam",
+    sourceSpotify: "Spotify",
+    sourceChartTitle: "מצעד {source}",
+    sourceViewNote: "מוצגים דירוגי השבוע ממקור אחד. השינוי והגרף ל־12 שבועות מבוססים על הארכיון המשולב (עדיין אין היסטוריה לכל מקור בייצוא).",
+    sourceViewMoveHint: "שינוי שבועי זמין כרגע רק במצעד המשולב",
+    howCalculated: "איך זה מחושב",
+    howCalculatedFormula: "ציון = דירוג/{size} אם במצעד, אחרת {penalty}/{size}; שילוב = ממוצע(Apple Music, Shazam, Spotify); מיון עולה; טופ {top}.",
+    howCalculatedWeights: "משקלות: {weights}.",
+    lastSync: "סנכרון אחרון",
+    lastSyncUnknown: "זמן הסנכרון האחרון עדיין לא מופיע בייצוא הזה.",
   },
 };
 
