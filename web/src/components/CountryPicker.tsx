@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { COUNTRIES, type CountryCode } from "../types";
 import { usePreferences } from "../i18n";
-import { FIXTURE_COUNTRIES } from "../data/source";
+import { hasPageBundle } from "../data/source";
 
 export function CountryPicker() {
   const { country, setCountry, locale, t } = usePreferences();
@@ -50,7 +50,7 @@ export function CountryPicker() {
       {open ? (
         <ul className="country-popover" role="listbox" id={listId} aria-label={t("chooseCountry")}>
           {COUNTRIES.map((c) => {
-            const hasData = FIXTURE_COUNTRIES.includes(c.code);
+            const hasData = hasPageBundle(c.code as CountryCode);
             const name = locale === "he" ? c.nameHe : c.nameEn;
             const selected = c.code === country;
             return (
