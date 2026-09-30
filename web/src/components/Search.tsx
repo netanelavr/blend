@@ -12,13 +12,13 @@ export function Search({ onOpen }: Props) {
   return (
     <section className="search-section">
       <label className="search-label" htmlFor="song-search">
-        חיפוש בכל ההיסטוריה
+        Search all history
       </label>
       <input
         id="song-search"
         className="search-input"
         type="search"
-        placeholder="שם שיר או אמן…"
+        placeholder="Song or artist…"
         value={q}
         onChange={(e) => setQ(e.target.value)}
         autoComplete="off"
@@ -26,7 +26,7 @@ export function Search({ onOpen }: Props) {
       {q.trim() && (
         <ul className="search-results">
           {results.length === 0 && (
-            <li className="search-empty">לא נמצאו שירים</li>
+            <li className="search-empty">No songs found</li>
           )}
           {results.map((s) => (
             <li key={s.song_id}>
@@ -37,10 +37,14 @@ export function Search({ onOpen }: Props) {
                   setQ("");
                 }}
               >
-                <span className="search-title">{s.title}</span>
-                <span className="search-artist">{s.artist}</span>
+                <span className="search-title" lang="he" dir="auto">
+                  {s.title}
+                </span>
+                <span className="search-artist" lang="he" dir="auto">
+                  {s.artist}
+                </span>
                 <span className="search-meta">
-                  שיא #{s.peak_rank} · {s.weeks_on_chart} שב׳
+                  Peak #{s.peak_rank} · {s.weeks_on_chart} wks
                 </span>
               </button>
             </li>
