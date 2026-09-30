@@ -34,6 +34,10 @@ cd web && npm install && npm run dev
 
 Repo: [github.com/netanelavr/pulse](https://github.com/netanelavr/pulse)
 
+## Discoverability
+
+Site ships `robots.txt` + `sitemap.xml` and indexable meta/OG. Manual: verify the property in [Google Search Console](https://search.google.com/search-console) and submit `https://pulse-music-charts.vercel.app/sitemap.xml`.
+
 ## License
 
 MIT
