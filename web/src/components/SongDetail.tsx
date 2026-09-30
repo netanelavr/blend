@@ -80,7 +80,7 @@ export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false }: 
       <h3 className="detail-hist-title">{t("chartAppearances")}</h3>
       <ul className="detail-hist">
         {[...song.appearances].reverse().map((a) => (
-          <li key={`${a.chart_date}-${a.rank}`}>
+          <li key={`${a.year}-W${a.week}`}>
             <span>
               {a.year}-W{String(a.week).padStart(2, "0")}
             </span>

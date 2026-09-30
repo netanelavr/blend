@@ -44,6 +44,27 @@ def rise_velocity(hist: list[int | None]) -> float | None:
     return round((start - end) / max(1, len(window) - 1), 3)
 
 
+
+def dedupe_appearances_by_week(apps: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Collapse daily rows into one appearance per ISO week.
+
+    Keep the best (lowest) rank within the week; on a tie prefer the latest
+    chart_date so the retained row matches the most recent snapshot.
+    """
+    best: dict[tuple[int, int], dict[str, Any]] = {}
+    for a in apps:
+        key = (int(a["year"]), int(a["week"]))
+        prev = best.get(key)
+        if prev is None:
+            best[key] = a
+            continue
+        if a["rank"] < prev["rank"] or (
+            a["rank"] == prev["rank"] and a["chart_date"] > prev["chart_date"]
+        ):
+            best[key] = a
+    return [best[k] for k in sorted(best.keys())]
+
+
 def song_id_for(db_id: int) -> str:
     return f"s{db_id}"
 
@@ -310,7 +331,10 @@ def build_page_bundle(
             for row in rows_out:
                 sid = row["_song_db_id"]
                 h = history[sid]
-                row["weeks_on_chart"] = sum(1 for x in h if x is not None)
+                # Count distinct ISO weeks (daily sync can emit multiple dates per week)
+                row["weeks_on_chart"] = len(
+                    {(a["year"], a["week"]) for a in appearances.get(sid, [])}
+                )
                 row["rank_history"] = h[-12:]
                 row["peak_rank"] = min(x for x in h if x is not None)
                 row["rise_velocity"] = rise_velocity(h)
@@ -372,14 +396,13 @@ def build_page_bundle(
                     "artist": clean_display_text(row["canonical_artist"] or ""),
                     "title": clean_display_text(row["canonical_title"] or ""),
                 }
-            apps = appearances.get(sid, [])
-            # Deduplicate appearances by chart_date (same ISO week can have multiple days)
+            apps = dedupe_appearances_by_week(appearances.get(sid, []))
             songs_index.append(
                 {
                     "song_id": song_id_for(sid),
                     "title": meta["title"],
                     "artist": meta["artist"],
-                    "weeks_on_chart": sum(1 for x in h if x is not None),
+                    "weeks_on_chart": len(apps) if apps else sum(1 for x in h if x is not None),
                     "peak_rank": min(x for x in h if x is not None),
                     "latest_rank": next((x for x in reversed(h) if x is not None), None),
                     "rank_history": h[-12:],
