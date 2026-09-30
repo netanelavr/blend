@@ -123,17 +123,21 @@ export function ChartTable({
                     <Movement movement={row.movement} isNew={row.is_new} isReentry={row.is_reentry} />
                   )}
                 </span>
-                <span className="col-song" role="cell">
-                  <span className="song-title bidi-ellipsis" {...heLangOnly(row.title)}>
+                <span className="col-song song-identity" role="cell">
+                  <span className="song-title" {...heLangOnly(row.title)}>
                     {row.title}
                   </span>
-                  <span className="song-artist bidi-ellipsis" {...heLangOnly(row.artist)}>
+                  <span className="song-artist" {...heLangOnly(row.artist)}>
                     {row.artist}
                   </span>
                   <span className="song-meta-row">
                     <SourceBadges present={row.sources_present} ranks={row.source_ranks} compact />
                     <span className="song-peak mono">
                       {t("peak")} #{row.peak_rank}
+                    </span>
+                    <span className="song-weeks-inline mono">
+                      {row.weeks_on_chart}{" "}
+                      {row.weeks_on_chart === 1 ? t("weekSingular") : t("weeksPlural")}
                     </span>
                   </span>
                 </span>

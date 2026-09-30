@@ -82,6 +82,7 @@ type Messages = {
   openingHeadlineHe: string;
   jumpToTop50: string;
   weekInThreeStories: string;
+  weekInStories: string;
   storyClimber: string;
   storyNewcomers: string;
   storyFalls: string;
@@ -196,13 +197,14 @@ const messages: Record<Locale, Messages> = {
     openingHeadlineHe: "מה {country} שומעת",
     jumpToTop50: "Top 50",
     weekInThreeStories: "The week in three stories",
+    weekInStories: "This week's stories",
     storyClimber: "Featured climber",
     storyNewcomers: "Newcomers & re-entries",
     storyFalls: "Biggest falls",
     followTheClimb: "Follow the climb",
     climbHint: "Hover, focus, or tap a week",
     climbGap: "Off chart",
-    climbSummary: "{weeks} weeks on record — peak #{peak}, current #{current}",
+    climbSummary: "{weeks} {weeksWord} on chart — peak #{peak}, current #{current}",
     climbSummaryEmpty: "No rank history in this fixture",
     fixturesBannerKicker: "Synthetic fixtures",
     openSong: "Open song",
@@ -308,13 +310,14 @@ const messages: Record<Locale, Messages> = {
     openingHeadlineHe: "מה {country} שומעת",
     jumpToTop50: "50 המובילים",
     weekInThreeStories: "השבוע בשלושה סיפורים",
+    weekInStories: "סיפורי השבוע",
     storyClimber: "הזינוק של השבוע",
     storyNewcomers: "חדשים וחזרות",
     storyFalls: "הירידות הגדולות",
     followTheClimb: "לעקוב אחרי הזינוק",
     climbHint: "ריחוף, מיקוד או הקשה על שבוע",
     climbGap: "מחוץ למצעד",
-    climbSummary: "{weeks} שבועות בתיעוד — שיא #{peak}, נוכחי #{current}",
+    climbSummary: "{weeks} {weeksWord} במצעד — שיא #{peak}, נוכחי #{current}",
     climbSummaryEmpty: "אין היסטוריית דירוג בנתוני ההדגמה",
     fixturesBannerKicker: "נתוני הדגמה",
     openSong: "לפתיחת השיר",

@@ -1,5 +1,5 @@
 import { usePreferences } from "../i18n";
-import { heLangProps } from "../lib/text";
+import { heLangOnly } from "../lib/text";
 import type { DominantArtist } from "../types";
 
 interface Props {
@@ -22,7 +22,7 @@ export function DominantArtists({ artists }: Props) {
         <div className="dominant-strip" role="list">
           {artists.map((a) => (
             <span key={a.artist} className="dominant-chip" role="listitem">
-              <span className="dominant-name bidi-ellipsis" title={a.artist} {...heLangProps(a.artist)}>
+              <span className="dominant-name bidi-ellipsis" title={a.artist} {...heLangOnly(a.artist)}>
                 {a.artist}
               </span>
               <span className="dominant-meta mono" dir="ltr">

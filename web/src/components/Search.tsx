@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { usePreferences } from "../i18n";
 import { searchSongs } from "../data/source";
-import { heLangProps } from "../lib/text";
+import { heLangOnly } from "../lib/text";
 
 interface Props {
   onOpen: (songId: string) => void;
@@ -48,14 +48,17 @@ export function Search({ onOpen }: Props) {
                   setQ("");
                 }}
               >
-                <span className="search-title bidi-ellipsis" {...heLangProps(s.title)}>
-                  {s.title}
-                </span>
-                <span className="search-artist bidi-ellipsis" {...heLangProps(s.artist)}>
-                  {s.artist}
+                <span className="search-identity">
+                  <span className="search-title bidi-ellipsis" {...heLangOnly(s.title)}>
+                    {s.title}
+                  </span>
+                  <span className="search-artist bidi-ellipsis" {...heLangOnly(s.artist)}>
+                    {s.artist}
+                  </span>
                 </span>
                 <span className="search-meta">
-                  {t("peak")} #{s.peak_rank} · {s.weeks_on_chart} {t("weeksPlural")}
+                  {t("peak")} #{s.peak_rank} · {s.weeks_on_chart}{" "}
+                  {s.weeks_on_chart === 1 ? t("weekSingular") : t("weeksPlural")}
                 </span>
               </button>
             </li>

@@ -1,5 +1,5 @@
 import type { ChartRow } from "../types";
-import { heLangProps } from "../lib/text";
+import { heLangOnly, weeksOnChartTruth } from "../lib/text";
 import { usePreferences } from "../i18n";
 import { heroInsight, splitInsight } from "../lib/insights";
 import { ClimbTimeline, weekLabelsFromHero } from "./ClimbTimeline";
@@ -22,6 +22,7 @@ export function Hero({ hero, weekNumber, year, onOpen, active = false, actionHin
   const parts = splitInsight(insight.text, insight.highlight);
   const move = hero.movement ?? 0;
   const labels = weekLabelsFromHero(hero, weekNumber, year);
+  const weeks = weeksOnChartTruth({ weeks_on_chart: hero.weeks_on_chart });
 
   const open = () => {
     if (hero.song_id) onOpen(hero.song_id);
@@ -49,19 +50,19 @@ export function Hero({ hero, weekNumber, year, onOpen, active = false, actionHin
           <div className="hero-rank mono">#{hero.rank}</div>
           <div className="hero-rank-label">{t("onChart")}</div>
         </div>
-        <div className="hero-meta">
-          <h2 className="hero-title bidi-ellipsis" {...heLangProps(hero.title)}>
+        <div className="hero-meta song-identity">
+          <h2 className="hero-title bidi-ellipsis" {...heLangOnly(hero.title)}>
             {hero.title}
           </h2>
-          <p className="hero-artist bidi-ellipsis" {...heLangProps(hero.artist)}>
+          <p className="hero-artist bidi-ellipsis" {...heLangOnly(hero.artist)}>
             {hero.artist}
           </p>
           <p className="hero-move">
-            ▲ {move} {move === 1 ? t("place") : t("places")} {t("thisWeek")}
+            ▲ <bdi>{move}</bdi> {move === 1 ? t("place") : t("places")} {t("thisWeek")}
             {hero.rise_velocity != null && hero.rise_velocity > 0 ? (
               <span className="hero-velocity">
                 {" "}
-                · {t("velocity")} +{hero.rise_velocity.toFixed(1)}
+                · {t("velocity")} <bdi>+{hero.rise_velocity.toFixed(1)}</bdi>
               </span>
             ) : null}
           </p>
@@ -71,7 +72,7 @@ export function Hero({ hero, weekNumber, year, onOpen, active = false, actionHin
               {t("peak")} #{hero.peak_rank}
             </span>
             <span className="hero-peak mono">
-              {hero.weeks_on_chart} {hero.weeks_on_chart === 1 ? t("weekSingular") : t("weeksPlural")}
+              {weeks} {weeks === 1 ? t("weekSingular") : t("weeksPlural")}
             </span>
           </div>
         </div>
@@ -83,6 +84,7 @@ export function Hero({ hero, weekNumber, year, onOpen, active = false, actionHin
         peakRank={hero.peak_rank}
         currentRank={hero.rank}
         sourceRanks={hero.source_ranks}
+        weeksOnChart={weeks}
         width={640}
         height={168}
       />

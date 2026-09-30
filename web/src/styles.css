@@ -21,11 +21,11 @@
   --selected: #ebe9e4;
   --ink: #141414;
   --text: #2a2a28;
-  --muted: #6b6a65;
-  --faint: #8a8984;
+  --muted: #5c5b56;
+  --faint: #6f6e69;
   --line: #e4e2dc;
   --line-soft: #efeee9;
-  --grid: #eceae4;
+  --grid: #f0eeea;
 
   /* Accent — coral (brand / story), independent of semantic movement */
   --accent: #e8604c;
@@ -100,11 +100,11 @@
   --selected: #2c2c2c;
   --ink: #f2f2f0;
   --text: #d8d8d4;
-  --muted: #9a9a94;
-  --faint: #7a7a74;
+  --muted: #b0b0aa;
+  --faint: #969690;
   --line: #2e2e2e;
   --line-soft: #252525;
-  --grid: #262626;
+  --grid: #1e1e1e;
 
   --accent: #e8604c;
   --accent-strong: #f08a7a;
@@ -201,9 +201,9 @@ button {
   justify-content: center;
   background: var(--bg);
   background-image:
-    linear-gradient(to right, var(--grid) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
-  background-size: 48px 48px;
+    linear-gradient(to right, color-mix(in srgb, var(--grid) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--grid) 55%, transparent) 1px, transparent 1px);
+  background-size: 72px 72px;
   background-position: center top;
 }
 
@@ -371,6 +371,45 @@ button {
 /* ── Header ── */
 .header {
   margin-bottom: var(--s6);
+}
+
+@media (max-width: 639px) {
+  .header {
+    margin-bottom: var(--s3);
+  }
+  .header-topline {
+    gap: var(--s2);
+  }
+  .wordmark {
+    min-height: 40px;
+    gap: 8px;
+  }
+  .wordmark-text {
+    font-size: 1rem;
+  }
+  .wordmark-line {
+    font-size: 0.65rem;
+  }
+  .header-country-row {
+    margin-top: var(--s2);
+    gap: var(--s2) var(--s3);
+  }
+  .header-week-meta {
+    font-size: 0.75rem;
+    line-height: 1.35;
+  }
+  .app.frame {
+    margin: var(--s3) var(--s3) var(--s12);
+    padding: var(--s5) var(--s4) var(--s10);
+  }
+  .control-btn {
+    min-height: 40px;
+    min-width: 40px;
+    padding: 0 10px;
+  }
+  .country-trigger {
+    min-height: 40px;
+  }
 }
 
 .header-topline {
@@ -637,60 +676,42 @@ button {
 /* ── Editorial opening ── */
 .editorial-opening {
   position: relative;
-  padding: var(--s6) 0 var(--s8);
-  margin-bottom: var(--s8);
+  padding: var(--s4) 0 var(--s6);
+  margin-bottom: var(--s6);
   border-bottom: 1px solid var(--line-soft);
-}
-
-.opening-grid-deco {
-  position: absolute;
-  inset-inline-end: 0;
-  top: var(--s2);
-  display: flex;
-  gap: var(--s4);
-  color: var(--ink);
-  opacity: 0.9;
-  pointer-events: none;
-}
-
-.opening-mark {
-  color: var(--ink);
-}
-
-.opening-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0 0 var(--s5);
-  flex-wrap: wrap;
-}
-
-.opening-brand-name {
-  font-weight: 700;
-  font-size: 0.95rem;
-  color: var(--ink);
-  letter-spacing: -0.02em;
-}
-
-.opening-brand-line {
-  color: var(--muted);
-  font-size: 0.78rem;
-  font-weight: 500;
 }
 
 .opening-headline {
   text-wrap: balance;
-  margin: 0 0 var(--s4);
-  max-width: 16ch;
-  font-size: clamp(2.4rem, 6vw, 3.75rem);
+  margin: 0 0 var(--s3);
+  max-width: none;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s3);
+  font-size: clamp(2.1rem, 6vw, 3.75rem);
   font-weight: 750;
   letter-spacing: -0.045em;
-  line-height: 1.02;
+  line-height: 1.05;
   color: var(--ink);
 }
 
+.opening-headline-text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.opening-mark-inline {
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  color: var(--ink);
+  opacity: 0.45;
+}
+
 .opening-meta {
-  margin: 0 0 var(--s6);
+  margin: 0 0 var(--s5);
   color: var(--muted);
   font-size: 0.88rem;
   line-height: 1.5;
@@ -703,13 +724,20 @@ button {
 }
 
 @media (max-width: 639px) {
-  .opening-grid-deco {
-    opacity: 0.35;
-    transform: scale(0.75);
-    transform-origin: top right;
+  .editorial-opening {
+    padding: var(--s3) 0 var(--s5);
+    margin-bottom: var(--s5);
   }
-  [dir="rtl"] .opening-grid-deco {
-    transform-origin: top left;
+  .opening-headline {
+    font-size: clamp(1.85rem, 9vw, 2.4rem);
+    gap: var(--s2);
+  }
+  .opening-mark-inline {
+    width: 32px;
+    height: 32px;
+  }
+  .opening-meta {
+    margin-bottom: var(--s4);
   }
 }
 
@@ -744,6 +772,9 @@ button {
   gap: var(--s5);
   align-items: flex-start;
   margin-bottom: var(--s5);
+  /* Same rule as chart: rank + identity always LTR (title above artist, left-aligned) */
+  direction: ltr;
+  unicode-bidi: isolate;
 }
 
 .hero-rank-block {
@@ -765,6 +796,15 @@ button {
   font-weight: 500;
 }
 
+.hero-meta.song-identity,
+.song-identity {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+  min-width: 0;
+  flex: 1;
+}
+
 .hero-title {
   text-wrap: balance;
   margin: 0;
@@ -773,12 +813,18 @@ button {
   letter-spacing: -0.03em;
   line-height: 1.2;
   color: var(--ink);
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
 }
 
 .hero-artist {
   margin: 6px 0 10px;
   color: var(--muted);
   font-size: 1rem;
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
 }
 
 .hero-move {
@@ -786,6 +832,9 @@ button {
   color: var(--up);
   font-weight: 600;
   font-size: 0.92rem;
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
 }
 
 .hero-velocity {
@@ -798,6 +847,8 @@ button {
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
+  direction: ltr;
+  unicode-bidi: isolate;
 }
 
 .hero-peak {
@@ -848,7 +899,7 @@ button {
 .climb-hint {
   margin: 0;
   font-size: 0.72rem;
-  color: var(--faint);
+  color: var(--muted);
 }
 
 .climb-canvas-wrap {
@@ -872,9 +923,22 @@ button {
 }
 
 .climb-axis-label {
-  fill: var(--faint);
+  fill: var(--muted);
   font-family: var(--font-mono);
   font-size: 9px;
+}
+
+.climb-timeline.is-compact .climb-axis-label,
+.climb-timeline.is-compact .climb-marker-label {
+  font-size: 11px;
+}
+
+.climb-summary-line {
+  margin: var(--s2) 0 0;
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  line-height: 1.4;
 }
 
 .climb-line {
@@ -904,7 +968,7 @@ button {
 }
 
 .climb-marker-label {
-  fill: var(--muted);
+  fill: var(--text);
   font-family: var(--font-mono);
   font-size: 9px;
   font-weight: 600;
@@ -1027,19 +1091,35 @@ button {
   text-align: start;
   transition: background-color var(--ease);
 }
+.search-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+  min-width: 0;
+}
+
 .search-title {
   font-weight: 600;
   font-size: 0.92rem;
   color: var(--ink);
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
 }
 
 .search-artist {
   color: var(--muted);
   font-size: 0.8rem;
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
 }
 
 .search-meta {
-  color: var(--faint);
+  color: var(--muted);
   font-size: 0.72rem;
   font-family: var(--font-mono);
 }
@@ -1160,12 +1240,19 @@ button {
   font-weight: 700;
   letter-spacing: -0.025em;
   color: var(--ink);
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
 }
 
 .story-artist {
   margin: 0;
   color: var(--muted);
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
 }
+
 
 .story-metric {
   margin: 0 0 var(--s2);
@@ -1206,6 +1293,9 @@ button {
   display: flex;
   flex-direction: column;
   gap: 2px;
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
 }
 
 /* ── Dominant artists strip ── */
@@ -1391,12 +1481,19 @@ button {
   align-items: center;
   gap: 8px;
   margin-top: 3px;
+  direction: ltr;
+  unicode-bidi: isolate;
 }
 
-.song-peak {
-  color: var(--faint);
+.song-peak,
+.song-weeks-inline {
+  color: var(--muted);
   font-size: 11px;
   font-weight: 500;
+}
+
+.song-weeks-inline {
+  display: none;
 }
 
 .col-spark {
@@ -1698,15 +1795,100 @@ button {
     align-self: stretch;
   }
 
+  /* Compact single-row source filter (not 2×2 giant pills) */
   .source-filter-track {
     width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    gap: 2px;
+    padding: 2px;
+    min-height: 40px;
+    scrollbar-width: none;
+  }
+  .source-filter-track::-webkit-scrollbar {
+    display: none;
   }
 
   .source-filter-btn {
-    flex: 1 1 auto;
-    min-width: calc(50% - 4px);
-    padding: 0 10px;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 36px;
+    padding: 0 8px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
+  .how-calculated {
+    min-height: 40px;
+  }
+  .how-calculated-summary {
+    min-height: 38px;
+    padding: 0 12px;
     font-size: 12px;
+  }
+
+  /* Dedicated mobile Top 50: compact rank+move; title gets width; hide spark */
+  .chart-head,
+  .chart-row {
+    grid-template-columns: 28px 44px minmax(0, 1fr);
+    gap: 6px;
+    padding-inline: 10px;
+  }
+
+  .chart-head .col-spark,
+  .chart-head .col-weeks,
+  .chart-row .col-spark,
+  .chart-row .col-weeks {
+    display: none;
+  }
+
+  .col-rank {
+    font-size: 13px;
+  }
+
+  .col-mov {
+    overflow: visible;
+  }
+
+  .mov {
+    font-size: 12px;
+  }
+
+  .pill-new,
+  .pill-reentry {
+    padding: 0 6px;
+    min-height: 20px;
+    font-size: 10px;
+  }
+
+  .song-title {
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.25;
+    font-size: 13.5px;
+  }
+
+  .song-artist {
+    white-space: nowrap;
+  }
+
+  .song-weeks-inline {
+    display: inline;
+  }
+
+  .song-meta-row {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .climb-svg {
+    max-height: none;
+    min-height: 180px;
   }
 }
 
@@ -1919,6 +2101,9 @@ button {
 }
 
 .side-song {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
   font-weight: 600;
   font-size: 0.9rem;
   color: var(--ink);
@@ -1977,6 +2162,10 @@ button {
   letter-spacing: 0.04em;
 }
 
+.detail-identity.song-identity {
+  margin-bottom: 18px;
+}
+
 .detail-title {
   text-wrap: balance;
   margin: 0;
@@ -1985,12 +2174,18 @@ button {
   letter-spacing: -0.035em;
   line-height: 1.15;
   color: var(--ink);
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
 }
 
 .detail-artist {
-  margin: 8px 0 22px;
+  margin: 8px 0 12px;
   color: var(--muted);
   font-size: 1.05rem;
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
 }
 
 .detail-badges {
@@ -1998,7 +2193,24 @@ button {
   flex-wrap: wrap;
   gap: 8px;
   align-items: center;
-  margin: -8px 0 18px;
+  margin: 0;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.stat-sub {
+  margin-top: 2px;
+  font-size: 0.62rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.stat-val bdi,
+.hero-move bdi,
+.hero-velocity bdi,
+.mov-n,
+.side-sub bdi {
+  unicode-bidi: isolate;
 }
 
 .detail-stats {
@@ -2034,7 +2246,7 @@ button {
 }
 
 .stat-label {
-  color: var(--faint);
+  color: var(--muted);
   font-size: 0.68rem;
   margin-top: 4px;
   font-weight: 500;

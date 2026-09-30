@@ -1,4 +1,4 @@
-import { useId, useMemo, useState } from "react";
+import { useEffect, useId, useMemo, useState } from "react";
 import { usePreferences } from "../i18n";
 import type { ChartRow, SongIndexEntry, SourceName } from "../types";
 
@@ -9,6 +9,8 @@ interface Props {
   peakRank: number;
   currentRank: number | null;
   sourceRanks?: Partial<Record<SourceName, number | null>>;
+  /** Canonical weeks-on-chart (ISO weeks / appearances) — not history point count. */
+  weeksOnChart?: number;
   /** Chart size for Y scale (rank 1 at top). */
   maxRank?: number;
   width?: number;
@@ -23,10 +25,25 @@ const SOURCE_SHORT: Record<SourceName, string> = {
   kworb: "K",
 };
 
+function useCompactClimb(): boolean {
+  const [compact, setCompact] = useState(() =>
+    typeof window !== "undefined" ? window.matchMedia("(max-width: 639px)").matches : false
+  );
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 639px)");
+    const onChange = () => setCompact(mq.matches);
+    onChange();
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
+  return compact;
+}
+
 /**
  * Follow the climb — exploratory rank timeline.
  * Time axis is always chronological left→right (dir=ltr), independent of UI language.
  * Rank axis: #1 at top. Null weeks are honest gaps (no interpolated line).
+ * Mobile uses a native compact SVG (not a shrunk desktop viewBox) so axis labels stay ≥11px.
  */
 export function ClimbTimeline({
   history,
@@ -34,16 +51,25 @@ export function ClimbTimeline({
   peakRank,
   currentRank,
   sourceRanks,
+  weeksOnChart,
   maxRank = 50,
-  width = 520,
-  height = 160,
+  width: widthProp = 520,
+  height: heightProp = 160,
   className,
 }: Props) {
   const { t, locale } = usePreferences();
   const gid = useId();
   const [active, setActive] = useState<number | null>(null);
+  const compact = useCompactClimb();
 
-  const pad = { top: 18, right: 16, bottom: 28, left: 36 };
+  const width = compact ? 360 : widthProp;
+  const height = compact ? 200 : heightProp;
+  const labelPx = compact ? 11 : 9;
+  const markerPx = compact ? 11 : 9;
+
+  const pad = compact
+    ? { top: 22, right: 12, bottom: 32, left: 40 }
+    : { top: 18, right: 16, bottom: 28, left: 36 };
   const innerW = width - pad.left - pad.right;
   const innerH = height - pad.top - pad.bottom;
   const n = Math.max(history.length, 1);
@@ -91,16 +117,22 @@ export function ClimbTimeline({
     if (!present.length) return t("climbSummaryEmpty");
     const best = Math.min(...present);
     const latest = present[present.length - 1];
+    const weeks =
+      typeof weeksOnChart === "number" && weeksOnChart >= 0
+        ? weeksOnChart
+        : present.length;
+    const weeksWord = weeks === 1 ? t("weekSingular") : t("weeksPlural");
     return t("climbSummary")
-      .replace("{weeks}", String(present.length))
+      .replace("{weeks}", String(weeks))
+      .replace("{weeksWord}", weeksWord)
       .replace("{peak}", String(best))
       .replace("{current}", String(latest));
-  }, [history, t]);
+  }, [history, t, weeksOnChart]);
 
   const activate = (i: number | null) => setActive(i);
 
   return (
-    <div className={`climb-timeline${className ? ` ${className}` : ""}`}>
+    <div className={`climb-timeline${compact ? " is-compact" : ""}${className ? ` ${className}` : ""}`}>
       <div className="climb-head">
         <p className="climb-label">{t("followTheClimb")}</p>
         <p className="climb-hint">{t("climbHint")}</p>
@@ -125,7 +157,13 @@ export function ClimbTimeline({
                   y2={y}
                   className="climb-grid"
                 />
-                <text x={pad.left - 8} y={y + 3} className="climb-axis-label" textAnchor="end">
+                <text
+                  x={pad.left - 8}
+                  y={y + 4}
+                  className="climb-axis-label"
+                  textAnchor="end"
+                  style={{ fontSize: labelPx }}
+                >
                   #{r}
                 </text>
               </g>
@@ -172,6 +210,7 @@ export function ClimbTimeline({
               y={(peakPts[0].y ?? 0) - 10}
               className="climb-marker-label"
               textAnchor="middle"
+              style={{ fontSize: markerPx }}
             >
               {t("peak")} #{peakRank}
             </text>
@@ -182,6 +221,7 @@ export function ClimbTimeline({
               y={currentPt.y + 16}
               className="climb-marker-label is-current-label"
               textAnchor="middle"
+              style={{ fontSize: markerPx }}
             >
               {t("current")} #{currentRank}
             </text>
@@ -237,6 +277,9 @@ export function ClimbTimeline({
           </div>
         )}
       </div>
+      <p className="climb-summary-line" aria-hidden>
+        {summary}
+      </p>
       <p className="visually-hidden">{summary}</p>
     </div>
   );

@@ -37,7 +37,7 @@ export function Movement({ movement, isNew, isReentry }: Props) {
           {t("up")} {movement}
         </span>
         <span aria-hidden className="mov-visual">
-          <span className="mov-n mono">{movement}</span>
+          <bdi className="mov-n mono">{movement}</bdi>
           <span>▲</span>
         </span>
       </span>
@@ -49,7 +49,7 @@ export function Movement({ movement, isNew, isReentry }: Props) {
         {t("down")} {Math.abs(movement)}
       </span>
       <span aria-hidden className="mov-visual">
-        <span className="mov-n mono">{Math.abs(movement)}</span>
+        <bdi className="mov-n mono">-{Math.abs(movement)}</bdi>
         <span>▼</span>
       </span>
     </span>

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Analytics } from "@vercel/analytics/react";
 import { getSongById, hasPageBundle, loadPageBundle } from "./data/source";
 import { usePreferences } from "./i18n";
@@ -32,17 +32,55 @@ function songFromChartRow(row: ChartRow): SongIndexEntry {
   };
 }
 
+/** Shareable song URL: ?song=<id> (survives fresh load; no server rewrite needed). */
+function songIdFromLocation(): string | null {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get("song")?.trim();
+    if (q) return q;
+    const path = window.location.pathname.replace(/\/+$/, "");
+    const m = path.match(/\/song\/([^/]+)$/);
+    return m ? decodeURIComponent(m[1]) : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeSongUrl(songId: string | null, replace = false) {
+  const url = new URL(window.location.href);
+  if (songId) {
+    url.searchParams.set("song", songId);
+  } else {
+    url.searchParams.delete("song");
+  }
+  // Prefer query form; clear legacy path if present
+  if (url.pathname.includes("/song/")) {
+    url.pathname = url.pathname.replace(/\/song\/[^/]+\/?$/, "/") || "/";
+  }
+  const next = url.pathname + url.search + url.hash;
+  if (replace) window.history.replaceState({}, "", next);
+  else window.history.pushState({}, "", next);
+}
+
 export default function App() {
   const { locale, t, country, setCountry } = usePreferences();
-  const [view, setView] = useState<View>({ kind: "home" });
+  const [view, setView] = useState<View>(() => {
+    const id = typeof window !== "undefined" ? songIdFromLocation() : null;
+    return id ? { kind: "song", songId: id } : { kind: "home" };
+  });
   /** Chart-row highlight (e.g. after jumping from the weekly climber). */
   const [highlightSongId, setHighlightSongId] = useState<string | null>(null);
   const [sourceView, setSourceView] = useState<ChartSourceView>("combined");
 
+  const countryRef = useRef(country);
   useEffect(() => {
+    // Skip initial mount so ?song= / /song/:id survives fresh load.
+    if (countryRef.current === country) return;
+    countryRef.current = country;
     setView({ kind: "home" });
     setHighlightSongId(null);
     setSourceView("combined");
+    writeSongUrl(null, true);
   }, [country]);
 
   const bundle = useMemo(() => loadPageBundle(country), [country]);
@@ -51,9 +89,11 @@ export default function App() {
   const openSong = (songId: string) => {
     setHighlightSongId(null);
     setView({ kind: "song", songId });
+    writeSongUrl(songId);
   };
   const goHome = () => {
     setView({ kind: "home" });
+    writeSongUrl(null);
   };
   const chartRow =
     view.kind === "song" && ready
@@ -82,15 +122,18 @@ export default function App() {
     const inIndex = getSongById(country, songId) != null;
     if (inChart) {
       setView({ kind: "home" });
+      writeSongUrl(null);
       setHighlightSongId(songId);
       return;
     }
     if (inIndex) {
       setHighlightSongId(null);
       setView({ kind: "song", songId });
+      writeSongUrl(songId);
       return;
     }
     setView({ kind: "home" });
+    writeSongUrl(null);
     setHighlightSongId(songId);
   };
 
@@ -114,6 +157,21 @@ export default function App() {
       return () => window.clearTimeout(timer);
     }
   }, [view.kind, highlightSongId]);
+
+  // Browser back/forward + fresh-load survival for ?song=
+  useEffect(() => {
+    const onPop = () => {
+      const id = songIdFromLocation();
+      if (id) {
+        setHighlightSongId(null);
+        setView({ kind: "song", songId: id });
+      } else {
+        setView({ kind: "home" });
+      }
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
 
   const heroMissingFromChart =
     highlightSongId != null &&

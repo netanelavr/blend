@@ -18,3 +18,22 @@ export function heLangOnly(text: string): { lang?: "he" } {
   return HEBREW_RE.test(text) ? { lang: "he" } : {};
 }
 
+/**
+ * Canonical weeks-on-chart for UI copy.
+ * Prefer explicit weeks_on_chart; fall back to distinct appearances; never use raw
+ * rank_history length (daily sync can emit multiple points inside one ISO week).
+ */
+export function weeksOnChartTruth(opts: {
+  weeks_on_chart?: number | null;
+  appearances?: { year: number; week: number }[];
+}): number {
+  if (typeof opts.weeks_on_chart === "number" && opts.weeks_on_chart >= 0) {
+    return opts.weeks_on_chart;
+  }
+  const apps = opts.appearances ?? [];
+  if (apps.length) {
+    const keys = new Set(apps.map((a) => `${a.year}-W${a.week}`));
+    return keys.size;
+  }
+  return 0;
+}
