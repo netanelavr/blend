@@ -68,6 +68,7 @@ type Messages = {
   gapHint: string;
   metrics: string;
   loadingChart: string;
+  soon: string;
 };
 
 const messages: Record<Locale, Messages> = {
@@ -135,6 +136,7 @@ const messages: Record<Locale, Messages> = {
     gapHint: "Apple rank minus Shazam rank",
     metrics: "Metrics",
     loadingChart: "Loading chart…",
+    soon: "Soon",
   },
   he: {
     pageTitle: "Signal — המצעד השבועי האמיתי",
@@ -200,6 +202,7 @@ const messages: Record<Locale, Messages> = {
     gapHint: "דירוג אפל פחות דירוג שאזאם",
     metrics: "מדדים",
     loadingChart: "טוען מצעד…",
+    soon: "בקרוב",
   },
 };
 

@@ -7,25 +7,30 @@ interface Props {
 
 export function DominantArtists({ artists }: Props) {
   const { t } = usePreferences();
-  if (!artists.length) {
-    return (
-      <section className="dominant-section">
-        <h3 className="section-title">{t("dominantArtists")}</h3>
-        <p className="dominant-empty">{t("noDominantArtists")}</p>
-      </section>
-    );
-  }
   return (
     <section className="dominant-section">
-      <h3 className="section-title">{t("dominantArtists")}</h3>
-      <div className="dominant-row" role="list">
-        {artists.map((a) => (
-          <span key={a.artist} className="dominant-chip" role="listitem" lang="he" dir="auto">
-            <span className="dominant-name">{a.artist}</span>
-            <span className="dominant-meta">×{a.song_count} · #{a.best_rank}</span>
-          </span>
-        ))}
-      </div>
+      <header className="section-head">
+        <p className="section-eyebrow">{t("thisWeek")}</p>
+        <h3 className="section-title">{t("dominantArtists")}</h3>
+      </header>
+      {!artists.length ? (
+        <p className="dominant-empty">{t("noDominantArtists")}</p>
+      ) : (
+        <div className="dominant-row" role="list">
+          {artists.map((a) => (
+            <span key={a.artist} className="dominant-chip" role="listitem">
+              <span className="dominant-name" dir="auto">
+                {a.artist}
+              </span>
+              <span className="dominant-meta" dir="ltr">
+                <span>×{a.song_count}</span>
+                <span className="dot">·</span>
+                <span>#{a.best_rank}</span>
+              </span>
+            </span>
+          ))}
+        </div>
+      )}
     </section>
   );
 }

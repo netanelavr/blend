@@ -1,4 +1,5 @@
 import type { ChartRow } from "../types";
+import { heLangProps } from "../lib/text";
 import { usePreferences } from "../i18n";
 import { heroInsight, splitInsight } from "../lib/insights";
 import { SourceBadges } from "./SourceBadges";
@@ -30,8 +31,8 @@ export function Hero({ hero, onOpen }: Props) {
           <div className="hero-rank-label">{t("onChart")}</div>
         </div>
         <div className="hero-meta">
-          <h2 className="hero-title" lang="he" dir="auto">{hero.title}</h2>
-          <p className="hero-artist" lang="he" dir="auto">{hero.artist}</p>
+          <h2 className="hero-title" {...heLangProps(hero.title)}>{hero.title}</h2>
+          <p className="hero-artist" {...heLangProps(hero.artist)}>{hero.artist}</p>
           <p className="hero-move">
             ▲ {move} {move === 1 ? t("place") : t("places")} {t("thisWeek")}
             {hero.rise_velocity != null && hero.rise_velocity > 0 ? (

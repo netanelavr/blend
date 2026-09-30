@@ -1,4 +1,5 @@
 import { usePreferences } from "../i18n";
+import { heLangProps } from "../lib/text";
 import type { ChartRow } from "../types";
 import { Movement } from "./Movement";
 import { SourceBadges } from "./SourceBadges";
@@ -40,11 +41,17 @@ export function ChartTable({ rows, onOpen, limit = 50 }: Props) {
               <Movement movement={row.movement} isNew={row.is_new} isReentry={row.is_reentry} />
             </span>
             <span className="col-song" role="cell">
-              <span className="song-title" lang="he" dir="auto">{row.title}</span>
-              <span className="song-artist" lang="he" dir="auto">{row.artist}</span>
+              <span className="song-title" {...heLangProps(row.title)}>
+                {row.title}
+              </span>
+              <span className="song-artist" {...heLangProps(row.artist)}>
+                {row.artist}
+              </span>
               <span className="song-meta-row">
                 <SourceBadges present={row.sources_present} ranks={row.source_ranks} compact />
-                <span className="song-peak">{t("peak")} #{row.peak_rank}</span>
+                <span className="song-peak">
+                  {t("peak")} #{row.peak_rank}
+                </span>
               </span>
             </span>
             <span className="col-metrics" role="cell">
@@ -63,8 +70,12 @@ export function ChartTable({ rows, onOpen, limit = 50 }: Props) {
                 </span>
               </span>
             </span>
-            <span className="col-spark" role="cell"><Sparkline history={row.rank_history} /></span>
-            <span className="col-weeks" role="cell">{row.weeks_on_chart}</span>
+            <span className="col-spark" role="cell">
+              <Sparkline history={row.rank_history} width={64} height={18} />
+            </span>
+            <span className="col-weeks" role="cell">
+              {row.weeks_on_chart}
+            </span>
           </button>
         ))}
       </div>

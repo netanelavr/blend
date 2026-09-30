@@ -9,12 +9,12 @@ interface Props {
 }
 
 const ACCENT = "var(--accent)";
-const MUTED = "var(--muted-2)";
+const FLAT = "var(--spark-muted)";
 
 export function Sparkline({
   history,
-  width = 72,
-  height = 28,
+  width = 64,
+  height = 18,
   forceAccent,
   className,
 }: Props) {
@@ -22,12 +22,12 @@ export function Sparkline({
   if (!points) {
     return (
       <svg width={width} height={height} className={className} aria-hidden>
-        <circle cx={width / 2} cy={height / 2} r={2.5} fill={ACCENT} />
+        <circle cx={width / 2} cy={height / 2} r={2} fill={ACCENT} />
       </svg>
     );
   }
   const accent = forceAccent ?? (rising && !flat);
-  const stroke = accent ? ACCENT : MUTED;
+  const stroke = accent ? ACCENT : FLAT;
   return (
     <svg
       width={width}
@@ -39,7 +39,7 @@ export function Sparkline({
       <polyline
         fill="none"
         stroke={stroke}
-        strokeWidth="2"
+        strokeWidth="1.5"
         strokeLinecap="round"
         strokeLinejoin="round"
         points={points}
