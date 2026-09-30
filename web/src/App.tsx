@@ -8,6 +8,7 @@ import { Sections } from "./components/Sections";
 import { Search } from "./components/Search";
 import { SongDetail } from "./components/SongDetail";
 import { Footer } from "./components/Footer";
+import { Analytics } from "@vercel/analytics/react";
 
 export default function App() {
   const bundle = useMemo(() => loadPageBundle(), []);
@@ -21,6 +22,7 @@ export default function App() {
 
   return (
     <div className="app-shell">
+      <Analytics />
       <div className="app">
         <Header
           weekLabel={week.week_label}
