@@ -17,7 +17,10 @@ export function SongDetail({ song, chartRow, onBack }: Props) {
   return (
     <section className="detail">
       <button type="button" className="back-btn" onClick={onBack}>← {t("backToChart")}</button>
-      <p className="detail-kicker">{t("songCard")} · {t("syntheticData")}</p>
+      <p className="detail-kicker">
+        {t("songCard")}
+        {song._synthetic ? <> · {t("syntheticData")}</> : null}
+      </p>
       <h2 className="detail-title" lang="he" dir="auto">{song.title}</h2>
       <p className="detail-artist" lang="he" dir="auto">{song.artist}</p>
 

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Analytics } from "@vercel/analytics/react";
-import { getSongById, hasFixtureBundle, loadPageBundle } from "./data/source";
+import { getSongById, hasPageBundle, loadPageBundle } from "./data/source";
 import { usePreferences } from "./i18n";
 import type { View } from "./types";
 import { ChartTable } from "./components/ChartTable";
@@ -22,7 +22,7 @@ export default function App() {
   }, [country]);
 
   const bundle = useMemo(() => loadPageBundle(country), [country]);
-  const ready = hasFixtureBundle(country) && bundle != null;
+  const ready = hasPageBundle(country) && bundle != null;
 
   const openSong = (songId: string) => setView({ kind: "song", songId });
   const goHome = () => setView({ kind: "home" });

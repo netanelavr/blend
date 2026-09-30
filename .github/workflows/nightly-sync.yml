@@ -59,6 +59,11 @@ jobs:
           python -m israel_music_charts sync -v
           python -m israel_music_charts status --limit 10
 
+      - name: Export live IL PageBundle
+        env:
+          PYTHONPATH: src
+        run: python -m israel_music_charts export-page --country IL
+
       - name: Upload artifacts
         if: always()
         uses: actions/upload-artifact@v4
@@ -67,22 +72,25 @@ jobs:
           path: |
             data/charts.sqlite
             archives
+            web/src/data/live
           if-no-files-found: warn
           retention-days: 30
 
-      - name: Commit DB snapshot (optional persistence on default branch)
+      - name: Commit DB + live IL JSON snapshot
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Keep only the sqlite DB in-repo for Gate 1 consecutive-run proof; archives stay as artifacts
-          mkdir -p data
+          mkdir -p data web/src/data/live
           if [ -f data/charts.sqlite ]; then
             git add -f data/charts.sqlite
-            if git diff --cached --quiet; then
-              echo "No DB changes to commit"
-            else
-              git commit -m "chore(sync): nightly SQLite snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
-              git push
-            fi
+          fi
+          if [ -f web/src/data/live/IL.json ]; then
+            git add web/src/data/live/IL.json
+          fi
+          if git diff --cached --quiet; then
+            echo "No DB / live JSON changes to commit"
+          else
+            git commit -m "chore(sync): nightly SQLite + live IL $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
           fi

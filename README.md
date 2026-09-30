@@ -20,13 +20,14 @@ Apple Music shows you right now. Shazam shows you this week’s tags. kworb mirr
 | Shazam | Public chart export / territory tables | None |
 | kworb | Streaming rank tables per territory | None |
 
-Free, public routes only. One polite fetch per source per territory per day. Under **FIXTURES_ONLY**, the page loads synthetic multi-country fixtures (`fixtures/countries/{IL,US,GB}`) — no live network.
+Free, public routes only. One polite fetch per source per territory per day. **IL** loads from the live SQLite export; **US/GB** still use synthetic fixtures.
 
 ## Architecture
 
-- **Vercel** hosts the Vite React page (`web/`).
-- **Fixtures gate** — `web/src/data/source.ts` imports synthetic bundles while FIXTURES_ONLY is on.
-- After Gate 1: swap the loader to SQLite / Postgres keyed by territory code; sync via `scripts/sync_territory_stub.py` (scaffold) → real fetchers.
+- **Vercel** hosts the Vite React page (`web/`) as a static build.
+- **IL is live** — nightly sync writes `data/charts.sqlite`, then `export-page` ships `web/src/data/live/IL.json` (`_synthetic: false`) which `web/src/data/source.ts` imports.
+- **US / GB** still use synthetic fixtures under `fixtures/countries/{CODE}/` until real sync covers them.
+- Other picker countries show an empty state.
 
 ## Running the page
 
@@ -34,7 +35,15 @@ Free, public routes only. One polite fetch per source per territory per day. Und
 cd web && npm install && npm run dev
 ```
 
-Regenerate fixtures:
+Regenerate live IL JSON from SQLite (after sync):
+
+```bash
+export PYTHONPATH=src
+python3 -m israel_music_charts export-page --country IL
+# or: ./scripts/run_sync.sh   # sync + export
+```
+
+Regenerate synthetic fixtures (US/GB demo only):
 
 ```bash
 python3 scripts/generate_synthetic_fixtures.py
@@ -42,7 +51,7 @@ python3 scripts/generate_synthetic_fixtures.py
 
 ## Roadmap
 
-- Live multi-country sync past FIXTURES_ONLY
+- Live multi-country sync beyond IL
 - Weekly and yearly retrospectives from the archive
 - Artist-level views
 

@@ -10,6 +10,26 @@ load_dotenv()
 
 ROOT = Path(__file__).resolve().parents[2]
 
+# Frontend / schema uses "kworb"; DB + fetchers use "spotify". Accept both.
+_SOURCE_ALIASES = {
+    "kworb": "spotify",
+}
+
+
+def normalize_sources(sources_raw: str) -> tuple[str, ...]:
+    """Parse comma list; map UI alias kworb → internal spotify; dedupe."""
+    out: list[str] = []
+    seen: set[str] = set()
+    for part in sources_raw.split(","):
+        s = part.strip().lower()
+        if not s:
+            continue
+        s = _SOURCE_ALIASES.get(s, s)
+        if s not in seen:
+            seen.add(s)
+            out.append(s)
+    return tuple(out)
+
 
 @dataclass(frozen=True)
 class Settings:
@@ -25,7 +45,7 @@ class Settings:
     @classmethod
     def from_env(cls) -> "Settings":
         sources_raw = os.getenv("IMC_SOURCES", "apple,shazam,spotify")
-        sources = tuple(s.strip().lower() for s in sources_raw.split(",") if s.strip())
+        sources = normalize_sources(sources_raw) or ("apple", "shazam", "spotify")
         return cls(
             db_path=Path(os.getenv("IMC_DB_PATH", str(ROOT / "data" / "charts.sqlite"))),
             archive_dir=Path(os.getenv("IMC_ARCHIVE_DIR", str(ROOT / "archives"))),
@@ -35,7 +55,7 @@ class Settings:
             ),
             chart_date=os.getenv("IMC_CHART_DATE") or None,
             force=os.getenv("IMC_FORCE", "0") in {"1", "true", "True", "yes"},
-            sources=sources or ("apple", "shazam", "spotify"),
+            sources=sources,
             include_weekly=os.getenv("IMC_INCLUDE_WEEKLY", "1")
             in {"1", "true", "True", "yes"},
         )

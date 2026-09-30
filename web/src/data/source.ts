@@ -1,38 +1,60 @@
 /**
  * DATA SOURCE SWAP POINT
  * -----------------------
- * Phase 2 (now): load SYNTHETIC fixtures from /fixtures/countries/{CODE}.
- * Gate: FIXTURES_ONLY. Real network sync is stubbed until Gate 1.
- * After Gate 1: replace `loadPageBundle` to query data/charts.sqlite
- * keyed by territory code. Do NOT promote fixtures into data/.
+ * IL: live PageBundle exported from data/charts.sqlite → web/src/data/live/IL.json
+ *     (_synthetic: false). Regenerated after sync via:
+ *       python -m israel_music_charts export-page --country IL
+ * US / GB: synthetic fixtures under fixtures/countries/{CODE}/ until real sync.
+ * Other picker countries: empty (no bundle).
  */
 import type { CountryCode, PageBundle, SongIndexEntry } from "../types";
 import { DEFAULT_COUNTRY } from "../types";
-import ilBundle from "../../../fixtures/countries/IL/page-bundle.json";
+import ilLive from "./live/IL.json";
 import usBundle from "../../../fixtures/countries/US/page-bundle.json";
 import gbBundle from "../../../fixtures/countries/GB/page-bundle.json";
 
-export const DATA_MODE = "SYNTHETIC_FIXTURES" as const;
-export const FIXTURES_ONLY = true as const;
+/** Mixed: IL live from SQLite export; US/GB still synthetic fixtures. */
+export const DATA_MODE = "LIVE_IL" as const;
 
-/** Territories with full synthetic page bundles under FIXTURES_ONLY. */
-export const FIXTURE_COUNTRIES: CountryCode[] = ["IL", "US", "GB"];
+/** True only for territories that still ship synthetic fixtures (not IL). */
+export const FIXTURE_COUNTRIES: CountryCode[] = ["US", "GB"];
 
-const BUNDLES: Partial<Record<CountryCode, PageBundle>> = {
-  IL: ilBundle as PageBundle,
+const LIVE_BUNDLES: Partial<Record<CountryCode, PageBundle>> = {
+  IL: ilLive as PageBundle,
+};
+
+const FIXTURE_BUNDLES: Partial<Record<CountryCode, PageBundle>> = {
   US: usBundle as PageBundle,
   GB: gbBundle as PageBundle,
 };
 
-for (const [code, bundle] of Object.entries(BUNDLES)) {
+for (const [code, bundle] of Object.entries(LIVE_BUNDLES)) {
+  if (bundle && bundle._synthetic) {
+    throw new Error(`Expected live (non-synthetic) bundle for ${code}`);
+  }
+}
+for (const [code, bundle] of Object.entries(FIXTURE_BUNDLES)) {
   if (bundle && !bundle._synthetic) {
     throw new Error(`Expected synthetic fixture bundle for ${code} (_synthetic: true)`);
   }
 }
 
-export function hasFixtureBundle(country: CountryCode): boolean {
+const BUNDLES: Partial<Record<CountryCode, PageBundle>> = {
+  ...FIXTURE_BUNDLES,
+  ...LIVE_BUNDLES,
+};
+
+export function isSyntheticCountry(country: CountryCode): boolean {
+  const bundle = BUNDLES[country];
+  return Boolean(bundle?._synthetic);
+}
+
+export function hasPageBundle(country: CountryCode): boolean {
   return Boolean(BUNDLES[country]);
 }
+
+/** @deprecated Prefer hasPageBundle — kept for call-site compatibility. */
+export const hasFixtureBundle = hasPageBundle;
 
 export function loadPageBundle(country: CountryCode = DEFAULT_COUNTRY): PageBundle | null {
   return BUNDLES[country] ?? null;
