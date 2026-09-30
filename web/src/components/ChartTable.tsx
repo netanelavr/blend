@@ -18,12 +18,6 @@ interface Props {
   bundle: PageBundle;
 }
 
-function formatVelocity(v: number | null): string {
-  if (v == null) return "—";
-  const sign = v > 0 ? "+" : "";
-  return `${sign}${v.toFixed(1)}`;
-}
-
 function chartTitle(
   view: ChartSourceView,
   t: (key: "blendedChart" | "sourceChartTitle") => string
@@ -98,9 +92,6 @@ export function ChartTable({
             <span role="columnheader" className="col-song">
               {t("song")}
             </span>
-            <span role="columnheader" className="col-metrics">
-              {t("metrics")}
-            </span>
             <span role="columnheader" className="col-spark">
               {t("weeks12")}
             </span>
@@ -143,22 +134,6 @@ export function ChartTable({
                     <SourceBadges present={row.sources_present} ranks={row.source_ranks} compact />
                     <span className="song-peak mono">
                       {t("peak")} #{row.peak_rank}
-                    </span>
-                  </span>
-                </span>
-                <span className="col-metrics" role="cell">
-                  <span className="metric-line" title={t("velocityHint")}>
-                    <span className="metric-k">{t("velocity")}</span>
-                    <span className={`metric-v mono${(row.rise_velocity ?? 0) > 0 ? " metric-up" : ""}`}>
-                      {formatVelocity(row.rise_velocity)}
-                    </span>
-                  </span>
-                  <span className="metric-line" title={t("gapHint")}>
-                    <span className="metric-k">A↔S</span>
-                    <span className="metric-v mono">
-                      {row.apple_shazam_gap == null
-                        ? "—"
-                        : `${row.apple_shazam_gap > 0 ? "+" : ""}${row.apple_shazam_gap}`}
                     </span>
                   </span>
                 </span>

@@ -15,13 +15,6 @@ export const SOURCE_LABEL: Record<SourceName, string> = {
   kworb: "Spotify",
 };
 
-/** Compact chip glyphs (A / S / Sp). */
-export const SOURCE_SHORT: Record<SourceName, string> = {
-  apple: "A",
-  shazam: "S",
-  kworb: "Sp",
-};
-
 export const CHART_SOURCE_VIEWS: ChartSourceView[] = ["combined", ...SOURCES];
 
 export function sourceLabel(source: SourceName): string {

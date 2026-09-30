@@ -1,7 +1,8 @@
 import { usePreferences } from "../i18n";
-import { SOURCE_LABEL, SOURCE_SHORT } from "../lib/sources";
+import { SOURCE_LABEL } from "../lib/sources";
 import { SOURCES } from "../lib/blend";
 import type { SourceName } from "../types";
+import { SourceIcon } from "./SourceIcons";
 
 interface Props {
   present: SourceName[];
@@ -40,7 +41,7 @@ export function SourceBadges({ present, ranks, compact }: Props) {
             aria-label={label}
             data-source={s}
           >
-            <span aria-hidden="true">{SOURCE_SHORT[s]}</span>
+            <SourceIcon source={s} className="source-chip-icon" />
             {!compact && on && rank != null ? (
               <span className="source-chip-rank mono" aria-hidden="true">
                 {rank}
