@@ -14,7 +14,6 @@ export function Footer() {
       <p className="footer-sources">
         {t("sources")}: {t("sourcesList")} — {t("personalChart")}.
       </p>
-      <p className="footer-via">{t("sourcesVia")}</p>
       {showSynthetic && <p className="footer-synth">{t("syntheticFixtures")}</p>}
     </footer>
   );
