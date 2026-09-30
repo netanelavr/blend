@@ -2,11 +2,13 @@ import type { ChartRow } from "../types";
 import { heLangProps } from "../lib/text";
 import { usePreferences } from "../i18n";
 import { heroInsight, splitInsight } from "../lib/insights";
+import { ClimbTimeline, weekLabelsFromHero } from "./ClimbTimeline";
 import { SourceBadges } from "./SourceBadges";
-import { Sparkline } from "./Sparkline";
 
 interface Props {
   hero: ChartRow;
+  weekNumber: number;
+  year: number;
   onOpen: (songId: string) => void;
   /** Visual selected/active state (e.g. after jump-to-row). */
   active?: boolean;
@@ -14,11 +16,12 @@ interface Props {
   actionHint?: string;
 }
 
-export function Hero({ hero, onOpen, active = false, actionHint }: Props) {
+export function Hero({ hero, weekNumber, year, onOpen, active = false, actionHint }: Props) {
   const { locale, t } = usePreferences();
   const insight = heroInsight(hero, locale);
   const parts = splitInsight(insight.text, insight.highlight);
   const move = hero.movement ?? 0;
+  const labels = weekLabelsFromHero(hero, weekNumber, year);
 
   const open = () => {
     if (hero.song_id) onOpen(hero.song_id);
@@ -30,26 +33,20 @@ export function Hero({ hero, onOpen, active = false, actionHint }: Props) {
 
   return (
     <section
-      className={`hero${active ? " is-active" : ""}`}
-      role="button"
-      tabIndex={0}
+      className={`hero editorial-module story-ground${active ? " is-active" : ""}`}
       aria-label={label}
       aria-pressed={active || undefined}
-      onClick={open}
-      onKeyDown={(e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          open();
-        }
-      }}
     >
-      <div className="hero-badge-row">
-        <div className="hero-badge">{t("thisWeeksClimber")}</div>
-        {actionHint ? <span className="hero-action-hint">{actionHint}</span> : null}
+      <div className="hero-top">
+        <span className="pill pill-primary">{t("thisWeeksClimber")}</span>
+        <button type="button" className="hero-open-link" onClick={open}>
+          {actionHint ?? t("openSong")}
+        </button>
       </div>
+
       <div className="hero-body">
         <div className="hero-rank-block">
-          <div className="hero-rank">#{hero.rank}</div>
+          <div className="hero-rank mono">#{hero.rank}</div>
           <div className="hero-rank-label">{t("onChart")}</div>
         </div>
         <div className="hero-meta">
@@ -70,13 +67,26 @@ export function Hero({ hero, onOpen, active = false, actionHint }: Props) {
           </p>
           <div className="hero-chips">
             <SourceBadges present={hero.sources_present} ranks={hero.source_ranks} />
-            <span className="hero-peak">
+            <span className="hero-peak mono">
               {t("peak")} #{hero.peak_rank}
             </span>
+            <span className="hero-peak mono">
+              {hero.weeks_on_chart} {hero.weeks_on_chart === 1 ? t("weekSingular") : t("weeksPlural")}
+            </span>
           </div>
-          <Sparkline history={hero.rank_history} width={96} height={32} forceAccent />
         </div>
       </div>
+
+      <ClimbTimeline
+        history={hero.rank_history}
+        weekLabels={labels}
+        peakRank={hero.peak_rank}
+        currentRank={hero.rank}
+        sourceRanks={hero.source_ranks}
+        width={640}
+        height={168}
+      />
+
       <p className="hero-insight">
         {parts.before}
         {parts.highlight ? <strong>{parts.highlight}</strong> : null}

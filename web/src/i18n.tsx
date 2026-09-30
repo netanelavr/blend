@@ -79,6 +79,20 @@ type Messages = {
   noChange: string;
   up: string;
   down: string;
+  openingHeadlineEn: string;
+  openingHeadlineHe: string;
+  jumpToTop50: string;
+  weekInThreeStories: string;
+  storyClimber: string;
+  storyNewcomers: string;
+  storyFalls: string;
+  followTheClimb: string;
+  climbHint: string;
+  climbGap: string;
+  climbSummary: string;
+  climbSummaryEmpty: string;
+  fixturesBannerKicker: string;
+  openSong: string;
 };
 
 const messages: Record<Locale, Messages> = {
@@ -149,14 +163,28 @@ const messages: Record<Locale, Messages> = {
     metrics: "Metrics",
     loadingChart: "Loading chart…",
     soon: "Soon",
-    noSongsFoundHint: "Try another song or artist name.",
-    noChange: "No change",
-    up: "Up",
-    down: "Down",
     showOnChart: "Show on chart",
     openSongDetail: "Open song",
     climberNotOnChart: "Climber isn’t on this week’s top 50",
     climberNotOnChartBody: "The track may have dropped off or isn’t in the live index yet.",
+    noSongsFoundHint: "Try another song or artist name.",
+    noChange: "No change",
+    up: "Up",
+    down: "Down",
+    openingHeadlineEn: "What {country} is listening to",
+    openingHeadlineHe: "מה {country} שומעת",
+    jumpToTop50: "Top 50",
+    weekInThreeStories: "The week in three stories",
+    storyClimber: "Featured climber",
+    storyNewcomers: "Newcomers & re-entries",
+    storyFalls: "Biggest falls",
+    followTheClimb: "Follow the climb",
+    climbHint: "Hover, focus, or tap a week",
+    climbGap: "Off chart",
+    climbSummary: "{weeks} weeks on record — peak #{peak}, current #{current}",
+    climbSummaryEmpty: "No rank history in this fixture",
+    fixturesBannerKicker: "Synthetic fixtures",
+    openSong: "Open song",
   },
   he: {
     pageTitle: "Signal — המצעד השבועי האמיתי",
@@ -233,6 +261,20 @@ const messages: Record<Locale, Messages> = {
     noChange: "ללא שינוי",
     up: "עלייה",
     down: "ירידה",
+    openingHeadlineEn: "What {country} is listening to",
+    openingHeadlineHe: "מה {country} שומעת",
+    jumpToTop50: "50 המובילים",
+    weekInThreeStories: "השבוע בשלושה סיפורים",
+    storyClimber: "הזינוק של השבוע",
+    storyNewcomers: "חדשים וחזרות",
+    storyFalls: "הירידות הגדולות",
+    followTheClimb: "לעקוב אחרי הזינוק",
+    climbHint: "ריחוף, מיקוד או הקשה על שבוע",
+    climbGap: "מחוץ למצעד",
+    climbSummary: "{weeks} שבועות בתיעוד — שיא #{peak}, נוכחי #{current}",
+    climbSummaryEmpty: "אין היסטוריית דירוג בנתוני ההדגמה",
+    fixturesBannerKicker: "נתוני הדגמה",
+    openSong: "לפתיחת השיר",
   },
 };
 

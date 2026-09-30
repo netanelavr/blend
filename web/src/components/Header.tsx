@@ -43,17 +43,25 @@ export function Header({ weekNumber, year, chartDate, onHome }: Props) {
       </div>
       <div className="header-country-row">
         <CountryPicker />
-      </div>
-      <p className="subheader">
-        {t("blendedChart")}
-        {weekNumber != null && year != null && chartDate ? (
-          <> · {t("week")} {weekNumber}, {year} · {formatChartDate(chartDate, locale)} · {countryName(country)}</>
-        ) : (
-          <> · {countryName(country)}</>
-        )}
-      </p>
-      <div className="badge-row">
-        <span className="badge-weekly">{t("weeklyChart")}</span>
+        <p className="header-week-meta">
+          {weekNumber != null && year != null && chartDate ? (
+            <>
+              <span className="mono">
+                {t("week")} {weekNumber}, {year}
+              </span>
+              <span className="meta-sep" aria-hidden>
+                ·
+              </span>
+              <span>{formatChartDate(chartDate, locale)}</span>
+              <span className="meta-sep" aria-hidden>
+                ·
+              </span>
+              <span>{countryName(country)}</span>
+            </>
+          ) : (
+            <span>{countryName(country)}</span>
+          )}
+        </p>
       </div>
     </header>
   );

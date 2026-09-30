@@ -1,8 +1,9 @@
 import { usePreferences } from "../i18n";
 import { heLangProps } from "../lib/text";
 import type { ChartRow, SongIndexEntry } from "../types";
+import { ClimbTimeline, weekLabelsFromSong } from "./ClimbTimeline";
+import { FixturesBanner } from "./FixturesBanner";
 import { SourceBadges } from "./SourceBadges";
-import { Sparkline } from "./Sparkline";
 
 interface Props {
   song: SongIndexEntry;
@@ -12,14 +13,17 @@ interface Props {
 }
 
 export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false }: Props) {
-  const { t } = usePreferences();
+  const { t, locale } = usePreferences();
   const velocity = chartRow?.rise_velocity;
   const gap = chartRow?.apple_shazam_gap;
+  const labels = weekLabelsFromSong(song, song.rank_history.length);
+  const backArrow = locale === "he" ? "→" : "←";
 
   return (
     <section className="detail" id="song-detail" tabIndex={-1} aria-labelledby="song-detail-title">
+      <FixturesBanner compact />
       <button type="button" className="back-btn" onClick={onBack}>
-        ← {t("backToChart")}
+        {backArrow} {t("backToChart")}
       </button>
       <p className="detail-kicker">
         {isWeeklyClimber ? (
@@ -46,45 +50,53 @@ export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false }: 
 
       <div className="detail-stats detail-stats-wide">
         <div>
-          <div className="stat-val">{song.latest_rank != null ? `#${song.latest_rank}` : "—"}</div>
+          <div className="stat-val mono">{song.latest_rank != null ? `#${song.latest_rank}` : "—"}</div>
           <div className="stat-label">{t("current")}</div>
         </div>
         <div>
-          <div className="stat-val">#{song.peak_rank}</div>
+          <div className="stat-val mono">#{song.peak_rank}</div>
           <div className="stat-label">{t("peak")}</div>
         </div>
         <div>
-          <div className="stat-val">{song.weeks_on_chart}</div>
+          <div className="stat-val mono">{song.weeks_on_chart}</div>
           <div className="stat-label">{t("weeksPlural")}</div>
         </div>
         <div>
-          <div className="stat-val">
+          <div className="stat-val mono">
             {velocity == null ? "—" : `${velocity > 0 ? "+" : ""}${velocity.toFixed(1)}`}
           </div>
           <div className="stat-label">{t("velocity")}</div>
         </div>
         <div>
-          <div className="stat-val">{gap == null ? "—" : `${gap > 0 ? "+" : ""}${gap}`}</div>
+          <div className="stat-val mono">{gap == null ? "—" : `${gap > 0 ? "+" : ""}${gap}`}</div>
           <div className="stat-label">{t("appleShazamGap")}</div>
         </div>
         <div>
-          <div className="stat-val">{chartRow?.source_overlap ?? "—"}/3</div>
+          <div className="stat-val mono">{chartRow?.source_overlap ?? "—"}/3</div>
           <div className="stat-label">{t("overlap")}</div>
         </div>
       </div>
 
-      <div className="detail-spark-wrap">
-        <p className="detail-spark-label">{t("rankTrajectory")}</p>
-        <Sparkline history={song.rank_history} width={320} height={64} forceAccent />
+      <div className="detail-climb-wrap story-ground">
+        <ClimbTimeline
+          history={song.rank_history}
+          weekLabels={labels}
+          peakRank={song.peak_rank}
+          currentRank={song.latest_rank}
+          sourceRanks={chartRow?.source_ranks}
+          width={640}
+          height={180}
+        />
       </div>
+
       <h3 className="detail-hist-title">{t("chartAppearances")}</h3>
       <ul className="detail-hist">
         {[...song.appearances].reverse().map((a) => (
           <li key={`${a.year}-W${a.week}`}>
-            <span>
+            <span className="mono" dir="ltr">
               {a.year}-W{String(a.week).padStart(2, "0")}
             </span>
-            <span className="detail-hist-rank">#{a.rank}</span>
+            <span className="detail-hist-rank mono">#{a.rank}</span>
           </li>
         ))}
       </ul>

@@ -22,10 +22,13 @@ export function ChartTable({ rows, onOpen, limit = 50, highlightSongId = null }:
   const { t } = usePreferences();
   const slice = rows.slice(0, limit);
   return (
-    <section className="chart-section">
-      <h3 className="section-title">
-        {t("blendedChart")} — {t("top")} {Math.min(limit, rows.length)}
-      </h3>
+    <section className="chart-section editorial-module" aria-labelledby="chart-title">
+      <header className="module-head">
+        <p className="section-eyebrow">{t("top50")}</p>
+        <h2 id="chart-title" className="module-title">
+          {t("blendedChart")} — {t("top")} {Math.min(limit, rows.length)}
+        </h2>
+      </header>
       <div className="chart-scroll">
         <div className="chart-table" role="table" aria-label={t("blendedChart")}>
           <div className="chart-head" role="row">
@@ -56,7 +59,7 @@ export function ChartTable({ rows, onOpen, limit = 50, highlightSongId = null }:
                 aria-current={highlighted ? "true" : undefined}
                 onClick={() => onOpen(row.song_id)}
               >
-                <span className="col-rank" role="cell">
+                <span className="col-rank mono" role="cell">
                   {row.rank}
                 </span>
                 <span className="col-mov" role="cell">
@@ -71,7 +74,7 @@ export function ChartTable({ rows, onOpen, limit = 50, highlightSongId = null }:
                   </span>
                   <span className="song-meta-row">
                     <SourceBadges present={row.sources_present} ranks={row.source_ranks} compact />
-                    <span className="song-peak">
+                    <span className="song-peak mono">
                       {t("peak")} #{row.peak_rank}
                     </span>
                   </span>
@@ -79,13 +82,13 @@ export function ChartTable({ rows, onOpen, limit = 50, highlightSongId = null }:
                 <span className="col-metrics" role="cell">
                   <span className="metric-line" title={t("velocityHint")}>
                     <span className="metric-k">{t("velocity")}</span>
-                    <span className={`metric-v${(row.rise_velocity ?? 0) > 0 ? " metric-up" : ""}`}>
+                    <span className={`metric-v mono${(row.rise_velocity ?? 0) > 0 ? " metric-up" : ""}`}>
                       {formatVelocity(row.rise_velocity)}
                     </span>
                   </span>
                   <span className="metric-line" title={t("gapHint")}>
                     <span className="metric-k">A↔S</span>
-                    <span className="metric-v">
+                    <span className="metric-v mono">
                       {row.apple_shazam_gap == null
                         ? "—"
                         : `${row.apple_shazam_gap > 0 ? "+" : ""}${row.apple_shazam_gap}`}
@@ -95,7 +98,7 @@ export function ChartTable({ rows, onOpen, limit = 50, highlightSongId = null }:
                 <span className="col-spark" role="cell">
                   <Sparkline history={row.rank_history} width={64} height={18} />
                 </span>
-                <span className="col-weeks" role="cell">
+                <span className="col-weeks mono" role="cell">
                   {row.weeks_on_chart}
                 </span>
               </button>

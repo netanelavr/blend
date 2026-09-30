@@ -5,13 +5,15 @@ import { usePreferences } from "./i18n";
 import type { ChartRow, SongIndexEntry, View } from "./types";
 import { ChartTable } from "./components/ChartTable";
 import { DominantArtists } from "./components/DominantArtists";
+import { EditorialOpening } from "./components/EditorialOpening";
+import { FixturesBanner } from "./components/FixturesBanner";
 import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
 import { Search } from "./components/Search";
-import { Sections } from "./components/Sections";
+import { LongestRuns } from "./components/Sections";
 import { SongDetail } from "./components/SongDetail";
-
+import { WeekStories } from "./components/WeekStories";
 
 /** Build a minimal SongIndexEntry from a chart row when songs_index misses the id. */
 function songFromChartRow(row: ChartRow): SongIndexEntry {
@@ -34,7 +36,6 @@ export default function App() {
   /** Chart-row highlight (e.g. after jumping from the weekly climber). */
   const [highlightSongId, setHighlightSongId] = useState<string | null>(null);
 
-  // Reset song view when switching territory so we don't show a stale id.
   useEffect(() => {
     setView({ kind: "home" });
     setHighlightSongId(null);
@@ -85,12 +86,10 @@ export default function App() {
       setView({ kind: "song", songId });
       return;
     }
-    // Missing from real data — keep Hero visible; surface empty state via highlight miss.
     setView({ kind: "home" });
     setHighlightSongId(songId);
   };
 
-  // Land at top whenever we open a song panel.
   useEffect(() => {
     if (view.kind !== "song") return;
     window.scrollTo({ top: 0, behavior: "auto" });
@@ -100,7 +99,6 @@ export default function App() {
     return () => window.cancelAnimationFrame(id);
   }, [view]);
 
-  // Scroll highlighted chart row into view; clear after a short pulse window.
   useEffect(() => {
     if (view.kind !== "home" || !highlightSongId) return;
     const el = document.querySelector<HTMLElement>(
@@ -111,7 +109,6 @@ export default function App() {
       const timer = window.setTimeout(() => setHighlightSongId(null), 5000);
       return () => window.clearTimeout(timer);
     }
-    // Highlight id not on chart — leave it set so Hero can show the empty state.
   }, [view.kind, highlightSongId]);
 
   const heroMissingFromChart =
@@ -120,16 +117,30 @@ export default function App() {
     highlightSongId === heroId &&
     !heroInChart;
 
+  const jumpSearch = () => {
+    document.getElementById("song-search")?.focus();
+    document.getElementById("search-anchor")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+  const jumpChart = () => {
+    document.getElementById("top50-anchor")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
   return (
     <div className="app-shell" dir={locale === "he" ? "rtl" : "ltr"}>
       <Analytics />
-      <div className="app">
+      <div className="app frame">
+        <span className="frame-junction frame-tl" aria-hidden />
+        <span className="frame-junction frame-tr" aria-hidden />
+        <span className="frame-junction frame-bl" aria-hidden />
+        <span className="frame-junction frame-br" aria-hidden />
+
         <Header
           weekNumber={bundle?.latest_week.week}
           year={bundle?.latest_week.year}
           chartDate={bundle?.latest_week.chart_date}
           onHome={goHome}
         />
+
         {!ready ? (
           <section className="empty-state">
             <p className="empty-title">{t("noCountryData")}</p>
@@ -137,10 +148,11 @@ export default function App() {
           </section>
         ) : view.kind === "song" && song ? (
           <>
-            {/* Keep climber visible when its own detail is open — never silently vanish. */}
             {viewingHero ? (
               <Hero
                 hero={bundle.hero}
+                weekNumber={bundle.latest_week.week}
+                year={bundle.latest_week.year}
                 onOpen={goHome}
                 active
                 actionHint={t("backToChart")}
@@ -156,7 +168,7 @@ export default function App() {
         ) : view.kind === "song" ? (
           <section className="detail" id="song-detail" tabIndex={-1}>
             <button type="button" className="back-btn" onClick={goHome}>
-              ← {t("backToChart")}
+              {locale === "he" ? "→" : "←"} {t("backToChart")}
             </button>
             <div className="empty-state">
               <p className="empty-title">{t("songNotFound")}</p>
@@ -165,8 +177,18 @@ export default function App() {
           </section>
         ) : (
           <>
+            <FixturesBanner />
+            <EditorialOpening
+              weekNumber={bundle.latest_week.week}
+              year={bundle.latest_week.year}
+              chartDate={bundle.latest_week.chart_date}
+              onJumpChart={jumpChart}
+              onJumpSearch={jumpSearch}
+            />
             <Hero
               hero={bundle.hero}
+              weekNumber={bundle.latest_week.week}
+              year={bundle.latest_week.year}
               onOpen={onHeroActivate}
               active={highlightSongId === heroId}
               actionHint={heroInChart ? t("showOnChart") : t("openSongDetail")}
@@ -177,20 +199,25 @@ export default function App() {
                 <p className="empty-body">{t("climberNotOnChartBody")}</p>
               </section>
             ) : null}
-            <Search onOpen={openSong} />
-            <DominantArtists artists={bundle.sections.dominant_artists} />
-            <ChartTable
-              rows={bundle.latest_week.chart}
-              onOpen={openSong}
-              limit={50}
-              highlightSongId={highlightSongId}
-            />
-            <Sections
+            <div id="search-anchor">
+              <Search onOpen={openSong} />
+            </div>
+            <WeekStories
+              climber={bundle.hero}
               newcomers={bundle.sections.newcomers}
               droppers={bundle.sections.droppers}
-              longRunners={bundle.sections.long_runners}
               onOpen={openSong}
             />
+            <DominantArtists artists={bundle.sections.dominant_artists} />
+            <div id="top50-anchor">
+              <ChartTable
+                rows={bundle.latest_week.chart}
+                onOpen={openSong}
+                limit={50}
+                highlightSongId={highlightSongId}
+              />
+            </div>
+            <LongestRuns longRunners={bundle.sections.long_runners} onOpen={openSong} />
           </>
         )}
         <Footer />

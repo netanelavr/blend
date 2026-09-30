@@ -32,14 +32,14 @@ export function Movement({ movement, isNew, isReentry }: Props) {
   if (movement > 0) {
     return (
       <span className="mov mov-up" aria-label={`${t("up")} ${movement}`}>
-        <span className="mov-n">{movement}</span>
+        <span className="mov-n mono">{movement}</span>
         <span aria-hidden>▲</span>
       </span>
     );
   }
   return (
     <span className="mov mov-down" aria-label={`${t("down")} ${Math.abs(movement)}`}>
-      <span className="mov-n">{Math.abs(movement)}</span>
+      <span className="mov-n mono">{Math.abs(movement)}</span>
       <span aria-hidden>▼</span>
     </span>
   );
