@@ -1,8 +1,8 @@
-# chart-pulse (Signal)
+# chart-pulse (Pulse)
 
 Every night, a territory’s musical taste disappears from the live charts.
 
-Apple Music shows you right now. Shazam shows you this week’s tags. kworb mirrors streaming rank tables. Nobody keeps yesterday. **Signal** does: a nightly archiver that captures what people are actually listening to — and a one-page site that turns the archive into a story.
+Apple Music shows you right now. Shazam shows you this week’s tags. kworb mirrors streaming rank tables. Nobody keeps yesterday. **Pulse** does: a nightly archiver that captures what people are actually listening to — and a one-page site that turns the archive into a story.
 
 ## What it does
 

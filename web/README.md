@@ -1,4 +1,4 @@
-# web — Signal (Phase 2)
+# web — Pulse (Phase 2)
 
 Vercel-ready Vite + React page. **No deploy in this phase.**
 

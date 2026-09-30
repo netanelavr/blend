@@ -101,7 +101,7 @@ type Messages = {
 
 const messages: Record<Locale, Messages> = {
   en: {
-    pageTitle: "Signal — the real weekly chart",
+    pageTitle: "Pulse — the real weekly chart",
     productLine: "The real weekly chart",
     blendedChart: "Apple × Shazam × Spotify — one list",
     weeklyChart: "Weekly chart",
@@ -195,7 +195,7 @@ const messages: Record<Locale, Messages> = {
     backToChartCta: "Back to chart",
   },
   he: {
-    pageTitle: "Signal — המצעד השבועי האמיתי",
+    pageTitle: "Pulse — המצעד השבועי האמיתי",
     productLine: "המצעד השבועי האמיתי",
     blendedChart: "אפל × שאזאם × ספוטיפיי — רשימה אחת",
     weeklyChart: "מצעד שבועי",
