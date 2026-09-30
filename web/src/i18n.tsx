@@ -4,6 +4,7 @@ export type Locale = "en" | "he";
 export type Theme = "light" | "dark";
 
 type Messages = {
+  pageTitle: string;
   productLine: string;
   blendedChart: string;
   weeklyChart: string;
@@ -55,6 +56,7 @@ type Messages = {
 
 const messages: Record<Locale, Messages> = {
   en: {
+    pageTitle: "Signal — Israel’s real weekly chart",
     productLine: "Israel’s real weekly chart",
     blendedChart: "Spotify × Shazam × Apple Music — one list",
     weeklyChart: "Weekly chart",
@@ -104,6 +106,7 @@ const messages: Record<Locale, Messages> = {
     displaySettings: "Display settings",
   },
   he: {
+    pageTitle: "Signal — המצעד השבועי של ישראל",
     productLine: "המצעד השבועי האמיתי של ישראל",
     blendedChart: "ספוטיפיי × שאזאם × אפל מיוזיק — רשימה אחת",
     weeklyChart: "מצעד שבועי",
@@ -182,6 +185,7 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
     document.documentElement.lang = locale === "he" ? "he" : "en";
     document.documentElement.dir = locale === "he" ? "rtl" : "ltr";
     document.documentElement.dataset.theme = theme;
+    document.title = messages[locale].pageTitle;
     try {
       window.localStorage.setItem("chart-pulse-locale", locale);
       window.localStorage.setItem("chart-pulse-theme", theme);
