@@ -193,6 +193,39 @@ button {
   border: 0;
 }
 
+/* Skip link — first focusable (better-accessibility) */
+.skip-link {
+  position: absolute;
+  inset-inline-start: var(--s4);
+  top: var(--s4);
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+  transform: translateY(-120%);
+  transition: transform var(--ease);
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.main-content:focus {
+  outline: none;
+}
+
+.main-content:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
 /* ── Shell + framed composition ── */
 .app-shell {
   min-height: 100vh;
@@ -305,7 +338,8 @@ button {
 
 .btn-pill:active,
 .story-tab:active,
-.control-btn:active {
+.control-btn:active,
+.source-filter-btn:active {
   transform: scale(0.96);
 }
 
@@ -313,20 +347,10 @@ button {
   background: var(--ink);
   color: #fff;
 }
-
-.btn-primary:hover {
-  background: color-mix(in srgb, var(--ink) 88%, #fff);
-}
-
 .btn-secondary {
   background: var(--pale);
   color: var(--ink);
 }
-
-.btn-secondary:hover {
-  background: var(--pale-2);
-}
-
 .btn-pill:focus-visible,
 .control-btn:focus-visible,
 .country-trigger:focus-visible,
@@ -469,12 +493,6 @@ button {
   font-weight: 500;
   transition: background-color var(--ease), color var(--ease), transform 120ms ease;
 }
-
-.control-btn:hover {
-  background: var(--hover);
-  color: var(--ink);
-}
-
 .control-label {
   display: none;
 }
@@ -520,11 +538,6 @@ button {
   font-weight: 500;
   transition: background-color var(--ease);
 }
-
-.country-trigger:hover {
-  background: var(--hover);
-}
-
 .country-flag {
   font-size: 14px;
   line-height: 1;
@@ -567,11 +580,6 @@ button {
   color: var(--ink);
   transition: background-color var(--ease);
 }
-
-.country-option:hover {
-  background: var(--hover);
-}
-
 .country-option.is-current {
   background: var(--selected);
 }
@@ -1050,11 +1058,6 @@ button {
   text-align: start;
   transition: background-color var(--ease);
 }
-
-.search-results button:hover {
-  background: var(--hover);
-}
-
 .search-title {
   font-weight: 600;
   font-size: 0.92rem;
@@ -1108,11 +1111,6 @@ button {
   font-weight: 600;
   transition: background-color var(--ease), transform 120ms ease;
 }
-
-.search-clear:hover {
-  background: var(--pale-2);
-}
-
 .search-clear:active {
   transform: scale(0.96);
 }
@@ -1142,11 +1140,6 @@ button {
   font-weight: 600;
   transition: background-color var(--ease), color var(--ease), transform 120ms ease;
 }
-
-.story-tab:hover {
-  background: var(--pale-2);
-}
-
 .story-tab.is-active {
   background: var(--ink);
   color: #fff;
@@ -1178,11 +1171,6 @@ button {
   border-radius: var(--radius-ctl);
   transition: background-color var(--ease);
 }
-
-.story-feature:hover {
-  background: var(--hover);
-}
-
 .story-feature-meta {
   display: flex;
   align-items: center;
@@ -1236,11 +1224,6 @@ button {
   text-align: start;
   transition: background-color var(--ease);
 }
-
-.story-list-row:hover {
-  background: var(--hover);
-}
-
 .story-list-rank {
   font-weight: 650;
   font-size: 0.9rem;
@@ -1299,11 +1282,6 @@ button {
   scroll-snap-align: start;
   transition: background-color var(--ease);
 }
-
-.dominant-chip:hover {
-  background: var(--pale-2);
-}
-
 .dominant-name {
   flex: 1;
   min-width: 0;
@@ -1390,11 +1368,6 @@ button {
 .chart-row:last-child {
   border-bottom: none;
 }
-
-.chart-row:hover {
-  background: var(--hover);
-}
-
 .col-rank {
   font-weight: 650;
   font-size: 14px;
@@ -1583,19 +1556,15 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 36px;
-  padding: 0 12px;
+  min-height: 44px;
+  padding: 0 14px;
   border-radius: var(--radius-pill);
   font-size: 13px;
   font-weight: 600;
   letter-spacing: -0.01em;
   color: var(--muted);
-  transition: background-color var(--ease), color var(--ease);
-}
-
-.source-filter-btn:hover {
-  color: var(--ink);
-  background: color-mix(in srgb, var(--ink) 4%, transparent);
+  touch-action: manipulation;
+  transition: background-color var(--ease), color var(--ease), transform 120ms ease;
 }
 
 .source-filter-btn.is-selected {
@@ -1615,6 +1584,7 @@ button {
   font-size: 12px;
   line-height: 1.45;
   color: var(--muted);
+  text-wrap: pretty;
 }
 
 .how-calculated {
@@ -1628,15 +1598,18 @@ button {
 .how-calculated-summary {
   cursor: pointer;
   list-style: none;
-  min-height: 40px;
+  min-height: 44px;
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 8px 14px;
+  padding: 10px 14px;
   font-size: 13px;
   font-weight: 650;
   color: var(--ink);
   letter-spacing: -0.01em;
+  border-radius: var(--radius-card);
+  touch-action: manipulation;
+  transition: background-color var(--ease);
 }
 
 .how-calculated-summary::-webkit-details-marker {
@@ -1659,6 +1632,14 @@ button {
   transform: rotate(45deg);
 }
 
+.app-shell[dir="rtl"] .how-calculated-summary::before {
+  transform: rotate(135deg);
+}
+
+.app-shell[dir="rtl"] .how-calculated[open] .how-calculated-summary::before {
+  transform: rotate(45deg);
+}
+
 .how-calculated-summary:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
@@ -1677,16 +1658,20 @@ button {
   font-size: 12.5px;
   line-height: 1.5;
   color: var(--text);
+  text-wrap: pretty;
 }
 
 .how-calculated-formula {
   margin-top: 10px !important;
   padding: 10px 12px;
+  /* concentric: outer card 14px − body pad 14px ≈ ctl 8px */
   border-radius: var(--radius-ctl);
   background: var(--bg-soft);
   color: var(--ink);
   font-size: 12px !important;
   line-height: 1.45;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
 }
 
 .how-calculated-via,
@@ -1740,12 +1725,22 @@ button {
 .source-chip-off {
   background: transparent;
   color: color-mix(in srgb, var(--ink) 35%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 14%, transparent);
+}
+
+.chart-empty {
+  margin-top: var(--s3);
+  padding: var(--s6) var(--s4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--bg-elev);
 }
 
 .source-chip-rank {
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 500;
+  font-variant-numeric: tabular-nums;
 }
 
 .source-badges-compact .source-chip {
@@ -1790,11 +1785,6 @@ button {
 .longest-list li:last-child .longest-row {
   border-bottom: none;
 }
-
-.longest-row:hover {
-  background: var(--hover);
-}
-
 .longest-weeks {
   display: flex;
   flex-direction: column;
@@ -1857,12 +1847,6 @@ button {
   min-height: 44px;
   padding-inline: 2px;
 }
-
-.back-btn:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .detail-kicker {
   color: var(--faint);
   font-family: var(--font-mono);
@@ -2071,6 +2055,77 @@ button {
 
 :root[data-theme="dark"] .opening-headline {
   color: var(--ink);
+}
+
+
+/* Pointer-fine hover only — avoids sticky tap hover (better-accessibility) */
+@media (hover: hover) {
+  .btn-primary:hover {
+    background: color-mix(in srgb, var(--ink) 88%, #fff);
+  }
+
+  .btn-secondary:hover {
+    background: var(--pale-2);
+  }
+
+  .control-btn:hover {
+    background: var(--hover);
+    color: var(--ink);
+  }
+
+  .country-trigger:hover {
+    background: var(--hover);
+  }
+
+  .country-option:hover {
+    background: var(--hover);
+  }
+
+  .search-results button:hover {
+    background: var(--hover);
+  }
+
+  .search-clear:hover {
+    background: var(--pale-2);
+  }
+
+  .story-tab:hover {
+    background: var(--pale-2);
+  }
+
+  .story-feature:hover {
+    background: var(--hover);
+  }
+
+  .story-list-row:hover {
+    background: var(--hover);
+  }
+
+  .dominant-chip:hover {
+    background: var(--pale-2);
+  }
+
+  .chart-row:hover {
+    background: var(--hover);
+  }
+
+  .source-filter-btn:hover:not(.is-selected) {
+    color: var(--ink);
+    background: color-mix(in srgb, var(--ink) 4%, transparent);
+  }
+
+  .how-calculated-summary:hover {
+    background: color-mix(in srgb, var(--ink) 3%, transparent);
+  }
+
+  .longest-row:hover {
+    background: var(--hover);
+  }
+
+  .back-btn:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

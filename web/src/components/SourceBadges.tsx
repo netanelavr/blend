@@ -1,3 +1,4 @@
+import { usePreferences } from "../i18n";
 import { SOURCE_LABEL, SOURCE_SHORT } from "../lib/sources";
 import { SOURCES } from "../lib/blend";
 import type { SourceName } from "../types";
@@ -9,21 +10,28 @@ interface Props {
 }
 
 export function SourceBadges({ present, ranks, compact }: Props) {
-  const presentLabels = present.map((s) => SOURCE_LABEL[s]).join(", ") || "none";
+  const { t } = usePreferences();
+  const presentLabels = present.map((s) => SOURCE_LABEL[s]).join(", ") || "—";
+  const groupLabel = t("sourcesGroup")
+    .replace("{list}", presentLabels)
+    .replace("{count}", String(present.length));
+
   return (
     <span
       className={`source-badges${compact ? " source-badges-compact" : ""}`}
       role="group"
-      aria-label={`Sources: ${presentLabels} (${present.length}/3)`}
+      aria-label={groupLabel}
     >
       {SOURCES.map((s) => {
         const on = present.includes(s);
         const rank = ranks?.[s];
         const label = on
           ? rank != null
-            ? `${SOURCE_LABEL[s]} #${rank}`
-            : `${SOURCE_LABEL[s]} on chart`
-          : `${SOURCE_LABEL[s]} not on chart`;
+            ? t("sourceRankLabel")
+                .replace("{source}", SOURCE_LABEL[s])
+                .replace("{rank}", String(rank))
+            : t("sourceOnChart").replace("{source}", SOURCE_LABEL[s])
+          : t("sourceNotOnChart").replace("{source}", SOURCE_LABEL[s]);
         return (
           <span
             key={s}
@@ -34,7 +42,7 @@ export function SourceBadges({ present, ranks, compact }: Props) {
           >
             <span aria-hidden="true">{SOURCE_SHORT[s]}</span>
             {!compact && on && rank != null ? (
-              <span className="source-chip-rank" aria-hidden="true">
+              <span className="source-chip-rank mono" aria-hidden="true">
                 {rank}
               </span>
             ) : null}

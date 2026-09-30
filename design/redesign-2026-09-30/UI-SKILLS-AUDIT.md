@@ -188,3 +188,10 @@ Each item: craft-only, no new data, no URL rename, fixtures honesty preserved.
 - https://www.ui-skills.com/skills/emilkowalski/find-animation-opportunities  
 
 Local: `design/redesign-2026-09-30/GATE-REPORT.md`, `web/src/styles.css`, `web/src/components/*`, `web/src/App.tsx`, `web/src/i18n.tsx`.
+
+
+---
+
+## Pass 2026-09-30b (Pulse / trust UI)
+
+Re-ran Top 8 after `feat(web): multi-source trust UX` + wordmark pulse. Prior Top 8 from `f9ea4fc` still stands. New craft: skip link, `@media (hover: hover)` gating, trust filter/details hit areas + pretty text, i18n source-chip labels, empty single-source CTA. See `design/UI-SKILLS-PASS-2026-09-30b.md`.

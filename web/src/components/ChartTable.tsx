@@ -53,7 +53,9 @@ export function ChartTable({
       <header className="module-head chart-module-head">
         <p className="section-eyebrow">{t("top50")}</p>
         <h2 id="chart-title" className="module-title">
-          {title} — {t("top")} {Math.min(limit, viewed.length)}
+          {viewed.length > 0
+            ? `${title} — ${t("top")} ${Math.min(limit, viewed.length)}`
+            : title}
         </h2>
         <div className="chart-trust-bar">
           <SourceFilter value={sourceView} onChange={onSourceViewChange} sources={sources} />
@@ -65,6 +67,19 @@ export function ChartTable({
           </p>
         ) : null}
       </header>
+      {slice.length === 0 ? (
+        <div className="empty-state chart-empty" role="status">
+          <p className="empty-title">{t("sourceViewEmpty")}</p>
+          <p className="empty-body">{t("sourceViewEmptyBody")}</p>
+          <button
+            type="button"
+            className="btn-pill btn-primary empty-cta"
+            onClick={() => onSourceViewChange("combined")}
+          >
+            {t("sourceViewCombined")}
+          </button>
+        </div>
+      ) : (
       <div className="chart-scroll">
         <div className="chart-table" role="table" aria-label={title}>
           <div className="chart-head" role="row">
@@ -148,6 +163,7 @@ export function ChartTable({
           })}
         </div>
       </div>
+      )}
     </section>
   );
 }
