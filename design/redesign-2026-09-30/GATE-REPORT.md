@@ -64,7 +64,7 @@ Full white-canvas editorial redesign of the Signal web app (`web/`):
 | Vite output | `dist/assets/index-*.css` ~24.9 kB; `index-*.js` ~467 kB |
 | DATA_MODE | Still `"SYNTHETIC_FIXTURES"` |
 | FIXTURES_ONLY | Still `true` |
-| Pixel after-shots | **Not captured by executor** — leave to CoS if needed |
+| Pixel after-shots | **Captured** — `after-local-desktop-*.png` (overview, dark, stories, chart, detail) |
 | Local preview | Serving at `http://127.0.0.1:4173/` (HTTP 200) after rebuild |
 | Local commit | On `redesign/signal-editorial` (no upstream; not pushed) |
 
