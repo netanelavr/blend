@@ -339,7 +339,8 @@ button {
 .btn-pill:active,
 .story-tab:active,
 .control-btn:active,
-.source-filter-btn:active {
+.source-filter-btn:active,
+.how-calculated-summary:active {
   transform: scale(0.96);
 }
 
@@ -1550,14 +1551,17 @@ button {
   color: var(--muted);
 }
 
+/* Track outer ≈ 52px: 1 border + 3 pad + 44 btn + 3 pad + 1 border */
 .source-filter-track {
   display: inline-flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 2px;
   padding: 3px;
   border-radius: var(--radius-pill);
   background: var(--pale);
   border: 1px solid var(--line);
+  min-height: 52px;
 }
 
 .source-filter-btn {
@@ -1565,6 +1569,7 @@ button {
   align-items: center;
   justify-content: center;
   min-height: 44px;
+  min-width: 44px;
   padding: 0 14px;
   border-radius: var(--radius-pill);
   font-size: 13px;
@@ -1572,6 +1577,7 @@ button {
   letter-spacing: -0.01em;
   color: var(--muted);
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   transition: background-color var(--ease), color var(--ease), transform 120ms ease;
 }
 
@@ -1595,8 +1601,10 @@ button {
   text-wrap: pretty;
 }
 
+/* Closed pill height matches .source-filter-track (52px) */
 .how-calculated {
   min-width: min(100%, 220px);
+  min-height: 52px;
   flex: 0 1 auto;
   align-self: center;
   border: 1px solid var(--line);
@@ -1606,13 +1614,14 @@ button {
 
 .how-calculated[open] {
   border-radius: var(--radius-card);
-  align-self: flex-end;
+  /* Keep summary top-aligned with filter track; body grows down */
+  align-self: flex-start;
 }
 
 .how-calculated-summary {
   cursor: pointer;
   list-style: none;
-  min-height: 44px;
+  min-height: 50px; /* 52px outer − 2px borders */
   display: flex;
   align-items: center;
   gap: 8px;
@@ -1623,7 +1632,15 @@ button {
   letter-spacing: -0.01em;
   border-radius: var(--radius-pill);
   touch-action: manipulation;
-  transition: background-color var(--ease);
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  overflow-wrap: anywhere;
+  transition: background-color var(--ease), transform 120ms ease;
+}
+
+.how-calculated[open] .how-calculated-summary {
+  /* Nested: outer card 14px → top corners only when expanded */
+  border-radius: var(--radius-card) var(--radius-card) 0 0;
 }
 
 .how-calculated-summary::-webkit-details-marker {
@@ -1636,18 +1653,19 @@ button {
   height: 6px;
   border-inline-end: 1.5px solid currentColor;
   border-bottom: 1.5px solid currentColor;
-  transform: rotate(-45deg);
+  transform: rotate(-45deg); /* LTR closed → points inline-end */
+  transform-origin: center;
   transition: transform var(--ease);
   flex-shrink: 0;
   opacity: 0.55;
 }
 
 .how-calculated[open] .how-calculated-summary::before {
-  transform: rotate(45deg);
+  transform: rotate(45deg); /* open → points down */
 }
 
 .app-shell[dir="rtl"] .how-calculated-summary::before {
-  transform: rotate(135deg);
+  transform: rotate(135deg); /* RTL closed → points inline-end (left) */
 }
 
 .app-shell[dir="rtl"] .how-calculated[open] .how-calculated-summary::before {
@@ -1660,11 +1678,16 @@ button {
   border-radius: var(--radius-pill);
 }
 
+.how-calculated[open] .how-calculated-summary:focus-visible {
+  border-radius: var(--radius-card) var(--radius-card) 0 0;
+}
+
 .how-calculated-body {
   padding: 0 14px 14px;
   display: grid;
   gap: 8px;
   border-top: 1px solid var(--line-soft);
+  min-width: 0;
 }
 
 .how-calculated-body p {
@@ -1673,6 +1696,7 @@ button {
   line-height: 1.5;
   color: var(--text);
   text-wrap: pretty;
+  overflow-wrap: anywhere;
 }
 
 .how-calculated-formula {
@@ -1686,6 +1710,7 @@ button {
   line-height: 1.45;
   text-wrap: pretty;
   overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
 }
 
 .how-calculated-via,
@@ -1698,6 +1723,18 @@ button {
 }
 
 @media (max-width: 639px) {
+  .source-filter,
+  .how-calculated {
+    flex: 1 1 100%;
+    width: 100%;
+    min-width: 0;
+    align-self: stretch;
+  }
+
+  .how-calculated[open] {
+    align-self: stretch;
+  }
+
   .source-filter-track {
     width: 100%;
   }
