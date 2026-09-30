@@ -146,7 +146,7 @@ export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false }: 
           sourceRanks={chartRow?.source_ranks}
           weeksOnChart={weeks}
           width={640}
-          height={180}
+          height={132}
         />
       </div>
 

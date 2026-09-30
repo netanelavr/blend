@@ -200,7 +200,12 @@ button {
   display: flex;
   justify-content: center;
   background: var(--bg);
-  /* Sparse framing (same quiet treatment as dark) — no full-page graph-paper. */
+  /* Full-page cube / graph-paper (light + dark; dark contrast tuned below). */
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--grid) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--grid) 55%, transparent) 1px, transparent 1px);
+  background-size: 72px 72px;
+  background-position: center top;
 }
 
 .app.frame {
@@ -736,8 +741,8 @@ button {
 /* ── Hero / featured climber ── */
 .hero {
   border-radius: var(--radius-card);
-  padding: var(--s6) var(--s5) var(--s5);
-  margin-bottom: var(--s8);
+  padding: var(--s4) var(--s4) var(--s4);
+  margin-bottom: var(--s6);
   border: 1px solid color-mix(in srgb, var(--accent) 18%, var(--line));
 }
 
@@ -746,7 +751,7 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: var(--s3);
-  margin-bottom: var(--s5);
+  margin-bottom: var(--s3);
 }
 
 .hero-open-link {
@@ -761,9 +766,9 @@ button {
 
 .hero-body {
   display: flex;
-  gap: var(--s5);
+  gap: var(--s4);
   align-items: flex-start;
-  margin-bottom: var(--s5);
+  margin-bottom: var(--s3);
   /* Same rule as chart: rank + identity always LTR (title above artist, left-aligned) */
   direction: ltr;
   unicode-bidi: isolate;
@@ -870,12 +875,12 @@ button {
 
 .hero-insight {
   text-wrap: pretty;
-  margin: var(--s5) 0 0;
-  padding-top: var(--s4);
+  margin: var(--s3) 0 0;
+  padding-top: var(--s3);
   border-top: 1px solid color-mix(in srgb, var(--ink) 8%, transparent);
   color: var(--muted);
-  font-size: 0.9rem;
-  line-height: 1.55;
+  font-size: 0.88rem;
+  line-height: 1.5;
 }
 
 .hero-insight strong {
@@ -885,7 +890,19 @@ button {
 
 /* ── Climb timeline (Option B) ── */
 .climb-timeline {
-  margin-top: var(--s2);
+  margin-top: var(--s1, 4px);
+}
+
+.climb-timeline.is-sparse {
+  margin-top: 0;
+}
+
+.climb-timeline.is-sparse .climb-head {
+  margin-bottom: 2px;
+}
+
+.climb-timeline.is-sparse .climb-summary-line {
+  margin-top: 4px;
 }
 
 .climb-head {
@@ -924,9 +941,54 @@ button {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 220px;
+  max-height: 160px;
   touch-action: manipulation;
   overflow: visible;
+}
+
+.climb-timeline.is-sparse .climb-svg {
+  max-height: 88px;
+}
+
+.climb-timeline.is-single .climb-svg {
+  max-height: 48px;
+}
+
+.climb-strip-line {
+  stroke-dasharray: none;
+  stroke: color-mix(in srgb, var(--accent) 22%, transparent);
+  stroke-width: 2;
+}
+
+.climb-strip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
+  padding: 6px 0 2px;
+  unicode-bidi: isolate;
+}
+
+.climb-strip-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 1.5px solid var(--ink);
+  flex-shrink: 0;
+}
+
+.climb-strip-label {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent-strong);
+}
+
+.climb-strip-week {
+  margin-inline-start: auto;
+  font-size: 0.72rem;
+  color: var(--muted);
 }
 
 .climb-grid {
@@ -1901,7 +1963,20 @@ button {
 
   .climb-svg {
     max-height: none;
-    min-height: 200px;
+    min-height: 0;
+  }
+
+  .climb-timeline:not(.is-sparse) .climb-svg {
+    min-height: 120px;
+  }
+
+  .climb-timeline.is-sparse .climb-svg {
+    min-height: 0;
+    max-height: 88px;
+  }
+
+  .climb-timeline.is-single .climb-svg {
+    max-height: 48px;
   }
 }
 
@@ -2372,6 +2447,12 @@ button {
 /* Dark refinements */
 :root[data-theme="dark"] .app-shell {
   background: var(--bg);
+  /* Tuned dark cube grid — ink hairlines; --grid alone is too close to #121212. */
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--ink) 10%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--ink) 10%, transparent) 1px, transparent 1px);
+  background-size: 72px 72px;
+  background-position: center top;
 }
 
 :root[data-theme="dark"] .btn-primary {

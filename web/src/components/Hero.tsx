@@ -110,14 +110,16 @@ export function Hero({ hero, weekNumber, year, onOpen, active = false, actionHin
         sourceRanks={hero.source_ranks}
         weeksOnChart={weeks}
         width={640}
-        height={168}
+        height={120}
       />
 
-      <p className="hero-insight">
-        {parts.before}
-        {parts.highlight ? <strong>{parts.highlight}</strong> : null}
-        {parts.after}
-      </p>
+      {insight.text ? (
+        <p className="hero-insight">
+          {parts.before}
+          {parts.highlight ? <strong>{parts.highlight}</strong> : null}
+          {parts.after}
+        </p>
+      ) : null}
     </section>
   );
 }

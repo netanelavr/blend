@@ -43,6 +43,7 @@ function useCompactClimb(): boolean {
  * Follow the climb — exploratory rank timeline.
  * Time axis is always chronological left→right (dir=ltr), independent of UI language.
  * Rank axis: #1 at top. Null weeks are honest gaps (no interpolated line).
+ * Sparse (≤2 present points): short strip / tight sparkline — no tall empty #1–#50 grid.
  * Mobile uses a native compact SVG (not a shrunk desktop viewBox) so axis labels stay ≥11px.
  */
 export function ClimbTimeline({
@@ -54,7 +55,7 @@ export function ClimbTimeline({
   weeksOnChart,
   maxRank = 50,
   width: widthProp = 520,
-  height: heightProp = 160,
+  height: heightProp = 120,
   className,
 }: Props) {
   const { t, locale } = usePreferences();
@@ -62,29 +63,62 @@ export function ClimbTimeline({
   const [active, setActive] = useState<number | null>(null);
   const compact = useCompactClimb();
 
+  const presentCount = useMemo(
+    () => history.filter((r): r is number => r != null).length,
+    [history]
+  );
+  /** ≤2 real points → compact strip; don't reserve a tall empty #1–#50 canvas. */
+  const sparse = presentCount <= 2;
+
   const width = compact ? 360 : widthProp;
-  const height = compact ? 220 : heightProp;
-  const labelPx = compact ? 11 : 9;
-  const markerPx = compact ? 11 : 9;
+  const height = sparse
+    ? compact
+      ? presentCount <= 1
+        ? 48
+        : 88
+      : presentCount <= 1
+        ? 44
+        : 80
+    : compact
+      ? 148
+      : heightProp;
+  const labelPx = compact ? 11 : sparse ? 10 : 9;
+  const markerPx = compact ? 11 : sparse ? 10 : 9;
 
   /* Reserve real space for peak/current endpoint labels (EN + HE) so they never clip. */
-  const pad = compact
-    ? { top: 28, right: 58, bottom: 40, left: 44 }
-    : { top: 24, right: 52, bottom: 34, left: 40 };
+  const pad = sparse
+    ? compact
+      ? { top: presentCount <= 1 ? 16 : 20, right: 12, bottom: presentCount <= 1 ? 10 : 16, left: presentCount <= 1 ? 12 : 36 }
+      : { top: presentCount <= 1 ? 14 : 18, right: 12, bottom: presentCount <= 1 ? 8 : 14, left: presentCount <= 1 ? 12 : 34 }
+    : compact
+      ? { top: 28, right: 58, bottom: 36, left: 44 }
+      : { top: 22, right: 48, bottom: 28, left: 36 };
   const innerW = width - pad.left - pad.right;
   const innerH = height - pad.top - pad.bottom;
   const n = Math.max(history.length, 1);
 
+  /** Tight Y domain around data for sparse climbs; full chart for longer histories. */
+  const yDomain = useMemo(() => {
+    if (!sparse) return { lo: 1, hi: maxRank };
+    const ranks = history.filter((r): r is number => r != null);
+    if (!ranks.length) return { lo: 1, hi: Math.min(maxRank, 50) };
+    const lo = Math.max(1, Math.min(...ranks) - 4);
+    const hi = Math.min(maxRank, Math.max(...ranks) + 4);
+    return { lo, hi: Math.max(hi, lo + 6) };
+  }, [sparse, history, maxRank]);
+
+  const yFor = (rank: number) =>
+    pad.top + ((rank - yDomain.lo) / Math.max(yDomain.hi - yDomain.lo, 1)) * innerH;
+
   const points = useMemo(() => {
     return history.map((rank, i) => {
-      const x = pad.left + (n === 1 ? innerW / 2 : (i / (n - 1)) * innerW);
-      const y =
-        rank == null
-          ? null
-          : pad.top + ((rank - 1) / Math.max(maxRank - 1, 1)) * innerH;
+      const x =
+        pad.left +
+        (n === 1 ? (sparse ? 10 : innerW / 2) : (i / (n - 1)) * innerW);
+      const y = rank == null ? null : yFor(rank);
       return { i, rank, x, y };
     });
-  }, [history, n, innerW, innerH, maxRank, pad.left, pad.top]);
+  }, [history, n, innerW, innerH, pad.left, pad.top, yDomain.lo, yDomain.hi, sparse]);
 
   /** Segment polylines only across consecutive non-null ranks (honest gaps). */
   const segments = useMemo(() => {
@@ -131,6 +165,7 @@ export function ClimbTimeline({
   }, [history, t, weeksOnChart]);
 
   const labelAnchor = (x: number): "start" | "middle" | "end" => {
+    if (sparse && n <= 1) return "middle";
     const leftEdge = pad.left + 8;
     const rightEdge = width - pad.right - 8;
     if (x <= leftEdge + 24) return "start";
@@ -142,12 +177,41 @@ export function ClimbTimeline({
 
   const activate = (i: number | null) => setActive(i);
 
+  const guideRanks = useMemo(() => {
+    if (sparse) {
+      if (presentCount <= 1) return [] as number[];
+      const mid = Math.round((yDomain.lo + yDomain.hi) / 2);
+      return [yDomain.lo, mid, yDomain.hi].filter(
+        (r, i, arr) => arr.indexOf(r) === i && r >= 1
+      );
+    }
+    return [1, 10, 25, 50].filter((r) => r <= maxRank);
+  }, [sparse, presentCount, yDomain, maxRank]);
+
+  const samePeakCurrent =
+    currentRank != null && peakRank === currentRank && presentCount <= 1;
+
   return (
-    <div className={`climb-timeline${compact ? " is-compact" : ""}${className ? ` ${className}` : ""}`}>
+    <div
+      className={`climb-timeline${compact ? " is-compact" : ""}${
+        sparse ? " is-sparse" : ""
+      }${presentCount <= 1 ? " is-single" : ""}${className ? ` ${className}` : ""}`}
+    >
       <div className="climb-head">
         <p className="climb-label">{t("followTheClimb")}</p>
-        <p className="climb-hint">{t("climbHint")}</p>
+        {!sparse ? <p className="climb-hint">{t("climbHint")}</p> : null}
       </div>
+      {sparse && presentCount <= 1 ? (
+        <div className="climb-strip" dir="ltr" role="img" aria-label={summary}>
+          <span className="climb-strip-dot" aria-hidden />
+          <span className="climb-strip-label">
+            {t("peak")} / {t("current")} #{currentRank ?? peakRank}
+          </span>
+          {weekLabels?.[0] ? (
+            <span className="climb-strip-week mono">{weekLabels[0]}</span>
+          ) : null}
+        </div>
+      ) : (
       <div className="climb-canvas-wrap" dir="ltr">
         <svg
           className="climb-svg"
@@ -156,9 +220,19 @@ export function ClimbTimeline({
           role="img"
           aria-label={summary}
         >
-          {/* rank guide lines */}
-          {[1, 10, 25, 50].filter((r) => r <= maxRank).map((r) => {
-            const y = pad.top + ((r - 1) / Math.max(maxRank - 1, 1)) * innerH;
+          {/* Baseline strip for single-point sparse mode */}
+          {sparse && presentCount <= 1 ? (
+            <line
+              x1={pad.left}
+              x2={width - pad.right}
+              y1={pad.top + innerH / 2}
+              y2={pad.top + innerH / 2}
+              className="climb-grid climb-strip-line"
+            />
+          ) : null}
+
+          {guideRanks.map((r) => {
+            const y = yFor(r);
             return (
               <g key={r}>
                 <line
@@ -168,15 +242,17 @@ export function ClimbTimeline({
                   y2={y}
                   className="climb-grid"
                 />
-                <text
-                  x={pad.left - 8}
-                  y={y + 4}
-                  className="climb-axis-label"
-                  textAnchor="end"
-                  style={{ fontSize: labelPx }}
-                >
-                  #{r}
-                </text>
+                {!sparse || presentCount > 1 ? (
+                  <text
+                    x={pad.left - 8}
+                    y={y + 4}
+                    className="climb-axis-label"
+                    textAnchor="end"
+                    style={{ fontSize: labelPx }}
+                  >
+                    #{r}
+                  </text>
+                ) : null}
               </g>
             );
           })}
@@ -206,8 +282,8 @@ export function ClimbTimeline({
               <circle
                 key={`pt-${p.i}`}
                 cx={p.x}
-                cy={p.y}
-                r={p.i === active ? 5.5 : 3.5}
+                cy={sparse && presentCount <= 1 ? pad.top + innerH / 2 : p.y}
+                r={p.i === active ? 5.5 : sparse ? 4.5 : 3.5}
                 className={`climb-dot${p.rank === peakRank ? " is-peak" : ""}${
                   currentPt && p.i === currentPt.i ? " is-current" : ""
                 }`}
@@ -215,30 +291,51 @@ export function ClimbTimeline({
             )
           )}
 
-          {peakPts[0] && (
+          {samePeakCurrent && points[0]?.rank != null ? (
             <text
-              x={clampLabelX(peakPts[0].x)}
-              y={(peakPts[0].y ?? 0) - (currentPt && peakPts[0].i === currentPt.i ? 14 : 12)}
-              className="climb-marker-label"
-              textAnchor={labelAnchor(peakPts[0].x)}
-              style={{ fontSize: markerPx }}
-            >
-              {t("peak")} #{peakRank}
-            </text>
-          )}
-          {currentPt && currentPt.y != null && (
-            <text
-              x={clampLabelX(currentPt.x)}
-              y={
-                currentPt.y +
-                (peakPts[0] && peakPts[0].i === currentPt.i ? 20 : 16)
-              }
+              x={points[0].x + 14}
+              y={pad.top + innerH / 2 + 4}
               className="climb-marker-label is-current-label"
-              textAnchor={labelAnchor(currentPt.x)}
+              textAnchor="start"
               style={{ fontSize: markerPx }}
             >
-              {t("current")} #{currentRank}
+              {t("peak")} / {t("current")} #{points[0].rank}
             </text>
+          ) : (
+            <>
+              {peakPts[0] && (
+                <text
+                  x={clampLabelX(peakPts[0].x)}
+                  y={
+                    (sparse && presentCount <= 1
+                      ? pad.top + innerH / 2
+                      : peakPts[0].y ?? 0) -
+                    (currentPt && peakPts[0].i === currentPt.i ? 14 : 12)
+                  }
+                  className="climb-marker-label"
+                  textAnchor={labelAnchor(peakPts[0].x)}
+                  style={{ fontSize: markerPx }}
+                >
+                  {t("peak")} #{peakRank}
+                </text>
+              )}
+              {currentPt && currentPt.y != null && (
+                <text
+                  x={clampLabelX(currentPt.x)}
+                  y={
+                    (sparse && presentCount <= 1
+                      ? pad.top + innerH / 2
+                      : currentPt.y) +
+                    (peakPts[0] && peakPts[0].i === currentPt.i ? 20 : 16)
+                  }
+                  className="climb-marker-label is-current-label"
+                  textAnchor={labelAnchor(currentPt.x)}
+                  style={{ fontSize: markerPx }}
+                >
+                  {t("current")} #{currentRank}
+                </text>
+              )}
+            </>
           )}
 
           {/* hit targets — always chronological LTR */}
@@ -291,9 +388,13 @@ export function ClimbTimeline({
           </div>
         )}
       </div>
-      <p className="climb-summary-line" aria-hidden>
-        {summary}
-      </p>
+      )}
+      {/* Hide duplicate caption when metrics already carry peak/weeks and chart is a single point */}
+      {sparse && presentCount <= 1 ? null : (
+        <p className="climb-summary-line" aria-hidden>
+          {summary}
+        </p>
+      )}
       <p className="visually-hidden">{summary}</p>
     </div>
   );
