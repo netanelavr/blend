@@ -1,0 +1,77 @@
+{
+  "_synthetic": true,
+  "_label": "SYNTHETIC FIXTURE MANIFEST — NOT REAL CHART DATA",
+  "generated_at": "2026-09-30T11:00:00+03:00",
+  "purpose": "Phase 2 UI development only. Swap for SQLite after Gate 1.",
+  "gate": "FIXTURES_ONLY",
+  "country": "GB",
+  "weeks": [
+    {
+      "year": 2026,
+      "week": 33,
+      "chart_date": "2026-08-10",
+      "file": "weeks/2026-W33.json"
+    },
+    {
+      "year": 2026,
+      "week": 34,
+      "chart_date": "2026-08-17",
+      "file": "weeks/2026-W34.json"
+    },
+    {
+      "year": 2026,
+      "week": 35,
+      "chart_date": "2026-08-24",
+      "file": "weeks/2026-W35.json"
+    },
+    {
+      "year": 2026,
+      "week": 36,
+      "chart_date": "2026-08-31",
+      "file": "weeks/2026-W36.json"
+    },
+    {
+      "year": 2026,
+      "week": 37,
+      "chart_date": "2026-09-07",
+      "file": "weeks/2026-W37.json"
+    },
+    {
+      "year": 2026,
+      "week": 38,
+      "chart_date": "2026-09-14",
+      "file": "weeks/2026-W38.json"
+    },
+    {
+      "year": 2026,
+      "week": 39,
+      "chart_date": "2026-09-21",
+      "file": "weeks/2026-W39.json"
+    },
+    {
+      "year": 2026,
+      "week": 40,
+      "chart_date": "2026-09-28",
+      "file": "weeks/2026-W40.json"
+    }
+  ],
+  "latest": {
+    "year": 2026,
+    "week": 40,
+    "chart_date": "2026-09-28",
+    "file": "weeks/2026-W40.json",
+    "hero_song_id": "gb-002"
+  },
+  "blend_formula": {
+    "name": "avg_normalized_ranks",
+    "description": "score=rank/CHART_SIZE if present else PENALTY_RANK/CHART_SIZE; blend=mean(apple,shazam,kworb); sort asc; top 50.",
+    "chart_size": 100,
+    "penalty_rank": 101,
+    "sources": [
+      "apple",
+      "shazam",
+      "kworb"
+    ],
+    "weights": "equal"
+  }
+}

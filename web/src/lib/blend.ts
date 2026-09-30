@@ -2,12 +2,14 @@
  * Rank-blend: average of normalized per-source ranks.
  * Absent source → penalty rank (default 101 for chart_size 100).
  * Lower blended score = better. See notes/RANK_BLEND.md.
+ *
+ * Sources: Apple Music, Shazam, kworb (equal weight).
  */
 import type { SourceName } from "../types";
 
 export const DEFAULT_CHART_SIZE = 100;
 export const DEFAULT_PENALTY_RANK = 101;
-export const SOURCES: SourceName[] = ["spotify", "shazam", "apple"];
+export const SOURCES: SourceName[] = ["apple", "shazam", "kworb"];
 
 export function normalizeRank(
   rank: number | null | undefined,

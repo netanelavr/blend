@@ -1,14 +1,15 @@
 import { formatChartDate, usePreferences } from "../i18n";
+import { CountryPicker } from "./CountryPicker";
 
 interface Props {
-  weekNumber: number;
-  year: number;
-  chartDate: string;
+  weekNumber?: number;
+  year?: number;
+  chartDate?: string;
   onHome: () => void;
 }
 
 export function Header({ weekNumber, year, chartDate, onHome }: Props) {
-  const { locale, theme, toggleLocale, toggleTheme, t } = usePreferences();
+  const { locale, theme, toggleLocale, toggleTheme, t, countryName, country } = usePreferences();
 
   return (
     <header className="header">
@@ -40,8 +41,16 @@ export function Header({ weekNumber, year, chartDate, onHome }: Props) {
           </button>
         </div>
       </div>
+      <div className="header-country-row">
+        <CountryPicker />
+      </div>
       <p className="subheader">
-        {t("blendedChart")} · {t("week")} {weekNumber}, {year} · {formatChartDate(chartDate, locale)}
+        {t("blendedChart")}
+        {weekNumber != null && year != null && chartDate ? (
+          <> · {t("week")} {weekNumber}, {year} · {formatChartDate(chartDate, locale)} · {countryName(country)}</>
+        ) : (
+          <> · {countryName(country)}</>
+        )}
       </p>
       <div className="badge-row">
         <span className="badge-weekly">{t("weeklyChart")}</span>

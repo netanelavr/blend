@@ -3,10 +3,14 @@ import { usePreferences } from "../i18n";
 interface Props {
   movement: number | null;
   isNew?: boolean;
+  isReentry?: boolean;
 }
 
-export function Movement({ movement, isNew }: Props) {
+export function Movement({ movement, isNew, isReentry }: Props) {
   const { t } = usePreferences();
+  if (isReentry) {
+    return <span className="pill pill-reentry">{t("reentry")}</span>;
+  }
   if (isNew || movement == null) {
     return <span className="pill pill-new">{t("new")}</span>;
   }

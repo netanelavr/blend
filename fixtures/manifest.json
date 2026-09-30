@@ -1,9 +1,10 @@
 {
   "_synthetic": true,
   "_label": "SYNTHETIC FIXTURE MANIFEST — NOT REAL CHART DATA",
-  "generated_at": "2026-09-29T22:00:00+03:00",
+  "generated_at": "2026-09-30T11:00:00+03:00",
   "purpose": "Phase 2 UI development only. Swap for SQLite after Gate 1.",
   "gate": "FIXTURES_ONLY",
+  "country": "IL",
   "weeks": [
     {
       "year": 2026,
@@ -63,13 +64,13 @@
   },
   "blend_formula": {
     "name": "avg_normalized_ranks",
-    "description": "score=rank/CHART_SIZE if present else PENALTY_RANK/CHART_SIZE; blend=mean(spotify,shazam,apple); sort asc; top 50.",
+    "description": "score=rank/CHART_SIZE if present else PENALTY_RANK/CHART_SIZE; blend=mean(apple,shazam,kworb); sort asc; top 50.",
     "chart_size": 100,
     "penalty_rank": 101,
     "sources": [
-      "spotify",
+      "apple",
       "shazam",
-      "apple"
+      "kworb"
     ],
     "weights": "equal"
   }

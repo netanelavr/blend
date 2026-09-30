@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { COUNTRIES, DEFAULT_COUNTRY, type CountryCode } from "./types";
 
 export type Locale = "en" | "he";
 export type Theme = "light" | "dark";
@@ -25,6 +26,7 @@ type Messages = {
   weeks12: string;
   newOnChart: string;
   new: string;
+  reentry: string;
   falling: string;
   noNewcomers: string;
   noBigDrops: string;
@@ -52,13 +54,27 @@ type Messages = {
   switchToEnglish: string;
   switchToHebrew: string;
   displaySettings: string;
+  country: string;
+  chooseCountry: string;
+  noCountryData: string;
+  noCountryDataBody: string;
+  dominantArtists: string;
+  noDominantArtists: string;
+  overlap: string;
+  sourcesShort: string;
+  velocity: string;
+  velocityHint: string;
+  appleShazamGap: string;
+  gapHint: string;
+  metrics: string;
+  loadingChart: string;
 };
 
 const messages: Record<Locale, Messages> = {
   en: {
-    pageTitle: "Signal — Israel’s real weekly chart",
-    productLine: "Israel’s real weekly chart",
-    blendedChart: "Spotify × Shazam × Apple Music — one list",
+    pageTitle: "Signal — the real weekly chart",
+    productLine: "The real weekly chart",
+    blendedChart: "Apple × Shazam × kworb — one list",
     weeklyChart: "Weekly chart",
     move: "Move",
     week: "Week",
@@ -77,6 +93,7 @@ const messages: Record<Locale, Messages> = {
     weeks12: "12 weeks",
     newOnChart: "New on the chart",
     new: "New",
+    reentry: "Re-entry",
     falling: "Falling",
     noNewcomers: "No newcomers this week",
     noBigDrops: "No big drops this week",
@@ -104,11 +121,25 @@ const messages: Record<Locale, Messages> = {
     switchToEnglish: "Switch to English",
     switchToHebrew: "Switch to Hebrew",
     displaySettings: "Display settings",
+    country: "Country",
+    chooseCountry: "Choose country",
+    noCountryData: "No chart for this country yet",
+    noCountryDataBody: "Schema is ready. Synthetic fixtures cover IL, US, and GB while FIXTURES_ONLY is on.",
+    dominantArtists: "Dominant artists",
+    noDominantArtists: "No dominant artists this week",
+    overlap: "Sources",
+    sourcesShort: "A · S · K",
+    velocity: "Velocity",
+    velocityHint: "Ranks gained / week over last 4 weeks",
+    appleShazamGap: "Apple ↔ Shazam",
+    gapHint: "Apple rank minus Shazam rank",
+    metrics: "Metrics",
+    loadingChart: "Loading chart…",
   },
   he: {
-    pageTitle: "Signal — המצעד השבועי של ישראל",
-    productLine: "המצעד השבועי האמיתי של ישראל",
-    blendedChart: "ספוטיפיי × שאזאם × אפל מיוזיק — רשימה אחת",
+    pageTitle: "Signal — המצעד השבועי האמיתי",
+    productLine: "המצעד השבועי האמיתי",
+    blendedChart: "אפל × שאזאם × kworb — רשימה אחת",
     weeklyChart: "מצעד שבועי",
     move: "שינוי",
     week: "שבוע",
@@ -127,6 +158,7 @@ const messages: Record<Locale, Messages> = {
     weeks12: "12 שבועות",
     newOnChart: "חדש במצעד",
     new: "חדש",
+    reentry: "חזרה",
     falling: "בירידה",
     noNewcomers: "אין כניסות חדשות השבוע",
     noBigDrops: "אין ירידות חדות השבוע",
@@ -154,19 +186,37 @@ const messages: Record<Locale, Messages> = {
     switchToEnglish: "מעבר לאנגלית",
     switchToHebrew: "מעבר לעברית",
     displaySettings: "הגדרות תצוגה",
+    country: "מדינה",
+    chooseCountry: "בחירת מדינה",
+    noCountryData: "עדיין אין מצעד למדינה הזו",
+    noCountryDataBody: "הסכמה מוכנה. נתוני הדגמה זמינים ל-IL, US ו-GB בזמן FIXTURES_ONLY.",
+    dominantArtists: "אמנים דומיננטיים",
+    noDominantArtists: "אין אמנים דומיננטיים השבוע",
+    overlap: "מקורות",
+    sourcesShort: "A · S · K",
+    velocity: "מהירות",
+    velocityHint: "מקומות שעלו בממוצע לשבוע ב-4 השבועות האחרונים",
+    appleShazamGap: "אפל ↔ שאזאם",
+    gapHint: "דירוג אפל פחות דירוג שאזאם",
+    metrics: "מדדים",
+    loadingChart: "טוען מצעד…",
   },
 };
 
 interface Preferences {
   locale: Locale;
   theme: Theme;
+  country: CountryCode;
   setLocale: (locale: Locale) => void;
+  setCountry: (country: CountryCode) => void;
   toggleLocale: () => void;
   toggleTheme: () => void;
   t: (key: keyof Messages) => string;
+  countryName: (code: CountryCode) => string;
 }
 
 const PreferencesContext = createContext<Preferences | null>(null);
+const COUNTRY_CODES = COUNTRIES.map((c) => c.code) as CountryCode[];
 
 function stored<T extends string>(key: string, fallback: T, allowed: readonly T[]): T {
   try {
@@ -180,6 +230,9 @@ function stored<T extends string>(key: string, fallback: T, allowed: readonly T[
 export function PreferencesProvider({ children }: { children: ReactNode }) {
   const [locale, setLocale] = useState<Locale>(() => stored("chart-pulse-locale", "en", ["en", "he"]));
   const [theme, setTheme] = useState<Theme>(() => stored("chart-pulse-theme", "light", ["light", "dark"]));
+  const [country, setCountry] = useState<CountryCode>(() =>
+    stored("chart-pulse-country", DEFAULT_COUNTRY, COUNTRY_CODES)
+  );
 
   useEffect(() => {
     document.documentElement.lang = locale === "he" ? "he" : "en";
@@ -189,21 +242,29 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
     try {
       window.localStorage.setItem("chart-pulse-locale", locale);
       window.localStorage.setItem("chart-pulse-theme", theme);
+      window.localStorage.setItem("chart-pulse-country", country);
     } catch {
       // Preferences still work for the current session when storage is unavailable.
     }
-  }, [locale, theme]);
+  }, [locale, theme, country]);
 
   const value = useMemo<Preferences>(
     () => ({
       locale,
       theme,
+      country,
       setLocale,
+      setCountry,
       toggleLocale: () => setLocale((current) => (current === "en" ? "he" : "en")),
       toggleTheme: () => setTheme((current) => (current === "light" ? "dark" : "light")),
       t: (key) => messages[locale][key],
+      countryName: (code) => {
+        const meta = COUNTRIES.find((c) => c.code === code);
+        if (!meta) return code;
+        return locale === "he" ? meta.nameHe : meta.nameEn;
+      },
     }),
-    [locale, theme]
+    [locale, theme, country]
   );
 
   return <PreferencesContext.Provider value={value}>{children}</PreferencesContext.Provider>;

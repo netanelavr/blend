@@ -22,7 +22,12 @@ export function Sections({ newcomers, droppers, longRunners, onOpen }: Props) {
           <li key={r.song_id}>
             <button type="button" onClick={() => onOpen(r.song_id)}>
               <span className="side-dot side-dot-accent" aria-hidden />
-              <span className="side-text"><span className="side-song" lang="he" dir="auto">{r.title}</span><span className="side-sub"><span lang="he" dir="auto">{r.artist}</span> · #{r.rank} · {t("new")}</span></span>
+              <span className="side-text">
+                <span className="side-song" lang="he" dir="auto">{r.title}</span>
+                <span className="side-sub">
+                  <span lang="he" dir="auto">{r.artist}</span> · #{r.rank} · {r.is_reentry ? t("reentry") : t("new")}
+                </span>
+              </span>
             </button>
           </li>
         ))}
@@ -33,7 +38,10 @@ export function Sections({ newcomers, droppers, longRunners, onOpen }: Props) {
           <li key={r.song_id}>
             <button type="button" onClick={() => onOpen(r.song_id)}>
               <span className="side-dot side-dot-gray" aria-hidden />
-              <span className="side-text"><span className="side-song" lang="he" dir="auto">{r.title}</span><span className="side-sub">#{r.rank} ▼ {Math.abs(r.movement ?? 0)}</span></span>
+              <span className="side-text">
+                <span className="side-song" lang="he" dir="auto">{r.title}</span>
+                <span className="side-sub">#{r.rank} ▼ {Math.abs(r.movement ?? 0)}</span>
+              </span>
             </button>
           </li>
         ))}
@@ -44,7 +52,12 @@ export function Sections({ newcomers, droppers, longRunners, onOpen }: Props) {
           <li key={r.song_id}>
             <button type="button" onClick={() => onOpen(r.song_id)}>
               <span className="side-dot side-dot-accent" aria-hidden />
-              <span className="side-text"><span className="side-song" lang="he" dir="auto">{r.title}</span><span className="side-sub">{r.weeks_on_chart} {r.weeks_on_chart === 1 ? t("weekSingular") : t("weeksPlural")}</span></span>
+              <span className="side-text">
+                <span className="side-song" lang="he" dir="auto">{r.title}</span>
+                <span className="side-sub">
+                  {r.weeks_on_chart} {r.weeks_on_chart === 1 ? t("weekSingular") : t("weeksPlural")} · {t("peak")} #{r.peak_rank}
+                </span>
+              </span>
             </button>
           </li>
         ))}

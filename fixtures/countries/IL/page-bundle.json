@@ -1,0 +1,6601 @@
+{
+  "_synthetic": true,
+  "_label": "SYNTHETIC PAGE BUNDLE — NOT REAL CHART DATA. Never ship as production.",
+  "country": "IL",
+  "manifest": {
+    "_synthetic": true,
+    "_label": "SYNTHETIC FIXTURE MANIFEST — NOT REAL CHART DATA",
+    "generated_at": "2026-09-30T11:00:00+03:00",
+    "purpose": "Phase 2 UI development only. Swap for SQLite after Gate 1.",
+    "gate": "FIXTURES_ONLY",
+    "country": "IL",
+    "weeks": [
+      {
+        "year": 2026,
+        "week": 33,
+        "chart_date": "2026-08-10",
+        "file": "weeks/2026-W33.json"
+      },
+      {
+        "year": 2026,
+        "week": 34,
+        "chart_date": "2026-08-17",
+        "file": "weeks/2026-W34.json"
+      },
+      {
+        "year": 2026,
+        "week": 35,
+        "chart_date": "2026-08-24",
+        "file": "weeks/2026-W35.json"
+      },
+      {
+        "year": 2026,
+        "week": 36,
+        "chart_date": "2026-08-31",
+        "file": "weeks/2026-W36.json"
+      },
+      {
+        "year": 2026,
+        "week": 37,
+        "chart_date": "2026-09-07",
+        "file": "weeks/2026-W37.json"
+      },
+      {
+        "year": 2026,
+        "week": 38,
+        "chart_date": "2026-09-14",
+        "file": "weeks/2026-W38.json"
+      },
+      {
+        "year": 2026,
+        "week": 39,
+        "chart_date": "2026-09-21",
+        "file": "weeks/2026-W39.json"
+      },
+      {
+        "year": 2026,
+        "week": 40,
+        "chart_date": "2026-09-28",
+        "file": "weeks/2026-W40.json"
+      }
+    ],
+    "latest": {
+      "year": 2026,
+      "week": 40,
+      "chart_date": "2026-09-28",
+      "file": "weeks/2026-W40.json",
+      "hero_song_id": "syn-004"
+    },
+    "blend_formula": {
+      "name": "avg_normalized_ranks",
+      "description": "score=rank/CHART_SIZE if present else PENALTY_RANK/CHART_SIZE; blend=mean(apple,shazam,kworb); sort asc; top 50.",
+      "chart_size": 100,
+      "penalty_rank": 101,
+      "sources": [
+        "apple",
+        "shazam",
+        "kworb"
+      ],
+      "weights": "equal"
+    }
+  },
+  "latest_week": {
+    "_synthetic": true,
+    "_label": "SYNTHETIC FIXTURE — NOT REAL CHART DATA. Do not ship after Gate 1.",
+    "country": "IL",
+    "week": 40,
+    "year": 2026,
+    "week_label": "שבוע 40",
+    "chart_date": "2026-09-28",
+    "chart_date_display": "28.9.2026",
+    "sources": [
+      "apple",
+      "shazam",
+      "kworb"
+    ],
+    "blend": {
+      "formula": "avg_normalized_ranks",
+      "chart_size": 100,
+      "penalty_rank": 101,
+      "top_n": 50
+    },
+    "chart": [
+      {
+        "rank": 1,
+        "song_id": "syn-001",
+        "title": "מילים יפות",
+        "artist": "אודיה",
+        "blended_score": 0.013333,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 2,
+          "kworb": 1
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 1,
+        "rank_history": [
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 2,
+        "song_id": "syn-002",
+        "title": "אחד יפה",
+        "artist": "עומר אדם",
+        "blended_score": 0.026667,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": 1,
+          "kworb": 3
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 1,
+        "rank_history": [
+          1,
+          2,
+          3,
+          2,
+          1,
+          3,
+          2,
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": 3,
+        "_synthetic": true
+      },
+      {
+        "rank": 3,
+        "song_id": "syn-003",
+        "title": "עוד דקה",
+        "artist": "נועה קירל",
+        "blended_score": 0.03,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": 4,
+          "kworb": 2
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 2,
+        "rank_history": [
+          4,
+          3,
+          2,
+          4,
+          3,
+          2,
+          3,
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 4,
+        "song_id": "syn-004",
+        "title": "בואי נלך",
+        "artist": "נס",
+        "blended_score": 0.053333,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": 3,
+          "kworb": 8
+        },
+        "movement": 18,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 4,
+        "rank_history": [
+          42,
+          null,
+          42,
+          35,
+          28,
+          22,
+          22,
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 8.0,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 5,
+        "song_id": "syn-005",
+        "title": "רק את",
+        "artist": "עדן חסון",
+        "blended_score": 0.056667,
+        "source_ranks": {
+          "apple": 6,
+          "shazam": 6,
+          "kworb": 5
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 5,
+        "rank_history": [
+          5,
+          6,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 6,
+        "song_id": "syn-006",
+        "title": "לילה של כוכבים",
+        "artist": "אושר כהן",
+        "blended_score": 0.07,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 7,
+          "kworb": 6
+        },
+        "movement": 13,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 6,
+        "rank_history": [
+          null,
+          31,
+          30,
+          47,
+          null,
+          15,
+          19,
+          6
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 1,
+        "_synthetic": true
+      },
+      {
+        "rank": 7,
+        "song_id": "syn-007",
+        "title": "בסוף היום",
+        "artist": "סטטיק ובן אל",
+        "blended_score": 0.073333,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": 8,
+          "kworb": 7
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 6,
+        "rank_history": [
+          7,
+          8,
+          7,
+          6,
+          7,
+          8,
+          7,
+          7
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 8,
+        "song_id": "syn-008",
+        "title": "BIRDS OF A FEATHER",
+        "artist": "Billie Eilish",
+        "blended_score": 0.1,
+        "source_ranks": {
+          "apple": 9,
+          "shazam": 11,
+          "kworb": 10
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 5,
+        "rank_history": [
+          6,
+          5,
+          6,
+          7,
+          8,
+          7,
+          6,
+          8
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 9,
+        "song_id": "syn-009",
+        "title": "שיר לשלום",
+        "artist": "אריק איינשטיין",
+        "blended_score": 0.116667,
+        "source_ranks": {
+          "apple": 14,
+          "shazam": 9,
+          "kworb": 12
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 9,
+        "rank_history": [
+          11,
+          10,
+          12,
+          11,
+          10,
+          9,
+          10,
+          9
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 5,
+        "_synthetic": true
+      },
+      {
+        "rank": 10,
+        "song_id": "syn-010",
+        "title": "Die With A Smile",
+        "artist": "Lady Gaga & Bruno Mars",
+        "blended_score": 0.12,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": 13,
+          "kworb": 11
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 8,
+        "rank_history": [
+          9,
+          9,
+          8,
+          9,
+          9,
+          10,
+          9,
+          10
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 11,
+        "song_id": "syn-052",
+        "title": "Please Please Please",
+        "artist": "Sabrina Carpenter",
+        "blended_score": 0.1,
+        "source_ranks": {
+          "apple": 9,
+          "shazam": 9,
+          "kworb": 12
+        },
+        "movement": 21,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 9,
+        "rank_history": [
+          47,
+          39,
+          9,
+          43,
+          41,
+          43,
+          32,
+          11
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 10.0,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 12,
+        "song_id": "syn-012",
+        "title": "APT.",
+        "artist": "ROSÉ & Bruno Mars",
+        "blended_score": 0.12,
+        "source_ranks": {
+          "apple": 15,
+          "shazam": 11,
+          "kworb": 10
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 12,
+        "rank_history": [
+          13,
+          12,
+          13,
+          14,
+          12,
+          13,
+          14,
+          12
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 4,
+        "_synthetic": true
+      },
+      {
+        "rank": 13,
+        "song_id": "syn-033",
+        "title": "לא עוזב",
+        "artist": "נסרין קדרי",
+        "blended_score": 0.14,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": 16,
+          "kworb": 14
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 11,
+        "rank_history": [
+          45,
+          null,
+          null,
+          null,
+          null,
+          11,
+          null,
+          13
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -4,
+        "_synthetic": true
+      },
+      {
+        "rank": 14,
+        "song_id": "syn-011",
+        "title": "תן לי סימן",
+        "artist": "עידן רייכל",
+        "blended_score": 0.146667,
+        "source_ranks": {
+          "apple": 14,
+          "shazam": 16,
+          "kworb": 14
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 13,
+        "rank_history": [
+          14,
+          15,
+          14,
+          13,
+          15,
+          14,
+          13,
+          14
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 15,
+        "song_id": "syn-026",
+        "title": "Luther",
+        "artist": "Kendrick Lamar & SZA",
+        "blended_score": 0.15,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": 15,
+          "kworb": 17
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 6,
+        "peak_rank": 14,
+        "rank_history": [
+          49,
+          14,
+          38,
+          18,
+          null,
+          41,
+          null,
+          15
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 16,
+        "song_id": "syn-017",
+        "title": "הכל לטובה",
+        "artist": "שלמה ארצי",
+        "blended_score": 0.153333,
+        "source_ranks": {
+          "apple": 14,
+          "shazam": 15,
+          "kworb": 17
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 13,
+        "rank_history": [
+          16,
+          16,
+          15,
+          15,
+          13,
+          16,
+          15,
+          16
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 17,
+        "song_id": "syn-021",
+        "title": "רק בישראל",
+        "artist": "אייל גולן",
+        "blended_score": 0.176667,
+        "source_ranks": {
+          "apple": 15,
+          "shazam": 20,
+          "kworb": 18
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 16,
+        "rank_history": [
+          18,
+          17,
+          18,
+          17,
+          16,
+          17,
+          16,
+          17
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -5,
+        "_synthetic": true
+      },
+      {
+        "rank": 18,
+        "song_id": "syn-047",
+        "title": "צללים",
+        "artist": "איתי זבולון",
+        "blended_score": 0.163333,
+        "source_ranks": {
+          "apple": 18,
+          "shazam": 15,
+          "kworb": 16
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 6,
+        "peak_rank": 18,
+        "rank_history": [
+          46,
+          20,
+          35,
+          null,
+          35,
+          40,
+          null,
+          18
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 5.667,
+        "apple_shazam_gap": 3,
+        "_synthetic": true
+      },
+      {
+        "rank": 19,
+        "song_id": "syn-015",
+        "title": "מה שנשאר",
+        "artist": "איתי לוי",
+        "blended_score": 0.196667,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": 20,
+          "kworb": 20
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 7,
+        "rank_history": [
+          8,
+          7,
+          10,
+          12,
+          14,
+          18,
+          20,
+          19
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 20,
+        "song_id": "syn-028",
+        "title": "That's So True",
+        "artist": "Gracie Abrams",
+        "blended_score": 0.206667,
+        "source_ranks": {
+          "apple": 21,
+          "shazam": 19,
+          "kworb": 22
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 19,
+        "rank_history": [
+          null,
+          19,
+          21,
+          null,
+          27,
+          30,
+          null,
+          20
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 2.333,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 21,
+        "song_id": "syn-020",
+        "title": "Lose Control",
+        "artist": "Teddy Swims",
+        "blended_score": 0.206667,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": 23,
+          "kworb": 20
+        },
+        "movement": -13,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 8,
+        "rank_history": [
+          null,
+          47,
+          43,
+          24,
+          25,
+          null,
+          8,
+          21
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": -4,
+        "_synthetic": true
+      },
+      {
+        "rank": 22,
+        "song_id": "syn-061",
+        "title": "גלים",
+        "artist": "מרגי",
+        "blended_score": 0.22,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": 21,
+          "kworb": 20
+        },
+        "movement": 8,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 22,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          45,
+          30,
+          22
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 4,
+        "_synthetic": true
+      },
+      {
+        "rank": 23,
+        "song_id": "syn-013",
+        "title": "כוכבים",
+        "artist": "יוסי בנאי",
+        "blended_score": 0.233333,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": 23,
+          "kworb": 22
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 22,
+        "rank_history": [
+          null,
+          22,
+          null,
+          null,
+          null,
+          23,
+          null,
+          23
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 24,
+        "song_id": "syn-060",
+        "title": "Fortnight",
+        "artist": "Taylor Swift",
+        "blended_score": 0.26,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": 27,
+          "kworb": 26
+        },
+        "movement": -6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 18,
+        "rank_history": [
+          28,
+          44,
+          45,
+          41,
+          null,
+          50,
+          18,
+          24
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 25,
+        "song_id": "syn-063",
+        "title": "סיפור אהבה",
+        "artist": "אגם בוחבוט",
+        "blended_score": 0.236667,
+        "source_ranks": {
+          "apple": 23,
+          "shazam": 24,
+          "kworb": 24
+        },
+        "movement": 15,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 25,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          40,
+          25
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 26,
+        "song_id": "syn-018",
+        "title": "Good Luck, Babe!",
+        "artist": "Chappell Roan",
+        "blended_score": 0.26,
+        "source_ranks": {
+          "apple": 24,
+          "shazam": 27,
+          "kworb": 27
+        },
+        "movement": 21,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 17,
+        "rank_history": [
+          null,
+          23,
+          null,
+          37,
+          17,
+          null,
+          47,
+          26
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -3.0,
+        "apple_shazam_gap": -3,
+        "_synthetic": true
+      },
+      {
+        "rank": 27,
+        "song_id": "syn-031",
+        "title": "ים של דמעות",
+        "artist": "שרית חדד",
+        "blended_score": 0.52,
+        "source_ranks": {
+          "apple": 27,
+          "shazam": 28,
+          "kworb": null
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 10,
+        "rank_history": [
+          10,
+          11,
+          11,
+          16,
+          20,
+          24,
+          28,
+          27
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 28,
+        "song_id": "syn-046",
+        "title": "I Had Some Help",
+        "artist": "Post Malone",
+        "blended_score": 0.273333,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": 28,
+          "kworb": 26
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 3,
+        "rank_history": [
+          3,
+          32,
+          null,
+          26,
+          23,
+          31,
+          21,
+          28
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 29,
+        "song_id": "syn-040",
+        "title": "Who",
+        "artist": "Jimin",
+        "blended_score": 0.303333,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": 32,
+          "kworb": 31
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 27,
+        "rank_history": [
+          43,
+          35,
+          null,
+          27,
+          42,
+          null,
+          null,
+          29
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 4.333,
+        "apple_shazam_gap": -4,
+        "_synthetic": true
+      },
+      {
+        "rank": 30,
+        "song_id": "syn-044",
+        "title": "End of Beginning",
+        "artist": "Djo",
+        "blended_score": 0.293333,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": 28,
+          "kworb": 30
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 18,
+        "rank_history": [
+          29,
+          18,
+          20,
+          null,
+          24,
+          null,
+          null,
+          30
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 31,
+        "song_id": "syn-038",
+        "title": "Stargazing",
+        "artist": "Myles Smith",
+        "blended_score": 0.316667,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": 35,
+          "kworb": 30
+        },
+        "movement": 11,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 12,
+        "rank_history": [
+          12,
+          null,
+          null,
+          30,
+          null,
+          38,
+          42,
+          31
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -5,
+        "_synthetic": true
+      },
+      {
+        "rank": 32,
+        "song_id": "syn-055",
+        "title": "זמן אמת",
+        "artist": "סטטיק",
+        "blended_score": 0.336667,
+        "source_ranks": {
+          "apple": 32,
+          "shazam": 35,
+          "kworb": 34
+        },
+        "movement": 7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 16,
+        "rank_history": [
+          50,
+          null,
+          16,
+          null,
+          34,
+          null,
+          39,
+          32
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": -3,
+        "_synthetic": true
+      },
+      {
+        "rank": 33,
+        "song_id": "syn-066",
+        "title": "Sports Car",
+        "artist": "Tate McRae",
+        "blended_score": 0.336667,
+        "source_ranks": {
+          "apple": 36,
+          "shazam": 33,
+          "kworb": 32
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 33,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          33
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 3,
+        "_synthetic": true
+      },
+      {
+        "rank": 34,
+        "song_id": "syn-058",
+        "title": "HOT TO GO!",
+        "artist": "Chappell Roan",
+        "blended_score": 0.353333,
+        "source_ranks": {
+          "apple": 32,
+          "shazam": 38,
+          "kworb": 36
+        },
+        "movement": 16,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 34,
+        "rank_history": [
+          38,
+          37,
+          41,
+          46,
+          null,
+          35,
+          50,
+          34
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -6,
+        "_synthetic": true
+      },
+      {
+        "rank": 35,
+        "song_id": "syn-045",
+        "title": "משהו חדש",
+        "artist": "נועה קירל",
+        "blended_score": 0.343333,
+        "source_ranks": {
+          "apple": 37,
+          "shazam": 33,
+          "kworb": 33
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 28,
+        "rank_history": [
+          30,
+          28,
+          null,
+          null,
+          null,
+          null,
+          null,
+          35
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 4,
+        "_synthetic": true
+      },
+      {
+        "rank": 36,
+        "song_id": "syn-064",
+        "title": "TV Off",
+        "artist": "Kendrick Lamar",
+        "blended_score": 0.35,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": 35,
+          "kworb": 35
+        },
+        "movement": -32,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 4,
+        "rank_history": [
+          null,
+          49,
+          null,
+          23,
+          null,
+          47,
+          4,
+          36
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 37,
+        "song_id": "syn-054",
+        "title": "Sailor Song",
+        "artist": "Gigi Perez",
+        "blended_score": 0.37,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": 37,
+          "kworb": 39
+        },
+        "movement": -26,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 11,
+        "rank_history": [
+          40,
+          41,
+          null,
+          25,
+          null,
+          null,
+          11,
+          37
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 38,
+        "song_id": "syn-022",
+        "title": "Messy",
+        "artist": "Lola Young",
+        "blended_score": 0.376667,
+        "source_ranks": {
+          "apple": 39,
+          "shazam": 35,
+          "kworb": 39
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 6,
+        "rank_history": [
+          null,
+          null,
+          19,
+          null,
+          null,
+          6,
+          null,
+          38
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 4,
+        "_synthetic": true
+      },
+      {
+        "rank": 39,
+        "song_id": "syn-032",
+        "title": "Pink Pony Club",
+        "artist": "Chappell Roan",
+        "blended_score": 0.393333,
+        "source_ranks": {
+          "apple": 41,
+          "shazam": 36,
+          "kworb": 41
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 4,
+        "peak_rank": 33,
+        "rank_history": [
+          null,
+          43,
+          null,
+          33,
+          null,
+          49,
+          null,
+          39
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 5,
+        "_synthetic": true
+      },
+      {
+        "rank": 40,
+        "song_id": "syn-024",
+        "title": "Ordinary",
+        "artist": "Alex Warren",
+        "blended_score": 0.596667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 37,
+          "kworb": 41
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 33,
+        "rank_history": [
+          37,
+          null,
+          50,
+          34,
+          null,
+          48,
+          33,
+          40
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": true
+      },
+      {
+        "rank": 41,
+        "song_id": "syn-068",
+        "title": "Anxiety",
+        "artist": "Doechii",
+        "blended_score": 0.403333,
+        "source_ranks": {
+          "apple": 43,
+          "shazam": 39,
+          "kworb": 39
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 41,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          41
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 4,
+        "_synthetic": true
+      },
+      {
+        "rank": 42,
+        "song_id": "syn-065",
+        "title": "ניצוצות",
+        "artist": "טונה",
+        "blended_score": 0.41,
+        "source_ranks": {
+          "apple": 44,
+          "shazam": 39,
+          "kworb": 40
+        },
+        "movement": -8,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 4,
+        "rank_history": [
+          15,
+          48,
+          23,
+          28,
+          38,
+          4,
+          34,
+          42
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": 5,
+        "_synthetic": true
+      },
+      {
+        "rank": 43,
+        "song_id": "syn-027",
+        "title": "אל תלך",
+        "artist": "אנה זק",
+        "blended_score": 0.436667,
+        "source_ranks": {
+          "apple": 43,
+          "shazam": 46,
+          "kworb": 42
+        },
+        "movement": 6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 18,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          18,
+          36,
+          49,
+          43
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -8.333,
+        "apple_shazam_gap": -3,
+        "_synthetic": true
+      },
+      {
+        "rank": 44,
+        "song_id": "syn-016",
+        "title": "Espresso",
+        "artist": "Sabrina Carpenter",
+        "blended_score": 0.46,
+        "source_ranks": {
+          "apple": 47,
+          "shazam": 47,
+          "kworb": 44
+        },
+        "movement": 4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 35,
+        "rank_history": [
+          35,
+          null,
+          null,
+          null,
+          50,
+          null,
+          48,
+          44
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 2.0,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 45,
+        "song_id": "syn-059",
+        "title": "בלעדייך",
+        "artist": "אייל גולן",
+        "blended_score": 0.456667,
+        "source_ranks": {
+          "apple": 46,
+          "shazam": 48,
+          "kworb": 43
+        },
+        "movement": -9,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 21,
+        "rank_history": [
+          null,
+          21,
+          40,
+          45,
+          49,
+          null,
+          36,
+          45
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 46,
+        "song_id": "syn-043",
+        "title": "בוקר טוב עולם",
+        "artist": "אסף אמדורסקי",
+        "blended_score": 0.463333,
+        "source_ranks": {
+          "apple": 48,
+          "shazam": 45,
+          "kworb": 46
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 25,
+        "rank_history": [
+          36,
+          null,
+          25,
+          29,
+          37,
+          37,
+          46,
+          46
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -3.0,
+        "apple_shazam_gap": 3,
+        "_synthetic": true
+      },
+      {
+        "rank": 47,
+        "song_id": "syn-014",
+        "title": "Beautiful Things",
+        "artist": "Benson Boone",
+        "blended_score": 0.466667,
+        "source_ranks": {
+          "apple": 48,
+          "shazam": 46,
+          "kworb": 46
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 32,
+        "rank_history": [
+          32,
+          45,
+          null,
+          44,
+          45,
+          46,
+          45,
+          47
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 48,
+        "song_id": "syn-025",
+        "title": "חלומות בהקיץ",
+        "artist": "אגם בוחבוט",
+        "blended_score": 0.5,
+        "source_ranks": {
+          "apple": 48,
+          "shazam": 52,
+          "kworb": 50
+        },
+        "movement": -11,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 13,
+        "rank_history": [
+          17,
+          13,
+          26,
+          49,
+          30,
+          null,
+          37,
+          48
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -6.0,
+        "apple_shazam_gap": -4,
+        "_synthetic": true
+      },
+      {
+        "rank": 49,
+        "song_id": "syn-019",
+        "title": "בין הבניינים",
+        "artist": "טונה",
+        "blended_score": 0.49,
+        "source_ranks": {
+          "apple": 48,
+          "shazam": 49,
+          "kworb": 50
+        },
+        "movement": -6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 3,
+        "rank_history": [
+          null,
+          null,
+          null,
+          3,
+          21,
+          12,
+          43,
+          49
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -9.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 50,
+        "song_id": "syn-050",
+        "title": "A Bar Song (Tipsy)",
+        "artist": "Shaboozey",
+        "blended_score": 0.496667,
+        "source_ranks": {
+          "apple": 53,
+          "shazam": 48,
+          "kworb": 48
+        },
+        "movement": -19,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 31,
+        "rank_history": [
+          null,
+          null,
+          null,
+          36,
+          null,
+          33,
+          31,
+          50
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 5,
+        "_synthetic": true
+      }
+    ]
+  },
+  "hero": {
+    "rank": 4,
+    "song_id": "syn-004",
+    "title": "בואי נלך",
+    "artist": "נס",
+    "blended_score": 0.053333,
+    "source_ranks": {
+      "apple": 5,
+      "shazam": 3,
+      "kworb": 8
+    },
+    "movement": 18,
+    "is_new": false,
+    "is_reentry": false,
+    "weeks_on_chart": 7,
+    "peak_rank": 4,
+    "rank_history": [
+      42,
+      null,
+      42,
+      35,
+      28,
+      22,
+      22,
+      4
+    ],
+    "source_overlap": 3,
+    "sources_present": [
+      "apple",
+      "shazam",
+      "kworb"
+    ],
+    "rise_velocity": 8.0,
+    "apple_shazam_gap": 2,
+    "_synthetic": true
+  },
+  "sections": {
+    "newcomers": [
+      {
+        "rank": 13,
+        "song_id": "syn-033",
+        "title": "לא עוזב",
+        "artist": "נסרין קדרי",
+        "blended_score": 0.14,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": 16,
+          "kworb": 14
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 11,
+        "rank_history": [
+          45,
+          null,
+          null,
+          null,
+          null,
+          11,
+          null,
+          13
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -4,
+        "_synthetic": true
+      },
+      {
+        "rank": 15,
+        "song_id": "syn-026",
+        "title": "Luther",
+        "artist": "Kendrick Lamar & SZA",
+        "blended_score": 0.15,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": 15,
+          "kworb": 17
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 6,
+        "peak_rank": 14,
+        "rank_history": [
+          49,
+          14,
+          38,
+          18,
+          null,
+          41,
+          null,
+          15
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 18,
+        "song_id": "syn-047",
+        "title": "צללים",
+        "artist": "איתי זבולון",
+        "blended_score": 0.163333,
+        "source_ranks": {
+          "apple": 18,
+          "shazam": 15,
+          "kworb": 16
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 6,
+        "peak_rank": 18,
+        "rank_history": [
+          46,
+          20,
+          35,
+          null,
+          35,
+          40,
+          null,
+          18
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 5.667,
+        "apple_shazam_gap": 3,
+        "_synthetic": true
+      },
+      {
+        "rank": 20,
+        "song_id": "syn-028",
+        "title": "That's So True",
+        "artist": "Gracie Abrams",
+        "blended_score": 0.206667,
+        "source_ranks": {
+          "apple": 21,
+          "shazam": 19,
+          "kworb": 22
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 19,
+        "rank_history": [
+          null,
+          19,
+          21,
+          null,
+          27,
+          30,
+          null,
+          20
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 2.333,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 23,
+        "song_id": "syn-013",
+        "title": "כוכבים",
+        "artist": "יוסי בנאי",
+        "blended_score": 0.233333,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": 23,
+          "kworb": 22
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 22,
+        "rank_history": [
+          null,
+          22,
+          null,
+          null,
+          null,
+          23,
+          null,
+          23
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 29,
+        "song_id": "syn-040",
+        "title": "Who",
+        "artist": "Jimin",
+        "blended_score": 0.303333,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": 32,
+          "kworb": 31
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 27,
+        "rank_history": [
+          43,
+          35,
+          null,
+          27,
+          42,
+          null,
+          null,
+          29
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 4.333,
+        "apple_shazam_gap": -4,
+        "_synthetic": true
+      },
+      {
+        "rank": 30,
+        "song_id": "syn-044",
+        "title": "End of Beginning",
+        "artist": "Djo",
+        "blended_score": 0.293333,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": 28,
+          "kworb": 30
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 18,
+        "rank_history": [
+          29,
+          18,
+          20,
+          null,
+          24,
+          null,
+          null,
+          30
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 33,
+        "song_id": "syn-066",
+        "title": "Sports Car",
+        "artist": "Tate McRae",
+        "blended_score": 0.336667,
+        "source_ranks": {
+          "apple": 36,
+          "shazam": 33,
+          "kworb": 32
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 33,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          33
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 3,
+        "_synthetic": true
+      }
+    ],
+    "droppers": [
+      {
+        "rank": 36,
+        "song_id": "syn-064",
+        "title": "TV Off",
+        "artist": "Kendrick Lamar",
+        "blended_score": 0.35,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": 35,
+          "kworb": 35
+        },
+        "movement": -32,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 4,
+        "rank_history": [
+          null,
+          49,
+          null,
+          23,
+          null,
+          47,
+          4,
+          36
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 37,
+        "song_id": "syn-054",
+        "title": "Sailor Song",
+        "artist": "Gigi Perez",
+        "blended_score": 0.37,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": 37,
+          "kworb": 39
+        },
+        "movement": -26,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 11,
+        "rank_history": [
+          40,
+          41,
+          null,
+          25,
+          null,
+          null,
+          11,
+          37
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 50,
+        "song_id": "syn-050",
+        "title": "A Bar Song (Tipsy)",
+        "artist": "Shaboozey",
+        "blended_score": 0.496667,
+        "source_ranks": {
+          "apple": 53,
+          "shazam": 48,
+          "kworb": 48
+        },
+        "movement": -19,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 31,
+        "rank_history": [
+          null,
+          null,
+          null,
+          36,
+          null,
+          33,
+          31,
+          50
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 5,
+        "_synthetic": true
+      },
+      {
+        "rank": 21,
+        "song_id": "syn-020",
+        "title": "Lose Control",
+        "artist": "Teddy Swims",
+        "blended_score": 0.206667,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": 23,
+          "kworb": 20
+        },
+        "movement": -13,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 8,
+        "rank_history": [
+          null,
+          47,
+          43,
+          24,
+          25,
+          null,
+          8,
+          21
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": -4,
+        "_synthetic": true
+      },
+      {
+        "rank": 48,
+        "song_id": "syn-025",
+        "title": "חלומות בהקיץ",
+        "artist": "אגם בוחבוט",
+        "blended_score": 0.5,
+        "source_ranks": {
+          "apple": 48,
+          "shazam": 52,
+          "kworb": 50
+        },
+        "movement": -11,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 13,
+        "rank_history": [
+          17,
+          13,
+          26,
+          49,
+          30,
+          null,
+          37,
+          48
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -6.0,
+        "apple_shazam_gap": -4,
+        "_synthetic": true
+      },
+      {
+        "rank": 45,
+        "song_id": "syn-059",
+        "title": "בלעדייך",
+        "artist": "אייל גולן",
+        "blended_score": 0.456667,
+        "source_ranks": {
+          "apple": 46,
+          "shazam": 48,
+          "kworb": 43
+        },
+        "movement": -9,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 21,
+        "rank_history": [
+          null,
+          21,
+          40,
+          45,
+          49,
+          null,
+          36,
+          45
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 42,
+        "song_id": "syn-065",
+        "title": "ניצוצות",
+        "artist": "טונה",
+        "blended_score": 0.41,
+        "source_ranks": {
+          "apple": 44,
+          "shazam": 39,
+          "kworb": 40
+        },
+        "movement": -8,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 4,
+        "rank_history": [
+          15,
+          48,
+          23,
+          28,
+          38,
+          4,
+          34,
+          42
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": 5,
+        "_synthetic": true
+      },
+      {
+        "rank": 28,
+        "song_id": "syn-046",
+        "title": "I Had Some Help",
+        "artist": "Post Malone",
+        "blended_score": 0.273333,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": 28,
+          "kworb": 26
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 3,
+        "rank_history": [
+          3,
+          32,
+          null,
+          26,
+          23,
+          31,
+          21,
+          28
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      }
+    ],
+    "long_runners": [
+      {
+        "rank": 1,
+        "song_id": "syn-001",
+        "title": "מילים יפות",
+        "artist": "אודיה",
+        "blended_score": 0.013333,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 2,
+          "kworb": 1
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 1,
+        "rank_history": [
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 2,
+        "song_id": "syn-002",
+        "title": "אחד יפה",
+        "artist": "עומר אדם",
+        "blended_score": 0.026667,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": 1,
+          "kworb": 3
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 1,
+        "rank_history": [
+          1,
+          2,
+          3,
+          2,
+          1,
+          3,
+          2,
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": 3,
+        "_synthetic": true
+      },
+      {
+        "rank": 3,
+        "song_id": "syn-003",
+        "title": "עוד דקה",
+        "artist": "נועה קירל",
+        "blended_score": 0.03,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": 4,
+          "kworb": 2
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 2,
+        "rank_history": [
+          4,
+          3,
+          2,
+          4,
+          3,
+          2,
+          3,
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 5,
+        "song_id": "syn-005",
+        "title": "רק את",
+        "artist": "עדן חסון",
+        "blended_score": 0.056667,
+        "source_ranks": {
+          "apple": 6,
+          "shazam": 6,
+          "kworb": 5
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 5,
+        "rank_history": [
+          5,
+          6,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 7,
+        "song_id": "syn-007",
+        "title": "בסוף היום",
+        "artist": "סטטיק ובן אל",
+        "blended_score": 0.073333,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": 8,
+          "kworb": 7
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 6,
+        "rank_history": [
+          7,
+          8,
+          7,
+          6,
+          7,
+          8,
+          7,
+          7
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 8,
+        "song_id": "syn-008",
+        "title": "BIRDS OF A FEATHER",
+        "artist": "Billie Eilish",
+        "blended_score": 0.1,
+        "source_ranks": {
+          "apple": 9,
+          "shazam": 11,
+          "kworb": 10
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 5,
+        "rank_history": [
+          6,
+          5,
+          6,
+          7,
+          8,
+          7,
+          6,
+          8
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 9,
+        "song_id": "syn-009",
+        "title": "שיר לשלום",
+        "artist": "אריק איינשטיין",
+        "blended_score": 0.116667,
+        "source_ranks": {
+          "apple": 14,
+          "shazam": 9,
+          "kworb": 12
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 9,
+        "rank_history": [
+          11,
+          10,
+          12,
+          11,
+          10,
+          9,
+          10,
+          9
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 5,
+        "_synthetic": true
+      },
+      {
+        "rank": 10,
+        "song_id": "syn-010",
+        "title": "Die With A Smile",
+        "artist": "Lady Gaga & Bruno Mars",
+        "blended_score": 0.12,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": 13,
+          "kworb": 11
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 8,
+        "rank_history": [
+          9,
+          9,
+          8,
+          9,
+          9,
+          10,
+          9,
+          10
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      }
+    ],
+    "dominant_artists": [
+      {
+        "artist": "Chappell Roan",
+        "song_count": 3,
+        "best_rank": 26
+      },
+      {
+        "artist": "נועה קירל",
+        "song_count": 2,
+        "best_rank": 3
+      },
+      {
+        "artist": "Sabrina Carpenter",
+        "song_count": 2,
+        "best_rank": 11
+      },
+      {
+        "artist": "אייל גולן",
+        "song_count": 2,
+        "best_rank": 17
+      },
+      {
+        "artist": "אגם בוחבוט",
+        "song_count": 2,
+        "best_rank": 25
+      },
+      {
+        "artist": "טונה",
+        "song_count": 2,
+        "best_rank": 42
+      }
+    ]
+  },
+  "songs_index": [
+    {
+      "song_id": "syn-001",
+      "title": "מילים יפות",
+      "artist": "אודיה",
+      "weeks_on_chart": 8,
+      "peak_rank": 1,
+      "latest_rank": 1,
+      "rank_history": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 1
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-002",
+      "title": "אחד יפה",
+      "artist": "עומר אדם",
+      "weeks_on_chart": 8,
+      "peak_rank": 1,
+      "latest_rank": 2,
+      "rank_history": [
+        1,
+        2,
+        3,
+        2,
+        1,
+        3,
+        2,
+        2
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 2
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-003",
+      "title": "עוד דקה",
+      "artist": "נועה קירל",
+      "weeks_on_chart": 8,
+      "peak_rank": 2,
+      "latest_rank": 3,
+      "rank_history": [
+        4,
+        3,
+        2,
+        4,
+        3,
+        2,
+        3,
+        3
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 3
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-004",
+      "title": "בואי נלך",
+      "artist": "נס",
+      "weeks_on_chart": 7,
+      "peak_rank": 4,
+      "latest_rank": 4,
+      "rank_history": [
+        42,
+        null,
+        42,
+        35,
+        28,
+        22,
+        22,
+        4
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 4
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-005",
+      "title": "רק את",
+      "artist": "עדן חסון",
+      "weeks_on_chart": 8,
+      "peak_rank": 5,
+      "latest_rank": 5,
+      "rank_history": [
+        5,
+        6,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 5
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-006",
+      "title": "לילה של כוכבים",
+      "artist": "אושר כהן",
+      "weeks_on_chart": 6,
+      "peak_rank": 6,
+      "latest_rank": 6,
+      "rank_history": [
+        null,
+        31,
+        30,
+        47,
+        null,
+        15,
+        19,
+        6
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 6
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-007",
+      "title": "בסוף היום",
+      "artist": "סטטיק ובן אל",
+      "weeks_on_chart": 8,
+      "peak_rank": 6,
+      "latest_rank": 7,
+      "rank_history": [
+        7,
+        8,
+        7,
+        6,
+        7,
+        8,
+        7,
+        7
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 7
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-008",
+      "title": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "weeks_on_chart": 8,
+      "peak_rank": 5,
+      "latest_rank": 8,
+      "rank_history": [
+        6,
+        5,
+        6,
+        7,
+        8,
+        7,
+        6,
+        8
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 8
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-009",
+      "title": "שיר לשלום",
+      "artist": "אריק איינשטיין",
+      "weeks_on_chart": 8,
+      "peak_rank": 9,
+      "latest_rank": 9,
+      "rank_history": [
+        11,
+        10,
+        12,
+        11,
+        10,
+        9,
+        10,
+        9
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 9
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-010",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga & Bruno Mars",
+      "weeks_on_chart": 8,
+      "peak_rank": 8,
+      "latest_rank": 10,
+      "rank_history": [
+        9,
+        9,
+        8,
+        9,
+        9,
+        10,
+        9,
+        10
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 10
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-011",
+      "title": "תן לי סימן",
+      "artist": "עידן רייכל",
+      "weeks_on_chart": 8,
+      "peak_rank": 13,
+      "latest_rank": 14,
+      "rank_history": [
+        14,
+        15,
+        14,
+        13,
+        15,
+        14,
+        13,
+        14
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 14
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-012",
+      "title": "APT.",
+      "artist": "ROSÉ & Bruno Mars",
+      "weeks_on_chart": 8,
+      "peak_rank": 12,
+      "latest_rank": 12,
+      "rank_history": [
+        13,
+        12,
+        13,
+        14,
+        12,
+        13,
+        14,
+        12
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 12
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-013",
+      "title": "כוכבים",
+      "artist": "יוסי בנאי",
+      "weeks_on_chart": 3,
+      "peak_rank": 22,
+      "latest_rank": 23,
+      "rank_history": [
+        null,
+        22,
+        null,
+        null,
+        null,
+        23,
+        null,
+        23
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 23
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-014",
+      "title": "Beautiful Things",
+      "artist": "Benson Boone",
+      "weeks_on_chart": 7,
+      "peak_rank": 32,
+      "latest_rank": 47,
+      "rank_history": [
+        32,
+        45,
+        null,
+        44,
+        45,
+        46,
+        45,
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 47
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-015",
+      "title": "מה שנשאר",
+      "artist": "איתי לוי",
+      "weeks_on_chart": 8,
+      "peak_rank": 7,
+      "latest_rank": 19,
+      "rank_history": [
+        8,
+        7,
+        10,
+        12,
+        14,
+        18,
+        20,
+        19
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 19
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-016",
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "weeks_on_chart": 4,
+      "peak_rank": 35,
+      "latest_rank": 44,
+      "rank_history": [
+        35,
+        null,
+        null,
+        null,
+        50,
+        null,
+        48,
+        44
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 44
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-017",
+      "title": "הכל לטובה",
+      "artist": "שלמה ארצי",
+      "weeks_on_chart": 8,
+      "peak_rank": 13,
+      "latest_rank": 16,
+      "rank_history": [
+        16,
+        16,
+        15,
+        15,
+        13,
+        16,
+        15,
+        16
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 16
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-018",
+      "title": "Good Luck, Babe!",
+      "artist": "Chappell Roan",
+      "weeks_on_chart": 5,
+      "peak_rank": 17,
+      "latest_rank": 26,
+      "rank_history": [
+        null,
+        23,
+        null,
+        37,
+        17,
+        null,
+        47,
+        26
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 26
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-019",
+      "title": "בין הבניינים",
+      "artist": "טונה",
+      "weeks_on_chart": 5,
+      "peak_rank": 3,
+      "latest_rank": 49,
+      "rank_history": [
+        null,
+        null,
+        null,
+        3,
+        21,
+        12,
+        43,
+        49
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 49
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-020",
+      "title": "Lose Control",
+      "artist": "Teddy Swims",
+      "weeks_on_chart": 6,
+      "peak_rank": 8,
+      "latest_rank": 21,
+      "rank_history": [
+        null,
+        47,
+        43,
+        24,
+        25,
+        null,
+        8,
+        21
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 21
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-021",
+      "title": "רק בישראל",
+      "artist": "אייל גולן",
+      "weeks_on_chart": 8,
+      "peak_rank": 16,
+      "latest_rank": 17,
+      "rank_history": [
+        18,
+        17,
+        18,
+        17,
+        16,
+        17,
+        16,
+        17
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 17
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-022",
+      "title": "Messy",
+      "artist": "Lola Young",
+      "weeks_on_chart": 3,
+      "peak_rank": 6,
+      "latest_rank": 38,
+      "rank_history": [
+        null,
+        null,
+        19,
+        null,
+        null,
+        6,
+        null,
+        38
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 38
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-023",
+      "title": "אור גדול",
+      "artist": "מרגי",
+      "weeks_on_chart": 5,
+      "peak_rank": 17,
+      "latest_rank": 17,
+      "rank_history": [
+        25,
+        40,
+        48,
+        null,
+        null,
+        25,
+        17,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 17
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-024",
+      "title": "Ordinary",
+      "artist": "Alex Warren",
+      "weeks_on_chart": 6,
+      "peak_rank": 33,
+      "latest_rank": 40,
+      "rank_history": [
+        37,
+        null,
+        50,
+        34,
+        null,
+        48,
+        33,
+        40
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 40
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-025",
+      "title": "חלומות בהקיץ",
+      "artist": "אגם בוחבוט",
+      "weeks_on_chart": 7,
+      "peak_rank": 13,
+      "latest_rank": 48,
+      "rank_history": [
+        17,
+        13,
+        26,
+        49,
+        30,
+        null,
+        37,
+        48
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 48
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-026",
+      "title": "Luther",
+      "artist": "Kendrick Lamar & SZA",
+      "weeks_on_chart": 6,
+      "peak_rank": 14,
+      "latest_rank": 15,
+      "rank_history": [
+        49,
+        14,
+        38,
+        18,
+        null,
+        41,
+        null,
+        15
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 15
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-027",
+      "title": "אל תלך",
+      "artist": "אנה זק",
+      "weeks_on_chart": 4,
+      "peak_rank": 18,
+      "latest_rank": 43,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        18,
+        36,
+        49,
+        43
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 43
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-028",
+      "title": "That's So True",
+      "artist": "Gracie Abrams",
+      "weeks_on_chart": 5,
+      "peak_rank": 19,
+      "latest_rank": 20,
+      "rank_history": [
+        null,
+        19,
+        21,
+        null,
+        27,
+        30,
+        null,
+        20
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 20
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-029",
+      "title": "פעם בחיים",
+      "artist": "רן דנקר",
+      "weeks_on_chart": 4,
+      "peak_rank": 19,
+      "latest_rank": 44,
+      "rank_history": [
+        null,
+        null,
+        null,
+        40,
+        43,
+        19,
+        44,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 44
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-030",
+      "title": "TIMBER",
+      "artist": "Pitbull",
+      "weeks_on_chart": 3,
+      "peak_rank": 19,
+      "latest_rank": 28,
+      "rank_history": [
+        19,
+        null,
+        null,
+        50,
+        null,
+        28,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 28
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-031",
+      "title": "ים של דמעות",
+      "artist": "שרית חדד",
+      "weeks_on_chart": 8,
+      "peak_rank": 10,
+      "latest_rank": 27,
+      "rank_history": [
+        10,
+        11,
+        11,
+        16,
+        20,
+        24,
+        28,
+        27
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 27
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-032",
+      "title": "Pink Pony Club",
+      "artist": "Chappell Roan",
+      "weeks_on_chart": 4,
+      "peak_rank": 33,
+      "latest_rank": 39,
+      "rank_history": [
+        null,
+        43,
+        null,
+        33,
+        null,
+        49,
+        null,
+        39
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 39
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-033",
+      "title": "לא עוזב",
+      "artist": "נסרין קדרי",
+      "weeks_on_chart": 3,
+      "peak_rank": 11,
+      "latest_rank": 13,
+      "rank_history": [
+        45,
+        null,
+        null,
+        null,
+        null,
+        11,
+        null,
+        13
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 13
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-034",
+      "title": "Taste",
+      "artist": "Sabrina Carpenter",
+      "weeks_on_chart": 3,
+      "peak_rank": 24,
+      "latest_rank": 39,
+      "rank_history": [
+        24,
+        null,
+        44,
+        null,
+        39,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 39
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-035",
+      "title": "הביתה",
+      "artist": "יובל דיין",
+      "weeks_on_chart": 7,
+      "peak_rank": 20,
+      "latest_rank": 27,
+      "rank_history": [
+        20,
+        27,
+        36,
+        48,
+        26,
+        20,
+        27,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 27
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-036",
+      "title": "Night Changes",
+      "artist": "One Direction",
+      "weeks_on_chart": 5,
+      "peak_rank": 29,
+      "latest_rank": 39,
+      "rank_history": [
+        33,
+        29,
+        31,
+        38,
+        null,
+        39,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 39
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-037",
+      "title": "סוף העולם",
+      "artist": "עידן עמדי",
+      "weeks_on_chart": 5,
+      "peak_rank": 8,
+      "latest_rank": 38,
+      "rank_history": [
+        39,
+        null,
+        46,
+        8,
+        31,
+        null,
+        38,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 38
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-038",
+      "title": "Stargazing",
+      "artist": "Myles Smith",
+      "weeks_on_chart": 5,
+      "peak_rank": 12,
+      "latest_rank": 31,
+      "rank_history": [
+        12,
+        null,
+        null,
+        30,
+        null,
+        38,
+        42,
+        31
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 31
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-039",
+      "title": "חברים",
+      "artist": "הפרויקט של רביבו",
+      "weeks_on_chart": 4,
+      "peak_rank": 4,
+      "latest_rank": 46,
+      "rank_history": [
+        41,
+        4,
+        24,
+        null,
+        46,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 46
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-040",
+      "title": "Who",
+      "artist": "Jimin",
+      "weeks_on_chart": 5,
+      "peak_rank": 27,
+      "latest_rank": 29,
+      "rank_history": [
+        43,
+        35,
+        null,
+        27,
+        42,
+        null,
+        null,
+        29
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 29
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-041",
+      "title": "רגעים",
+      "artist": "עפרה חזה",
+      "weeks_on_chart": 6,
+      "peak_rank": 22,
+      "latest_rank": 27,
+      "rank_history": [
+        48,
+        26,
+        33,
+        39,
+        22,
+        27,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 27
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-042",
+      "title": "Creepin'",
+      "artist": "Metro Boomin",
+      "weeks_on_chart": 3,
+      "peak_rank": 30,
+      "latest_rank": 41,
+      "rank_history": [
+        null,
+        30,
+        null,
+        null,
+        48,
+        null,
+        41,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 41
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-043",
+      "title": "בוקר טוב עולם",
+      "artist": "אסף אמדורסקי",
+      "weeks_on_chart": 7,
+      "peak_rank": 25,
+      "latest_rank": 46,
+      "rank_history": [
+        36,
+        null,
+        25,
+        29,
+        37,
+        37,
+        46,
+        46
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 46
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-044",
+      "title": "End of Beginning",
+      "artist": "Djo",
+      "weeks_on_chart": 5,
+      "peak_rank": 18,
+      "latest_rank": 30,
+      "rank_history": [
+        29,
+        18,
+        20,
+        null,
+        24,
+        null,
+        null,
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 30
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-045",
+      "title": "משהו חדש",
+      "artist": "נועה קירל",
+      "weeks_on_chart": 3,
+      "peak_rank": 28,
+      "latest_rank": 35,
+      "rank_history": [
+        30,
+        28,
+        null,
+        null,
+        null,
+        null,
+        null,
+        35
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 35
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-046",
+      "title": "I Had Some Help",
+      "artist": "Post Malone",
+      "weeks_on_chart": 7,
+      "peak_rank": 3,
+      "latest_rank": 28,
+      "rank_history": [
+        3,
+        32,
+        null,
+        26,
+        23,
+        31,
+        21,
+        28
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 28
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-047",
+      "title": "צללים",
+      "artist": "איתי זבולון",
+      "weeks_on_chart": 6,
+      "peak_rank": 18,
+      "latest_rank": 18,
+      "rank_history": [
+        46,
+        20,
+        35,
+        null,
+        35,
+        40,
+        null,
+        18
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 18
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-048",
+      "title": "Too Sweet",
+      "artist": "Hozier",
+      "weeks_on_chart": 5,
+      "peak_rank": 21,
+      "latest_rank": 26,
+      "rank_history": [
+        null,
+        null,
+        39,
+        21,
+        36,
+        26,
+        26,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 26
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-049",
+      "title": "השיר שלך",
+      "artist": "גידי גוב",
+      "weeks_on_chart": 3,
+      "peak_rank": 11,
+      "latest_rank": 11,
+      "rank_history": [
+        26,
+        null,
+        17,
+        null,
+        11,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 11
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-050",
+      "title": "A Bar Song (Tipsy)",
+      "artist": "Shaboozey",
+      "weeks_on_chart": 4,
+      "peak_rank": 31,
+      "latest_rank": 50,
+      "rank_history": [
+        null,
+        null,
+        null,
+        36,
+        null,
+        33,
+        31,
+        50
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 50
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-051",
+      "title": "נדנדה",
+      "artist": "נונו",
+      "weeks_on_chart": 4,
+      "peak_rank": 21,
+      "latest_rank": 21,
+      "rank_history": [
+        23,
+        null,
+        22,
+        null,
+        40,
+        21,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 21
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-052",
+      "title": "Please Please Please",
+      "artist": "Sabrina Carpenter",
+      "weeks_on_chart": 8,
+      "peak_rank": 9,
+      "latest_rank": 11,
+      "rank_history": [
+        47,
+        39,
+        9,
+        43,
+        41,
+        43,
+        32,
+        11
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 11
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-053",
+      "title": "כמו פעם",
+      "artist": "עומר אדם",
+      "weeks_on_chart": 4,
+      "peak_rank": 20,
+      "latest_rank": 42,
+      "rank_history": [
+        null,
+        25,
+        49,
+        20,
+        null,
+        42,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 42
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-054",
+      "title": "Sailor Song",
+      "artist": "Gigi Perez",
+      "weeks_on_chart": 5,
+      "peak_rank": 11,
+      "latest_rank": 37,
+      "rank_history": [
+        40,
+        41,
+        null,
+        25,
+        null,
+        null,
+        11,
+        37
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 37
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-055",
+      "title": "זמן אמת",
+      "artist": "סטטיק",
+      "weeks_on_chart": 5,
+      "peak_rank": 16,
+      "latest_rank": 32,
+      "rank_history": [
+        50,
+        null,
+        16,
+        null,
+        34,
+        null,
+        39,
+        32
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 32
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-056",
+      "title": "Not Like Us",
+      "artist": "Kendrick Lamar",
+      "weeks_on_chart": 4,
+      "peak_rank": 28,
+      "latest_rank": 35,
+      "rank_history": [
+        null,
+        38,
+        28,
+        null,
+        44,
+        null,
+        35,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 35
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-057",
+      "title": "שקיעה",
+      "artist": "עדן בן זקן",
+      "weeks_on_chart": 4,
+      "peak_rank": 10,
+      "latest_rank": 19,
+      "rank_history": [
+        27,
+        46,
+        null,
+        10,
+        19,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 19
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-058",
+      "title": "HOT TO GO!",
+      "artist": "Chappell Roan",
+      "weeks_on_chart": 7,
+      "peak_rank": 34,
+      "latest_rank": 34,
+      "rank_history": [
+        38,
+        37,
+        41,
+        46,
+        null,
+        35,
+        50,
+        34
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 34
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-059",
+      "title": "בלעדייך",
+      "artist": "אייל גולן",
+      "weeks_on_chart": 6,
+      "peak_rank": 21,
+      "latest_rank": 45,
+      "rank_history": [
+        null,
+        21,
+        40,
+        45,
+        49,
+        null,
+        36,
+        45
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 45
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-060",
+      "title": "Fortnight",
+      "artist": "Taylor Swift",
+      "weeks_on_chart": 7,
+      "peak_rank": 18,
+      "latest_rank": 24,
+      "rank_history": [
+        28,
+        44,
+        45,
+        41,
+        null,
+        50,
+        18,
+        24
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 24
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-061",
+      "title": "גלים",
+      "artist": "מרגי",
+      "weeks_on_chart": 3,
+      "peak_rank": 22,
+      "latest_rank": 22,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        45,
+        30,
+        22
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 22
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-062",
+      "title": "WILDFLOWER",
+      "artist": "Billie Eilish",
+      "weeks_on_chart": 4,
+      "peak_rank": 32,
+      "latest_rank": 47,
+      "rank_history": [
+        34,
+        42,
+        null,
+        32,
+        47,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 47
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-063",
+      "title": "סיפור אהבה",
+      "artist": "אגם בוחבוט",
+      "weeks_on_chart": 2,
+      "peak_rank": 25,
+      "latest_rank": 25,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        40,
+        25
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 25
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-064",
+      "title": "TV Off",
+      "artist": "Kendrick Lamar",
+      "weeks_on_chart": 5,
+      "peak_rank": 4,
+      "latest_rank": 36,
+      "rank_history": [
+        null,
+        49,
+        null,
+        23,
+        null,
+        47,
+        4,
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 36
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-065",
+      "title": "ניצוצות",
+      "artist": "טונה",
+      "weeks_on_chart": 8,
+      "peak_rank": 4,
+      "latest_rank": 42,
+      "rank_history": [
+        15,
+        48,
+        23,
+        28,
+        38,
+        4,
+        34,
+        42
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 42
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-066",
+      "title": "Sports Car",
+      "artist": "Tate McRae",
+      "weeks_on_chart": 1,
+      "peak_rank": 33,
+      "latest_rank": 33,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        33
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 33
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-067",
+      "title": "פתאום",
+      "artist": "אנה זק",
+      "weeks_on_chart": 6,
+      "peak_rank": 19,
+      "latest_rank": 25,
+      "rank_history": [
+        44,
+        24,
+        37,
+        19,
+        32,
+        null,
+        25,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 25
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-068",
+      "title": "Anxiety",
+      "artist": "Doechii",
+      "weeks_on_chart": 1,
+      "peak_rank": 41,
+      "latest_rank": 41,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        41
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 41
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-069",
+      "title": "דרך ארוכה",
+      "artist": "עידן רייכל",
+      "weeks_on_chart": 4,
+      "peak_rank": 4,
+      "latest_rank": 24,
+      "rank_history": [
+        22,
+        null,
+        4,
+        42,
+        null,
+        null,
+        24,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 24
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "syn-070",
+      "title": "Abracadabra",
+      "artist": "Lady Gaga",
+      "weeks_on_chart": 5,
+      "peak_rank": 31,
+      "latest_rank": 32,
+      "rank_history": [
+        31,
+        50,
+        null,
+        31,
+        33,
+        32,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 32
+        }
+      ],
+      "_synthetic": true
+    }
+  ]
+}

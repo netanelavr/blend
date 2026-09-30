@@ -7,9 +7,9 @@ interface Props {
 }
 
 export function Search({ onOpen }: Props) {
-  const { t } = usePreferences();
+  const { t, country } = usePreferences();
   const [q, setQ] = useState("");
-  const results = useMemo(() => searchSongs(q), [q]);
+  const results = useMemo(() => searchSongs(country, q), [country, q]);
 
   return (
     <section className="search-section">

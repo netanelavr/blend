@@ -1,0 +1,6436 @@
+{
+  "_synthetic": true,
+  "_label": "SYNTHETIC PAGE BUNDLE — NOT REAL CHART DATA. Never ship as production.",
+  "country": "GB",
+  "manifest": {
+    "_synthetic": true,
+    "_label": "SYNTHETIC FIXTURE MANIFEST — NOT REAL CHART DATA",
+    "generated_at": "2026-09-30T11:00:00+03:00",
+    "purpose": "Phase 2 UI development only. Swap for SQLite after Gate 1.",
+    "gate": "FIXTURES_ONLY",
+    "country": "GB",
+    "weeks": [
+      {
+        "year": 2026,
+        "week": 33,
+        "chart_date": "2026-08-10",
+        "file": "weeks/2026-W33.json"
+      },
+      {
+        "year": 2026,
+        "week": 34,
+        "chart_date": "2026-08-17",
+        "file": "weeks/2026-W34.json"
+      },
+      {
+        "year": 2026,
+        "week": 35,
+        "chart_date": "2026-08-24",
+        "file": "weeks/2026-W35.json"
+      },
+      {
+        "year": 2026,
+        "week": 36,
+        "chart_date": "2026-08-31",
+        "file": "weeks/2026-W36.json"
+      },
+      {
+        "year": 2026,
+        "week": 37,
+        "chart_date": "2026-09-07",
+        "file": "weeks/2026-W37.json"
+      },
+      {
+        "year": 2026,
+        "week": 38,
+        "chart_date": "2026-09-14",
+        "file": "weeks/2026-W38.json"
+      },
+      {
+        "year": 2026,
+        "week": 39,
+        "chart_date": "2026-09-21",
+        "file": "weeks/2026-W39.json"
+      },
+      {
+        "year": 2026,
+        "week": 40,
+        "chart_date": "2026-09-28",
+        "file": "weeks/2026-W40.json"
+      }
+    ],
+    "latest": {
+      "year": 2026,
+      "week": 40,
+      "chart_date": "2026-09-28",
+      "file": "weeks/2026-W40.json",
+      "hero_song_id": "gb-002"
+    },
+    "blend_formula": {
+      "name": "avg_normalized_ranks",
+      "description": "score=rank/CHART_SIZE if present else PENALTY_RANK/CHART_SIZE; blend=mean(apple,shazam,kworb); sort asc; top 50.",
+      "chart_size": 100,
+      "penalty_rank": 101,
+      "sources": [
+        "apple",
+        "shazam",
+        "kworb"
+      ],
+      "weights": "equal"
+    }
+  },
+  "latest_week": {
+    "_synthetic": true,
+    "_label": "SYNTHETIC FIXTURE — NOT REAL CHART DATA. Do not ship after Gate 1.",
+    "country": "GB",
+    "week": 40,
+    "year": 2026,
+    "week_label": "Week 40",
+    "chart_date": "2026-09-28",
+    "chart_date_display": "28.9.2026",
+    "sources": [
+      "apple",
+      "shazam",
+      "kworb"
+    ],
+    "blend": {
+      "formula": "avg_normalized_ranks",
+      "chart_size": 100,
+      "penalty_rank": 101,
+      "top_n": 50
+    },
+    "chart": [
+      {
+        "rank": 1,
+        "song_id": "gb-001",
+        "title": "Ordinary",
+        "artist": "Alex Warren",
+        "blended_score": 0.013333,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 1,
+          "kworb": 2
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 1,
+        "rank_history": [
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 2,
+        "song_id": "gb-002",
+        "title": "Messy",
+        "artist": "Lola Young",
+        "blended_score": 0.03,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": 2,
+          "kworb": 4
+        },
+        "movement": 8,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 2,
+        "rank_history": [
+          24,
+          null,
+          35,
+          28,
+          20,
+          14,
+          10,
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 6.0,
+        "apple_shazam_gap": 1,
+        "_synthetic": true
+      },
+      {
+        "rank": 3,
+        "song_id": "gb-003",
+        "title": "Die With A Smile",
+        "artist": "Lady Gaga & Bruno Mars",
+        "blended_score": 0.023333,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": 4,
+          "kworb": 1
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 1,
+        "rank_history": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 4,
+        "song_id": "gb-004",
+        "title": "Stargazing",
+        "artist": "Myles Smith",
+        "blended_score": 0.046667,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": 3,
+          "kworb": 6
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 3,
+        "rank_history": [
+          4,
+          3,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 5,
+        "song_id": "gb-005",
+        "title": "APT.",
+        "artist": "ROSÉ & Bruno Mars",
+        "blended_score": 0.046667,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": 5,
+          "kworb": 5
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 4,
+        "rank_history": [
+          5,
+          5,
+          4,
+          5,
+          4,
+          5,
+          4,
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 6,
+        "song_id": "gb-006",
+        "title": "That's So True",
+        "artist": "Gracie Abrams",
+        "blended_score": 0.073333,
+        "source_ranks": {
+          "apple": 9,
+          "shazam": 6,
+          "kworb": 7
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 6,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          6
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 3,
+        "_synthetic": true
+      },
+      {
+        "rank": 7,
+        "song_id": "gb-007",
+        "title": "BIRDS OF A FEATHER",
+        "artist": "Billie Eilish",
+        "blended_score": 0.083333,
+        "source_ranks": {
+          "apple": 9,
+          "shazam": 9,
+          "kworb": 7
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 5,
+        "rank_history": [
+          6,
+          6,
+          5,
+          6,
+          7,
+          6,
+          5,
+          7
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 8,
+        "song_id": "gb-008",
+        "title": "Espresso",
+        "artist": "Sabrina Carpenter",
+        "blended_score": 0.09,
+        "source_ranks": {
+          "apple": 9,
+          "shazam": 10,
+          "kworb": 8
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 6,
+        "rank_history": [
+          8,
+          7,
+          7,
+          8,
+          6,
+          8,
+          7,
+          8
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 9,
+        "song_id": "gb-009",
+        "title": "Sailor Song",
+        "artist": "Gigi Perez",
+        "blended_score": 0.096667,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 10,
+          "kworb": 11
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 8,
+        "rank_history": [
+          12,
+          11,
+          10,
+          9,
+          8,
+          9,
+          8,
+          9
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 10,
+        "song_id": "gb-010",
+        "title": "Good Luck, Babe!",
+        "artist": "Chappell Roan",
+        "blended_score": 0.416667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 13,
+          "kworb": 11
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 9,
+        "rank_history": [
+          14,
+          13,
+          12,
+          11,
+          10,
+          11,
+          9,
+          10
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": null,
+        "_synthetic": true
+      },
+      {
+        "rank": 11,
+        "song_id": "gb-050",
+        "title": "Guess",
+        "artist": "Charli XCX",
+        "blended_score": 0.116667,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": 11,
+          "kworb": 12
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 10,
+        "rank_history": [
+          18,
+          16,
+          15,
+          14,
+          12,
+          10,
+          12,
+          11
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 1,
+        "_synthetic": true
+      },
+      {
+        "rank": 12,
+        "song_id": "gb-027",
+        "title": "Sprinter",
+        "artist": "Dave & Central Cee",
+        "blended_score": 0.133333,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": 15,
+          "kworb": 12
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 8,
+        "rank_history": [
+          9,
+          8,
+          9,
+          10,
+          11,
+          12,
+          11,
+          12
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 13,
+        "song_id": "gb-045",
+        "title": "Abracadabra",
+        "artist": "Lady Gaga",
+        "blended_score": 0.123333,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": 13,
+          "kworb": 12
+        },
+        "movement": 9,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 13,
+        "rank_history": [
+          49,
+          null,
+          null,
+          47,
+          34,
+          46,
+          22,
+          13
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 7.0,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 14,
+        "song_id": "gb-028",
+        "title": "BAND4BAND",
+        "artist": "Central Cee & Lil Baby",
+        "blended_score": 0.163333,
+        "source_ranks": {
+          "apple": 16,
+          "shazam": 17,
+          "kworb": 16
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 10,
+        "rank_history": [
+          11,
+          10,
+          11,
+          12,
+          13,
+          13,
+          13,
+          14
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 15,
+        "song_id": "gb-019",
+        "title": "Luther",
+        "artist": "Kendrick Lamar & SZA",
+        "blended_score": 0.153333,
+        "source_ranks": {
+          "apple": 14,
+          "shazam": 19,
+          "kworb": 13
+        },
+        "movement": 32,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 15,
+        "rank_history": [
+          30,
+          48,
+          49,
+          null,
+          37,
+          36,
+          47,
+          15
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 7.333,
+        "apple_shazam_gap": -5,
+        "_synthetic": true
+      },
+      {
+        "rank": 16,
+        "song_id": "gb-053",
+        "title": "Sympathy is a knife",
+        "artist": "Charli XCX",
+        "blended_score": 0.436667,
+        "source_ranks": {
+          "apple": 16,
+          "shazam": 14,
+          "kworb": null
+        },
+        "movement": 25,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 16,
+        "rank_history": [
+          22,
+          27,
+          29,
+          20,
+          45,
+          null,
+          41,
+          16
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 9.667,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 17,
+        "song_id": "gb-047",
+        "title": "Busy Woman",
+        "artist": "Sabrina Carpenter",
+        "blended_score": 0.193333,
+        "source_ranks": {
+          "apple": 18,
+          "shazam": 21,
+          "kworb": 19
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 6,
+        "peak_rank": 3,
+        "rank_history": [
+          31,
+          47,
+          null,
+          36,
+          46,
+          3,
+          null,
+          17
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 9.667,
+        "apple_shazam_gap": -3,
+        "_synthetic": true
+      },
+      {
+        "rank": 18,
+        "song_id": "gb-015",
+        "title": "A Bar Song (Tipsy)",
+        "artist": "Shaboozey",
+        "blended_score": 0.446667,
+        "source_ranks": {
+          "apple": 16,
+          "shazam": 17,
+          "kworb": null
+        },
+        "movement": 21,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 16,
+        "rank_history": [
+          40,
+          null,
+          45,
+          16,
+          40,
+          41,
+          39,
+          18
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 7.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 19,
+        "song_id": "gb-057",
+        "title": "Wait for You",
+        "artist": "Myles Smith",
+        "blended_score": 0.193333,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": 20,
+          "kworb": 19
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 7,
+        "peak_rank": 15,
+        "rank_history": [
+          28,
+          25,
+          40,
+          15,
+          25,
+          16,
+          null,
+          19
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 2.0,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 20,
+        "song_id": "gb-033",
+        "title": "Houdini",
+        "artist": "Dua Lipa",
+        "blended_score": 0.196667,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": 19,
+          "kworb": 21
+        },
+        "movement": 20,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 20,
+        "rank_history": [
+          35,
+          24,
+          47,
+          37,
+          null,
+          26,
+          40,
+          20
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 21,
+        "song_id": "gb-031",
+        "title": "Alibi",
+        "artist": "Ella Henderson",
+        "blended_score": 0.22,
+        "source_ranks": {
+          "apple": 21,
+          "shazam": 23,
+          "kworb": 22
+        },
+        "movement": 24,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 14,
+        "rank_history": [
+          23,
+          31,
+          14,
+          45,
+          38,
+          38,
+          45,
+          21
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 5.667,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 22,
+        "song_id": "gb-032",
+        "title": "Training Season",
+        "artist": "Dua Lipa",
+        "blended_score": 0.203333,
+        "source_ranks": {
+          "apple": 21,
+          "shazam": 20,
+          "kworb": 20
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 18,
+        "rank_history": [
+          20,
+          18,
+          null,
+          null,
+          null,
+          null,
+          null,
+          22
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 1,
+        "_synthetic": true
+      },
+      {
+        "rank": 23,
+        "song_id": "gb-039",
+        "title": "End of Beginning",
+        "artist": "Djo",
+        "blended_score": 0.24,
+        "source_ranks": {
+          "apple": 24,
+          "shazam": 25,
+          "kworb": 23
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 17,
+        "rank_history": [
+          34,
+          30,
+          50,
+          34,
+          42,
+          17,
+          21,
+          23
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 6.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 24,
+        "song_id": "gb-035",
+        "title": "Austin",
+        "artist": "Dasha",
+        "blended_score": 0.486667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 21,
+          "kworb": 24
+        },
+        "movement": 11,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 19,
+        "rank_history": [
+          43,
+          45,
+          31,
+          null,
+          null,
+          19,
+          35,
+          24
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": true
+      },
+      {
+        "rank": 25,
+        "song_id": "gb-038",
+        "title": "Fortnight",
+        "artist": "Taylor Swift",
+        "blended_score": 0.276667,
+        "source_ranks": {
+          "apple": 27,
+          "shazam": 29,
+          "kworb": 27
+        },
+        "movement": 21,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 15,
+        "rank_history": [
+          44,
+          26,
+          30,
+          32,
+          21,
+          15,
+          46,
+          25
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 26,
+        "song_id": "gb-025",
+        "title": "Easy On Me",
+        "artist": "Adele",
+        "blended_score": 0.266667,
+        "source_ranks": {
+          "apple": 27,
+          "shazam": 25,
+          "kworb": 28
+        },
+        "movement": -11,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 8,
+        "rank_history": [
+          null,
+          44,
+          8,
+          39,
+          null,
+          39,
+          15,
+          26
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 27,
+        "song_id": "gb-056",
+        "title": "Nice To Meet You",
+        "artist": "Myles Smith",
+        "blended_score": 0.253333,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": 26,
+          "kworb": 25
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 4,
+        "peak_rank": 26,
+        "rank_history": [
+          37,
+          38,
+          26,
+          null,
+          null,
+          null,
+          null,
+          27
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 28,
+        "song_id": "gb-026",
+        "title": "Someone Like You",
+        "artist": "Adele",
+        "blended_score": 0.296667,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": 29,
+          "kworb": 30
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 15,
+        "rank_history": [
+          15,
+          32,
+          24,
+          26,
+          44,
+          24,
+          29,
+          28
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 5.333,
+        "apple_shazam_gap": 1,
+        "_synthetic": true
+      },
+      {
+        "rank": 29,
+        "song_id": "gb-034",
+        "title": "Illusion",
+        "artist": "Dua Lipa",
+        "blended_score": 0.31,
+        "source_ranks": {
+          "apple": 31,
+          "shazam": 32,
+          "kworb": 30
+        },
+        "movement": -15,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 9,
+        "rank_history": [
+          25,
+          9,
+          null,
+          19,
+          18,
+          49,
+          14,
+          29
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -3.667,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 30,
+        "song_id": "gb-020",
+        "title": "Who",
+        "artist": "Jimin",
+        "blended_score": 0.293333,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": 29,
+          "kworb": 31
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 15,
+        "rank_history": [
+          null,
+          15,
+          23,
+          null,
+          16,
+          null,
+          25,
+          30
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -4.667,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 31,
+        "song_id": "gb-030",
+        "title": "Kisses",
+        "artist": "Bl3ss & CamrinWatsin",
+        "blended_score": 0.31,
+        "source_ranks": {
+          "apple": 29,
+          "shazam": 31,
+          "kworb": 33
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 15,
+        "rank_history": [
+          42,
+          17,
+          21,
+          25,
+          15,
+          32,
+          26,
+          31
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -5.333,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 32,
+        "song_id": "gb-042",
+        "title": "Greedy",
+        "artist": "Tate McRae",
+        "blended_score": 0.32,
+        "source_ranks": {
+          "apple": 33,
+          "shazam": 31,
+          "kworb": 32
+        },
+        "movement": -12,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 19,
+        "rank_history": [
+          19,
+          21,
+          41,
+          null,
+          48,
+          27,
+          20,
+          32
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 5.333,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 33,
+        "song_id": "gb-043",
+        "title": "WILDFLOWER",
+        "artist": "Billie Eilish",
+        "blended_score": 0.353333,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": 37,
+          "kworb": 34
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 33,
+        "rank_history": [
+          46,
+          null,
+          37,
+          46,
+          35,
+          null,
+          null,
+          33
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 34,
+        "song_id": "gb-016",
+        "title": "Taste",
+        "artist": "Sabrina Carpenter",
+        "blended_score": 0.333333,
+        "source_ranks": {
+          "apple": 34,
+          "shazam": 34,
+          "kworb": 32
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 19,
+        "rank_history": [
+          27,
+          19,
+          36,
+          35,
+          49,
+          40,
+          34,
+          34
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 5.0,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 35,
+        "song_id": "gb-021",
+        "title": "Night Changes",
+        "artist": "One Direction",
+        "blended_score": 0.36,
+        "source_ranks": {
+          "apple": 38,
+          "shazam": 34,
+          "kworb": 36
+        },
+        "movement": -18,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 17,
+        "rank_history": [
+          null,
+          39,
+          22,
+          49,
+          31,
+          18,
+          17,
+          35
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": 4,
+        "_synthetic": true
+      },
+      {
+        "rank": 36,
+        "song_id": "gb-013",
+        "title": "Too Sweet",
+        "artist": "Hozier",
+        "blended_score": 0.38,
+        "source_ranks": {
+          "apple": 37,
+          "shazam": 39,
+          "kworb": 38
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 5,
+        "rank_history": [
+          33,
+          35,
+          39,
+          40,
+          5,
+          34,
+          33,
+          36
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -10.333,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 37,
+        "song_id": "gb-022",
+        "title": "As It Was",
+        "artist": "Harry Styles",
+        "blended_score": 0.376667,
+        "source_ranks": {
+          "apple": 40,
+          "shazam": 34,
+          "kworb": 39
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 7,
+        "peak_rank": 2,
+        "rank_history": [
+          2,
+          12,
+          19,
+          30,
+          29,
+          29,
+          null,
+          37
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.667,
+        "apple_shazam_gap": 6,
+        "_synthetic": true
+      },
+      {
+        "rank": 38,
+        "song_id": "gb-029",
+        "title": "GENRE",
+        "artist": "Unknown T",
+        "blended_score": 0.366667,
+        "source_ranks": {
+          "apple": 37,
+          "shazam": 37,
+          "kworb": 36
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 4,
+        "peak_rank": 13,
+        "rank_history": [
+          41,
+          42,
+          13,
+          null,
+          null,
+          null,
+          null,
+          38
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 39,
+        "song_id": "gb-011",
+        "title": "Lose Control",
+        "artist": "Teddy Swims",
+        "blended_score": 0.4,
+        "source_ranks": {
+          "apple": 39,
+          "shazam": 40,
+          "kworb": 41
+        },
+        "movement": -15,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 20,
+        "rank_history": [
+          29,
+          22,
+          20,
+          38,
+          23,
+          31,
+          24,
+          39
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -5.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 40,
+        "song_id": "gb-014",
+        "title": "Stick Season",
+        "artist": "Noah Kahan",
+        "blended_score": 0.41,
+        "source_ranks": {
+          "apple": 40,
+          "shazam": 42,
+          "kworb": 41
+        },
+        "movement": -8,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 18,
+        "rank_history": [
+          null,
+          49,
+          null,
+          18,
+          28,
+          null,
+          32,
+          40
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -4.0,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 41,
+        "song_id": "gb-017",
+        "title": "Please Please Please",
+        "artist": "Sabrina Carpenter",
+        "blended_score": 0.423333,
+        "source_ranks": {
+          "apple": 44,
+          "shazam": 40,
+          "kworb": 43
+        },
+        "movement": -22,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 7,
+        "rank_history": [
+          null,
+          20,
+          33,
+          7,
+          17,
+          null,
+          19,
+          41
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -8.0,
+        "apple_shazam_gap": 4,
+        "_synthetic": true
+      },
+      {
+        "rank": 42,
+        "song_id": "gb-037",
+        "title": "Cruel Summer",
+        "artist": "Taylor Swift",
+        "blended_score": 0.43,
+        "source_ranks": {
+          "apple": 44,
+          "shazam": 45,
+          "kworb": 40
+        },
+        "movement": -14,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 21,
+        "rank_history": [
+          null,
+          34,
+          46,
+          21,
+          30,
+          23,
+          28,
+          42
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -4.0,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 43,
+        "song_id": "gb-060",
+        "title": "Espresso Live",
+        "artist": "Sabrina Carpenter",
+        "blended_score": 0.426667,
+        "source_ranks": {
+          "apple": 45,
+          "shazam": 41,
+          "kworb": 42
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 3,
+        "rank_history": [
+          39,
+          37,
+          28,
+          3,
+          19,
+          20,
+          36,
+          43
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -8.0,
+        "apple_shazam_gap": 4,
+        "_synthetic": true
+      },
+      {
+        "rank": 44,
+        "song_id": "gb-041",
+        "title": "Sports Car",
+        "artist": "Tate McRae",
+        "blended_score": 0.456667,
+        "source_ranks": {
+          "apple": 46,
+          "shazam": 45,
+          "kworb": 46
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 9,
+        "rank_history": [
+          10,
+          40,
+          38,
+          50,
+          9,
+          35,
+          37,
+          44
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -11.667,
+        "apple_shazam_gap": 1,
+        "_synthetic": true
+      },
+      {
+        "rank": 45,
+        "song_id": "gb-048",
+        "title": "Bed Chem",
+        "artist": "Sabrina Carpenter",
+        "blended_score": 0.446667,
+        "source_ranks": {
+          "apple": 46,
+          "shazam": 42,
+          "kworb": 46
+        },
+        "movement": -18,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 27,
+        "rank_history": [
+          38,
+          null,
+          32,
+          null,
+          39,
+          43,
+          27,
+          45
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": 4,
+        "_synthetic": true
+      },
+      {
+        "rank": 46,
+        "song_id": "gb-040",
+        "title": "Anxiety",
+        "artist": "Doechii",
+        "blended_score": 0.446667,
+        "source_ranks": {
+          "apple": 44,
+          "shazam": 46,
+          "kworb": 44
+        },
+        "movement": -8,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 25,
+        "rank_history": [
+          26,
+          50,
+          25,
+          null,
+          41,
+          47,
+          38,
+          46
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 47,
+        "song_id": "gb-052",
+        "title": "Apple",
+        "artist": "Charli XCX",
+        "blended_score": 0.473333,
+        "source_ranks": {
+          "apple": 45,
+          "shazam": 51,
+          "kworb": 46
+        },
+        "movement": -24,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 22,
+        "rank_history": [
+          47,
+          28,
+          null,
+          null,
+          43,
+          22,
+          23,
+          47
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -6,
+        "_synthetic": true
+      },
+      {
+        "rank": 48,
+        "song_id": "gb-023",
+        "title": "Watermelon Sugar",
+        "artist": "Harry Styles",
+        "blended_score": 0.476667,
+        "source_ranks": {
+          "apple": 51,
+          "shazam": 46,
+          "kworb": 46
+        },
+        "movement": -18,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 29,
+        "rank_history": [
+          null,
+          null,
+          43,
+          29,
+          null,
+          45,
+          30,
+          48
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 5,
+        "_synthetic": true
+      },
+      {
+        "rank": 49,
+        "song_id": "gb-024",
+        "title": "Adore You",
+        "artist": "Harry Styles",
+        "blended_score": 0.5,
+        "source_ranks": {
+          "apple": 51,
+          "shazam": 50,
+          "kworb": 49
+        },
+        "movement": -43,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 6,
+        "rank_history": [
+          null,
+          null,
+          null,
+          42,
+          null,
+          50,
+          6,
+          49
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 1,
+        "_synthetic": true
+      },
+      {
+        "rank": 50,
+        "song_id": "gb-049",
+        "title": "HOT TO GO!",
+        "artist": "Chappell Roan",
+        "blended_score": 0.516667,
+        "source_ranks": {
+          "apple": 50,
+          "shazam": 53,
+          "kworb": 52
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 18,
+        "rank_history": [
+          21,
+          46,
+          18,
+          48,
+          50,
+          42,
+          43,
+          50
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -3,
+        "_synthetic": true
+      }
+    ]
+  },
+  "hero": {
+    "rank": 2,
+    "song_id": "gb-002",
+    "title": "Messy",
+    "artist": "Lola Young",
+    "blended_score": 0.03,
+    "source_ranks": {
+      "apple": 3,
+      "shazam": 2,
+      "kworb": 4
+    },
+    "movement": 8,
+    "is_new": false,
+    "is_reentry": false,
+    "weeks_on_chart": 7,
+    "peak_rank": 2,
+    "rank_history": [
+      24,
+      null,
+      35,
+      28,
+      20,
+      14,
+      10,
+      2
+    ],
+    "source_overlap": 3,
+    "sources_present": [
+      "apple",
+      "shazam",
+      "kworb"
+    ],
+    "rise_velocity": 6.0,
+    "apple_shazam_gap": 1,
+    "_synthetic": true
+  },
+  "sections": {
+    "newcomers": [
+      {
+        "rank": 6,
+        "song_id": "gb-006",
+        "title": "That's So True",
+        "artist": "Gracie Abrams",
+        "blended_score": 0.073333,
+        "source_ranks": {
+          "apple": 9,
+          "shazam": 6,
+          "kworb": 7
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 6,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          6
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 3,
+        "_synthetic": true
+      },
+      {
+        "rank": 17,
+        "song_id": "gb-047",
+        "title": "Busy Woman",
+        "artist": "Sabrina Carpenter",
+        "blended_score": 0.193333,
+        "source_ranks": {
+          "apple": 18,
+          "shazam": 21,
+          "kworb": 19
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 6,
+        "peak_rank": 3,
+        "rank_history": [
+          31,
+          47,
+          null,
+          36,
+          46,
+          3,
+          null,
+          17
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 9.667,
+        "apple_shazam_gap": -3,
+        "_synthetic": true
+      },
+      {
+        "rank": 19,
+        "song_id": "gb-057",
+        "title": "Wait for You",
+        "artist": "Myles Smith",
+        "blended_score": 0.193333,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": 20,
+          "kworb": 19
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 7,
+        "peak_rank": 15,
+        "rank_history": [
+          28,
+          25,
+          40,
+          15,
+          25,
+          16,
+          null,
+          19
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 2.0,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 22,
+        "song_id": "gb-032",
+        "title": "Training Season",
+        "artist": "Dua Lipa",
+        "blended_score": 0.203333,
+        "source_ranks": {
+          "apple": 21,
+          "shazam": 20,
+          "kworb": 20
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 18,
+        "rank_history": [
+          20,
+          18,
+          null,
+          null,
+          null,
+          null,
+          null,
+          22
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 1,
+        "_synthetic": true
+      },
+      {
+        "rank": 27,
+        "song_id": "gb-056",
+        "title": "Nice To Meet You",
+        "artist": "Myles Smith",
+        "blended_score": 0.253333,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": 26,
+          "kworb": 25
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 4,
+        "peak_rank": 26,
+        "rank_history": [
+          37,
+          38,
+          26,
+          null,
+          null,
+          null,
+          null,
+          27
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 33,
+        "song_id": "gb-043",
+        "title": "WILDFLOWER",
+        "artist": "Billie Eilish",
+        "blended_score": 0.353333,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": 37,
+          "kworb": 34
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 33,
+        "rank_history": [
+          46,
+          null,
+          37,
+          46,
+          35,
+          null,
+          null,
+          33
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 37,
+        "song_id": "gb-022",
+        "title": "As It Was",
+        "artist": "Harry Styles",
+        "blended_score": 0.376667,
+        "source_ranks": {
+          "apple": 40,
+          "shazam": 34,
+          "kworb": 39
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 7,
+        "peak_rank": 2,
+        "rank_history": [
+          2,
+          12,
+          19,
+          30,
+          29,
+          29,
+          null,
+          37
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.667,
+        "apple_shazam_gap": 6,
+        "_synthetic": true
+      },
+      {
+        "rank": 38,
+        "song_id": "gb-029",
+        "title": "GENRE",
+        "artist": "Unknown T",
+        "blended_score": 0.366667,
+        "source_ranks": {
+          "apple": 37,
+          "shazam": 37,
+          "kworb": 36
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 4,
+        "peak_rank": 13,
+        "rank_history": [
+          41,
+          42,
+          13,
+          null,
+          null,
+          null,
+          null,
+          38
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      }
+    ],
+    "droppers": [
+      {
+        "rank": 49,
+        "song_id": "gb-024",
+        "title": "Adore You",
+        "artist": "Harry Styles",
+        "blended_score": 0.5,
+        "source_ranks": {
+          "apple": 51,
+          "shazam": 50,
+          "kworb": 49
+        },
+        "movement": -43,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 6,
+        "rank_history": [
+          null,
+          null,
+          null,
+          42,
+          null,
+          50,
+          6,
+          49
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 1,
+        "_synthetic": true
+      },
+      {
+        "rank": 47,
+        "song_id": "gb-052",
+        "title": "Apple",
+        "artist": "Charli XCX",
+        "blended_score": 0.473333,
+        "source_ranks": {
+          "apple": 45,
+          "shazam": 51,
+          "kworb": 46
+        },
+        "movement": -24,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 22,
+        "rank_history": [
+          47,
+          28,
+          null,
+          null,
+          43,
+          22,
+          23,
+          47
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -6,
+        "_synthetic": true
+      },
+      {
+        "rank": 41,
+        "song_id": "gb-017",
+        "title": "Please Please Please",
+        "artist": "Sabrina Carpenter",
+        "blended_score": 0.423333,
+        "source_ranks": {
+          "apple": 44,
+          "shazam": 40,
+          "kworb": 43
+        },
+        "movement": -22,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 7,
+        "rank_history": [
+          null,
+          20,
+          33,
+          7,
+          17,
+          null,
+          19,
+          41
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -8.0,
+        "apple_shazam_gap": 4,
+        "_synthetic": true
+      },
+      {
+        "rank": 35,
+        "song_id": "gb-021",
+        "title": "Night Changes",
+        "artist": "One Direction",
+        "blended_score": 0.36,
+        "source_ranks": {
+          "apple": 38,
+          "shazam": 34,
+          "kworb": 36
+        },
+        "movement": -18,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 17,
+        "rank_history": [
+          null,
+          39,
+          22,
+          49,
+          31,
+          18,
+          17,
+          35
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": 4,
+        "_synthetic": true
+      },
+      {
+        "rank": 45,
+        "song_id": "gb-048",
+        "title": "Bed Chem",
+        "artist": "Sabrina Carpenter",
+        "blended_score": 0.446667,
+        "source_ranks": {
+          "apple": 46,
+          "shazam": 42,
+          "kworb": 46
+        },
+        "movement": -18,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 27,
+        "rank_history": [
+          38,
+          null,
+          32,
+          null,
+          39,
+          43,
+          27,
+          45
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": 4,
+        "_synthetic": true
+      },
+      {
+        "rank": 48,
+        "song_id": "gb-023",
+        "title": "Watermelon Sugar",
+        "artist": "Harry Styles",
+        "blended_score": 0.476667,
+        "source_ranks": {
+          "apple": 51,
+          "shazam": 46,
+          "kworb": 46
+        },
+        "movement": -18,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 29,
+        "rank_history": [
+          null,
+          null,
+          43,
+          29,
+          null,
+          45,
+          30,
+          48
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 5,
+        "_synthetic": true
+      },
+      {
+        "rank": 29,
+        "song_id": "gb-034",
+        "title": "Illusion",
+        "artist": "Dua Lipa",
+        "blended_score": 0.31,
+        "source_ranks": {
+          "apple": 31,
+          "shazam": 32,
+          "kworb": 30
+        },
+        "movement": -15,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 9,
+        "rank_history": [
+          25,
+          9,
+          null,
+          19,
+          18,
+          49,
+          14,
+          29
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -3.667,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 39,
+        "song_id": "gb-011",
+        "title": "Lose Control",
+        "artist": "Teddy Swims",
+        "blended_score": 0.4,
+        "source_ranks": {
+          "apple": 39,
+          "shazam": 40,
+          "kworb": 41
+        },
+        "movement": -15,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 20,
+        "rank_history": [
+          29,
+          22,
+          20,
+          38,
+          23,
+          31,
+          24,
+          39
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -5.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      }
+    ],
+    "long_runners": [
+      {
+        "rank": 1,
+        "song_id": "gb-001",
+        "title": "Ordinary",
+        "artist": "Alex Warren",
+        "blended_score": 0.013333,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 1,
+          "kworb": 2
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 1,
+        "rank_history": [
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 3,
+        "song_id": "gb-003",
+        "title": "Die With A Smile",
+        "artist": "Lady Gaga & Bruno Mars",
+        "blended_score": 0.023333,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": 4,
+          "kworb": 1
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 1,
+        "rank_history": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 4,
+        "song_id": "gb-004",
+        "title": "Stargazing",
+        "artist": "Myles Smith",
+        "blended_score": 0.046667,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": 3,
+          "kworb": 6
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 3,
+        "rank_history": [
+          4,
+          3,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": 2,
+        "_synthetic": true
+      },
+      {
+        "rank": 5,
+        "song_id": "gb-005",
+        "title": "APT.",
+        "artist": "ROSÉ & Bruno Mars",
+        "blended_score": 0.046667,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": 5,
+          "kworb": 5
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 4,
+        "rank_history": [
+          5,
+          5,
+          4,
+          5,
+          4,
+          5,
+          4,
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 7,
+        "song_id": "gb-007",
+        "title": "BIRDS OF A FEATHER",
+        "artist": "Billie Eilish",
+        "blended_score": 0.083333,
+        "source_ranks": {
+          "apple": 9,
+          "shazam": 9,
+          "kworb": 7
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 5,
+        "rank_history": [
+          6,
+          6,
+          5,
+          6,
+          7,
+          6,
+          5,
+          7
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 0,
+        "_synthetic": true
+      },
+      {
+        "rank": 8,
+        "song_id": "gb-008",
+        "title": "Espresso",
+        "artist": "Sabrina Carpenter",
+        "blended_score": 0.09,
+        "source_ranks": {
+          "apple": 9,
+          "shazam": 10,
+          "kworb": 8
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 6,
+        "rank_history": [
+          8,
+          7,
+          7,
+          8,
+          6,
+          8,
+          7,
+          8
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -1,
+        "_synthetic": true
+      },
+      {
+        "rank": 9,
+        "song_id": "gb-009",
+        "title": "Sailor Song",
+        "artist": "Gigi Perez",
+        "blended_score": 0.096667,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 10,
+          "kworb": 11
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 8,
+        "rank_history": [
+          12,
+          11,
+          10,
+          9,
+          8,
+          9,
+          8,
+          9
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -2,
+        "_synthetic": true
+      },
+      {
+        "rank": 10,
+        "song_id": "gb-010",
+        "title": "Good Luck, Babe!",
+        "artist": "Chappell Roan",
+        "blended_score": 0.416667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 13,
+          "kworb": 11
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 9,
+        "rank_history": [
+          14,
+          13,
+          12,
+          11,
+          10,
+          11,
+          9,
+          10
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": null,
+        "_synthetic": true
+      }
+    ],
+    "dominant_artists": [
+      {
+        "artist": "Sabrina Carpenter",
+        "song_count": 6,
+        "best_rank": 8
+      },
+      {
+        "artist": "Myles Smith",
+        "song_count": 3,
+        "best_rank": 4
+      },
+      {
+        "artist": "Charli XCX",
+        "song_count": 3,
+        "best_rank": 11
+      },
+      {
+        "artist": "Dua Lipa",
+        "song_count": 3,
+        "best_rank": 20
+      },
+      {
+        "artist": "Harry Styles",
+        "song_count": 3,
+        "best_rank": 37
+      },
+      {
+        "artist": "Billie Eilish",
+        "song_count": 2,
+        "best_rank": 7
+      }
+    ]
+  },
+  "songs_index": [
+    {
+      "song_id": "gb-001",
+      "title": "Ordinary",
+      "artist": "Alex Warren",
+      "weeks_on_chart": 8,
+      "peak_rank": 1,
+      "latest_rank": 1,
+      "rank_history": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 1
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-002",
+      "title": "Messy",
+      "artist": "Lola Young",
+      "weeks_on_chart": 7,
+      "peak_rank": 2,
+      "latest_rank": 2,
+      "rank_history": [
+        24,
+        null,
+        35,
+        28,
+        20,
+        14,
+        10,
+        2
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 2
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-003",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga & Bruno Mars",
+      "weeks_on_chart": 8,
+      "peak_rank": 1,
+      "latest_rank": 3,
+      "rank_history": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 3
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-004",
+      "title": "Stargazing",
+      "artist": "Myles Smith",
+      "weeks_on_chart": 8,
+      "peak_rank": 3,
+      "latest_rank": 4,
+      "rank_history": [
+        4,
+        3,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 4
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-005",
+      "title": "APT.",
+      "artist": "ROSÉ & Bruno Mars",
+      "weeks_on_chart": 8,
+      "peak_rank": 4,
+      "latest_rank": 5,
+      "rank_history": [
+        5,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 5
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-006",
+      "title": "That's So True",
+      "artist": "Gracie Abrams",
+      "weeks_on_chart": 1,
+      "peak_rank": 6,
+      "latest_rank": 6,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        6
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 6
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-007",
+      "title": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "weeks_on_chart": 8,
+      "peak_rank": 5,
+      "latest_rank": 7,
+      "rank_history": [
+        6,
+        6,
+        5,
+        6,
+        7,
+        6,
+        5,
+        7
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 7
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-008",
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "weeks_on_chart": 8,
+      "peak_rank": 6,
+      "latest_rank": 8,
+      "rank_history": [
+        8,
+        7,
+        7,
+        8,
+        6,
+        8,
+        7,
+        8
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 8
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-009",
+      "title": "Sailor Song",
+      "artist": "Gigi Perez",
+      "weeks_on_chart": 8,
+      "peak_rank": 8,
+      "latest_rank": 9,
+      "rank_history": [
+        12,
+        11,
+        10,
+        9,
+        8,
+        9,
+        8,
+        9
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 9
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-010",
+      "title": "Good Luck, Babe!",
+      "artist": "Chappell Roan",
+      "weeks_on_chart": 8,
+      "peak_rank": 9,
+      "latest_rank": 10,
+      "rank_history": [
+        14,
+        13,
+        12,
+        11,
+        10,
+        11,
+        9,
+        10
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 10
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-011",
+      "title": "Lose Control",
+      "artist": "Teddy Swims",
+      "weeks_on_chart": 8,
+      "peak_rank": 20,
+      "latest_rank": 39,
+      "rank_history": [
+        29,
+        22,
+        20,
+        38,
+        23,
+        31,
+        24,
+        39
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 39
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-012",
+      "title": "Beautiful Things",
+      "artist": "Benson Boone",
+      "weeks_on_chart": 6,
+      "peak_rank": 7,
+      "latest_rank": 18,
+      "rank_history": [
+        7,
+        29,
+        42,
+        22,
+        22,
+        null,
+        18,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 18
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-013",
+      "title": "Too Sweet",
+      "artist": "Hozier",
+      "weeks_on_chart": 8,
+      "peak_rank": 5,
+      "latest_rank": 36,
+      "rank_history": [
+        33,
+        35,
+        39,
+        40,
+        5,
+        34,
+        33,
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 36
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-014",
+      "title": "Stick Season",
+      "artist": "Noah Kahan",
+      "weeks_on_chart": 5,
+      "peak_rank": 18,
+      "latest_rank": 40,
+      "rank_history": [
+        null,
+        49,
+        null,
+        18,
+        28,
+        null,
+        32,
+        40
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 40
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-015",
+      "title": "A Bar Song (Tipsy)",
+      "artist": "Shaboozey",
+      "weeks_on_chart": 7,
+      "peak_rank": 16,
+      "latest_rank": 18,
+      "rank_history": [
+        40,
+        null,
+        45,
+        16,
+        40,
+        41,
+        39,
+        18
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 18
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-016",
+      "title": "Taste",
+      "artist": "Sabrina Carpenter",
+      "weeks_on_chart": 8,
+      "peak_rank": 19,
+      "latest_rank": 34,
+      "rank_history": [
+        27,
+        19,
+        36,
+        35,
+        49,
+        40,
+        34,
+        34
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 34
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-017",
+      "title": "Please Please Please",
+      "artist": "Sabrina Carpenter",
+      "weeks_on_chart": 6,
+      "peak_rank": 7,
+      "latest_rank": 41,
+      "rank_history": [
+        null,
+        20,
+        33,
+        7,
+        17,
+        null,
+        19,
+        41
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 41
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-018",
+      "title": "Pink Pony Club",
+      "artist": "Chappell Roan",
+      "weeks_on_chart": 4,
+      "peak_rank": 13,
+      "latest_rank": 49,
+      "rank_history": [
+        13,
+        null,
+        null,
+        null,
+        47,
+        28,
+        49,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 49
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-019",
+      "title": "Luther",
+      "artist": "Kendrick Lamar & SZA",
+      "weeks_on_chart": 7,
+      "peak_rank": 15,
+      "latest_rank": 15,
+      "rank_history": [
+        30,
+        48,
+        49,
+        null,
+        37,
+        36,
+        47,
+        15
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 15
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-020",
+      "title": "Who",
+      "artist": "Jimin",
+      "weeks_on_chart": 5,
+      "peak_rank": 15,
+      "latest_rank": 30,
+      "rank_history": [
+        null,
+        15,
+        23,
+        null,
+        16,
+        null,
+        25,
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 30
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-021",
+      "title": "Night Changes",
+      "artist": "One Direction",
+      "weeks_on_chart": 7,
+      "peak_rank": 17,
+      "latest_rank": 35,
+      "rank_history": [
+        null,
+        39,
+        22,
+        49,
+        31,
+        18,
+        17,
+        35
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 35
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-022",
+      "title": "As It Was",
+      "artist": "Harry Styles",
+      "weeks_on_chart": 7,
+      "peak_rank": 2,
+      "latest_rank": 37,
+      "rank_history": [
+        2,
+        12,
+        19,
+        30,
+        29,
+        29,
+        null,
+        37
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 37
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-023",
+      "title": "Watermelon Sugar",
+      "artist": "Harry Styles",
+      "weeks_on_chart": 5,
+      "peak_rank": 29,
+      "latest_rank": 48,
+      "rank_history": [
+        null,
+        null,
+        43,
+        29,
+        null,
+        45,
+        30,
+        48
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 48
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-024",
+      "title": "Adore You",
+      "artist": "Harry Styles",
+      "weeks_on_chart": 4,
+      "peak_rank": 6,
+      "latest_rank": 49,
+      "rank_history": [
+        null,
+        null,
+        null,
+        42,
+        null,
+        50,
+        6,
+        49
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 49
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-025",
+      "title": "Easy On Me",
+      "artist": "Adele",
+      "weeks_on_chart": 6,
+      "peak_rank": 8,
+      "latest_rank": 26,
+      "rank_history": [
+        null,
+        44,
+        8,
+        39,
+        null,
+        39,
+        15,
+        26
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 26
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-026",
+      "title": "Someone Like You",
+      "artist": "Adele",
+      "weeks_on_chart": 8,
+      "peak_rank": 15,
+      "latest_rank": 28,
+      "rank_history": [
+        15,
+        32,
+        24,
+        26,
+        44,
+        24,
+        29,
+        28
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 28
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-027",
+      "title": "Sprinter",
+      "artist": "Dave & Central Cee",
+      "weeks_on_chart": 8,
+      "peak_rank": 8,
+      "latest_rank": 12,
+      "rank_history": [
+        9,
+        8,
+        9,
+        10,
+        11,
+        12,
+        11,
+        12
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 12
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-028",
+      "title": "BAND4BAND",
+      "artist": "Central Cee & Lil Baby",
+      "weeks_on_chart": 8,
+      "peak_rank": 10,
+      "latest_rank": 14,
+      "rank_history": [
+        11,
+        10,
+        11,
+        12,
+        13,
+        13,
+        13,
+        14
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 14
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-029",
+      "title": "GENRE",
+      "artist": "Unknown T",
+      "weeks_on_chart": 4,
+      "peak_rank": 13,
+      "latest_rank": 38,
+      "rank_history": [
+        41,
+        42,
+        13,
+        null,
+        null,
+        null,
+        null,
+        38
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 38
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-030",
+      "title": "Kisses",
+      "artist": "Bl3ss & CamrinWatsin",
+      "weeks_on_chart": 8,
+      "peak_rank": 15,
+      "latest_rank": 31,
+      "rank_history": [
+        42,
+        17,
+        21,
+        25,
+        15,
+        32,
+        26,
+        31
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 31
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-031",
+      "title": "Alibi",
+      "artist": "Ella Henderson",
+      "weeks_on_chart": 8,
+      "peak_rank": 14,
+      "latest_rank": 21,
+      "rank_history": [
+        23,
+        31,
+        14,
+        45,
+        38,
+        38,
+        45,
+        21
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 21
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-032",
+      "title": "Training Season",
+      "artist": "Dua Lipa",
+      "weeks_on_chart": 3,
+      "peak_rank": 18,
+      "latest_rank": 22,
+      "rank_history": [
+        20,
+        18,
+        null,
+        null,
+        null,
+        null,
+        null,
+        22
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 22
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-033",
+      "title": "Houdini",
+      "artist": "Dua Lipa",
+      "weeks_on_chart": 7,
+      "peak_rank": 20,
+      "latest_rank": 20,
+      "rank_history": [
+        35,
+        24,
+        47,
+        37,
+        null,
+        26,
+        40,
+        20
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 20
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-034",
+      "title": "Illusion",
+      "artist": "Dua Lipa",
+      "weeks_on_chart": 7,
+      "peak_rank": 9,
+      "latest_rank": 29,
+      "rank_history": [
+        25,
+        9,
+        null,
+        19,
+        18,
+        49,
+        14,
+        29
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 29
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-035",
+      "title": "Austin",
+      "artist": "Dasha",
+      "weeks_on_chart": 6,
+      "peak_rank": 19,
+      "latest_rank": 24,
+      "rank_history": [
+        43,
+        45,
+        31,
+        null,
+        null,
+        19,
+        35,
+        24
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 24
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-036",
+      "title": "I Can Do It With A Broken Heart",
+      "artist": "Taylor Swift",
+      "weeks_on_chart": 4,
+      "peak_rank": 17,
+      "latest_rank": 44,
+      "rank_history": [
+        null,
+        null,
+        17,
+        41,
+        27,
+        44,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 44
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-037",
+      "title": "Cruel Summer",
+      "artist": "Taylor Swift",
+      "weeks_on_chart": 7,
+      "peak_rank": 21,
+      "latest_rank": 42,
+      "rank_history": [
+        null,
+        34,
+        46,
+        21,
+        30,
+        23,
+        28,
+        42
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 42
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-038",
+      "title": "Fortnight",
+      "artist": "Taylor Swift",
+      "weeks_on_chart": 8,
+      "peak_rank": 15,
+      "latest_rank": 25,
+      "rank_history": [
+        44,
+        26,
+        30,
+        32,
+        21,
+        15,
+        46,
+        25
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 25
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-039",
+      "title": "End of Beginning",
+      "artist": "Djo",
+      "weeks_on_chart": 8,
+      "peak_rank": 17,
+      "latest_rank": 23,
+      "rank_history": [
+        34,
+        30,
+        50,
+        34,
+        42,
+        17,
+        21,
+        23
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 23
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-040",
+      "title": "Anxiety",
+      "artist": "Doechii",
+      "weeks_on_chart": 7,
+      "peak_rank": 25,
+      "latest_rank": 46,
+      "rank_history": [
+        26,
+        50,
+        25,
+        null,
+        41,
+        47,
+        38,
+        46
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 46
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-041",
+      "title": "Sports Car",
+      "artist": "Tate McRae",
+      "weeks_on_chart": 8,
+      "peak_rank": 9,
+      "latest_rank": 44,
+      "rank_history": [
+        10,
+        40,
+        38,
+        50,
+        9,
+        35,
+        37,
+        44
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 44
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-042",
+      "title": "Greedy",
+      "artist": "Tate McRae",
+      "weeks_on_chart": 7,
+      "peak_rank": 19,
+      "latest_rank": 32,
+      "rank_history": [
+        19,
+        21,
+        41,
+        null,
+        48,
+        27,
+        20,
+        32
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 32
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-043",
+      "title": "WILDFLOWER",
+      "artist": "Billie Eilish",
+      "weeks_on_chart": 5,
+      "peak_rank": 33,
+      "latest_rank": 33,
+      "rank_history": [
+        46,
+        null,
+        37,
+        46,
+        35,
+        null,
+        null,
+        33
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 33
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-044",
+      "title": "CHIHIRO",
+      "artist": "Billie Eilish",
+      "weeks_on_chart": 4,
+      "peak_rank": 23,
+      "latest_rank": 48,
+      "rank_history": [
+        36,
+        23,
+        null,
+        43,
+        null,
+        48,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 48
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-045",
+      "title": "Abracadabra",
+      "artist": "Lady Gaga",
+      "weeks_on_chart": 6,
+      "peak_rank": 13,
+      "latest_rank": 13,
+      "rank_history": [
+        49,
+        null,
+        null,
+        47,
+        34,
+        46,
+        22,
+        13
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 13
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-046",
+      "title": "The Door",
+      "artist": "Teddy Swims",
+      "weeks_on_chart": 7,
+      "peak_rank": 7,
+      "latest_rank": 31,
+      "rank_history": [
+        48,
+        43,
+        16,
+        23,
+        33,
+        7,
+        31,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 31
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-047",
+      "title": "Busy Woman",
+      "artist": "Sabrina Carpenter",
+      "weeks_on_chart": 6,
+      "peak_rank": 3,
+      "latest_rank": 17,
+      "rank_history": [
+        31,
+        47,
+        null,
+        36,
+        46,
+        3,
+        null,
+        17
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 17
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-048",
+      "title": "Bed Chem",
+      "artist": "Sabrina Carpenter",
+      "weeks_on_chart": 6,
+      "peak_rank": 27,
+      "latest_rank": 45,
+      "rank_history": [
+        38,
+        null,
+        32,
+        null,
+        39,
+        43,
+        27,
+        45
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 45
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-049",
+      "title": "HOT TO GO!",
+      "artist": "Chappell Roan",
+      "weeks_on_chart": 8,
+      "peak_rank": 18,
+      "latest_rank": 50,
+      "rank_history": [
+        21,
+        46,
+        18,
+        48,
+        50,
+        42,
+        43,
+        50
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 50
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-050",
+      "title": "Guess",
+      "artist": "Charli XCX",
+      "weeks_on_chart": 8,
+      "peak_rank": 10,
+      "latest_rank": 11,
+      "rank_history": [
+        18,
+        16,
+        15,
+        14,
+        12,
+        10,
+        12,
+        11
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 11
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-051",
+      "title": "360",
+      "artist": "Charli XCX",
+      "weeks_on_chart": 4,
+      "peak_rank": 14,
+      "latest_rank": 16,
+      "rank_history": [
+        null,
+        36,
+        null,
+        44,
+        14,
+        null,
+        16,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 16
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-052",
+      "title": "Apple",
+      "artist": "Charli XCX",
+      "weeks_on_chart": 6,
+      "peak_rank": 22,
+      "latest_rank": 47,
+      "rank_history": [
+        47,
+        28,
+        null,
+        null,
+        43,
+        22,
+        23,
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 47
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-053",
+      "title": "Sympathy is a knife",
+      "artist": "Charli XCX",
+      "weeks_on_chart": 7,
+      "peak_rank": 16,
+      "latest_rank": 16,
+      "rank_history": [
+        22,
+        27,
+        29,
+        20,
+        45,
+        null,
+        41,
+        16
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 16
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-054",
+      "title": "Back to Friends",
+      "artist": "Sombr",
+      "weeks_on_chart": 5,
+      "peak_rank": 16,
+      "latest_rank": 42,
+      "rank_history": [
+        16,
+        null,
+        34,
+        17,
+        null,
+        37,
+        42,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 42
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-055",
+      "title": "undressed",
+      "artist": "Sombr",
+      "weeks_on_chart": 6,
+      "peak_rank": 4,
+      "latest_rank": 48,
+      "rank_history": [
+        32,
+        4,
+        44,
+        33,
+        null,
+        33,
+        48,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 48
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-056",
+      "title": "Nice To Meet You",
+      "artist": "Myles Smith",
+      "weeks_on_chart": 4,
+      "peak_rank": 26,
+      "latest_rank": 27,
+      "rank_history": [
+        37,
+        38,
+        26,
+        null,
+        null,
+        null,
+        null,
+        27
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 27
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-057",
+      "title": "Wait for You",
+      "artist": "Myles Smith",
+      "weeks_on_chart": 7,
+      "peak_rank": 15,
+      "latest_rank": 19,
+      "rank_history": [
+        28,
+        25,
+        40,
+        15,
+        25,
+        16,
+        null,
+        19
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 19
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-058",
+      "title": "Carnival",
+      "artist": "Kanye West & Ty Dolla $ign",
+      "weeks_on_chart": 5,
+      "peak_rank": 13,
+      "latest_rank": 25,
+      "rank_history": [
+        45,
+        33,
+        null,
+        13,
+        24,
+        25,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 25
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-059",
+      "title": "TGIF",
+      "artist": "Gloria Gaynor",
+      "weeks_on_chart": 6,
+      "peak_rank": 6,
+      "latest_rank": 30,
+      "rank_history": [
+        50,
+        14,
+        6,
+        27,
+        32,
+        30,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 30
+        }
+      ],
+      "_synthetic": true
+    },
+    {
+      "song_id": "gb-060",
+      "title": "Espresso Live",
+      "artist": "Sabrina Carpenter",
+      "weeks_on_chart": 8,
+      "peak_rank": 3,
+      "latest_rank": 43,
+      "rank_history": [
+        39,
+        37,
+        28,
+        3,
+        19,
+        20,
+        36,
+        43
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 33,
+          "chart_date": "2026-08-10",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 34,
+          "chart_date": "2026-08-17",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 35,
+          "chart_date": "2026-08-24",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 36,
+          "chart_date": "2026-08-31",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 37,
+          "chart_date": "2026-09-07",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 38,
+          "chart_date": "2026-09-14",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 39,
+          "chart_date": "2026-09-21",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-28",
+          "rank": 43
+        }
+      ],
+      "_synthetic": true
+    }
+  ]
+}

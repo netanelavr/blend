@@ -1,12 +1,19 @@
 import { usePreferences } from "../i18n";
 import type { ChartRow } from "../types";
 import { Movement } from "./Movement";
+import { SourceBadges } from "./SourceBadges";
 import { Sparkline } from "./Sparkline";
 
 interface Props {
   rows: ChartRow[];
   onOpen: (songId: string) => void;
   limit?: number;
+}
+
+function formatVelocity(v: number | null): string {
+  if (v == null) return "—";
+  const sign = v > 0 ? "+" : "";
+  return `${sign}${v.toFixed(1)}`;
 }
 
 export function ChartTable({ rows, onOpen, limit = 50 }: Props) {
@@ -21,23 +28,40 @@ export function ChartTable({ rows, onOpen, limit = 50 }: Props) {
         <div className="chart-head" role="row">
           <span role="columnheader">#</span>
           <span role="columnheader">{t("move")}</span>
-          <span role="columnheader" className="col-song">
-            {t("song")}
-          </span>
-          <span role="columnheader" className="col-spark">
-            {t("weeks12")}
-          </span>
-          <span role="columnheader" className="col-weeks">
-            {t("wks")}
-          </span>
+          <span role="columnheader" className="col-song">{t("song")}</span>
+          <span role="columnheader" className="col-metrics">{t("metrics")}</span>
+          <span role="columnheader" className="col-spark">{t("weeks12")}</span>
+          <span role="columnheader" className="col-weeks">{t("wks")}</span>
         </div>
         {slice.map((row) => (
           <button type="button" key={row.song_id} className="chart-row" role="row" onClick={() => onOpen(row.song_id)}>
             <span className="col-rank" role="cell">{row.rank}</span>
-            <span className="col-mov" role="cell"><Movement movement={row.movement} isNew={row.is_new} /></span>
+            <span className="col-mov" role="cell">
+              <Movement movement={row.movement} isNew={row.is_new} isReentry={row.is_reentry} />
+            </span>
             <span className="col-song" role="cell">
               <span className="song-title" lang="he" dir="auto">{row.title}</span>
               <span className="song-artist" lang="he" dir="auto">{row.artist}</span>
+              <span className="song-meta-row">
+                <SourceBadges present={row.sources_present} ranks={row.source_ranks} compact />
+                <span className="song-peak">{t("peak")} #{row.peak_rank}</span>
+              </span>
+            </span>
+            <span className="col-metrics" role="cell">
+              <span className="metric-line" title={t("velocityHint")}>
+                <span className="metric-k">{t("velocity")}</span>
+                <span className={`metric-v${(row.rise_velocity ?? 0) > 0 ? " metric-up" : ""}`}>
+                  {formatVelocity(row.rise_velocity)}
+                </span>
+              </span>
+              <span className="metric-line" title={t("gapHint")}>
+                <span className="metric-k">A↔S</span>
+                <span className="metric-v">
+                  {row.apple_shazam_gap == null
+                    ? "—"
+                    : `${row.apple_shazam_gap > 0 ? "+" : ""}${row.apple_shazam_gap}`}
+                </span>
+              </span>
             </span>
             <span className="col-spark" role="cell"><Sparkline history={row.rank_history} /></span>
             <span className="col-weeks" role="cell">{row.weeks_on_chart}</span>
