@@ -141,7 +141,7 @@ button {
 
   .chart-head,
   .chart-row {
-    grid-template-columns: 36px 88px minmax(0, 1fr) 96px 72px 40px;
+    grid-template-columns: 36px 92px minmax(0, 1fr) 96px 72px 40px;
     gap: 12px;
     padding: 8px 16px;
   }
@@ -458,7 +458,7 @@ button {
 .chart-head,
 .chart-row {
   display: grid;
-  grid-template-columns: 28px 52px 1fr 72px 36px;
+  grid-template-columns: 28px 76px minmax(0, 1fr) 64px 36px;
   gap: 8px;
   align-items: center;
   padding: 8px 12px;
@@ -501,7 +501,11 @@ button {
 }
 
 .col-mov {
+  display: flex;
+  align-items: center;
+  min-width: 0;
   white-space: nowrap;
+  overflow: hidden;
 }
 
 .col-song {
@@ -568,11 +572,13 @@ button {
 .pill {
   display: inline-flex;
   align-items: center;
+  flex-shrink: 0;
   height: 22px;
   padding: 0 8px;
   border-radius: var(--radius-pill);
   font-size: 11px;
   font-weight: 650;
+  line-height: 1;
   white-space: nowrap;
 }
 
@@ -584,7 +590,7 @@ button {
 .pill-reentry {
   background: var(--hover);
   color: var(--muted);
-  box-shadow: 0 0 0 1px var(--line);
+  border: 1px solid var(--line);
 }
 
 /* Side cards */
@@ -1151,28 +1157,28 @@ button {
   color: var(--accent-strong);
 }
 
-/* Dominant artists */
+/* Dominant artists — equal soft-card grid */
 .dominant-section {
   margin-bottom: 22px;
 }
 
 .dominant-row {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
   gap: 8px;
-  align-items: center;
 }
 
 .dominant-chip {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 8px;
-  height: 32px;
+  min-width: 0;
+  height: 44px;
   padding: 0 12px;
-  border-radius: var(--radius-pill);
-  background: #fff;
+  border-radius: var(--radius-card);
+  background: var(--bg-elev);
   box-shadow: 0 0 0 1px var(--line);
-  transition: background-color var(--ease), color var(--ease);
+  transition: background-color var(--ease), box-shadow var(--ease);
 }
 
 .dominant-chip:hover {
@@ -1197,16 +1203,22 @@ button {
 }
 
 .dominant-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   font-weight: 600;
   font-size: 13px;
   letter-spacing: -0.01em;
   color: var(--ink);
-  line-height: 1;
+  line-height: 1.2;
 }
 
 .dominant-meta {
   display: inline-flex;
   align-items: center;
+  flex-shrink: 0;
   gap: 4px;
   font-family: var(--font-mono);
   font-size: 12px;

@@ -19,7 +19,7 @@ export function DominantArtists({ artists }: Props) {
         <div className="dominant-row" role="list">
           {artists.map((a) => (
             <span key={a.artist} className="dominant-chip" role="listitem">
-              <span className="dominant-name" dir="auto">
+              <span className="dominant-name" dir="auto" title={a.artist}>
                 {a.artist}
               </span>
               <span className="dominant-meta" dir="ltr">
