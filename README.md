@@ -1,59 +1,38 @@
-# chart-pulse (Pulse)
+# 🔴 Pulse
 
-Every night, a territory’s musical taste disappears from the live charts.
+**the real weekly chart**
 
-Apple Music shows you right now. Shazam shows you this week’s tags. kworb mirrors streaming rank tables. Nobody keeps yesterday. **Pulse** does: a nightly archiver that captures what people are actually listening to — and a one-page site that turns the archive into a story.
+[![Pulse](web/public/og.png)](https://pulse-music-charts.vercel.app/)
 
-## What it does
+**[Live → pulse-music-charts.vercel.app](https://pulse-music-charts.vercel.app/)**
 
-- **Blended Top-50** — one chart that merges **Apple Music × Shazam × kworb** into a single ranking. Not three tabs. One story.
-- **Country picker** — major markets (IL default, US, GB, DE, FR, and more). Selection persists in localStorage. Schema is multi-territory ready.
-- **Movement & metrics** — week-over-week ↑↓, weeks on chart, peak, new / re-entry badges, source overlap (A∩S∩K), rise velocity, Apple Music↔Shazam gap, dominant artists.
-- **Song pages** — rank history, peak, weeks on chart, and the same metrics when the song is on the current week.
-- **An archive nobody else has** — nightly raw + normalized snapshots. History starts accumulating from day one.
+Nightly archive of what people actually listen to — blended into one Top-50 story from **Apple Music × Shazam × Spotify**.
 
-## Data sources
+---
 
-| Source | Role | Auth |
-|---|---|---|
-| Apple Music | Official public RSS / most-played per territory | None |
-| Shazam | Public chart export / territory tables | None |
-| kworb | Streaming rank tables per territory | None |
+## What it is
 
-Free, public routes only. One polite fetch per source per territory per day. **IL** loads from the live SQLite export; **US/GB** still use synthetic fixtures.
+Pulse merges three public charts into a single weekly ranking, with movement, peaks, weeks-on-chart, and source overlap. Israel (**IL**) is live from nightly sync; **US** / **GB** use synthetic fixtures for now. More territories show an empty state until sync covers them.
 
-## Architecture
+| Source | Role |
+|---|---|
+| **Apple Music** | Most-played per territory |
+| **Shazam** | Weekly tags / chart export |
+| **Spotify** | Streaming ranks via [kworb](https://kworb.net) |
 
-- **Vercel** hosts the Vite React page (`web/`) as a static build.
-- **IL is live** — nightly sync writes `data/charts.sqlite`, then `export-page` ships `web/src/data/live/IL.json` (`_synthetic: false`) which `web/src/data/source.ts` imports.
-- **US / GB** still use synthetic fixtures under `fixtures/countries/{CODE}/` until real sync covers them.
-- Other picker countries show an empty state.
+Free public routes only. One polite fetch per source per territory per day.
 
-## Running the page
+## Stack
+
+- **Vite + React** frontend (`web/`)
+- **Vercel** static hosting
+- **Python** sync → SQLite → JSON export for the page
 
 ```bash
 cd web && npm install && npm run dev
 ```
 
-Regenerate live IL JSON from SQLite (after sync):
-
-```bash
-export PYTHONPATH=src
-python3 -m israel_music_charts export-page --country IL
-# or: ./scripts/run_sync.sh   # sync + export
-```
-
-Regenerate synthetic fixtures (US/GB demo only):
-
-```bash
-python3 scripts/generate_synthetic_fixtures.py
-```
-
-## Roadmap
-
-- Live multi-country sync beyond IL
-- Weekly and yearly retrospectives from the archive
-- Artist-level views
+Repo: [github.com/netanelavr/pulse](https://github.com/netanelavr/pulse)
 
 ## License
 
