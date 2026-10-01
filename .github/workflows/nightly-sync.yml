@@ -70,9 +70,9 @@ jobs:
           mkdir -p data archives
           python - <<'PY'
           import os
-          from israel_music_charts.config import Settings, normalize_countries
-          from israel_music_charts.sync import all_countries_synced
-          from israel_music_charts.fetchers.base import resolve_chart_date
+          from pulse_charts.config import Settings, normalize_countries
+          from pulse_charts.sync import all_countries_synced
+          from pulse_charts.fetchers.base import resolve_chart_date
 
           settings = Settings.from_env()
           countries = normalize_countries(os.environ.get("IMC_COUNTRIES"))
@@ -98,15 +98,15 @@ jobs:
           IMC_BACKOFF_START: "12"
         run: |
           mkdir -p data archives
-          python -m israel_music_charts sync --countries "$IMC_COUNTRIES" -v
-          python -m israel_music_charts status --limit 30
+          python -m pulse_charts sync --countries "$IMC_COUNTRIES" -v
+          python -m pulse_charts status --limit 30
 
       - name: Export live PageBundles
         if: steps.guard.outputs.skip != 'true'
         env:
           IMC_COUNTRIES: ${{ github.event.inputs.countries || 'IL,AE,AR,AT,AU,BE,BG,BR,BY,CA,CH,CL,CO,CR,CZ,DE,DK,EC,EG,ES,FI,FR,GB,GR,HU,ID,IE,IN,IT,JP,KR,KZ,MA,MX,MY,NG,NL,NO,NZ,PE,PH,PL,PT,RO,RU,SA,SE,SG,TH,TR,TW,UA,US,UY,VE,VN,ZA' }}
           PYTHONPATH: src
-        run: python -m israel_music_charts export-page --countries "$IMC_COUNTRIES"
+        run: python -m pulse_charts export-page --countries "$IMC_COUNTRIES"
 
       - name: Upload artifacts
         if: always() && steps.guard.outputs.skip != 'true'

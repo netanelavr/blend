@@ -12,8 +12,8 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from israel_music_charts.config import LIVE_COUNTRIES, ROOT
-from israel_music_charts.matching import clean_display_text, merge_key
+from pulse_charts.config import LIVE_COUNTRIES, ROOT
+from pulse_charts.matching import clean_display_text, merge_key
 
 # Frontend SourceName values
 UI_SOURCES = ("apple", "shazam", "kworb")
@@ -121,7 +121,7 @@ def merge_songs_by_alias(by_song: dict[int, dict[str, Any]]) -> dict[int, dict[s
 
 def _connect(db_path: Path) -> sqlite3.Connection:
     # Use shared connect so country-column migration runs before queries.
-    from israel_music_charts.db import connect
+    from pulse_charts.db import connect
 
     return connect(db_path)
 

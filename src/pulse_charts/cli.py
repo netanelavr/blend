@@ -5,15 +5,15 @@ import json
 import logging
 import sys
 
-from israel_music_charts import __version__
-from israel_music_charts.config import LIVE_COUNTRIES, Settings, normalize_countries
-from israel_music_charts.db import connect
-from israel_music_charts.sync import run_sync
+from pulse_charts import __version__
+from pulse_charts.config import LIVE_COUNTRIES, Settings, normalize_countries
+from pulse_charts.db import connect
+from pulse_charts.sync import run_sync
 
 
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
-        prog="israel-music-charts",
+        prog="pulse-charts",
         description="Nightly music charts sync (Apple / Shazam / Spotify-via-kworb).",
     )
     p.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
@@ -96,7 +96,7 @@ def main(argv: list[str] | None = None) -> int:
     if getattr(args, "force", False):
         settings = replace(settings, force=True)
     if getattr(args, "sources", None):
-        from israel_music_charts.config import normalize_sources
+        from pulse_charts.config import normalize_sources
 
         settings = replace(settings, sources=normalize_sources(args.sources))
     if getattr(args, "no_weekly", False):
@@ -160,7 +160,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "export-page":
         from pathlib import Path
 
-        from israel_music_charts.export_page_bundle import export_page_bundle
+        from pulse_charts.export_page_bundle import export_page_bundle
 
         if getattr(args, "countries", None):
             countries = normalize_countries(args.countries)

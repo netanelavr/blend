@@ -3,7 +3,7 @@
  * -----------------------
  * Live PageBundles exported from data/charts.sqlite → web/src/data/live/{CC}.json
  * (_synthetic: false). Regenerated after sync via:
- *   python -m israel_music_charts export-page --countries <LIVE_COUNTRIES>
+ *   python -m pulse_charts export-page --countries <LIVE_COUNTRIES>
  * Eager glob picks up any CC.json under live/ so expanding LIVE_COUNTRIES
  * does not require editing this file.
  */

@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-from israel_music_charts.config import Settings
+from pulse_charts.config import Settings
 
 ISRAEL_TZ = ZoneInfo("Asia/Jerusalem")
 

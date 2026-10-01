@@ -4,12 +4,12 @@ import re
 
 from bs4 import BeautifulSoup
 
-from israel_music_charts.config import (
+from pulse_charts.config import (
     Settings,
     spotify_kworb_daily_url,
     spotify_kworb_weekly_url,
 )
-from israel_music_charts.fetchers.base import (
+from pulse_charts.fetchers.base import (
     ChartRow,
     FetchResult,
     archive_raw,
@@ -17,7 +17,7 @@ from israel_music_charts.fetchers.base import (
     parse_int,
     resolve_chart_date,
 )
-from israel_music_charts.matching import split_artist_title
+from pulse_charts.matching import split_artist_title
 
 
 def _parse_kworb_spotify(html: str) -> list[ChartRow]:

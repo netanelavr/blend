@@ -2,7 +2,7 @@
 """STUB — legacy territory URL preview (prefer real sync).
 
 Production sync is country-aware via:
-  python -m israel_music_charts sync --countries IL,US,GB
+  python -m pulse_charts sync --countries IL,US,GB
 
 This stub still refuses network when FIXTURES_ONLY=1 and only prints URL
 templates. Kept for local URL checks; do not use it for production data.

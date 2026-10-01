@@ -4,23 +4,23 @@ import json
 import logging
 from typing import Callable
 
-from israel_music_charts.config import Settings
-from israel_music_charts.db import (
+from pulse_charts.config import Settings
+from pulse_charts.db import (
     db_session,
     get_existing_run,
     insert_entries,
     insert_run,
 )
-from israel_music_charts.fetchers import (
+from pulse_charts.fetchers import (
     fetch_apple_daily,
     fetch_shazam_daily,
     fetch_spotify_daily,
     fetch_spotify_weekly,
 )
-from israel_music_charts.fetchers.base import FetchResult, archive_raw, resolve_chart_date
-from israel_music_charts.matching import match_key
+from pulse_charts.fetchers.base import FetchResult, archive_raw, resolve_chart_date
+from pulse_charts.matching import match_key
 
-log = logging.getLogger("israel_music_charts")
+log = logging.getLogger("pulse_charts")
 
 
 def _rows_to_entry_dicts(result: FetchResult) -> list[dict]:

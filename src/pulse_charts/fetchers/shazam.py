@@ -6,15 +6,15 @@ import re
 
 from bs4 import BeautifulSoup
 
-from israel_music_charts.config import Settings, shazam_csv_url, shazam_kworb_url
-from israel_music_charts.fetchers.base import (
+from pulse_charts.config import Settings, shazam_csv_url, shazam_kworb_url
+from pulse_charts.fetchers.base import (
     ChartRow,
     FetchResult,
     archive_raw,
     http_get,
     resolve_chart_date,
 )
-from israel_music_charts.matching import split_artist_title
+from pulse_charts.matching import split_artist_title
 
 
 def _parse_official_csv(text: str) -> list[ChartRow]:

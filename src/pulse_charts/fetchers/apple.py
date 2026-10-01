@@ -3,12 +3,12 @@ from __future__ import annotations
 import json
 import time
 
-from israel_music_charts.config import (
+from pulse_charts.config import (
     apple_itunes_topsongs_url,
     apple_marketingtools_urls,
     Settings,
 )
-from israel_music_charts.fetchers.base import (
+from pulse_charts.fetchers.base import (
     ChartRow,
     FetchResult,
     archive_raw,
