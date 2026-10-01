@@ -54,14 +54,47 @@ def resolve_chart_date(settings: Settings) -> str:
     return israel_today().isoformat()
 
 
+_last_http_get_at = 0.0
+
+
 def http_get(url: str, settings: Settings, accept: str = "*/*") -> requests.Response:
+    """Polite GET: gap between calls + exponential backoff on 429/403/503."""
+    import os
+    import random
+    import time
+
+    global _last_http_get_at
+    gap = float(os.getenv("IMC_REQUEST_GAP", "1.5"))
     headers = {
         "User-Agent": settings.user_agent,
         "Accept": accept,
         "Accept-Language": "en-US,en;q=0.9,he;q=0.8",
     }
-    resp = requests.get(url, headers=headers, timeout=settings.request_timeout)
-    return resp
+    backoff = float(os.getenv("IMC_BACKOFF_START", "10"))
+    attempts = int(os.getenv("IMC_HTTP_RETRIES", "4"))
+    last_exc: Exception | None = None
+    for attempt in range(1, max(1, attempts) + 1):
+        now = time.time()
+        wait = gap - (now - _last_http_get_at)
+        if wait > 0:
+            time.sleep(wait + random.uniform(0, 0.25))
+        try:
+            resp = requests.get(url, headers=headers, timeout=settings.request_timeout)
+        except Exception as exc:  # noqa: BLE001
+            last_exc = exc
+            time.sleep(backoff)
+            backoff = min(backoff * 1.7, 90)
+            continue
+        finally:
+            _last_http_get_at = time.time()
+        if resp.status_code in {429, 403, 503, 502} and attempt < attempts:
+            time.sleep(backoff + random.uniform(0, 2))
+            backoff = min(backoff * 1.8, 120)
+            continue
+        return resp
+    if last_exc is not None:
+        raise last_exc
+    return resp  # type: ignore[name-defined]
 
 
 def archive_raw(

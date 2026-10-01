@@ -15,14 +15,66 @@ _SOURCE_ALIASES = {
     "kworb": "spotify",
 }
 
-# Territories with production-ready Apple + Shazam + Spotify/kworb fetchers.
-LIVE_COUNTRIES: tuple[str, ...] = ("IL", "US", "GB")
+# Territories with production-ready Apple + Shazam + Spotify/kworb fetchers
+# (verified live 2026-10-01; matches UI picker).
+LIVE_COUNTRIES: tuple[str, ...] = ("IL", "AE", "AR", "AT", "AU", "BE", "BG", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CZ", "DE", "DK", "EC", "EG", "ES", "FI", "FR", "GB", "GR", "HU", "ID", "IE", "IN", "IT", "JP", "KR", "KZ", "MA", "MX", "MY", "NG", "NL", "NO", "NZ", "PE", "PH", "PL", "PT", "RO", "RU", "SA", "SE", "SG", "TH", "TR", "TW", "UA", "US", "UY", "VE", "VN", "ZA")
 
 # Shazam CSV path segment (www.shazam.com/services/charts/csv/top-200/{slug})
 SHAZAM_CSV_SLUG: dict[str, str] = {
-    "IL": "israel",
-    "US": "united-states",
+    "AE": "united-arab-emirates",
+    "AR": "argentina",
+    "AT": "austria",
+    "AU": "australia",
+    "BE": "belgium",
+    "BG": "bulgaria",
+    "BR": "brazil",
+    "BY": "belarus",
+    "CA": "canada",
+    "CH": "switzerland",
+    "CL": "chile",
+    "CO": "colombia",
+    "CR": "costa-rica",
+    "CZ": "czechia",
+    "DE": "germany",
+    "DK": "denmark",
+    "EG": "egypt",
+    "ES": "spain",
+    "FI": "finland",
+    "FR": "france",
     "GB": "united-kingdom",
+    "GR": "greece",
+    "HU": "hungary",
+    "ID": "indonesia",
+    "IE": "ireland",
+    "IL": "israel",
+    "IN": "india",
+    "IT": "italy",
+    "JP": "japan",
+    "KR": "south-korea",
+    "KZ": "kazakhstan",
+    "MA": "morocco",
+    "MX": "mexico",
+    "MY": "malaysia",
+    "NG": "nigeria",
+    "NL": "netherlands",
+    "NO": "norway",
+    "NZ": "new-zealand",
+    "PE": "peru",
+    "PH": "philippines",
+    "PL": "poland",
+    "PT": "portugal",
+    "RO": "romania",
+    "RU": "russia",
+    "SA": "saudi-arabia",
+    "SE": "sweden",
+    "SG": "singapore",
+    "TH": "thailand",
+    "UA": "ukraine",
+    "US": "united-states",
+    "UY": "uruguay",
+    "VE": "venezuela",
+    "VN": "vietnam",
+    "ZA": "south-africa",
 }
 
 # kworb Shazam HTML uses "uk" for United Kingdom (not ISO "gb").

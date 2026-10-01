@@ -6,17 +6,62 @@ export type SourceName = "apple" | "shazam" | "kworb";
 /** ISO 3166-1 alpha-2 territory codes supported by the picker. */
 export type CountryCode =
   | "IL"
-  | "US"
-  | "GB"
-  | "DE"
-  | "FR"
+  | "AE"
+  | "AR"
+  | "AT"
+  | "AU"
+  | "BE"
+  | "BG"
   | "BR"
+  | "BY"
+  | "CA"
+  | "CH"
+  | "CL"
+  | "CO"
+  | "CR"
+  | "CZ"
+  | "DE"
+  | "DK"
+  | "EC"
+  | "EG"
+  | "ES"
+  | "FI"
+  | "FR"
+  | "GB"
+  | "GR"
+  | "HU"
+  | "ID"
+  | "IE"
+  | "IN"
+  | "IT"
   | "JP"
   | "KR"
-  | "AU"
-  | "CA"
-  | "ES"
-  | "IT";
+  | "KZ"
+  | "MA"
+  | "MX"
+  | "MY"
+  | "NG"
+  | "NL"
+  | "NO"
+  | "NZ"
+  | "PE"
+  | "PH"
+  | "PL"
+  | "PT"
+  | "RO"
+  | "RU"
+  | "SA"
+  | "SE"
+  | "SG"
+  | "TH"
+  | "TR"
+  | "TW"
+  | "UA"
+  | "US"
+  | "UY"
+  | "VE"
+  | "VN"
+  | "ZA";
 
 export interface CountryMeta {
   code: CountryCode;
@@ -29,17 +74,62 @@ export interface CountryMeta {
 
 export const COUNTRIES: CountryMeta[] = [
   { code: "IL", nameEn: "Israel", nameHe: "ישראל", flag: "🇮🇱" },
-  { code: "US", nameEn: "United States", nameHe: "ארצות הברית", flag: "🇺🇸" },
-  { code: "GB", nameEn: "United Kingdom", nameHe: "בריטניה", flag: "🇬🇧" },
-  { code: "DE", nameEn: "Germany", nameHe: "גרמניה", flag: "🇩🇪" },
-  { code: "FR", nameEn: "France", nameHe: "צרפת", flag: "🇫🇷" },
+  { code: "AE", nameEn: "United Arab Emirates", nameHe: "איחוד האמירויות", flag: "🇦🇪" },
+  { code: "AR", nameEn: "Argentina", nameHe: "ארגנטינה", flag: "🇦🇷" },
+  { code: "AT", nameEn: "Austria", nameHe: "אוסטריה", flag: "🇦🇹" },
+  { code: "AU", nameEn: "Australia", nameHe: "אוסטרליה", flag: "🇦🇺" },
+  { code: "BE", nameEn: "Belgium", nameHe: "בלגיה", flag: "🇧🇪" },
+  { code: "BG", nameEn: "Bulgaria", nameHe: "בולגריה", flag: "🇧🇬" },
   { code: "BR", nameEn: "Brazil", nameHe: "ברזיל", flag: "🇧🇷" },
+  { code: "BY", nameEn: "Belarus", nameHe: "בלארוס", flag: "🇧🇾" },
+  { code: "CA", nameEn: "Canada", nameHe: "קנדה", flag: "🇨🇦" },
+  { code: "CH", nameEn: "Switzerland", nameHe: "שווייץ", flag: "🇨🇭" },
+  { code: "CL", nameEn: "Chile", nameHe: "צ׳ילה", flag: "🇨🇱" },
+  { code: "CO", nameEn: "Colombia", nameHe: "קולומביה", flag: "🇨🇴" },
+  { code: "CR", nameEn: "Costa Rica", nameHe: "קוסטה ריקה", flag: "🇨🇷" },
+  { code: "CZ", nameEn: "Czechia", nameHe: "צ׳כיה", flag: "🇨🇿" },
+  { code: "DE", nameEn: "Germany", nameHe: "גרמניה", flag: "🇩🇪" },
+  { code: "DK", nameEn: "Denmark", nameHe: "דנמרק", flag: "🇩🇰" },
+  { code: "EC", nameEn: "Ecuador", nameHe: "אקוודור", flag: "🇪🇨" },
+  { code: "EG", nameEn: "Egypt", nameHe: "מצרים", flag: "🇪🇬" },
+  { code: "ES", nameEn: "Spain", nameHe: "ספרד", flag: "🇪🇸" },
+  { code: "FI", nameEn: "Finland", nameHe: "פינלנד", flag: "🇫🇮" },
+  { code: "FR", nameEn: "France", nameHe: "צרפת", flag: "🇫🇷" },
+  { code: "GB", nameEn: "United Kingdom", nameHe: "בריטניה", flag: "🇬🇧" },
+  { code: "GR", nameEn: "Greece", nameHe: "יוון", flag: "🇬🇷" },
+  { code: "HU", nameEn: "Hungary", nameHe: "הונגריה", flag: "🇭🇺" },
+  { code: "ID", nameEn: "Indonesia", nameHe: "אינדונזיה", flag: "🇮🇩" },
+  { code: "IE", nameEn: "Ireland", nameHe: "אירלנד", flag: "🇮🇪" },
+  { code: "IN", nameEn: "India", nameHe: "הודו", flag: "🇮🇳" },
+  { code: "IT", nameEn: "Italy", nameHe: "איטליה", flag: "🇮🇹" },
   { code: "JP", nameEn: "Japan", nameHe: "יפן", flag: "🇯🇵" },
   { code: "KR", nameEn: "South Korea", nameHe: "דרום קוריאה", flag: "🇰🇷" },
-  { code: "AU", nameEn: "Australia", nameHe: "אוסטרליה", flag: "🇦🇺" },
-  { code: "CA", nameEn: "Canada", nameHe: "קנדה", flag: "🇨🇦" },
-  { code: "ES", nameEn: "Spain", nameHe: "ספרד", flag: "🇪🇸" },
-  { code: "IT", nameEn: "Italy", nameHe: "איטליה", flag: "🇮🇹" },
+  { code: "KZ", nameEn: "Kazakhstan", nameHe: "קזחסטן", flag: "🇰🇿" },
+  { code: "MA", nameEn: "Morocco", nameHe: "מרוקו", flag: "🇲🇦" },
+  { code: "MX", nameEn: "Mexico", nameHe: "מקסיקו", flag: "🇲🇽" },
+  { code: "MY", nameEn: "Malaysia", nameHe: "מלזיה", flag: "🇲🇾" },
+  { code: "NG", nameEn: "Nigeria", nameHe: "ניגריה", flag: "🇳🇬" },
+  { code: "NL", nameEn: "Netherlands", nameHe: "הולנד", flag: "🇳🇱" },
+  { code: "NO", nameEn: "Norway", nameHe: "נורווגיה", flag: "🇳🇴" },
+  { code: "NZ", nameEn: "New Zealand", nameHe: "ניו זילנד", flag: "🇳🇿" },
+  { code: "PE", nameEn: "Peru", nameHe: "פרו", flag: "🇵🇪" },
+  { code: "PH", nameEn: "Philippines", nameHe: "הפיליפינים", flag: "🇵🇭" },
+  { code: "PL", nameEn: "Poland", nameHe: "פולין", flag: "🇵🇱" },
+  { code: "PT", nameEn: "Portugal", nameHe: "פורטוגל", flag: "🇵🇹" },
+  { code: "RO", nameEn: "Romania", nameHe: "רומניה", flag: "🇷🇴" },
+  { code: "RU", nameEn: "Russia", nameHe: "רוסיה", flag: "🇷🇺" },
+  { code: "SA", nameEn: "Saudi Arabia", nameHe: "ערב הסעודית", flag: "🇸🇦" },
+  { code: "SE", nameEn: "Sweden", nameHe: "שוודיה", flag: "🇸🇪" },
+  { code: "SG", nameEn: "Singapore", nameHe: "סינגפור", flag: "🇸🇬" },
+  { code: "TH", nameEn: "Thailand", nameHe: "תאילנד", flag: "🇹🇭" },
+  { code: "TR", nameEn: "Turkey", nameHe: "טורקיה", flag: "🇹🇷" },
+  { code: "TW", nameEn: "Taiwan", nameHe: "טייוואן", flag: "🇹🇼" },
+  { code: "UA", nameEn: "Ukraine", nameHe: "אוקראינה", flag: "🇺🇦" },
+  { code: "US", nameEn: "United States", nameHe: "ארצות הברית", flag: "🇺🇸" },
+  { code: "UY", nameEn: "Uruguay", nameHe: "אורוגוואי", flag: "🇺🇾" },
+  { code: "VE", nameEn: "Venezuela", nameHe: "ונצואלה", flag: "🇻🇪" },
+  { code: "VN", nameEn: "Vietnam", nameHe: "וייטנאם", flag: "🇻🇳" },
+  { code: "ZA", nameEn: "South Africa", nameHe: "דרום אפריקה", flag: "🇿🇦" },
 ];
 
 export const DEFAULT_COUNTRY: CountryCode = "IL";

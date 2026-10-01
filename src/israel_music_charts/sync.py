@@ -146,6 +146,39 @@ def persist_result(settings: Settings, result: FetchResult, *, force: bool) -> d
         }
 
 
+
+def day_fully_synced(settings: Settings) -> bool:
+    """True if every planned job for settings.country already has a success run today.
+
+    Used by dual-cron catch-up so a second schedule is a no-op when the primary
+    already completed (IMC_FORCE / --force bypasses this).
+    """
+    if settings.force:
+        return False
+    chart_date = resolve_chart_date(settings)
+    country = settings.country.upper()
+    with db_session(settings.db_path) as conn:
+        for source, chart_type, _fetcher in planned_jobs(settings):
+            existing = get_existing_run(
+                conn, source, chart_type, chart_date, country=country
+            )
+            if not existing or existing["status"] != "success":
+                return False
+    return True
+
+
+def all_countries_synced(settings: Settings, countries: tuple[str, ...]) -> bool:
+    """True when every country in *countries* is fully synced for today's date."""
+    from dataclasses import replace
+
+    if settings.force:
+        return False
+    for cc in countries:
+        if not day_fully_synced(replace(settings, country=cc.upper())):
+            return False
+    return True
+
+
 Fetcher = Callable[[Settings], FetchResult]
 
 

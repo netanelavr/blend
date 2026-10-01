@@ -1,6 +1,6 @@
 """Export SQLite chart snapshots → static PageBundle JSON for the Vite app.
 
-Supports LIVE_COUNTRIES (IL, US, GB). Internal DB source name ``spotify`` is
+Supports LIVE_COUNTRIES (see config.LIVE_COUNTRIES). Internal DB source name ``spotify`` is
 mapped to frontend schema name ``kworb``. Daily runs drive the blend.
 """
 from __future__ import annotations
