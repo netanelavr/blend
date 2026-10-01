@@ -3,26 +3,30 @@
  * -----------------------
  * Live PageBundles exported from data/charts.sqlite → web/src/data/live/{CC}.json
  * (_synthetic: false). Regenerated after sync via:
- *   python -m israel_music_charts export-page --countries IL,US,GB
- * Other picker countries: empty (no bundle) until sync covers them.
+ *   python -m israel_music_charts export-page --countries <LIVE_COUNTRIES>
+ * Eager glob picks up any CC.json under live/ so expanding LIVE_COUNTRIES
+ * does not require editing this file.
  */
 import type { CountryCode, PageBundle, SongIndexEntry } from "../types";
 import { DEFAULT_COUNTRY } from "../types";
-import ilLive from "./live/IL.json";
-import usLive from "./live/US.json";
-import gbLive from "./live/GB.json";
 
-/** Live SQLite exports for IL, US, GB. */
+/** Live SQLite exports under web/src/data/live/. */
 export const DATA_MODE = "LIVE" as const;
 
-/** Territories that still ship synthetic fixtures (none while LIVE covers fixture demos). */
+/** Territories that still ship synthetic fixtures (none while LIVE covers them). */
 export const FIXTURE_COUNTRIES: CountryCode[] = [];
 
-const LIVE_BUNDLES: Partial<Record<CountryCode, PageBundle>> = {
-  IL: ilLive as PageBundle,
-  US: usLive as PageBundle,
-  GB: gbLive as PageBundle,
-};
+const liveModules = import.meta.glob("./live/*.json", {
+  eager: true,
+  import: "default",
+}) as Record<string, PageBundle>;
+
+const LIVE_BUNDLES: Partial<Record<CountryCode, PageBundle>> = {};
+for (const [path, bundle] of Object.entries(liveModules)) {
+  const m = path.match(/\/([A-Z]{2})\.json$/);
+  if (!m || !bundle) continue;
+  LIVE_BUNDLES[m[1] as CountryCode] = bundle;
+}
 
 const FIXTURE_BUNDLES: Partial<Record<CountryCode, PageBundle>> = {};
 

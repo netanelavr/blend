@@ -120,7 +120,12 @@ def main(argv: list[str] | None = None) -> int:
 
         all_summaries: list[dict] = []
         exit_code = 0
-        for cc in countries:
+        country_gap = float(os.getenv("IMC_COUNTRY_GAP", "2.0"))
+        for i, cc in enumerate(countries):
+            if i and country_gap > 0:
+                import time as _time
+
+                _time.sleep(country_gap)
             cc_settings = replace(settings, country=cc)
             summaries = run_sync(cc_settings)
             all_summaries.extend(summaries)

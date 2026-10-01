@@ -2,8 +2,12 @@ name: Nightly chart sync
 
 on:
   schedule:
-    # 01:00 UTC ≈ 04:00 IDT / 03:00 IST — after midnight Israel chart refreshes
+    # GitHub Actions cron is best-effort and can delay hours; dual slots catch misses.
+    # Primary: 01:00 UTC ≈ 04:00 IDT / 03:00 IST — after midnight Israel chart refreshes
     - cron: "0 1 * * *"
+    # Catch-up: 03:15 UTC — safe because sync is idempotent (skips when today's
+    # Jerusalem chart date already succeeded for all LIVE countries unless force=true)
+    - cron: "15 3 * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -19,9 +23,11 @@ on:
         required: false
         default: ""
       countries:
-        description: "Comma list of ISO territories (default IL,US,GB)"
+        description: "Comma list of ISO territories (default = LIVE_COUNTRIES)"
         required: false
-        default: "IL,US,GB"
+        default: "IL,AE,AR,AT,AU,BE,BG,BR,BY,CA,CH,CL,CO,CR,CZ,DE,DK,EC,EG,ES,FI,FR,GB,GR,HU,ID,IE,IN,IT,JP,KR,KZ,MA,MX,MY,NG,NL,NO,NZ,PE,PH,PL,PT,RO,RU,SA,SE,SG,TH,TR,TW,UA,US,UY,VE,VN,ZA"
+
+# Schedules only run on the default branch (GitHub platform behavior).
 
 permissions:
   contents: write
@@ -29,7 +35,7 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -53,25 +59,57 @@ jobs:
           restore-keys: |
             charts-data-${{ github.repository }}-
 
-      - name: Run nightly sync
+      - name: Guard — exit early if today's sync already complete
+        id: guard
         env:
           IMC_FORCE: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
           IMC_CHART_DATE: ${{ github.event.inputs.chart_date }}
-          IMC_COUNTRIES: ${{ github.event.inputs.countries || 'IL,US,GB' }}
+          IMC_COUNTRIES: ${{ github.event.inputs.countries || 'IL,AE,AR,AT,AU,BE,BG,BR,BY,CA,CH,CL,CO,CR,CZ,DE,DK,EC,EG,ES,FI,FR,GB,GR,HU,ID,IE,IN,IT,JP,KR,KZ,MA,MX,MY,NG,NL,NO,NZ,PE,PH,PL,PT,RO,RU,SA,SE,SG,TH,TR,TW,UA,US,UY,VE,VN,ZA' }}
           PYTHONPATH: src
+        run: |
+          mkdir -p data archives
+          python - <<'PY'
+          import os
+          from israel_music_charts.config import Settings, normalize_countries
+          from israel_music_charts.sync import all_countries_synced
+          from israel_music_charts.fetchers.base import resolve_chart_date
+
+          settings = Settings.from_env()
+          countries = normalize_countries(os.environ.get("IMC_COUNTRIES"))
+          chart_date = resolve_chart_date(settings)
+          done = all_countries_synced(settings, countries)
+          print(f"chart_date={chart_date} countries={','.join(countries)} force={settings.force} already_synced={done}")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"skip={'true' if done else 'false'}\n")
+              fh.write(f"chart_date={chart_date}\n")
+          if done:
+              print("All LIVE countries already synced for this Jerusalem date; catching up is a no-op.")
+          PY
+
+      - name: Run nightly sync
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          IMC_FORCE: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
+          IMC_CHART_DATE: ${{ github.event.inputs.chart_date }}
+          IMC_COUNTRIES: ${{ github.event.inputs.countries || 'IL,AE,AR,AT,AU,BE,BG,BR,BY,CA,CH,CL,CO,CR,CZ,DE,DK,EC,EG,ES,FI,FR,GB,GR,HU,ID,IE,IN,IT,JP,KR,KZ,MA,MX,MY,NG,NL,NO,NZ,PE,PH,PL,PT,RO,RU,SA,SE,SG,TH,TR,TW,UA,US,UY,VE,VN,ZA' }}
+          PYTHONPATH: src
+          IMC_REQUEST_GAP: "1.5"
+          IMC_COUNTRY_GAP: "2.5"
+          IMC_BACKOFF_START: "12"
         run: |
           mkdir -p data archives
           python -m israel_music_charts sync --countries "$IMC_COUNTRIES" -v
           python -m israel_music_charts status --limit 30
 
       - name: Export live PageBundles
+        if: steps.guard.outputs.skip != 'true'
         env:
-          IMC_COUNTRIES: ${{ github.event.inputs.countries || 'IL,US,GB' }}
+          IMC_COUNTRIES: ${{ github.event.inputs.countries || 'IL,AE,AR,AT,AU,BE,BG,BR,BY,CA,CH,CL,CO,CR,CZ,DE,DK,EC,EG,ES,FI,FR,GB,GR,HU,ID,IE,IN,IT,JP,KR,KZ,MA,MX,MY,NG,NL,NO,NZ,PE,PH,PL,PT,RO,RU,SA,SE,SG,TH,TR,TW,UA,US,UY,VE,VN,ZA' }}
           PYTHONPATH: src
         run: python -m israel_music_charts export-page --countries "$IMC_COUNTRIES"
 
       - name: Upload artifacts
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: charts-sync-${{ github.run_id }}
@@ -83,9 +121,9 @@ jobs:
           retention-days: 30
 
       - name: Commit DB + live JSON snapshots
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        if: steps.guard.outputs.skip != 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
-          IMC_COUNTRIES: ${{ github.event.inputs.countries || 'IL,US,GB' }}
+          IMC_COUNTRIES: ${{ github.event.inputs.countries || 'IL,AE,AR,AT,AU,BE,BG,BR,BY,CA,CH,CL,CO,CR,CZ,DE,DK,EC,EG,ES,FI,FR,GB,GR,HU,ID,IE,IN,IT,JP,KR,KZ,MA,MX,MY,NG,NL,NO,NZ,PE,PH,PL,PT,RO,RU,SA,SE,SG,TH,TR,TW,UA,US,UY,VE,VN,ZA' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
