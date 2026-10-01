@@ -121,17 +121,51 @@ def main(argv: list[str] | None = None) -> int:
         all_summaries: list[dict] = []
         exit_code = 0
         country_gap = float(os.getenv("IMC_COUNTRY_GAP", "2.0"))
+        total = len(countries)
+        ok_countries: list[str] = []
+        fail_countries: list[str] = []
+        # Line-buffer stdout so GitHub Actions shows progress promptly.
+        try:
+            sys.stdout.reconfigure(line_buffering=True)  # type: ignore[attr-defined]
+        except Exception:  # noqa: BLE001
+            pass
+        print(f"nightly sync: {total} countries → {','.join(countries)}", flush=True)
         for i, cc in enumerate(countries):
             if i and country_gap > 0:
                 import time as _time
 
                 _time.sleep(country_gap)
+            print(f"[{i + 1}/{total}] syncing {cc} …", flush=True)
+            for h in logging.root.handlers:
+                h.flush()
             cc_settings = replace(settings, country=cc)
             summaries = run_sync(cc_settings)
             all_summaries.extend(summaries)
-            if any(s.get("status") == "error" for s in summaries):
+            failed = any(s.get("status") == "error" for s in summaries)
+            if failed:
                 exit_code = 1
-        print(json.dumps({"countries": list(countries), "summaries": all_summaries}, ensure_ascii=False, indent=2))
+                fail_countries.append(cc)
+                print(f"done {cc} fail", flush=True)
+            else:
+                ok_countries.append(cc)
+                print(f"done {cc} ok", flush=True)
+            sys.stdout.flush()
+            for h in logging.root.handlers:
+                h.flush()
+        print(
+            f"summary: {len(ok_countries)} ok, {len(fail_countries)} fail / {total} countries",
+            flush=True,
+        )
+        if fail_countries:
+            print(f"failed: {','.join(fail_countries)}", flush=True)
+        print(
+            json.dumps(
+                {"countries": list(countries), "summaries": all_summaries},
+                ensure_ascii=False,
+                indent=2,
+            ),
+            flush=True,
+        )
         return exit_code
 
     if args.command == "status":
