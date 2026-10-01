@@ -143,5 +143,8 @@ jobs:
             echo "No DB / live JSON changes to commit"
           else
             git commit -m "chore(sync): nightly SQLite + live ${IMC_COUNTRIES} $(date -u +%Y-%m-%dT%H:%MZ)"
+            # Rebase onto latest main before push so concurrent commits
+            # (e.g. rename / progress-log) do not fail the job with non-FF.
+            git pull --rebase origin main
             git push
           fi
