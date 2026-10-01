@@ -1,0 +1,2979 @@
+{
+  "_synthetic": false,
+  "_label": "Live MA PageBundle from data/charts.sqlite",
+  "country": "MA",
+  "manifest": {
+    "_synthetic": false,
+    "_label": "Live MA manifest from SQLite",
+    "generated_at": "2026-10-01T05:50:27+00:00",
+    "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
+    "gate": "LIVE_SQLITE",
+    "country": "MA",
+    "chart_dates": [
+      "2026-10-01"
+    ],
+    "latest": {
+      "year": 2026,
+      "week": 40,
+      "chart_date": "2026-10-01",
+      "hero_song_id": "s7878"
+    },
+    "blend_formula": {
+      "name": "avg_normalized_ranks",
+      "description": "score=rank/CHART_SIZE if present else PENALTY_RANK/CHART_SIZE; blend=mean(apple,shazam,kworb); sort asc; top 50. DB source 'spotify' mapped to UI 'kworb'.",
+      "chart_size": 100,
+      "penalty_rank": 101,
+      "sources": [
+        "apple",
+        "shazam",
+        "kworb"
+      ],
+      "weights": "equal"
+    }
+  },
+  "latest_week": {
+    "_synthetic": false,
+    "_label": "Live MA chart from SQLite (2026-10-01)",
+    "country": "MA",
+    "week": 40,
+    "year": 2026,
+    "week_label": "Week 40",
+    "chart_date": "2026-10-01",
+    "chart_date_display": "1.10.2026",
+    "sources": [
+      "apple",
+      "shazam",
+      "kworb"
+    ],
+    "blend": {
+      "formula": "avg_normalized_ranks",
+      "chart_size": 100,
+      "penalty_rank": 101,
+      "top_n": 50
+    },
+    "chart": [
+      {
+        "rank": 1,
+        "song_id": "s7878",
+        "title": "PILLAVE",
+        "artist": "Shaw",
+        "blended_score": 0.043333,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": 9,
+          "kworb": 1
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 1,
+        "rank_history": [
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -6,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
+        "song_id": "s7877",
+        "title": "KILOWAT",
+        "artist": "Stormy",
+        "blended_score": 0.073333,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": 18,
+          "kworb": 2
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 2,
+        "rank_history": [
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -16,
+        "_synthetic": false
+      },
+      {
+        "rank": 3,
+        "song_id": "s7883",
+        "title": "COME STAI",
+        "artist": "Stormy",
+        "blended_score": 0.143333,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 25,
+          "kworb": 10
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 3,
+        "rank_history": [
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -17,
+        "_synthetic": false
+      },
+      {
+        "rank": 4,
+        "song_id": "s7882",
+        "title": "OTAGE",
+        "artist": "Stormy",
+        "blended_score": 0.146667,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": 31,
+          "kworb": 6
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 4,
+        "rank_history": [
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -24,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
+        "song_id": "s7912",
+        "title": "WA3RA",
+        "artist": "Mirv48",
+        "blended_score": 0.226667,
+        "source_ranks": {
+          "apple": 43,
+          "shazam": 12,
+          "kworb": 13
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 5,
+        "rank_history": [
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 31,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
+        "song_id": "s7876",
+        "title": "Couci Couca",
+        "artist": "Draganov & TIF",
+        "blended_score": 0.346667,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 2,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 6,
+        "rank_history": [
+          6
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -1,
+        "_synthetic": false
+      },
+      {
+        "rank": 7,
+        "song_id": "s7879",
+        "title": "PRINCES DE LA VILLE",
+        "artist": "Tchubi & Hoba Hoba Spirit",
+        "blended_score": 0.353333,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 7,
+        "rank_history": [
+          7
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 3,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
+        "song_id": "s7885",
+        "title": "MOON",
+        "artist": "Stormy",
+        "blended_score": 0.41,
+        "source_ranks": {
+          "apple": 10,
+          "shazam": null,
+          "kworb": 12
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 8,
+        "rank_history": [
+          8
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 9,
+        "song_id": "s7900",
+        "title": "NINJA (w/ GIMS )",
+        "artist": "ElGrandeToto",
+        "blended_score": 0.423333,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": 45,
+          "kworb": 54
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 9,
+        "rank_history": [
+          9
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -17,
+        "_synthetic": false
+      },
+      {
+        "rank": 10,
+        "song_id": "s7880",
+        "title": "PER LA VITA",
+        "artist": "Stormy",
+        "blended_score": 0.426667,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": 116,
+          "kworb": 7
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 10,
+        "rank_history": [
+          10
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -111,
+        "_synthetic": false
+      },
+      {
+        "rank": 11,
+        "song_id": "s960",
+        "title": "Kelma",
+        "artist": "Ramy Sabry",
+        "blended_score": 0.43,
+        "source_ranks": {
+          "apple": 80,
+          "shazam": 5,
+          "kworb": 44
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 11,
+        "rank_history": [
+          11
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 75,
+        "_synthetic": false
+      },
+      {
+        "rank": 12,
+        "song_id": "s5",
+        "title": "BbY WOW",
+        "artist": "KAROL G, Judeline & rusowsky",
+        "blended_score": 0.45,
+        "source_ranks": {
+          "apple": 31,
+          "shazam": 3,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 12,
+        "rank_history": [
+          12
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 28,
+        "_synthetic": false
+      },
+      {
+        "rank": 13,
+        "song_id": "s1869",
+        "title": "DEMMI MARROKI",
+        "artist": "Bayadis, 3robi & Tawsen",
+        "blended_score": 0.45,
+        "source_ranks": {
+          "apple": 15,
+          "shazam": 19,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 13,
+        "rank_history": [
+          13
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -4,
+        "_synthetic": false
+      },
+      {
+        "rank": 14,
+        "song_id": "s7889",
+        "title": "ROUTINE",
+        "artist": "Stormy & MC PH",
+        "blended_score": 0.463333,
+        "source_ranks": {
+          "apple": 14,
+          "shazam": 24,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 14,
+        "rank_history": [
+          14
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -10,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
+        "song_id": "s7881",
+        "title": "CAMEMBERT",
+        "artist": "Stormy & TIF",
+        "blended_score": 0.483333,
+        "source_ranks": {
+          "apple": 6,
+          "shazam": 38,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 15,
+        "rank_history": [
+          15
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -32,
+        "_synthetic": false
+      },
+      {
+        "rank": 16,
+        "song_id": "s7895",
+        "title": "CANDYSHOP",
+        "artist": "Stormy",
+        "blended_score": 0.483333,
+        "source_ranks": {
+          "apple": 23,
+          "shazam": 87,
+          "kworb": 35
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 16,
+        "rank_history": [
+          16
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -64,
+        "_synthetic": false
+      },
+      {
+        "rank": 17,
+        "song_id": "s7904",
+        "title": "AKHI",
+        "artist": "Shaw",
+        "blended_score": 0.493333,
+        "source_ranks": {
+          "apple": 33,
+          "shazam": null,
+          "kworb": 14
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 17,
+        "rank_history": [
+          17
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 18,
+        "song_id": "s7894",
+        "title": "SAMEDI (w/ Shaw )",
+        "artist": "ElGrandeToto",
+        "blended_score": 0.5,
+        "source_ranks": {
+          "apple": 22,
+          "shazam": null,
+          "kworb": 27
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 18,
+        "rank_history": [
+          18
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 19,
+        "song_id": "s7890",
+        "title": "BLUE LOVE",
+        "artist": "ElGrandeToto",
+        "blended_score": 0.54,
+        "source_ranks": {
+          "apple": 16,
+          "shazam": null,
+          "kworb": 45
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 19,
+        "rank_history": [
+          19
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 20,
+        "song_id": "s7887",
+        "title": "STALINE",
+        "artist": "ElGrandeToto",
+        "blended_score": 0.55,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": null,
+          "kworb": 52
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 20,
+        "rank_history": [
+          20
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 21,
+        "song_id": "s7906",
+        "title": "SO HIGH",
+        "artist": "Stormy",
+        "blended_score": 0.56,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": null,
+          "kworb": 32
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 21,
+        "rank_history": [
+          21
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 22,
+        "song_id": "s7905",
+        "title": "3DABI",
+        "artist": "Draganov",
+        "blended_score": 0.576667,
+        "source_ranks": {
+          "apple": 34,
+          "shazam": null,
+          "kworb": 38
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 22,
+        "rank_history": [
+          22
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 23,
+        "song_id": "s7921",
+        "title": "WALLAHI",
+        "artist": "Shaw",
+        "blended_score": 0.583333,
+        "source_ranks": {
+          "apple": 57,
+          "shazam": null,
+          "kworb": 17
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 23,
+        "rank_history": [
+          23
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 24,
+        "song_id": "s7948",
+        "title": "Raki Ghalta Nti Li Raki Ha9da Eliya (w/ Yousri Oscar )",
+        "artist": "Cheb Momo",
+        "blended_score": 0.583333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 4,
+          "kworb": 70
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 24,
+        "rank_history": [
+          24
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
+        "song_id": "s7909",
+        "title": "RWINA",
+        "artist": "Stormy & Abduh",
+        "blended_score": 0.616667,
+        "source_ranks": {
+          "apple": 38,
+          "shazam": 46,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 25,
+        "rank_history": [
+          25
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -8,
+        "_synthetic": false
+      },
+      {
+        "rank": 26,
+        "song_id": "s1772",
+        "title": "Fille à Papa",
+        "artist": "Vacra & La Rvfleuze",
+        "blended_score": 0.633333,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": 70,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 26,
+        "rank_history": [
+          26
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -51,
+        "_synthetic": false
+      },
+      {
+        "rank": 27,
+        "song_id": "s7902",
+        "title": "Mghayer",
+        "artist": "ElGrandeToto",
+        "blended_score": 0.65,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": null,
+          "kworb": 64
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 27,
+        "rank_history": [
+          27
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 28,
+        "song_id": "s7888",
+        "title": "Alt F4",
+        "artist": "Draganov & TIF",
+        "blended_score": 0.653333,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": 82,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 28,
+        "rank_history": [
+          28
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -69,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
+        "song_id": "s7916",
+        "title": "5 STAR",
+        "artist": "Stormy",
+        "blended_score": 0.663333,
+        "source_ranks": {
+          "apple": 49,
+          "shazam": null,
+          "kworb": 49
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 29,
+        "rank_history": [
+          29
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 30,
+        "song_id": "s7917",
+        "title": "BOUHALI",
+        "artist": "ElGrandeToto",
+        "blended_score": 0.67,
+        "source_ranks": {
+          "apple": 50,
+          "shazam": null,
+          "kworb": 50
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 30,
+        "rank_history": [
+          30
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 31,
+        "song_id": "s7886",
+        "title": "GHALAT",
+        "artist": "Najm & ElGrandeToto",
+        "blended_score": 0.676667,
+        "source_ranks": {
+          "apple": 11,
+          "shazam": 91,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 31,
+        "rank_history": [
+          31
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -80,
+        "_synthetic": false
+      },
+      {
+        "rank": 32,
+        "song_id": "s7903",
+        "title": "Africain",
+        "artist": "Stormy",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 32,
+          "shazam": null,
+          "kworb": 72
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 32,
+        "rank_history": [
+          32
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 33,
+        "song_id": "s7928",
+        "title": "RIRI&ROCKY (w/ Manal )",
+        "artist": "Najm",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 68,
+          "shazam": null,
+          "kworb": 36
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 33,
+        "rank_history": [
+          33
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 34,
+        "song_id": "s8071",
+        "title": "Couci Couca (w/ TIF )",
+        "artist": "Draganov",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 3
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 34,
+        "rank_history": [
+          34
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 35,
+        "song_id": "s8072",
+        "title": "PRINCES DE LA VILLE (w/ Hoba Hoba Spirit )",
+        "artist": "Tchubi",
+        "blended_score": 0.686667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 4
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 35,
+        "rank_history": [
+          35
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 36,
+        "song_id": "s8073",
+        "title": "GHALAT (w/ ElGrandeToto )",
+        "artist": "Najm",
+        "blended_score": 0.69,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 5
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 36,
+        "rank_history": [
+          36
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s8",
+        "title": "HOTEL LOBBY (Unc & Phew) [A COLORS SHOW]",
+        "artist": "Quavo & Takeoff",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 6,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 37,
+        "rank_history": [
+          37
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
+        "song_id": "s2",
+        "title": "Bad Times (Extended Version)",
+        "artist": "Imael Angel",
+        "blended_score": 0.696667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 7,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 38,
+        "rank_history": [
+          38
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 39,
+        "song_id": "s10",
+        "title": "Beni Al (Ta Ki Seni Görene Kadar) [Afro House Remix]",
+        "artist": "Ankara Echoes",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 8,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 39,
+        "rank_history": [
+          39
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 40,
+        "song_id": "s8074",
+        "title": "CAMEMBERT (w/ TIF )",
+        "artist": "Stormy",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 8
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 40,
+        "rank_history": [
+          40
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 41,
+        "song_id": "s8075",
+        "title": "SATA 9TTALA (w/ Manal )",
+        "artist": "Stormy",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 9
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 41,
+        "rank_history": [
+          41
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 42,
+        "song_id": "s7949",
+        "title": "Cheb Midou - Ela Lafraq Nandem",
+        "artist": "HOM$DA3",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 10,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 42,
+        "rank_history": [
+          42
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 43,
+        "song_id": "s7950",
+        "title": "Cheb Amine31 (Diri Photo) 2026",
+        "artist": "Walidhamzaoui48",
+        "blended_score": 0.72,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 14,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 43,
+        "rank_history": [
+          43
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 44,
+        "song_id": "s4454",
+        "title": "El Shai Ya Baba",
+        "artist": "Wegz",
+        "blended_score": 0.723333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 15,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 44,
+        "rank_history": [
+          44
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 45,
+        "song_id": "s8076",
+        "title": "TAF TAF (w/ Anys , Shaw )",
+        "artist": "OldyGotTheSound",
+        "blended_score": 0.723333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 15
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 45,
+        "rank_history": [
+          45
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 46,
+        "song_id": "s7951",
+        "title": "Khayna",
+        "artist": "Fiegta & Chikhat",
+        "blended_score": 0.726667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 16,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 46,
+        "rank_history": [
+          46
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 47,
+        "song_id": "s8077",
+        "title": "LAMARA (w/ Inkonnu )",
+        "artist": "Dizzy DROS",
+        "blended_score": 0.726667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 16
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 47,
+        "rank_history": [
+          47
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s42",
+        "title": "STORM II",
+        "artist": "GENER8ION & Yung Lean",
+        "blended_score": 0.73,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 17,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 48,
+        "rank_history": [
+          48
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s1773",
+        "title": "La Nocturne",
+        "artist": "Tiakola & Theodora",
+        "blended_score": 0.733333,
+        "source_ranks": {
+          "apple": 18,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 49,
+        "rank_history": [
+          49
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s7891",
+        "title": "SKI",
+        "artist": "Stormy",
+        "blended_score": 0.733333,
+        "source_ranks": {
+          "apple": 17,
+          "shazam": 175,
+          "kworb": 28
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 50,
+        "rank_history": [
+          50
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -158,
+        "_synthetic": false
+      }
+    ]
+  },
+  "hero": {
+    "rank": 1,
+    "song_id": "s7878",
+    "title": "PILLAVE",
+    "artist": "Shaw",
+    "blended_score": 0.043333,
+    "source_ranks": {
+      "apple": 3,
+      "shazam": 9,
+      "kworb": 1
+    },
+    "movement": null,
+    "is_new": true,
+    "is_reentry": false,
+    "weeks_on_chart": 1,
+    "peak_rank": 1,
+    "rank_history": [
+      1
+    ],
+    "source_overlap": 3,
+    "sources_present": [
+      "apple",
+      "shazam",
+      "kworb"
+    ],
+    "rise_velocity": null,
+    "apple_shazam_gap": -6,
+    "_synthetic": false
+  },
+  "sections": {
+    "newcomers": [
+      {
+        "rank": 1,
+        "song_id": "s7878",
+        "title": "PILLAVE",
+        "artist": "Shaw",
+        "blended_score": 0.043333,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": 9,
+          "kworb": 1
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 1,
+        "rank_history": [
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -6,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
+        "song_id": "s7877",
+        "title": "KILOWAT",
+        "artist": "Stormy",
+        "blended_score": 0.073333,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": 18,
+          "kworb": 2
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 2,
+        "rank_history": [
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -16,
+        "_synthetic": false
+      },
+      {
+        "rank": 3,
+        "song_id": "s7883",
+        "title": "COME STAI",
+        "artist": "Stormy",
+        "blended_score": 0.143333,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 25,
+          "kworb": 10
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 3,
+        "rank_history": [
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -17,
+        "_synthetic": false
+      },
+      {
+        "rank": 4,
+        "song_id": "s7882",
+        "title": "OTAGE",
+        "artist": "Stormy",
+        "blended_score": 0.146667,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": 31,
+          "kworb": 6
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 4,
+        "rank_history": [
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -24,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
+        "song_id": "s7912",
+        "title": "WA3RA",
+        "artist": "Mirv48",
+        "blended_score": 0.226667,
+        "source_ranks": {
+          "apple": 43,
+          "shazam": 12,
+          "kworb": 13
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 5,
+        "rank_history": [
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 31,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
+        "song_id": "s7876",
+        "title": "Couci Couca",
+        "artist": "Draganov & TIF",
+        "blended_score": 0.346667,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 2,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 6,
+        "rank_history": [
+          6
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -1,
+        "_synthetic": false
+      },
+      {
+        "rank": 7,
+        "song_id": "s7879",
+        "title": "PRINCES DE LA VILLE",
+        "artist": "Tchubi & Hoba Hoba Spirit",
+        "blended_score": 0.353333,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 7,
+        "rank_history": [
+          7
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 3,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
+        "song_id": "s7885",
+        "title": "MOON",
+        "artist": "Stormy",
+        "blended_score": 0.41,
+        "source_ranks": {
+          "apple": 10,
+          "shazam": null,
+          "kworb": 12
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 8,
+        "rank_history": [
+          8
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      }
+    ],
+    "droppers": [],
+    "long_runners": [
+      {
+        "rank": 1,
+        "song_id": "s7878",
+        "title": "PILLAVE",
+        "artist": "Shaw",
+        "blended_score": 0.043333,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": 9,
+          "kworb": 1
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 1,
+        "rank_history": [
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -6,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
+        "song_id": "s7877",
+        "title": "KILOWAT",
+        "artist": "Stormy",
+        "blended_score": 0.073333,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": 18,
+          "kworb": 2
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 2,
+        "rank_history": [
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -16,
+        "_synthetic": false
+      },
+      {
+        "rank": 3,
+        "song_id": "s7883",
+        "title": "COME STAI",
+        "artist": "Stormy",
+        "blended_score": 0.143333,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 25,
+          "kworb": 10
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 3,
+        "rank_history": [
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -17,
+        "_synthetic": false
+      },
+      {
+        "rank": 4,
+        "song_id": "s7882",
+        "title": "OTAGE",
+        "artist": "Stormy",
+        "blended_score": 0.146667,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": 31,
+          "kworb": 6
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 4,
+        "rank_history": [
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -24,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
+        "song_id": "s7912",
+        "title": "WA3RA",
+        "artist": "Mirv48",
+        "blended_score": 0.226667,
+        "source_ranks": {
+          "apple": 43,
+          "shazam": 12,
+          "kworb": 13
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 5,
+        "rank_history": [
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 31,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
+        "song_id": "s7876",
+        "title": "Couci Couca",
+        "artist": "Draganov & TIF",
+        "blended_score": 0.346667,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 2,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 6,
+        "rank_history": [
+          6
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -1,
+        "_synthetic": false
+      },
+      {
+        "rank": 7,
+        "song_id": "s7879",
+        "title": "PRINCES DE LA VILLE",
+        "artist": "Tchubi & Hoba Hoba Spirit",
+        "blended_score": 0.353333,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 7,
+        "rank_history": [
+          7
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 3,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
+        "song_id": "s7885",
+        "title": "MOON",
+        "artist": "Stormy",
+        "blended_score": 0.41,
+        "source_ranks": {
+          "apple": 10,
+          "shazam": null,
+          "kworb": 12
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 8,
+        "rank_history": [
+          8
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      }
+    ],
+    "dominant_artists": [
+      {
+        "artist": "Stormy",
+        "song_count": 12,
+        "best_rank": 2
+      },
+      {
+        "artist": "ElGrandeToto",
+        "song_count": 6,
+        "best_rank": 9
+      },
+      {
+        "artist": "Shaw",
+        "song_count": 3,
+        "best_rank": 1
+      },
+      {
+        "artist": "Draganov & TIF",
+        "song_count": 2,
+        "best_rank": 6
+      },
+      {
+        "artist": "Draganov",
+        "song_count": 2,
+        "best_rank": 22
+      },
+      {
+        "artist": "Najm",
+        "song_count": 2,
+        "best_rank": 33
+      }
+    ]
+  },
+  "songs_index": [
+    {
+      "song_id": "s7878",
+      "title": "PILLAVE",
+      "artist": "Shaw",
+      "weeks_on_chart": 1,
+      "peak_rank": 1,
+      "latest_rank": 1,
+      "rank_history": [
+        1
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 1
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7877",
+      "title": "KILOWAT",
+      "artist": "Stormy",
+      "weeks_on_chart": 1,
+      "peak_rank": 2,
+      "latest_rank": 2,
+      "rank_history": [
+        2
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 2
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7883",
+      "title": "COME STAI",
+      "artist": "Stormy",
+      "weeks_on_chart": 1,
+      "peak_rank": 3,
+      "latest_rank": 3,
+      "rank_history": [
+        3
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 3
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7882",
+      "title": "OTAGE",
+      "artist": "Stormy",
+      "weeks_on_chart": 1,
+      "peak_rank": 4,
+      "latest_rank": 4,
+      "rank_history": [
+        4
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 4
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7912",
+      "title": "WA3RA",
+      "artist": "Mirv48",
+      "weeks_on_chart": 1,
+      "peak_rank": 5,
+      "latest_rank": 5,
+      "rank_history": [
+        5
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 5
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7876",
+      "title": "Couci Couca",
+      "artist": "Draganov & TIF",
+      "weeks_on_chart": 1,
+      "peak_rank": 6,
+      "latest_rank": 6,
+      "rank_history": [
+        6
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 6
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7879",
+      "title": "PRINCES DE LA VILLE",
+      "artist": "Tchubi & Hoba Hoba Spirit",
+      "weeks_on_chart": 1,
+      "peak_rank": 7,
+      "latest_rank": 7,
+      "rank_history": [
+        7
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 7
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7885",
+      "title": "MOON",
+      "artist": "Stormy",
+      "weeks_on_chart": 1,
+      "peak_rank": 8,
+      "latest_rank": 8,
+      "rank_history": [
+        8
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 8
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7900",
+      "title": "NINJA (w/ GIMS )",
+      "artist": "ElGrandeToto",
+      "weeks_on_chart": 1,
+      "peak_rank": 9,
+      "latest_rank": 9,
+      "rank_history": [
+        9
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 9
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7880",
+      "title": "PER LA VITA",
+      "artist": "Stormy",
+      "weeks_on_chart": 1,
+      "peak_rank": 10,
+      "latest_rank": 10,
+      "rank_history": [
+        10
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 10
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s960",
+      "title": "Kelma",
+      "artist": "Ramy Sabry",
+      "weeks_on_chart": 1,
+      "peak_rank": 11,
+      "latest_rank": 11,
+      "rank_history": [
+        11
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 11
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5",
+      "title": "BbY WOW",
+      "artist": "KAROL G, Judeline & rusowsky",
+      "weeks_on_chart": 1,
+      "peak_rank": 12,
+      "latest_rank": 12,
+      "rank_history": [
+        12
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 12
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1869",
+      "title": "DEMMI MARROKI",
+      "artist": "Bayadis, 3robi & Tawsen",
+      "weeks_on_chart": 1,
+      "peak_rank": 13,
+      "latest_rank": 13,
+      "rank_history": [
+        13
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 13
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7889",
+      "title": "ROUTINE",
+      "artist": "Stormy & MC PH",
+      "weeks_on_chart": 1,
+      "peak_rank": 14,
+      "latest_rank": 14,
+      "rank_history": [
+        14
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7881",
+      "title": "CAMEMBERT",
+      "artist": "Stormy & TIF",
+      "weeks_on_chart": 1,
+      "peak_rank": 15,
+      "latest_rank": 15,
+      "rank_history": [
+        15
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7895",
+      "title": "CANDYSHOP",
+      "artist": "Stormy",
+      "weeks_on_chart": 1,
+      "peak_rank": 16,
+      "latest_rank": 16,
+      "rank_history": [
+        16
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 16
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7904",
+      "title": "AKHI",
+      "artist": "Shaw",
+      "weeks_on_chart": 1,
+      "peak_rank": 17,
+      "latest_rank": 17,
+      "rank_history": [
+        17
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 17
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7894",
+      "title": "SAMEDI (w/ Shaw )",
+      "artist": "ElGrandeToto",
+      "weeks_on_chart": 1,
+      "peak_rank": 18,
+      "latest_rank": 18,
+      "rank_history": [
+        18
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 18
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7890",
+      "title": "BLUE LOVE",
+      "artist": "ElGrandeToto",
+      "weeks_on_chart": 1,
+      "peak_rank": 19,
+      "latest_rank": 19,
+      "rank_history": [
+        19
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 19
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7887",
+      "title": "STALINE",
+      "artist": "ElGrandeToto",
+      "weeks_on_chart": 1,
+      "peak_rank": 20,
+      "latest_rank": 20,
+      "rank_history": [
+        20
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 20
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7906",
+      "title": "SO HIGH",
+      "artist": "Stormy",
+      "weeks_on_chart": 1,
+      "peak_rank": 21,
+      "latest_rank": 21,
+      "rank_history": [
+        21
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 21
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7905",
+      "title": "3DABI",
+      "artist": "Draganov",
+      "weeks_on_chart": 1,
+      "peak_rank": 22,
+      "latest_rank": 22,
+      "rank_history": [
+        22
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7921",
+      "title": "WALLAHI",
+      "artist": "Shaw",
+      "weeks_on_chart": 1,
+      "peak_rank": 23,
+      "latest_rank": 23,
+      "rank_history": [
+        23
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 23
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7948",
+      "title": "Raki Ghalta Nti Li Raki Ha9da Eliya (w/ Yousri Oscar )",
+      "artist": "Cheb Momo",
+      "weeks_on_chart": 1,
+      "peak_rank": 24,
+      "latest_rank": 24,
+      "rank_history": [
+        24
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7909",
+      "title": "RWINA",
+      "artist": "Stormy & Abduh",
+      "weeks_on_chart": 1,
+      "peak_rank": 25,
+      "latest_rank": 25,
+      "rank_history": [
+        25
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 25
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1772",
+      "title": "Fille à Papa",
+      "artist": "Vacra & La Rvfleuze",
+      "weeks_on_chart": 1,
+      "peak_rank": 26,
+      "latest_rank": 26,
+      "rank_history": [
+        26
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 26
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7902",
+      "title": "Mghayer",
+      "artist": "ElGrandeToto",
+      "weeks_on_chart": 1,
+      "peak_rank": 27,
+      "latest_rank": 27,
+      "rank_history": [
+        27
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 27
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7888",
+      "title": "Alt F4",
+      "artist": "Draganov & TIF",
+      "weeks_on_chart": 1,
+      "peak_rank": 28,
+      "latest_rank": 28,
+      "rank_history": [
+        28
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 28
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7916",
+      "title": "5 STAR",
+      "artist": "Stormy",
+      "weeks_on_chart": 1,
+      "peak_rank": 29,
+      "latest_rank": 29,
+      "rank_history": [
+        29
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 29
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7917",
+      "title": "BOUHALI",
+      "artist": "ElGrandeToto",
+      "weeks_on_chart": 1,
+      "peak_rank": 30,
+      "latest_rank": 30,
+      "rank_history": [
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 30
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7886",
+      "title": "GHALAT",
+      "artist": "Najm & ElGrandeToto",
+      "weeks_on_chart": 1,
+      "peak_rank": 31,
+      "latest_rank": 31,
+      "rank_history": [
+        31
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 31
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7903",
+      "title": "Africain",
+      "artist": "Stormy",
+      "weeks_on_chart": 1,
+      "peak_rank": 32,
+      "latest_rank": 32,
+      "rank_history": [
+        32
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 32
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7928",
+      "title": "RIRI&ROCKY (w/ Manal )",
+      "artist": "Najm",
+      "weeks_on_chart": 1,
+      "peak_rank": 33,
+      "latest_rank": 33,
+      "rank_history": [
+        33
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 33
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s8071",
+      "title": "Couci Couca (w/ TIF )",
+      "artist": "Draganov",
+      "weeks_on_chart": 1,
+      "peak_rank": 34,
+      "latest_rank": 34,
+      "rank_history": [
+        34
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 34
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s8072",
+      "title": "PRINCES DE LA VILLE (w/ Hoba Hoba Spirit )",
+      "artist": "Tchubi",
+      "weeks_on_chart": 1,
+      "peak_rank": 35,
+      "latest_rank": 35,
+      "rank_history": [
+        35
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 35
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s8073",
+      "title": "GHALAT (w/ ElGrandeToto )",
+      "artist": "Najm",
+      "weeks_on_chart": 1,
+      "peak_rank": 36,
+      "latest_rank": 36,
+      "rank_history": [
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 36
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s8",
+      "title": "HOTEL LOBBY (Unc & Phew) [A COLORS SHOW]",
+      "artist": "Quavo & Takeoff",
+      "weeks_on_chart": 1,
+      "peak_rank": 37,
+      "latest_rank": 37,
+      "rank_history": [
+        37
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 37
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2",
+      "title": "Bad Times (Extended Version)",
+      "artist": "Imael Angel",
+      "weeks_on_chart": 1,
+      "peak_rank": 38,
+      "latest_rank": 38,
+      "rank_history": [
+        38
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 38
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s10",
+      "title": "Beni Al (Ta Ki Seni Görene Kadar) [Afro House Remix]",
+      "artist": "Ankara Echoes",
+      "weeks_on_chart": 1,
+      "peak_rank": 39,
+      "latest_rank": 39,
+      "rank_history": [
+        39
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 39
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s8074",
+      "title": "CAMEMBERT (w/ TIF )",
+      "artist": "Stormy",
+      "weeks_on_chart": 1,
+      "peak_rank": 40,
+      "latest_rank": 40,
+      "rank_history": [
+        40
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 40
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s8075",
+      "title": "SATA 9TTALA (w/ Manal )",
+      "artist": "Stormy",
+      "weeks_on_chart": 1,
+      "peak_rank": 41,
+      "latest_rank": 41,
+      "rank_history": [
+        41
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 41
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7949",
+      "title": "Cheb Midou - Ela Lafraq Nandem",
+      "artist": "HOM$DA3",
+      "weeks_on_chart": 1,
+      "peak_rank": 42,
+      "latest_rank": 42,
+      "rank_history": [
+        42
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 42
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7950",
+      "title": "Cheb Amine31 (Diri Photo) 2026",
+      "artist": "Walidhamzaoui48",
+      "weeks_on_chart": 1,
+      "peak_rank": 43,
+      "latest_rank": 43,
+      "rank_history": [
+        43
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 43
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s4454",
+      "title": "El Shai Ya Baba",
+      "artist": "Wegz",
+      "weeks_on_chart": 1,
+      "peak_rank": 44,
+      "latest_rank": 44,
+      "rank_history": [
+        44
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 44
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s8076",
+      "title": "TAF TAF (w/ Anys , Shaw )",
+      "artist": "OldyGotTheSound",
+      "weeks_on_chart": 1,
+      "peak_rank": 45,
+      "latest_rank": 45,
+      "rank_history": [
+        45
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 45
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7951",
+      "title": "Khayna",
+      "artist": "Fiegta & Chikhat",
+      "weeks_on_chart": 1,
+      "peak_rank": 46,
+      "latest_rank": 46,
+      "rank_history": [
+        46
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 46
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s8077",
+      "title": "LAMARA (w/ Inkonnu )",
+      "artist": "Dizzy DROS",
+      "weeks_on_chart": 1,
+      "peak_rank": 47,
+      "latest_rank": 47,
+      "rank_history": [
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 47
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s42",
+      "title": "STORM II",
+      "artist": "GENER8ION & Yung Lean",
+      "weeks_on_chart": 1,
+      "peak_rank": 48,
+      "latest_rank": 48,
+      "rank_history": [
+        48
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 48
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1773",
+      "title": "La Nocturne",
+      "artist": "Tiakola & Theodora",
+      "weeks_on_chart": 1,
+      "peak_rank": 49,
+      "latest_rank": 49,
+      "rank_history": [
+        49
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 49
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s7891",
+      "title": "SKI",
+      "artist": "Stormy",
+      "weeks_on_chart": 1,
+      "peak_rank": 50,
+      "latest_rank": 50,
+      "rank_history": [
+        50
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 50
+        }
+      ],
+      "_synthetic": false
+    }
+  ]
+}

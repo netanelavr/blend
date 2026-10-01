@@ -1,0 +1,2981 @@
+{
+  "_synthetic": false,
+  "_label": "Live IT PageBundle from data/charts.sqlite",
+  "country": "IT",
+  "manifest": {
+    "_synthetic": false,
+    "_label": "Live IT manifest from SQLite",
+    "generated_at": "2026-10-01T05:50:26+00:00",
+    "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
+    "gate": "LIVE_SQLITE",
+    "country": "IT",
+    "chart_dates": [
+      "2026-10-01"
+    ],
+    "latest": {
+      "year": 2026,
+      "week": 40,
+      "chart_date": "2026-10-01",
+      "hero_song_id": "s3005"
+    },
+    "blend_formula": {
+      "name": "avg_normalized_ranks",
+      "description": "score=rank/CHART_SIZE if present else PENALTY_RANK/CHART_SIZE; blend=mean(apple,shazam,kworb); sort asc; top 50. DB source 'spotify' mapped to UI 'kworb'.",
+      "chart_size": 100,
+      "penalty_rank": 101,
+      "sources": [
+        "apple",
+        "shazam",
+        "kworb"
+      ],
+      "weights": "equal"
+    }
+  },
+  "latest_week": {
+    "_synthetic": false,
+    "_label": "Live IT chart from SQLite (2026-10-01)",
+    "country": "IT",
+    "week": 40,
+    "year": 2026,
+    "week_label": "Week 40",
+    "chart_date": "2026-10-01",
+    "chart_date_display": "1.10.2026",
+    "sources": [
+      "apple",
+      "shazam",
+      "kworb"
+    ],
+    "blend": {
+      "formula": "avg_normalized_ranks",
+      "chart_size": 100,
+      "penalty_rank": 101,
+      "top_n": 50
+    },
+    "chart": [
+      {
+        "rank": 1,
+        "song_id": "s3005",
+        "title": "Lontano",
+        "artist": "Sfera Ebbasta",
+        "blended_score": 0.02,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 4,
+          "kworb": 1
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 1,
+        "rank_history": [
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -3,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
+        "song_id": "s2121",
+        "title": "Disfruto",
+        "artist": "Carla Morrison",
+        "blended_score": 0.056667,
+        "source_ranks": {
+          "apple": 6,
+          "shazam": 2,
+          "kworb": 9
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 2,
+        "rank_history": [
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 4,
+        "_synthetic": false
+      },
+      {
+        "rank": 3,
+        "song_id": "s6614",
+        "title": "PER NOI (w/ Achille Lauro )",
+        "artist": "Geolier",
+        "blended_score": 0.07,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": 14,
+          "kworb": 5
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 3,
+        "rank_history": [
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -12,
+        "_synthetic": false
+      },
+      {
+        "rank": 4,
+        "song_id": "s6621",
+        "title": "TUTTO",
+        "artist": "Ultimo",
+        "blended_score": 0.22,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": 26,
+          "kworb": 27
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 4,
+        "rank_history": [
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -13,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
+        "song_id": "s6615",
+        "title": "Una bara per due",
+        "artist": "Tony Boy",
+        "blended_score": 0.353333,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": null,
+          "kworb": 2
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 5,
+        "rank_history": [
+          5
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
+        "song_id": "s6616",
+        "title": "SOTTOGONNA",
+        "artist": "BLANCO",
+        "blended_score": 0.363333,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": null,
+          "kworb": 4
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 6,
+        "rank_history": [
+          6
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 7,
+        "song_id": "s6617",
+        "title": "CANZONE D'AMORE",
+        "artist": "Geolier",
+        "blended_score": 0.363333,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": null,
+          "kworb": 3
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 7,
+        "rank_history": [
+          7
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "blended_score": 0.366667,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 8,
+        "rank_history": [
+          8
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 7,
+        "_synthetic": false
+      },
+      {
+        "rank": 9,
+        "song_id": "s2133",
+        "title": "Canto d’amore (con Marco Mengoni) (w/ Marco Mengoni )",
+        "artist": "Angelina Mango",
+        "blended_score": 0.383333,
+        "source_ranks": {
+          "apple": 26,
+          "shazam": 33,
+          "kworb": 56
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 9,
+        "rank_history": [
+          9
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -7,
+        "_synthetic": false
+      },
+      {
+        "rank": 10,
+        "song_id": "s6620",
+        "title": "2 GIORNI DI FILA (w/ Sfera Ebbasta , ANNA )",
+        "artist": "Geolier",
+        "blended_score": 0.396667,
+        "source_ranks": {
+          "apple": 11,
+          "shazam": null,
+          "kworb": 7
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 10,
+        "rank_history": [
+          10
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 11,
+        "song_id": "s5",
+        "title": "BbY WOW",
+        "artist": "KAROL G, Judeline & rusowsky",
+        "blended_score": 0.4,
+        "source_ranks": {
+          "apple": 10,
+          "shazam": 9,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 11,
+        "rank_history": [
+          11
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 1,
+        "_synthetic": false
+      },
+      {
+        "rank": 12,
+        "song_id": "s3017",
+        "title": "CASINI",
+        "artist": "Marracash & Guè",
+        "blended_score": 0.413333,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": 11,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 12,
+        "rank_history": [
+          12
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 1,
+        "_synthetic": false
+      },
+      {
+        "rank": 13,
+        "song_id": "s6632",
+        "title": "SWAG MUSIC",
+        "artist": "Artie 5ive",
+        "blended_score": 0.45,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": null,
+          "kworb": 6
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 13,
+        "rank_history": [
+          13
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 14,
+        "song_id": "s3023",
+        "title": "Amica (con Madame) (w/ Madame )",
+        "artist": "Annalisa",
+        "blended_score": 0.473333,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": 6,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 14,
+        "rank_history": [
+          14
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 29,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
+        "song_id": "s6634",
+        "title": "QUANTO FORTE TI PENSAVO",
+        "artist": "Madame",
+        "blended_score": 0.493333,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": 107,
+          "kworb": 11
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 15,
+        "rank_history": [
+          15
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -77,
+        "_synthetic": false
+      },
+      {
+        "rank": 16,
+        "song_id": "s6637",
+        "title": "OSSESSIONE (w/ Vito Salamanca )",
+        "artist": "Samurai Jay",
+        "blended_score": 0.493333,
+        "source_ranks": {
+          "apple": 33,
+          "shazam": null,
+          "kworb": 14
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 16,
+        "rank_history": [
+          16
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 17,
+        "song_id": "s6628",
+        "title": "ROMANTICA",
+        "artist": "Ultimo",
+        "blended_score": 0.503333,
+        "source_ranks": {
+          "apple": 22,
+          "shazam": null,
+          "kworb": 28
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 17,
+        "rank_history": [
+          17
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 18,
+        "song_id": "s6641",
+        "title": "Genova e Napoli",
+        "artist": "Alfa & Gigi D'Alessio",
+        "blended_score": 0.506667,
+        "source_ranks": {
+          "apple": 38,
+          "shazam": 13,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 18,
+        "rank_history": [
+          18
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 25,
+        "_synthetic": false
+      },
+      {
+        "rank": 19,
+        "song_id": "s6629",
+        "title": "Bugie",
+        "artist": "Shiva",
+        "blended_score": 0.513333,
+        "source_ranks": {
+          "apple": 23,
+          "shazam": 121,
+          "kworb": 10
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 19,
+        "rank_history": [
+          19
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -98,
+        "_synthetic": false
+      },
+      {
+        "rank": 20,
+        "song_id": "s6639",
+        "title": "DAVVERODAVVERO",
+        "artist": "Artie 5ive",
+        "blended_score": 0.513333,
+        "source_ranks": {
+          "apple": 36,
+          "shazam": null,
+          "kworb": 17
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 20,
+        "rank_history": [
+          20
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 21,
+        "song_id": "s1216",
+        "title": "LA GRACIOSA",
+        "artist": "Quevedo & Elvis Crespo",
+        "blended_score": 0.533333,
+        "source_ranks": {
+          "apple": 14,
+          "shazam": 45,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 21,
+        "rank_history": [
+          21
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -31,
+        "_synthetic": false
+      },
+      {
+        "rank": 22,
+        "song_id": "s6636",
+        "title": "Freedom",
+        "artist": "22simba",
+        "blended_score": 0.573333,
+        "source_ranks": {
+          "apple": 32,
+          "shazam": null,
+          "kworb": 39
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 22,
+        "rank_history": [
+          22
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 23,
+        "song_id": "s6638",
+        "title": "WHITE GIRL WASTED",
+        "artist": "ANNA",
+        "blended_score": 0.58,
+        "source_ranks": {
+          "apple": 34,
+          "shazam": 89,
+          "kworb": 51
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 23,
+        "rank_history": [
+          23
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -55,
+        "_synthetic": false
+      },
+      {
+        "rank": 24,
+        "song_id": "s6644",
+        "title": "Miria",
+        "artist": "22simba",
+        "blended_score": 0.58,
+        "source_ranks": {
+          "apple": 41,
+          "shazam": null,
+          "kworb": 32
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 24,
+        "rank_history": [
+          24
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
+        "song_id": "s6657",
+        "title": "Goya (feat. Pinguini Tattici Nucleari)",
+        "artist": "Fabri Fibra",
+        "blended_score": 0.583333,
+        "source_ranks": {
+          "apple": 58,
+          "shazam": 16,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 25,
+        "rank_history": [
+          25
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 42,
+        "_synthetic": false
+      },
+      {
+        "rank": 26,
+        "song_id": "s6625",
+        "title": "Ne vale la pena",
+        "artist": "22simba & Sayf",
+        "blended_score": 0.596667,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": 59,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 26,
+        "rank_history": [
+          26
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -40,
+        "_synthetic": false
+      },
+      {
+        "rank": 27,
+        "song_id": "s6642",
+        "title": "DALE (w/ Frezza , R3versal , G.Mineiro )",
+        "artist": "Yung Snapp",
+        "blended_score": 0.603333,
+        "source_ranks": {
+          "apple": 39,
+          "shazam": 117,
+          "kworb": 25
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 27,
+        "rank_history": [
+          27
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -78,
+        "_synthetic": false
+      },
+      {
+        "rank": 28,
+        "song_id": "s6633",
+        "title": "FLAMENCO PARANOIA",
+        "artist": "Samurai Jay & Vito Salamanca",
+        "blended_score": 0.616667,
+        "source_ranks": {
+          "apple": 29,
+          "shazam": 55,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 28,
+        "rank_history": [
+          28
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -26,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
+        "song_id": "s6622",
+        "title": "LA TESTA GIRA",
+        "artist": "Fred De Palma, Anitta & Emis Killa",
+        "blended_score": 0.623333,
+        "source_ranks": {
+          "apple": 15,
+          "shazam": 71,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 29,
+        "rank_history": [
+          29
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -56,
+        "_synthetic": false
+      },
+      {
+        "rank": 30,
+        "song_id": "s6650",
+        "title": "ARCOBALENO (w/ Anuel AA )",
+        "artist": "Geolier",
+        "blended_score": 0.623333,
+        "source_ranks": {
+          "apple": 48,
+          "shazam": null,
+          "kworb": 38
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 30,
+        "rank_history": [
+          30
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 31,
+        "song_id": "s6658",
+        "title": "L'Amore Non Mi Basta",
+        "artist": "Emma",
+        "blended_score": 0.656667,
+        "source_ranks": {
+          "apple": 59,
+          "shazam": null,
+          "kworb": 37
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 31,
+        "rank_history": [
+          31
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 32,
+        "song_id": "s767",
+        "title": "Talk To You (ft. 54 Ultra) (w/ 54 Ultra )",
+        "artist": "ANOTR",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 63,
+          "shazam": null,
+          "kworb": 41
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 32,
+        "rank_history": [
+          32
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 33,
+        "song_id": "s6640",
+        "title": "Provinciali",
+        "artist": "22simba",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 37,
+          "shazam": null,
+          "kworb": 67
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 33,
+        "rank_history": [
+          33
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 34,
+        "song_id": "s524",
+        "title": "My Body Isn't Ready",
+        "artist": "sombr",
+        "blended_score": 0.69,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 5,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 34,
+        "rank_history": [
+          34
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 35,
+        "song_id": "s6646",
+        "title": "2 passi dal cielo non uno in più",
+        "artist": "22simba",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": 43,
+          "shazam": null,
+          "kworb": 64
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 35,
+        "rank_history": [
+          35
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 36,
+        "song_id": "s6618",
+        "title": "Bad Bad Bad",
+        "artist": "Shiva & Geolier",
+        "blended_score": 0.696667,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 36,
+        "rank_history": [
+          36
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s6619",
+        "title": "Da Dio",
+        "artist": "Bresh",
+        "blended_score": 0.696667,
+        "source_ranks": {
+          "apple": 9,
+          "shazam": 192,
+          "kworb": 8
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 37,
+        "rank_history": [
+          37
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -183,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
+        "song_id": "s6692",
+        "title": "Serenamente",
+        "artist": "Juli & Bresh",
+        "blended_score": 0.696667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 7,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 38,
+        "rank_history": [
+          38
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 39,
+        "song_id": "s988",
+        "title": "Daa",
+        "artist": "Reefer Tym",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 8,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 39,
+        "rank_history": [
+          39
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 40,
+        "song_id": "s282",
+        "title": "Patient Zero",
+        "artist": "Taylor Swift",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": 16,
+          "shazam": null,
+          "kworb": 95
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 40,
+        "rank_history": [
+          40
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 41,
+        "song_id": "s750",
+        "title": "BAILE INoLVIDABLE",
+        "artist": "Bad Bunny",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": 51,
+          "shazam": null,
+          "kworb": 60
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 41,
+        "rank_history": [
+          41
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 42,
+        "song_id": "s6693",
+        "title": "DEDICA",
+        "artist": "Ernia",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 10,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 42,
+        "rank_history": [
+          42
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 43,
+        "song_id": "s2042",
+        "title": "Wo, man (Edit)",
+        "artist": "Peggy Gou & Ayra Starr",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 12,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 43,
+        "rank_history": [
+          43
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 44,
+        "song_id": "s6758",
+        "title": "Bad Bad Bad (w/ Geolier )",
+        "artist": "Shiva",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 12
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 44,
+        "rank_history": [
+          44
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 45,
+        "song_id": "s6759",
+        "title": "AYAYAY (w/ DYSTINCT )",
+        "artist": "Sfera Ebbasta",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 13
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 45,
+        "rank_history": [
+          45
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 46,
+        "song_id": "s6659",
+        "title": "Agitare coca cola",
+        "artist": "Tommaso Paradiso",
+        "blended_score": 0.723333,
+        "source_ranks": {
+          "apple": 60,
+          "shazam": 56,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 46,
+        "rank_history": [
+          46
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 4,
+        "_synthetic": false
+      },
+      {
+        "rank": 47,
+        "song_id": "s6694",
+        "title": "Che Bella Vita (con Angelina Mango)",
+        "artist": "ARIETE",
+        "blended_score": 0.723333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 15,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 47,
+        "rank_history": [
+          47
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s6760",
+        "title": "LA TESTA GIRA (w/ Anitta , Emis Killa )",
+        "artist": "Fred De Palma",
+        "blended_score": 0.723333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 15
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 48,
+        "rank_history": [
+          48
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s6761",
+        "title": "Ogni Male",
+        "artist": "Capo Plaza",
+        "blended_score": 0.726667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 16
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 49,
+        "rank_history": [
+          49
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s1",
+        "title": "Great Expectation",
+        "artist": "SIENNA SPIRO",
+        "blended_score": 0.73,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 17,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 50,
+        "rank_history": [
+          50
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      }
+    ]
+  },
+  "hero": {
+    "rank": 1,
+    "song_id": "s3005",
+    "title": "Lontano",
+    "artist": "Sfera Ebbasta",
+    "blended_score": 0.02,
+    "source_ranks": {
+      "apple": 1,
+      "shazam": 4,
+      "kworb": 1
+    },
+    "movement": null,
+    "is_new": true,
+    "is_reentry": false,
+    "weeks_on_chart": 1,
+    "peak_rank": 1,
+    "rank_history": [
+      1
+    ],
+    "source_overlap": 3,
+    "sources_present": [
+      "apple",
+      "shazam",
+      "kworb"
+    ],
+    "rise_velocity": null,
+    "apple_shazam_gap": -3,
+    "_synthetic": false
+  },
+  "sections": {
+    "newcomers": [
+      {
+        "rank": 1,
+        "song_id": "s3005",
+        "title": "Lontano",
+        "artist": "Sfera Ebbasta",
+        "blended_score": 0.02,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 4,
+          "kworb": 1
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 1,
+        "rank_history": [
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -3,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
+        "song_id": "s2121",
+        "title": "Disfruto",
+        "artist": "Carla Morrison",
+        "blended_score": 0.056667,
+        "source_ranks": {
+          "apple": 6,
+          "shazam": 2,
+          "kworb": 9
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 2,
+        "rank_history": [
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 4,
+        "_synthetic": false
+      },
+      {
+        "rank": 3,
+        "song_id": "s6614",
+        "title": "PER NOI (w/ Achille Lauro )",
+        "artist": "Geolier",
+        "blended_score": 0.07,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": 14,
+          "kworb": 5
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 3,
+        "rank_history": [
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -12,
+        "_synthetic": false
+      },
+      {
+        "rank": 4,
+        "song_id": "s6621",
+        "title": "TUTTO",
+        "artist": "Ultimo",
+        "blended_score": 0.22,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": 26,
+          "kworb": 27
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 4,
+        "rank_history": [
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -13,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
+        "song_id": "s6615",
+        "title": "Una bara per due",
+        "artist": "Tony Boy",
+        "blended_score": 0.353333,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": null,
+          "kworb": 2
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 5,
+        "rank_history": [
+          5
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
+        "song_id": "s6616",
+        "title": "SOTTOGONNA",
+        "artist": "BLANCO",
+        "blended_score": 0.363333,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": null,
+          "kworb": 4
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 6,
+        "rank_history": [
+          6
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 7,
+        "song_id": "s6617",
+        "title": "CANZONE D'AMORE",
+        "artist": "Geolier",
+        "blended_score": 0.363333,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": null,
+          "kworb": 3
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 7,
+        "rank_history": [
+          7
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "blended_score": 0.366667,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 8,
+        "rank_history": [
+          8
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 7,
+        "_synthetic": false
+      }
+    ],
+    "droppers": [],
+    "long_runners": [
+      {
+        "rank": 1,
+        "song_id": "s3005",
+        "title": "Lontano",
+        "artist": "Sfera Ebbasta",
+        "blended_score": 0.02,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 4,
+          "kworb": 1
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 1,
+        "rank_history": [
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -3,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
+        "song_id": "s2121",
+        "title": "Disfruto",
+        "artist": "Carla Morrison",
+        "blended_score": 0.056667,
+        "source_ranks": {
+          "apple": 6,
+          "shazam": 2,
+          "kworb": 9
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 2,
+        "rank_history": [
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 4,
+        "_synthetic": false
+      },
+      {
+        "rank": 3,
+        "song_id": "s6614",
+        "title": "PER NOI (w/ Achille Lauro )",
+        "artist": "Geolier",
+        "blended_score": 0.07,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": 14,
+          "kworb": 5
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 3,
+        "rank_history": [
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -12,
+        "_synthetic": false
+      },
+      {
+        "rank": 4,
+        "song_id": "s6621",
+        "title": "TUTTO",
+        "artist": "Ultimo",
+        "blended_score": 0.22,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": 26,
+          "kworb": 27
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 4,
+        "rank_history": [
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -13,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
+        "song_id": "s6615",
+        "title": "Una bara per due",
+        "artist": "Tony Boy",
+        "blended_score": 0.353333,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": null,
+          "kworb": 2
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 5,
+        "rank_history": [
+          5
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
+        "song_id": "s6616",
+        "title": "SOTTOGONNA",
+        "artist": "BLANCO",
+        "blended_score": 0.363333,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": null,
+          "kworb": 4
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 6,
+        "rank_history": [
+          6
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 7,
+        "song_id": "s6617",
+        "title": "CANZONE D'AMORE",
+        "artist": "Geolier",
+        "blended_score": 0.363333,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": null,
+          "kworb": 3
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 7,
+        "rank_history": [
+          7
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "blended_score": 0.366667,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 8,
+        "rank_history": [
+          8
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 7,
+        "_synthetic": false
+      }
+    ],
+    "dominant_artists": [
+      {
+        "artist": "Geolier",
+        "song_count": 4,
+        "best_rank": 3
+      },
+      {
+        "artist": "22simba",
+        "song_count": 4,
+        "best_rank": 22
+      },
+      {
+        "artist": "Sfera Ebbasta",
+        "song_count": 2,
+        "best_rank": 1
+      },
+      {
+        "artist": "Ultimo",
+        "song_count": 2,
+        "best_rank": 4
+      },
+      {
+        "artist": "Artie 5ive",
+        "song_count": 2,
+        "best_rank": 13
+      },
+      {
+        "artist": "Shiva",
+        "song_count": 2,
+        "best_rank": 19
+      }
+    ]
+  },
+  "songs_index": [
+    {
+      "song_id": "s3005",
+      "title": "Lontano",
+      "artist": "Sfera Ebbasta",
+      "weeks_on_chart": 1,
+      "peak_rank": 1,
+      "latest_rank": 1,
+      "rank_history": [
+        1
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 1
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2121",
+      "title": "Disfruto",
+      "artist": "Carla Morrison",
+      "weeks_on_chart": 1,
+      "peak_rank": 2,
+      "latest_rank": 2,
+      "rank_history": [
+        2
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 2
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6614",
+      "title": "PER NOI (w/ Achille Lauro )",
+      "artist": "Geolier",
+      "weeks_on_chart": 1,
+      "peak_rank": 3,
+      "latest_rank": 3,
+      "rank_history": [
+        3
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 3
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6621",
+      "title": "TUTTO",
+      "artist": "Ultimo",
+      "weeks_on_chart": 1,
+      "peak_rank": 4,
+      "latest_rank": 4,
+      "rank_history": [
+        4
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 4
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6615",
+      "title": "Una bara per due",
+      "artist": "Tony Boy",
+      "weeks_on_chart": 1,
+      "peak_rank": 5,
+      "latest_rank": 5,
+      "rank_history": [
+        5
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 5
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6616",
+      "title": "SOTTOGONNA",
+      "artist": "BLANCO",
+      "weeks_on_chart": 1,
+      "peak_rank": 6,
+      "latest_rank": 6,
+      "rank_history": [
+        6
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 6
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6617",
+      "title": "CANZONE D'AMORE",
+      "artist": "Geolier",
+      "weeks_on_chart": 1,
+      "peak_rank": 7,
+      "latest_rank": 7,
+      "rank_history": [
+        7
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 7
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s16",
+      "title": "Movin' To The Sun",
+      "artist": "HUGEL, Imael Angel & Ultra Naté",
+      "weeks_on_chart": 1,
+      "peak_rank": 8,
+      "latest_rank": 8,
+      "rank_history": [
+        8
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 8
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2133",
+      "title": "Canto d’amore (con Marco Mengoni) (w/ Marco Mengoni )",
+      "artist": "Angelina Mango",
+      "weeks_on_chart": 1,
+      "peak_rank": 9,
+      "latest_rank": 9,
+      "rank_history": [
+        9
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 9
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6620",
+      "title": "2 GIORNI DI FILA (w/ Sfera Ebbasta , ANNA )",
+      "artist": "Geolier",
+      "weeks_on_chart": 1,
+      "peak_rank": 10,
+      "latest_rank": 10,
+      "rank_history": [
+        10
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 10
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5",
+      "title": "BbY WOW",
+      "artist": "KAROL G, Judeline & rusowsky",
+      "weeks_on_chart": 1,
+      "peak_rank": 11,
+      "latest_rank": 11,
+      "rank_history": [
+        11
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 11
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3017",
+      "title": "CASINI",
+      "artist": "Marracash & Guè",
+      "weeks_on_chart": 1,
+      "peak_rank": 12,
+      "latest_rank": 12,
+      "rank_history": [
+        12
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 12
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6632",
+      "title": "SWAG MUSIC",
+      "artist": "Artie 5ive",
+      "weeks_on_chart": 1,
+      "peak_rank": 13,
+      "latest_rank": 13,
+      "rank_history": [
+        13
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 13
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3023",
+      "title": "Amica (con Madame) (w/ Madame )",
+      "artist": "Annalisa",
+      "weeks_on_chart": 1,
+      "peak_rank": 14,
+      "latest_rank": 14,
+      "rank_history": [
+        14
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6634",
+      "title": "QUANTO FORTE TI PENSAVO",
+      "artist": "Madame",
+      "weeks_on_chart": 1,
+      "peak_rank": 15,
+      "latest_rank": 15,
+      "rank_history": [
+        15
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6637",
+      "title": "OSSESSIONE (w/ Vito Salamanca )",
+      "artist": "Samurai Jay",
+      "weeks_on_chart": 1,
+      "peak_rank": 16,
+      "latest_rank": 16,
+      "rank_history": [
+        16
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 16
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6628",
+      "title": "ROMANTICA",
+      "artist": "Ultimo",
+      "weeks_on_chart": 1,
+      "peak_rank": 17,
+      "latest_rank": 17,
+      "rank_history": [
+        17
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 17
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6641",
+      "title": "Genova e Napoli",
+      "artist": "Alfa & Gigi D'Alessio",
+      "weeks_on_chart": 1,
+      "peak_rank": 18,
+      "latest_rank": 18,
+      "rank_history": [
+        18
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 18
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6629",
+      "title": "Bugie",
+      "artist": "Shiva",
+      "weeks_on_chart": 1,
+      "peak_rank": 19,
+      "latest_rank": 19,
+      "rank_history": [
+        19
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 19
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6639",
+      "title": "DAVVERODAVVERO",
+      "artist": "Artie 5ive",
+      "weeks_on_chart": 1,
+      "peak_rank": 20,
+      "latest_rank": 20,
+      "rank_history": [
+        20
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 20
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1216",
+      "title": "LA GRACIOSA",
+      "artist": "Quevedo & Elvis Crespo",
+      "weeks_on_chart": 1,
+      "peak_rank": 21,
+      "latest_rank": 21,
+      "rank_history": [
+        21
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 21
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6636",
+      "title": "Freedom",
+      "artist": "22simba",
+      "weeks_on_chart": 1,
+      "peak_rank": 22,
+      "latest_rank": 22,
+      "rank_history": [
+        22
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6638",
+      "title": "WHITE GIRL WASTED",
+      "artist": "ANNA",
+      "weeks_on_chart": 1,
+      "peak_rank": 23,
+      "latest_rank": 23,
+      "rank_history": [
+        23
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 23
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6644",
+      "title": "Miria",
+      "artist": "22simba",
+      "weeks_on_chart": 1,
+      "peak_rank": 24,
+      "latest_rank": 24,
+      "rank_history": [
+        24
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6657",
+      "title": "Goya (feat. Pinguini Tattici Nucleari)",
+      "artist": "Fabri Fibra",
+      "weeks_on_chart": 1,
+      "peak_rank": 25,
+      "latest_rank": 25,
+      "rank_history": [
+        25
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 25
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6625",
+      "title": "Ne vale la pena",
+      "artist": "22simba & Sayf",
+      "weeks_on_chart": 1,
+      "peak_rank": 26,
+      "latest_rank": 26,
+      "rank_history": [
+        26
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 26
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6642",
+      "title": "DALE (w/ Frezza , R3versal , G.Mineiro )",
+      "artist": "Yung Snapp",
+      "weeks_on_chart": 1,
+      "peak_rank": 27,
+      "latest_rank": 27,
+      "rank_history": [
+        27
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 27
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6633",
+      "title": "FLAMENCO PARANOIA",
+      "artist": "Samurai Jay & Vito Salamanca",
+      "weeks_on_chart": 1,
+      "peak_rank": 28,
+      "latest_rank": 28,
+      "rank_history": [
+        28
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 28
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6622",
+      "title": "LA TESTA GIRA",
+      "artist": "Fred De Palma, Anitta & Emis Killa",
+      "weeks_on_chart": 1,
+      "peak_rank": 29,
+      "latest_rank": 29,
+      "rank_history": [
+        29
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 29
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6650",
+      "title": "ARCOBALENO (w/ Anuel AA )",
+      "artist": "Geolier",
+      "weeks_on_chart": 1,
+      "peak_rank": 30,
+      "latest_rank": 30,
+      "rank_history": [
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 30
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6658",
+      "title": "L'Amore Non Mi Basta",
+      "artist": "Emma",
+      "weeks_on_chart": 1,
+      "peak_rank": 31,
+      "latest_rank": 31,
+      "rank_history": [
+        31
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 31
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s767",
+      "title": "Talk To You (ft. 54 Ultra) (w/ 54 Ultra )",
+      "artist": "ANOTR",
+      "weeks_on_chart": 1,
+      "peak_rank": 32,
+      "latest_rank": 32,
+      "rank_history": [
+        32
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 32
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6640",
+      "title": "Provinciali",
+      "artist": "22simba",
+      "weeks_on_chart": 1,
+      "peak_rank": 33,
+      "latest_rank": 33,
+      "rank_history": [
+        33
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 33
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s524",
+      "title": "My Body Isn't Ready",
+      "artist": "sombr",
+      "weeks_on_chart": 1,
+      "peak_rank": 34,
+      "latest_rank": 34,
+      "rank_history": [
+        34
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 34
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6646",
+      "title": "2 passi dal cielo non uno in più",
+      "artist": "22simba",
+      "weeks_on_chart": 1,
+      "peak_rank": 35,
+      "latest_rank": 35,
+      "rank_history": [
+        35
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 35
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6618",
+      "title": "Bad Bad Bad",
+      "artist": "Shiva & Geolier",
+      "weeks_on_chart": 1,
+      "peak_rank": 36,
+      "latest_rank": 36,
+      "rank_history": [
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 36
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6619",
+      "title": "Da Dio",
+      "artist": "Bresh",
+      "weeks_on_chart": 1,
+      "peak_rank": 37,
+      "latest_rank": 37,
+      "rank_history": [
+        37
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 37
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6692",
+      "title": "Serenamente",
+      "artist": "Juli & Bresh",
+      "weeks_on_chart": 1,
+      "peak_rank": 38,
+      "latest_rank": 38,
+      "rank_history": [
+        38
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 38
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s988",
+      "title": "Daa",
+      "artist": "Reefer Tym",
+      "weeks_on_chart": 1,
+      "peak_rank": 39,
+      "latest_rank": 39,
+      "rank_history": [
+        39
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 39
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s282",
+      "title": "Patient Zero",
+      "artist": "Taylor Swift",
+      "weeks_on_chart": 1,
+      "peak_rank": 40,
+      "latest_rank": 40,
+      "rank_history": [
+        40
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 40
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s750",
+      "title": "BAILE INoLVIDABLE",
+      "artist": "Bad Bunny",
+      "weeks_on_chart": 1,
+      "peak_rank": 41,
+      "latest_rank": 41,
+      "rank_history": [
+        41
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 41
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6693",
+      "title": "DEDICA",
+      "artist": "Ernia",
+      "weeks_on_chart": 1,
+      "peak_rank": 42,
+      "latest_rank": 42,
+      "rank_history": [
+        42
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 42
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2042",
+      "title": "Wo, man (Edit)",
+      "artist": "Peggy Gou & Ayra Starr",
+      "weeks_on_chart": 1,
+      "peak_rank": 43,
+      "latest_rank": 43,
+      "rank_history": [
+        43
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 43
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6758",
+      "title": "Bad Bad Bad (w/ Geolier )",
+      "artist": "Shiva",
+      "weeks_on_chart": 1,
+      "peak_rank": 44,
+      "latest_rank": 44,
+      "rank_history": [
+        44
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 44
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6759",
+      "title": "AYAYAY (w/ DYSTINCT )",
+      "artist": "Sfera Ebbasta",
+      "weeks_on_chart": 1,
+      "peak_rank": 45,
+      "latest_rank": 45,
+      "rank_history": [
+        45
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 45
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6659",
+      "title": "Agitare coca cola",
+      "artist": "Tommaso Paradiso",
+      "weeks_on_chart": 1,
+      "peak_rank": 46,
+      "latest_rank": 46,
+      "rank_history": [
+        46
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 46
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6694",
+      "title": "Che Bella Vita (con Angelina Mango)",
+      "artist": "ARIETE",
+      "weeks_on_chart": 1,
+      "peak_rank": 47,
+      "latest_rank": 47,
+      "rank_history": [
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 47
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6760",
+      "title": "LA TESTA GIRA (w/ Anitta , Emis Killa )",
+      "artist": "Fred De Palma",
+      "weeks_on_chart": 1,
+      "peak_rank": 48,
+      "latest_rank": 48,
+      "rank_history": [
+        48
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 48
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s6761",
+      "title": "Ogni Male",
+      "artist": "Capo Plaza",
+      "weeks_on_chart": 1,
+      "peak_rank": 49,
+      "latest_rank": 49,
+      "rank_history": [
+        49
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 49
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1",
+      "title": "Great Expectation",
+      "artist": "SIENNA SPIRO",
+      "weeks_on_chart": 1,
+      "peak_rank": 50,
+      "latest_rank": 50,
+      "rank_history": [
+        50
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 50
+        }
+      ],
+      "_synthetic": false
+    }
+  ]
+}

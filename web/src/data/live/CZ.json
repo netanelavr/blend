@@ -1,0 +1,2985 @@
+{
+  "_synthetic": false,
+  "_label": "Live CZ PageBundle from data/charts.sqlite",
+  "country": "CZ",
+  "manifest": {
+    "_synthetic": false,
+    "_label": "Live CZ manifest from SQLite",
+    "generated_at": "2026-10-01T05:50:26+00:00",
+    "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
+    "gate": "LIVE_SQLITE",
+    "country": "CZ",
+    "chart_dates": [
+      "2026-10-01"
+    ],
+    "latest": {
+      "year": 2026,
+      "week": 40,
+      "chart_date": "2026-10-01",
+      "hero_song_id": "s3664"
+    },
+    "blend_formula": {
+      "name": "avg_normalized_ranks",
+      "description": "score=rank/CHART_SIZE if present else PENALTY_RANK/CHART_SIZE; blend=mean(apple,shazam,kworb); sort asc; top 50. DB source 'spotify' mapped to UI 'kworb'.",
+      "chart_size": 100,
+      "penalty_rank": 101,
+      "sources": [
+        "apple",
+        "shazam",
+        "kworb"
+      ],
+      "weights": "equal"
+    }
+  },
+  "latest_week": {
+    "_synthetic": false,
+    "_label": "Live CZ chart from SQLite (2026-10-01)",
+    "country": "CZ",
+    "week": 40,
+    "year": 2026,
+    "week_label": "Week 40",
+    "chart_date": "2026-10-01",
+    "chart_date_display": "1.10.2026",
+    "sources": [
+      "apple",
+      "shazam",
+      "kworb"
+    ],
+    "blend": {
+      "formula": "avg_normalized_ranks",
+      "chart_size": 100,
+      "penalty_rank": 101,
+      "top_n": 50
+    },
+    "chart": [
+      {
+        "rank": 1,
+        "song_id": "s3664",
+        "title": "SuperStar (w/ Dollar Prync )",
+        "artist": "Calin",
+        "blended_score": 0.036667,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 9,
+          "kworb": 1
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 1,
+        "rank_history": [
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -8,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
+        "song_id": "s3668",
+        "title": "Neříkej, co má se stát",
+        "artist": "Ewa Farna",
+        "blended_score": 0.053333,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": 6,
+          "kworb": 5
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 2,
+        "rank_history": [
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -1,
+        "_synthetic": false
+      },
+      {
+        "rank": 3,
+        "song_id": "s161",
+        "title": "Ain't In LA",
+        "artist": "ADÉLA",
+        "blended_score": 0.076667,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": 10,
+          "kworb": 6
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 3,
+        "rank_history": [
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -3,
+        "_synthetic": false
+      },
+      {
+        "rank": 4,
+        "song_id": "s3687",
+        "title": "Jan Koller",
+        "artist": "Mc Kenny",
+        "blended_score": 0.32,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": 61,
+          "kworb": 7
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 4,
+        "rank_history": [
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -33,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
+        "song_id": "s47",
+        "title": "Nicole Kidman",
+        "artist": "ADÉLA",
+        "blended_score": 0.36,
+        "source_ranks": {
+          "apple": 11,
+          "shazam": 76,
+          "kworb": 21
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 5,
+        "rank_history": [
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -65,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
+        "song_id": "s3678",
+        "title": "Balkan Paradise (w/ CA$HANOVA BULHAR )",
+        "artist": "Calin",
+        "blended_score": 0.38,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": 85,
+          "kworb": 10
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 6,
+        "rank_history": [
+          6
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -66,
+        "_synthetic": false
+      },
+      {
+        "rank": 7,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "blended_score": 0.396667,
+        "source_ranks": {
+          "apple": 17,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 7,
+        "rank_history": [
+          7
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 16,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
+        "song_id": "s29",
+        "title": "Self Aware",
+        "artist": "Temper City",
+        "blended_score": 0.406667,
+        "source_ranks": {
+          "apple": 84,
+          "shazam": 11,
+          "kworb": 27
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 8,
+        "rank_history": [
+          8
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 73,
+        "_synthetic": false
+      },
+      {
+        "rank": 9,
+        "song_id": "s3673",
+        "title": "Luana",
+        "artist": "Calin",
+        "blended_score": 0.426667,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": null,
+          "kworb": 15
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 9,
+        "rank_history": [
+          9
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 10,
+        "song_id": "s3680",
+        "title": "Pražský holky",
+        "artist": "Calin",
+        "blended_score": 0.446667,
+        "source_ranks": {
+          "apple": 21,
+          "shazam": null,
+          "kworb": 12
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 10,
+        "rank_history": [
+          10
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 11,
+        "song_id": "s3671",
+        "title": "milujou mě nenávidět",
+        "artist": "Yzomandias",
+        "blended_score": 0.45,
+        "source_ranks": {
+          "apple": 9,
+          "shazam": null,
+          "kworb": 25
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 11,
+        "rank_history": [
+          11
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 12,
+        "song_id": "s98",
+        "title": "The Fate of Ophelia",
+        "artist": "Taylor Swift",
+        "blended_score": 0.46,
+        "source_ranks": {
+          "apple": 44,
+          "shazam": 30,
+          "kworb": 64
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 12,
+        "rank_history": [
+          12
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 14,
+        "_synthetic": false
+      },
+      {
+        "rank": 13,
+        "song_id": "s3689",
+        "title": "KENPACHI&YACHIRU",
+        "artist": "P T K",
+        "blended_score": 0.466667,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": null,
+          "kworb": 9
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 13,
+        "rank_history": [
+          13
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 14,
+        "song_id": "s23",
+        "title": "Training Season (Live from the Royal Albert Hall)",
+        "artist": "Dua Lipa",
+        "blended_score": 0.486667,
+        "source_ranks": {
+          "apple": 47,
+          "shazam": 29,
+          "kworb": 70
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 14,
+        "rank_history": [
+          14
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 18,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
+        "song_id": "s3691",
+        "title": "Rockstar Lifestyle",
+        "artist": "Yzomandias",
+        "blended_score": 0.506667,
+        "source_ranks": {
+          "apple": 32,
+          "shazam": null,
+          "kworb": 19
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 15,
+        "rank_history": [
+          15
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 16,
+        "song_id": "s3681",
+        "title": "Vzpomeneš si?",
+        "artist": "Ewa Farna & Mirai",
+        "blended_score": 0.526667,
+        "source_ranks": {
+          "apple": 22,
+          "shazam": 35,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 16,
+        "rank_history": [
+          16
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -13,
+        "_synthetic": false
+      },
+      {
+        "rank": 17,
+        "song_id": "s42",
+        "title": "STORM II",
+        "artist": "GENER8ION & Yung Lean",
+        "blended_score": 0.54,
+        "source_ranks": {
+          "apple": 56,
+          "shazam": 5,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 17,
+        "rank_history": [
+          17
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 51,
+        "_synthetic": false
+      },
+      {
+        "rank": 18,
+        "song_id": "s2",
+        "title": "Bad Times (Extended Version)",
+        "artist": "Imael Angel",
+        "blended_score": 0.556667,
+        "source_ranks": {
+          "apple": 64,
+          "shazam": 2,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 18,
+        "rank_history": [
+          18
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 62,
+        "_synthetic": false
+      },
+      {
+        "rank": 19,
+        "song_id": "s3682",
+        "title": "máme toho moc",
+        "artist": "Yzomandias",
+        "blended_score": 0.556667,
+        "source_ranks": {
+          "apple": 23,
+          "shazam": null,
+          "kworb": 43
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 19,
+        "rank_history": [
+          19
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 20,
+        "song_id": "s3665",
+        "title": "KURVY V POZORU",
+        "artist": "P T K & Eclipse",
+        "blended_score": 0.58,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": 71,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 20,
+        "rank_history": [
+          20
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -69,
+        "_synthetic": false
+      },
+      {
+        "rank": 21,
+        "song_id": "s94",
+        "title": "Dai Dai",
+        "artist": "Shakira & Burna Boy",
+        "blended_score": 0.59,
+        "source_ranks": {
+          "apple": 45,
+          "shazam": 31,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 21,
+        "rank_history": [
+          21
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 14,
+        "_synthetic": false
+      },
+      {
+        "rank": 22,
+        "song_id": "s3690",
+        "title": "KARMA FOREVER",
+        "artist": "Yzomandias",
+        "blended_score": 0.606667,
+        "source_ranks": {
+          "apple": 31,
+          "shazam": null,
+          "kworb": 50
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 22,
+        "rank_history": [
+          22
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 23,
+        "song_id": "s3696",
+        "title": "Naběhnu na Byt",
+        "artist": "Sanchez22 & NAUME",
+        "blended_score": 0.61,
+        "source_ranks": {
+          "apple": 37,
+          "shazam": 45,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 23,
+        "rank_history": [
+          23
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -8,
+        "_synthetic": false
+      },
+      {
+        "rank": 24,
+        "song_id": "s3694",
+        "title": "strach je malá smrt",
+        "artist": "Yzomandias",
+        "blended_score": 0.626667,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": null,
+          "kworb": 52
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 24,
+        "rank_history": [
+          24
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
+        "song_id": "s3715",
+        "title": "GÔŇO",
+        "artist": "P T K",
+        "blended_score": 0.636667,
+        "source_ranks": {
+          "apple": 61,
+          "shazam": null,
+          "kworb": 29
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 25,
+        "rank_history": [
+          25
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 26,
+        "song_id": "s3719",
+        "title": "HIP THRUST",
+        "artist": "Yzomandias",
+        "blended_score": 0.636667,
+        "source_ranks": {
+          "apple": 70,
+          "shazam": null,
+          "kworb": 20
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 26,
+        "rank_history": [
+          26
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 27,
+        "song_id": "s3716",
+        "title": "TINTED WINDOWS",
+        "artist": "P T K",
+        "blended_score": 0.65,
+        "source_ranks": {
+          "apple": 63,
+          "shazam": null,
+          "kworb": 31
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 27,
+        "rank_history": [
+          27
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 28,
+        "song_id": "s3709",
+        "title": "Vítej mezi náma (w/ STEIN27 )",
+        "artist": "Calin",
+        "blended_score": 0.67,
+        "source_ranks": {
+          "apple": 53,
+          "shazam": null,
+          "kworb": 47
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 28,
+        "rank_history": [
+          28
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
+        "song_id": "s3683",
+        "title": "Až na měsíc (w/ Calin , Hasan , Nik Tendo )",
+        "artist": "Viktor Sheen",
+        "blended_score": 0.676667,
+        "source_ranks": {
+          "apple": 24,
+          "shazam": null,
+          "kworb": 78
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 29,
+        "rank_history": [
+          29
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 30,
+        "song_id": "s3711",
+        "title": "Rozdělený světy",
+        "artist": "Viktor Sheen",
+        "blended_score": 0.68,
+        "source_ranks": {
+          "apple": 55,
+          "shazam": null,
+          "kworb": 48
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 30,
+        "rank_history": [
+          30
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 31,
+        "song_id": "s3802",
+        "title": "KURVY V POZORU (w/ Eclipse )",
+        "artist": "P T K",
+        "blended_score": 0.68,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 2
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 31,
+        "rank_history": [
+          31
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 32,
+        "song_id": "s165",
+        "title": "Beauty And A Beat (w/ Nicki Minaj )",
+        "artist": "Justin Bieber",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 62,
+          "shazam": 98,
+          "kworb": 45
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 32,
+        "rank_history": [
+          32
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -36,
+        "_synthetic": false
+      },
+      {
+        "rank": 33,
+        "song_id": "s3803",
+        "title": "COUPÉ (w/ Sara Rikas )",
+        "artist": "Yzomandias",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 3
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 33,
+        "rank_history": [
+          33
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 34,
+        "song_id": "s34",
+        "title": "Smalltown Boy",
+        "artist": "Bronski Beat",
+        "blended_score": 0.686667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 4,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 34,
+        "rank_history": [
+          34
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 35,
+        "song_id": "s3707",
+        "title": "Na ostří nože",
+        "artist": "Ewa Farna",
+        "blended_score": 0.686667,
+        "source_ranks": {
+          "apple": 51,
+          "shazam": null,
+          "kworb": 54
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 35,
+        "rank_history": [
+          35
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 36,
+        "song_id": "s3804",
+        "title": "thank you based god (w/ Nik Tendo )",
+        "artist": "Yzomandias",
+        "blended_score": 0.686667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 4
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 36,
+        "rank_history": [
+          36
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s3669",
+        "title": "AMAMRAD",
+        "artist": "Yzomandias & Ektor",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": 6,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 37,
+        "rank_history": [
+          37
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
+        "song_id": "s19",
+        "title": "Purple Rain",
+        "artist": "Prince & The Revolution",
+        "blended_score": 0.696667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 7,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 38,
+        "rank_history": [
+          38
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 39,
+        "song_id": "s524",
+        "title": "My Body Isn't Ready",
+        "artist": "sombr",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 8,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 39,
+        "rank_history": [
+          39
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 40,
+        "song_id": "s3670",
+        "title": "french tip nails",
+        "artist": "Yzomandias, Calin, Luca Brassi10x & Raphael",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 40,
+        "rank_history": [
+          40
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 41,
+        "song_id": "s3805",
+        "title": "POČKEJ w8 (w/ Nik Tendo )",
+        "artist": "Yzomandias",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 8
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 41,
+        "rank_history": [
+          41
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 42,
+        "song_id": "s3727",
+        "title": "Toulavej pes",
+        "artist": "STEIN27",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": 80,
+          "shazam": null,
+          "kworb": 30
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 42,
+        "rank_history": [
+          42
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 43,
+        "song_id": "s3672",
+        "title": "dřív bylo líp",
+        "artist": "Yzomandias & Viktor Sheen",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": 10,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 43,
+        "rank_history": [
+          43
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 44,
+        "song_id": "s3677",
+        "title": "Pistácie (feat. Sofian Medjmedj)",
+        "artist": "Calin",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": 18,
+          "shazam": 93,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 44,
+        "rank_history": [
+          44
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -75,
+        "_synthetic": false
+      },
+      {
+        "rank": 45,
+        "song_id": "s3806",
+        "title": "AMAMRAD (w/ Ektor )",
+        "artist": "Yzomandias",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 11
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 45,
+        "rank_history": [
+          45
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 46,
+        "song_id": "s3737",
+        "title": "Dai Dai (Clean Bandit Remix)",
+        "artist": "Shakira, Burna Boy & Clean Bandit",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 12,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 46,
+        "rank_history": [
+          46
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 47,
+        "song_id": "s673",
+        "title": "Talking Body",
+        "artist": "Tove Lo",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": 92,
+          "shazam": 70,
+          "kworb": 53
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 47,
+        "rank_history": [
+          47
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 22,
+        "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s827",
+        "title": "Sad Girls",
+        "artist": "Bebe Rexha & David Guetta",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 13,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 48,
+        "rank_history": [
+          48
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s3674",
+        "title": "WTF",
+        "artist": "Yzomandias & P T K",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 49,
+        "rank_history": [
+          49
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s3807",
+        "title": "french tip nails (w/ Calin , Luca Brassi10x , Raphael , NobodyListen )",
+        "artist": "Yzomandias",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 13
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 50,
+        "rank_history": [
+          50
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      }
+    ]
+  },
+  "hero": {
+    "rank": 1,
+    "song_id": "s3664",
+    "title": "SuperStar (w/ Dollar Prync )",
+    "artist": "Calin",
+    "blended_score": 0.036667,
+    "source_ranks": {
+      "apple": 1,
+      "shazam": 9,
+      "kworb": 1
+    },
+    "movement": null,
+    "is_new": true,
+    "is_reentry": false,
+    "weeks_on_chart": 1,
+    "peak_rank": 1,
+    "rank_history": [
+      1
+    ],
+    "source_overlap": 3,
+    "sources_present": [
+      "apple",
+      "shazam",
+      "kworb"
+    ],
+    "rise_velocity": null,
+    "apple_shazam_gap": -8,
+    "_synthetic": false
+  },
+  "sections": {
+    "newcomers": [
+      {
+        "rank": 1,
+        "song_id": "s3664",
+        "title": "SuperStar (w/ Dollar Prync )",
+        "artist": "Calin",
+        "blended_score": 0.036667,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 9,
+          "kworb": 1
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 1,
+        "rank_history": [
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -8,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
+        "song_id": "s3668",
+        "title": "Neříkej, co má se stát",
+        "artist": "Ewa Farna",
+        "blended_score": 0.053333,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": 6,
+          "kworb": 5
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 2,
+        "rank_history": [
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -1,
+        "_synthetic": false
+      },
+      {
+        "rank": 3,
+        "song_id": "s161",
+        "title": "Ain't In LA",
+        "artist": "ADÉLA",
+        "blended_score": 0.076667,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": 10,
+          "kworb": 6
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 3,
+        "rank_history": [
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -3,
+        "_synthetic": false
+      },
+      {
+        "rank": 4,
+        "song_id": "s3687",
+        "title": "Jan Koller",
+        "artist": "Mc Kenny",
+        "blended_score": 0.32,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": 61,
+          "kworb": 7
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 4,
+        "rank_history": [
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -33,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
+        "song_id": "s47",
+        "title": "Nicole Kidman",
+        "artist": "ADÉLA",
+        "blended_score": 0.36,
+        "source_ranks": {
+          "apple": 11,
+          "shazam": 76,
+          "kworb": 21
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 5,
+        "rank_history": [
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -65,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
+        "song_id": "s3678",
+        "title": "Balkan Paradise (w/ CA$HANOVA BULHAR )",
+        "artist": "Calin",
+        "blended_score": 0.38,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": 85,
+          "kworb": 10
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 6,
+        "rank_history": [
+          6
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -66,
+        "_synthetic": false
+      },
+      {
+        "rank": 7,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "blended_score": 0.396667,
+        "source_ranks": {
+          "apple": 17,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 7,
+        "rank_history": [
+          7
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 16,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
+        "song_id": "s29",
+        "title": "Self Aware",
+        "artist": "Temper City",
+        "blended_score": 0.406667,
+        "source_ranks": {
+          "apple": 84,
+          "shazam": 11,
+          "kworb": 27
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 8,
+        "rank_history": [
+          8
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 73,
+        "_synthetic": false
+      }
+    ],
+    "droppers": [],
+    "long_runners": [
+      {
+        "rank": 1,
+        "song_id": "s3664",
+        "title": "SuperStar (w/ Dollar Prync )",
+        "artist": "Calin",
+        "blended_score": 0.036667,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 9,
+          "kworb": 1
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 1,
+        "rank_history": [
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -8,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
+        "song_id": "s3668",
+        "title": "Neříkej, co má se stát",
+        "artist": "Ewa Farna",
+        "blended_score": 0.053333,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": 6,
+          "kworb": 5
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 2,
+        "rank_history": [
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -1,
+        "_synthetic": false
+      },
+      {
+        "rank": 3,
+        "song_id": "s161",
+        "title": "Ain't In LA",
+        "artist": "ADÉLA",
+        "blended_score": 0.076667,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": 10,
+          "kworb": 6
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 3,
+        "rank_history": [
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -3,
+        "_synthetic": false
+      },
+      {
+        "rank": 4,
+        "song_id": "s3687",
+        "title": "Jan Koller",
+        "artist": "Mc Kenny",
+        "blended_score": 0.32,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": 61,
+          "kworb": 7
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 4,
+        "rank_history": [
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -33,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
+        "song_id": "s47",
+        "title": "Nicole Kidman",
+        "artist": "ADÉLA",
+        "blended_score": 0.36,
+        "source_ranks": {
+          "apple": 11,
+          "shazam": 76,
+          "kworb": 21
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 5,
+        "rank_history": [
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -65,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
+        "song_id": "s3678",
+        "title": "Balkan Paradise (w/ CA$HANOVA BULHAR )",
+        "artist": "Calin",
+        "blended_score": 0.38,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": 85,
+          "kworb": 10
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 6,
+        "rank_history": [
+          6
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -66,
+        "_synthetic": false
+      },
+      {
+        "rank": 7,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "blended_score": 0.396667,
+        "source_ranks": {
+          "apple": 17,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 7,
+        "rank_history": [
+          7
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 16,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
+        "song_id": "s29",
+        "title": "Self Aware",
+        "artist": "Temper City",
+        "blended_score": 0.406667,
+        "source_ranks": {
+          "apple": 84,
+          "shazam": 11,
+          "kworb": 27
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 8,
+        "rank_history": [
+          8
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 73,
+        "_synthetic": false
+      }
+    ],
+    "dominant_artists": [
+      {
+        "artist": "Yzomandias",
+        "song_count": 11,
+        "best_rank": 11
+      },
+      {
+        "artist": "Calin",
+        "song_count": 6,
+        "best_rank": 1
+      },
+      {
+        "artist": "P T K",
+        "song_count": 4,
+        "best_rank": 13
+      },
+      {
+        "artist": "Ewa Farna",
+        "song_count": 2,
+        "best_rank": 2
+      },
+      {
+        "artist": "ADÉLA",
+        "song_count": 2,
+        "best_rank": 3
+      },
+      {
+        "artist": "Viktor Sheen",
+        "song_count": 2,
+        "best_rank": 29
+      }
+    ]
+  },
+  "songs_index": [
+    {
+      "song_id": "s3664",
+      "title": "SuperStar (w/ Dollar Prync )",
+      "artist": "Calin",
+      "weeks_on_chart": 1,
+      "peak_rank": 1,
+      "latest_rank": 1,
+      "rank_history": [
+        1
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 1
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3668",
+      "title": "Neříkej, co má se stát",
+      "artist": "Ewa Farna",
+      "weeks_on_chart": 1,
+      "peak_rank": 2,
+      "latest_rank": 2,
+      "rank_history": [
+        2
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 2
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s161",
+      "title": "Ain't In LA",
+      "artist": "ADÉLA",
+      "weeks_on_chart": 1,
+      "peak_rank": 3,
+      "latest_rank": 3,
+      "rank_history": [
+        3
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 3
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3687",
+      "title": "Jan Koller",
+      "artist": "Mc Kenny",
+      "weeks_on_chart": 1,
+      "peak_rank": 4,
+      "latest_rank": 4,
+      "rank_history": [
+        4
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 4
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s47",
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
+      "weeks_on_chart": 1,
+      "peak_rank": 5,
+      "latest_rank": 5,
+      "rank_history": [
+        5
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 5
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3678",
+      "title": "Balkan Paradise (w/ CA$HANOVA BULHAR )",
+      "artist": "Calin",
+      "weeks_on_chart": 1,
+      "peak_rank": 6,
+      "latest_rank": 6,
+      "rank_history": [
+        6
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 6
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s16",
+      "title": "Movin' To The Sun",
+      "artist": "HUGEL, Imael Angel & Ultra Naté",
+      "weeks_on_chart": 1,
+      "peak_rank": 7,
+      "latest_rank": 7,
+      "rank_history": [
+        7
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 7
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s29",
+      "title": "Self Aware",
+      "artist": "Temper City",
+      "weeks_on_chart": 1,
+      "peak_rank": 8,
+      "latest_rank": 8,
+      "rank_history": [
+        8
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 8
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3673",
+      "title": "Luana",
+      "artist": "Calin",
+      "weeks_on_chart": 1,
+      "peak_rank": 9,
+      "latest_rank": 9,
+      "rank_history": [
+        9
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 9
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3680",
+      "title": "Pražský holky",
+      "artist": "Calin",
+      "weeks_on_chart": 1,
+      "peak_rank": 10,
+      "latest_rank": 10,
+      "rank_history": [
+        10
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 10
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3671",
+      "title": "milujou mě nenávidět",
+      "artist": "Yzomandias",
+      "weeks_on_chart": 1,
+      "peak_rank": 11,
+      "latest_rank": 11,
+      "rank_history": [
+        11
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 11
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s98",
+      "title": "The Fate of Ophelia",
+      "artist": "Taylor Swift",
+      "weeks_on_chart": 1,
+      "peak_rank": 12,
+      "latest_rank": 12,
+      "rank_history": [
+        12
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 12
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3689",
+      "title": "KENPACHI&YACHIRU",
+      "artist": "P T K",
+      "weeks_on_chart": 1,
+      "peak_rank": 13,
+      "latest_rank": 13,
+      "rank_history": [
+        13
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 13
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s23",
+      "title": "Training Season (Live from the Royal Albert Hall)",
+      "artist": "Dua Lipa",
+      "weeks_on_chart": 1,
+      "peak_rank": 14,
+      "latest_rank": 14,
+      "rank_history": [
+        14
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3691",
+      "title": "Rockstar Lifestyle",
+      "artist": "Yzomandias",
+      "weeks_on_chart": 1,
+      "peak_rank": 15,
+      "latest_rank": 15,
+      "rank_history": [
+        15
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3681",
+      "title": "Vzpomeneš si?",
+      "artist": "Ewa Farna & Mirai",
+      "weeks_on_chart": 1,
+      "peak_rank": 16,
+      "latest_rank": 16,
+      "rank_history": [
+        16
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 16
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s42",
+      "title": "STORM II",
+      "artist": "GENER8ION & Yung Lean",
+      "weeks_on_chart": 1,
+      "peak_rank": 17,
+      "latest_rank": 17,
+      "rank_history": [
+        17
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 17
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2",
+      "title": "Bad Times (Extended Version)",
+      "artist": "Imael Angel",
+      "weeks_on_chart": 1,
+      "peak_rank": 18,
+      "latest_rank": 18,
+      "rank_history": [
+        18
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 18
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3682",
+      "title": "máme toho moc",
+      "artist": "Yzomandias",
+      "weeks_on_chart": 1,
+      "peak_rank": 19,
+      "latest_rank": 19,
+      "rank_history": [
+        19
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 19
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3665",
+      "title": "KURVY V POZORU",
+      "artist": "P T K & Eclipse",
+      "weeks_on_chart": 1,
+      "peak_rank": 20,
+      "latest_rank": 20,
+      "rank_history": [
+        20
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 20
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s94",
+      "title": "Dai Dai",
+      "artist": "Shakira & Burna Boy",
+      "weeks_on_chart": 1,
+      "peak_rank": 21,
+      "latest_rank": 21,
+      "rank_history": [
+        21
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 21
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3690",
+      "title": "KARMA FOREVER",
+      "artist": "Yzomandias",
+      "weeks_on_chart": 1,
+      "peak_rank": 22,
+      "latest_rank": 22,
+      "rank_history": [
+        22
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3696",
+      "title": "Naběhnu na Byt",
+      "artist": "Sanchez22 & NAUME",
+      "weeks_on_chart": 1,
+      "peak_rank": 23,
+      "latest_rank": 23,
+      "rank_history": [
+        23
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 23
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3694",
+      "title": "strach je malá smrt",
+      "artist": "Yzomandias",
+      "weeks_on_chart": 1,
+      "peak_rank": 24,
+      "latest_rank": 24,
+      "rank_history": [
+        24
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3715",
+      "title": "GÔŇO",
+      "artist": "P T K",
+      "weeks_on_chart": 1,
+      "peak_rank": 25,
+      "latest_rank": 25,
+      "rank_history": [
+        25
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 25
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3719",
+      "title": "HIP THRUST",
+      "artist": "Yzomandias",
+      "weeks_on_chart": 1,
+      "peak_rank": 26,
+      "latest_rank": 26,
+      "rank_history": [
+        26
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 26
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3716",
+      "title": "TINTED WINDOWS",
+      "artist": "P T K",
+      "weeks_on_chart": 1,
+      "peak_rank": 27,
+      "latest_rank": 27,
+      "rank_history": [
+        27
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 27
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3709",
+      "title": "Vítej mezi náma (w/ STEIN27 )",
+      "artist": "Calin",
+      "weeks_on_chart": 1,
+      "peak_rank": 28,
+      "latest_rank": 28,
+      "rank_history": [
+        28
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 28
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3683",
+      "title": "Až na měsíc (w/ Calin , Hasan , Nik Tendo )",
+      "artist": "Viktor Sheen",
+      "weeks_on_chart": 1,
+      "peak_rank": 29,
+      "latest_rank": 29,
+      "rank_history": [
+        29
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 29
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3711",
+      "title": "Rozdělený světy",
+      "artist": "Viktor Sheen",
+      "weeks_on_chart": 1,
+      "peak_rank": 30,
+      "latest_rank": 30,
+      "rank_history": [
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 30
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3802",
+      "title": "KURVY V POZORU (w/ Eclipse )",
+      "artist": "P T K",
+      "weeks_on_chart": 1,
+      "peak_rank": 31,
+      "latest_rank": 31,
+      "rank_history": [
+        31
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 31
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s165",
+      "title": "Beauty And A Beat (w/ Nicki Minaj )",
+      "artist": "Justin Bieber",
+      "weeks_on_chart": 1,
+      "peak_rank": 32,
+      "latest_rank": 32,
+      "rank_history": [
+        32
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 32
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3803",
+      "title": "COUPÉ (w/ Sara Rikas )",
+      "artist": "Yzomandias",
+      "weeks_on_chart": 1,
+      "peak_rank": 33,
+      "latest_rank": 33,
+      "rank_history": [
+        33
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 33
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s34",
+      "title": "Smalltown Boy",
+      "artist": "Bronski Beat",
+      "weeks_on_chart": 1,
+      "peak_rank": 34,
+      "latest_rank": 34,
+      "rank_history": [
+        34
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 34
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3707",
+      "title": "Na ostří nože",
+      "artist": "Ewa Farna",
+      "weeks_on_chart": 1,
+      "peak_rank": 35,
+      "latest_rank": 35,
+      "rank_history": [
+        35
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 35
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3804",
+      "title": "thank you based god (w/ Nik Tendo )",
+      "artist": "Yzomandias",
+      "weeks_on_chart": 1,
+      "peak_rank": 36,
+      "latest_rank": 36,
+      "rank_history": [
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 36
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3669",
+      "title": "AMAMRAD",
+      "artist": "Yzomandias & Ektor",
+      "weeks_on_chart": 1,
+      "peak_rank": 37,
+      "latest_rank": 37,
+      "rank_history": [
+        37
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 37
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s19",
+      "title": "Purple Rain",
+      "artist": "Prince & The Revolution",
+      "weeks_on_chart": 1,
+      "peak_rank": 38,
+      "latest_rank": 38,
+      "rank_history": [
+        38
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 38
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s524",
+      "title": "My Body Isn't Ready",
+      "artist": "sombr",
+      "weeks_on_chart": 1,
+      "peak_rank": 39,
+      "latest_rank": 39,
+      "rank_history": [
+        39
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 39
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3670",
+      "title": "french tip nails",
+      "artist": "Yzomandias, Calin, Luca Brassi10x & Raphael",
+      "weeks_on_chart": 1,
+      "peak_rank": 40,
+      "latest_rank": 40,
+      "rank_history": [
+        40
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 40
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3805",
+      "title": "POČKEJ w8 (w/ Nik Tendo )",
+      "artist": "Yzomandias",
+      "weeks_on_chart": 1,
+      "peak_rank": 41,
+      "latest_rank": 41,
+      "rank_history": [
+        41
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 41
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3727",
+      "title": "Toulavej pes",
+      "artist": "STEIN27",
+      "weeks_on_chart": 1,
+      "peak_rank": 42,
+      "latest_rank": 42,
+      "rank_history": [
+        42
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 42
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3672",
+      "title": "dřív bylo líp",
+      "artist": "Yzomandias & Viktor Sheen",
+      "weeks_on_chart": 1,
+      "peak_rank": 43,
+      "latest_rank": 43,
+      "rank_history": [
+        43
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 43
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3677",
+      "title": "Pistácie (feat. Sofian Medjmedj)",
+      "artist": "Calin",
+      "weeks_on_chart": 1,
+      "peak_rank": 44,
+      "latest_rank": 44,
+      "rank_history": [
+        44
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 44
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3806",
+      "title": "AMAMRAD (w/ Ektor )",
+      "artist": "Yzomandias",
+      "weeks_on_chart": 1,
+      "peak_rank": 45,
+      "latest_rank": 45,
+      "rank_history": [
+        45
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 45
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3737",
+      "title": "Dai Dai (Clean Bandit Remix)",
+      "artist": "Shakira, Burna Boy & Clean Bandit",
+      "weeks_on_chart": 1,
+      "peak_rank": 46,
+      "latest_rank": 46,
+      "rank_history": [
+        46
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 46
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s673",
+      "title": "Talking Body",
+      "artist": "Tove Lo",
+      "weeks_on_chart": 1,
+      "peak_rank": 47,
+      "latest_rank": 47,
+      "rank_history": [
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 47
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s827",
+      "title": "Sad Girls",
+      "artist": "Bebe Rexha & David Guetta",
+      "weeks_on_chart": 1,
+      "peak_rank": 48,
+      "latest_rank": 48,
+      "rank_history": [
+        48
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 48
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3674",
+      "title": "WTF",
+      "artist": "Yzomandias & P T K",
+      "weeks_on_chart": 1,
+      "peak_rank": 49,
+      "latest_rank": 49,
+      "rank_history": [
+        49
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 49
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3807",
+      "title": "french tip nails (w/ Calin , Luca Brassi10x , Raphael , NobodyListen )",
+      "artist": "Yzomandias",
+      "weeks_on_chart": 1,
+      "peak_rank": 50,
+      "latest_rank": 50,
+      "rank_history": [
+        50
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 50
+        }
+      ],
+      "_synthetic": false
+    }
+  ]
+}
