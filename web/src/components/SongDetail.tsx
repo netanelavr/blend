@@ -1,4 +1,5 @@
 import { usePreferences } from "../i18n";
+import { formatRiseVelocity, shouldShowRiseVelocity } from "../lib/metrics";
 import { climbTrajectory, heLangOnly } from "../lib/text";
 import type { ChartRow, SongIndexEntry } from "../types";
 import { ClimbTimeline } from "./ClimbTimeline";
@@ -75,14 +76,14 @@ export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false, is
             <span className="hero-move-main">
               {move > 0 ? "▲" : "▼"} <bdi>{Math.abs(move)}</bdi> {placesWord} {t("thisWeek")}
             </span>
-            {velocity != null && velocity !== 0 ? (
+            {shouldShowRiseVelocity(velocity, move, chartRow?.rank_history) ? (
               <>
                 <span className="hero-move-sep" aria-hidden>
                   {" "}
                   ·{" "}
                 </span>
                 <span className="hero-move-meta">
-                  {t("velocity")} <bdi>{formatSigned(velocity, 1)}</bdi>
+                  {t("velocity")} <bdi>{formatRiseVelocity(velocity!, true)}</bdi>
                 </span>
               </>
             ) : null}
@@ -124,7 +125,7 @@ export function SongDetail({ song, chartRow, onBack, isWeeklyClimber = false, is
         </div>
         <div>
           <div className="stat-val mono">
-            <bdi>{formatSigned(velocity, 1)}</bdi>
+            <bdi>{velocity != null ? formatRiseVelocity(velocity, true) : "—"}</bdi>
           </div>
           <div className="stat-label">{t("velocity")}</div>
         </div>

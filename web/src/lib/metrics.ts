@@ -77,3 +77,32 @@ export function enrichRowMetrics(
     apple_shazam_gap: appleShazamGap(row.source_ranks),
   };
 }
+
+/** Format rise velocity for UI: drop trailing .0 (7 not 7.0). */
+export function formatRiseVelocity(velocity: number, signed = false): string {
+  const rounded = Math.round(velocity * 10) / 10;
+  const body = Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(1);
+  if (!signed) return body;
+  if (rounded > 0) return `+${body}`;
+  return body; // negative already has minus; zero stays "0"
+}
+
+/**
+ * Show velocity beside "N places this week" only when it adds a real
+ * multi-week story — not when it just echoes this week's move (2-point
+ * history → velocity ≈ movement) and not when it's a tiny average next
+ * to a one-week spike (looks broken across countries).
+ */
+export function shouldShowRiseVelocity(
+  velocity: number | null | undefined,
+  movement: number | null | undefined,
+  rankHistory?: readonly (number | null)[] | null,
+): boolean {
+  if (velocity == null || !(velocity > 0)) return false;
+  const points = (rankHistory ?? []).filter((r): r is number => r != null).length;
+  if (points < 3) return false;
+  if (movement != null && Math.abs(velocity - movement) < 0.05) return false;
+  if (movement != null && movement > 0 && velocity < movement * 0.45) return false;
+  return true;
+}
+

@@ -4,6 +4,7 @@ import type { FeaturedKind } from "../lib/featured";
 import { climbTrajectory, heLangOnly } from "../lib/text";
 import { usePreferences } from "../i18n";
 import { heroInsight, splitInsight } from "../lib/insights";
+import { formatRiseVelocity, shouldShowRiseVelocity } from "../lib/metrics";
 import { ClimbTimeline } from "./ClimbTimeline";
 import { SourceBadges } from "./SourceBadges";
 
@@ -78,14 +79,15 @@ export function Hero({ hero, kind, weekNumber, year, onOpen, active = false, act
                 {t("debutAt")} <bdi dir="ltr">#{hero.rank}</bdi>
               </span>
             )}
-            {isClimb && hero.rise_velocity != null && hero.rise_velocity > 0 ? (
+            {isClimb &&
+            shouldShowRiseVelocity(hero.rise_velocity, hero.movement, hero.rank_history) ? (
               <span className="hero-move-meta">
                 <span className="hero-move-sep" aria-hidden>
                   {" "}
                   ·{" "}
                 </span>
                 {t("velocity")}{" "}
-                <bdi dir="ltr">+{hero.rise_velocity.toFixed(1)}</bdi>
+                <bdi dir="ltr">{formatRiseVelocity(hero.rise_velocity!, true)}</bdi>
               </span>
             ) : null}
             <span className="hero-move-meta">

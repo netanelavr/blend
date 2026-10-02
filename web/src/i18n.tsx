@@ -494,16 +494,22 @@ export function listeningCountryName(code: CountryCode, locale: Locale): string 
   return locale === "he" ? LISTENING_NAME_HE[code] : LISTENING_NAME_EN[code];
 }
 
-/** Parse ?country=us (lowercase) → CountryCode; invalid/missing → null. */
-export function countryFromLocation(): CountryCode | null {
+/** Raw ?country= value (trimmed), or null if missing. */
+function countryParamRaw(): string | null {
   try {
     const raw = new URLSearchParams(window.location.search).get("country")?.trim();
-    if (!raw) return null;
-    const code = raw.toUpperCase() as CountryCode;
-    return COUNTRY_CODES.includes(code) ? code : null;
+    return raw || null;
   } catch {
     return null;
   }
+}
+
+/** Parse ?country=us (lowercase) → CountryCode; invalid/missing → null. */
+export function countryFromLocation(): CountryCode | null {
+  const raw = countryParamRaw();
+  if (!raw) return null;
+  const code = raw.toUpperCase() as CountryCode;
+  return COUNTRY_CODES.includes(code) ? code : null;
 }
 
 /** Write ?country=<lowercase> without dropping other params (e.g. song). */
@@ -529,8 +535,13 @@ function stored<T extends string>(key: string, fallback: T, allowed: readonly T[
 }
 
 function initialCountry(): CountryCode {
-  const fromUrl = typeof window !== "undefined" ? countryFromLocation() : null;
-  if (fromUrl) return fromUrl;
+  if (typeof window === "undefined") return DEFAULT_COUNTRY;
+  const raw = countryParamRaw();
+  if (raw) {
+    const code = raw.toUpperCase() as CountryCode;
+    // Invalid ?country=zz → default (do not keep the previous localStorage pick).
+    return COUNTRY_CODES.includes(code) ? code : DEFAULT_COUNTRY;
+  }
   return stored("chart-pulse-country", DEFAULT_COUNTRY, COUNTRY_CODES);
 }
 
@@ -552,6 +563,13 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
   // Browser back/forward for ?country=
   useEffect(() => {
     const onPop = () => {
+      const raw = countryParamRaw();
+      if (raw) {
+        const code = raw.toUpperCase() as CountryCode;
+        const next = COUNTRY_CODES.includes(code) ? code : DEFAULT_COUNTRY;
+        if (next !== country) setCountryState(next);
+        return;
+      }
       const fromUrl = countryFromLocation();
       if (fromUrl && fromUrl !== country) setCountryState(fromUrl);
     };
