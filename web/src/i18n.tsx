@@ -122,7 +122,7 @@ type Messages = {
 
 const messages: Record<Locale, Messages> = {
   en: {
-    pageTitle: "Pulse — the real weekly chart",
+    pageTitle: "Blend — the real weekly chart",
     productLine: "The real weekly chart",
     blendedChart: "Apple Music × Shazam × Spotify — one list",
     weeklyChart: "Weekly chart",
@@ -237,7 +237,7 @@ const messages: Record<Locale, Messages> = {
     sourceNotOnChart: "{source} not on chart",
   },
   he: {
-    pageTitle: "Pulse — המצעד השבועי האמיתי",
+    pageTitle: "Blend — המצעד השבועי האמיתי",
     productLine: "המצעד השבועי האמיתי",
     blendedChart: "Apple Music × שאזאם × ספוטיפיי — רשימה אחת",
     weeklyChart: "מצעד שבועי",

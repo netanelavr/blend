@@ -1,10 +1,10 @@
-# 🔴 Pulse
+# 🔴 Blend
 
 **the real weekly chart**
 
-[![Pulse](web/public/og.png)](https://pulse-music-charts.vercel.app/)
+[![Blend](web/public/og.png)](https://blend-music-charts.vercel.app/)
 
-**[Live → pulse-music-charts.vercel.app](https://pulse-music-charts.vercel.app/)**
+**[Live → blend-music-charts.vercel.app](https://blend-music-charts.vercel.app/)**
 
 Nightly archive of what people actually listen to — blended into one Top-50 story from **Apple Music × Shazam × Spotify**.
 
@@ -12,7 +12,7 @@ Nightly archive of what people actually listen to — blended into one Top-50 st
 
 ## What it is
 
-Pulse merges three public charts into a single weekly ranking, with movement, peaks, weeks-on-chart, and source overlap. Live from nightly sync for **57 territories** that pass Apple + Shazam + Spotify/kworb verification (see `LIVE_COUNTRIES`). Dual cron (01:00 + 03:15 UTC) because GitHub schedule is best-effort; catch-up is idempotent.
+Blend merges three public charts into a single weekly ranking, with movement, peaks, weeks-on-chart, and source overlap. Live from nightly sync for **57 territories** that pass Apple + Shazam + Spotify/kworb verification (see `LIVE_COUNTRIES`). Dual cron (01:00 + 03:15 UTC) because GitHub schedule is best-effort; catch-up is idempotent.
 
 | Source | Role |
 |---|---|
@@ -32,11 +32,11 @@ Free public routes only. One polite fetch per source per territory per day.
 cd web && npm install && npm run dev
 ```
 
-Repo: [github.com/netanelavr/pulse](https://github.com/netanelavr/pulse)
+Repo: [github.com/netanelavr/blend](https://github.com/netanelavr/blend)
 
 ## Discoverability
 
-Site ships `robots.txt` + `sitemap.xml` and indexable meta/OG. Manual: verify the property in [Google Search Console](https://search.google.com/search-console) and submit `https://pulse-music-charts.vercel.app/sitemap.xml`.
+Site ships `robots.txt` + `sitemap.xml` and indexable meta/OG. Manual: verify the property in [Google Search Console](https://search.google.com/search-console) and submit `https://blend-music-charts.vercel.app/sitemap.xml`.
 
 ## License
 

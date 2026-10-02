@@ -14,10 +14,10 @@ export function Header({ weekNumber, year, chartDate, onHome }: Props) {
   return (
     <header className="header">
       <div className="header-topline">
-        <button type="button" className="wordmark" onClick={onHome} aria-label={`Pulse — ${t("productLine")}`}>
+        <button type="button" className="wordmark" onClick={onHome} aria-label={`Blend — ${t("productLine")}`}>
           <span className="wordmark-mark" aria-hidden />
           <span className="wordmark-stack">
-            <span className="wordmark-text">Pulse</span>
+            <span className="wordmark-text">Blend</span>
             <span className="wordmark-line">{t("productLine")}</span>
           </span>
         </button>
