@@ -5,19 +5,20 @@
   "manifest": {
     "_synthetic": false,
     "_label": "Live BR manifest from SQLite",
-    "generated_at": "2026-10-02T06:39:06+00:00",
+    "generated_at": "2026-10-03T06:12:58+00:00",
     "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
     "gate": "LIVE_SQLITE",
     "country": "BR",
     "chart_dates": [
       "2026-10-01",
-      "2026-10-02"
+      "2026-10-02",
+      "2026-10-03"
     ],
     "latest": {
       "year": 2026,
       "week": 40,
-      "chart_date": "2026-10-02",
-      "hero_song_id": "s2427"
+      "chart_date": "2026-10-03",
+      "hero_song_id": "s2353"
     },
     "blend_formula": {
       "name": "avg_normalized_ranks",
@@ -34,13 +35,13 @@
   },
   "latest_week": {
     "_synthetic": false,
-    "_label": "Live BR chart from SQLite (2026-10-02)",
+    "_label": "Live BR chart from SQLite (2026-10-03)",
     "country": "BR",
     "week": 40,
     "year": 2026,
     "week_label": "Week 40",
-    "chart_date": "2026-10-02",
-    "chart_date_display": "2.10.2026",
+    "chart_date": "2026-10-03",
+    "chart_date_display": "3.10.2026",
     "sources": [
       "apple",
       "shazam",
@@ -55,23 +56,54 @@
     "chart": [
       {
         "rank": 1,
+        "song_id": "s2314",
+        "title": "Postinho de Gasolina",
+        "artist": "João Gustavo e Murilo & Grelo",
+        "blended_score": 0.473333,
+        "source_ranks": {
+          "apple": 34,
+          "shazam": 7,
+          "kworb": null
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 1,
+        "rank_history": [
+          2,
+          3,
+          1
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 0.5,
+        "apple_shazam_gap": 27,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
         "song_id": "s282",
         "title": "Patient Zero",
         "artist": "Taylor Swift",
-        "blended_score": 0.396667,
+        "blended_score": 0.476667,
         "source_ranks": {
           "apple": 1,
-          "shazam": 56,
-          "kworb": 62
+          "shazam": 45,
+          "kworb": 97
         },
-        "movement": 0,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 1,
         "rank_history": [
           1,
-          1
+          1,
+          2
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -79,48 +111,19 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -55,
-        "_synthetic": false
-      },
-      {
-        "rank": 2,
-        "song_id": "s2306",
-        "title": "Puxa o Lança (feat. Honaiser, Nagalli, Stick & Toledo)",
-        "artist": "MC Jvila, Kayblack, Veigh & Vulgo FK",
-        "blended_score": 0.476667,
-        "source_ranks": {
-          "apple": 24,
-          "shazam": 18,
-          "kworb": null
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 2,
-        "rank_history": [
-          3,
-          2
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": 6,
+        "rise_velocity": -0.5,
+        "apple_shazam_gap": -44,
         "_synthetic": false
       },
       {
         "rank": 3,
-        "song_id": "s2314",
-        "title": "Postinho de Gasolina",
-        "artist": "João Gustavo e Murilo & Grelo",
-        "blended_score": 0.476667,
+        "song_id": "s2306",
+        "title": "Puxa o Lança (feat. Honaiser, Nagalli, Stick & Toledo)",
+        "artist": "MC Jvila, Kayblack, Veigh & Vulgo FK",
+        "blended_score": 0.516667,
         "source_ranks": {
           "apple": 35,
-          "shazam": 7,
+          "shazam": 19,
           "kworb": null
         },
         "movement": -1,
@@ -129,6 +132,7 @@
         "weeks_on_chart": 1,
         "peak_rank": 2,
         "rank_history": [
+          3,
           2,
           3
         ],
@@ -137,8 +141,8 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": 28,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 16,
         "_synthetic": false
       },
       {
@@ -146,19 +150,20 @@
         "song_id": "s2298",
         "title": "Cuida do Pet (feat. Mc Negão Original, DU'L & Dj Aladin GDB)",
         "artist": "Oldilla, Mc Iguinho Ct, MC Willian & Aaron Modesto",
-        "blended_score": 0.496667,
+        "blended_score": 0.523333,
         "source_ranks": {
-          "apple": 10,
-          "shazam": 38,
+          "apple": 15,
+          "shazam": 41,
           "kworb": null
         },
-        "movement": 1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 4,
         "rank_history": [
           5,
+          4,
           4
         ],
         "source_overlap": 2,
@@ -166,58 +171,59 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": -28,
+        "rise_velocity": 0.5,
+        "apple_shazam_gap": -26,
         "_synthetic": false
       },
       {
         "rank": 5,
-        "song_id": "s98",
-        "title": "The Fate of Ophelia",
-        "artist": "Taylor Swift",
-        "blended_score": 0.546667,
+        "song_id": "s2318",
+        "title": "Última Saudade (Ao Vivo)",
+        "artist": "Henrique & Juliano",
+        "blended_score": 0.566667,
         "source_ranks": {
-          "apple": 6,
-          "shazam": 19,
-          "kworb": 139
+          "apple": 38,
+          "shazam": null,
+          "kworb": 31
         },
-        "movement": -1,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 4,
+        "peak_rank": 5,
         "rank_history": [
-          4,
+          6,
+          7,
           5
         ],
-        "source_overlap": 3,
+        "source_overlap": 2,
         "sources_present": [
           "apple",
-          "shazam",
           "kworb"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": -13,
+        "rise_velocity": 0.5,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 6,
-        "song_id": "s2308",
-        "title": "Peão Todo Tatuado",
-        "artist": "Jeninho & Mariana Fagundes",
-        "blended_score": 0.593333,
+        "song_id": "s2331",
+        "title": "Menos Foco Mais Ansiedade (Ce Tá Nervosa)",
+        "artist": "Mc Jacaré, MC Ryan SP, Mc Lele JP & MC LUUKY",
+        "blended_score": 0.573333,
         "source_ranks": {
-          "apple": 31,
-          "shazam": 46,
+          "apple": 62,
+          "shazam": 9,
           "kworb": null
         },
-        "movement": 1,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 6,
         "rank_history": [
-          7,
+          9,
+          8,
           6
         ],
         "source_overlap": 2,
@@ -225,20 +231,20 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": -15,
+        "rise_velocity": 1.5,
+        "apple_shazam_gap": 53,
         "_synthetic": false
       },
       {
         "rank": 7,
-        "song_id": "s2318",
-        "title": "Última Saudade (Ao Vivo)",
-        "artist": "Henrique & Juliano",
-        "blended_score": 0.593333,
+        "song_id": "s2308",
+        "title": "Peão Todo Tatuado",
+        "artist": "Jeninho & Mariana Fagundes",
+        "blended_score": 0.6,
         "source_ranks": {
-          "apple": 44,
-          "shazam": null,
-          "kworb": 33
+          "apple": 31,
+          "shazam": 48,
+          "kworb": null
         },
         "movement": -1,
         "is_new": false,
@@ -246,36 +252,38 @@
         "weeks_on_chart": 1,
         "peak_rank": 6,
         "rank_history": [
+          7,
           6,
           7
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
-          "kworb"
+          "shazam"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -17,
         "_synthetic": false
       },
       {
         "rank": 8,
-        "song_id": "s2331",
-        "title": "Menos Foco Mais Ansiedade (Ce Tá Nervosa)",
-        "artist": "Mc Jacaré, MC Ryan SP, Mc Lele JP & MC LUUKY",
-        "blended_score": 0.593333,
+        "song_id": "s2322",
+        "title": "Pau Pra Toda Obra (feat. Mc Lele JP)",
+        "artist": "Mc Jacaré, MC Ryan SP & Mc IG",
+        "blended_score": 0.61,
         "source_ranks": {
-          "apple": 65,
-          "shazam": 12,
+          "apple": 43,
+          "shazam": 39,
           "kworb": null
         },
-        "movement": 1,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 8,
         "rank_history": [
-          9,
+          10,
+          10,
           8
         ],
         "source_overlap": 2,
@@ -284,28 +292,57 @@
           "shazam"
         ],
         "rise_velocity": 1.0,
-        "apple_shazam_gap": 53,
+        "apple_shazam_gap": 4,
         "_synthetic": false
       },
       {
         "rank": 9,
-        "song_id": "s47",
-        "title": "Nicole Kidman",
-        "artist": "ADÉLA",
-        "blended_score": 0.61,
+        "song_id": "s88",
+        "title": "Sign of the Times",
+        "artist": "Harry Styles",
+        "blended_score": 0.613333,
         "source_ranks": {
-          "apple": 2,
-          "shazam": 73,
-          "kworb": 108
+          "apple": 57,
+          "shazam": 26,
+          "kworb": null
         },
-        "movement": -1,
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 9,
+        "rank_history": [
+          9
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 31,
+        "_synthetic": false
+      },
+      {
+        "rank": 10,
+        "song_id": "s98",
+        "title": "The Fate of Ophelia",
+        "artist": "Taylor Swift",
+        "blended_score": 0.63,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": 22,
+          "kworb": 155
+        },
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 8,
+        "peak_rank": 4,
         "rank_history": [
-          8,
-          9
+          4,
+          5,
+          10
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -313,37 +350,8 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": -71,
-        "_synthetic": false
-      },
-      {
-        "rank": 10,
-        "song_id": "s2322",
-        "title": "Pau Pra Toda Obra (feat. Mc Lele JP)",
-        "artist": "Mc Jacaré, MC Ryan SP & Mc IG",
-        "blended_score": 0.62,
-        "source_ranks": {
-          "apple": 46,
-          "shazam": 39,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 10,
-        "rank_history": [
-          10,
-          10
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": 7,
+        "rise_velocity": -3.0,
+        "apple_shazam_gap": -10,
         "_synthetic": false
       },
       {
@@ -351,9 +359,9 @@
         "song_id": "s23",
         "title": "Training Season (Live from the Royal Albert Hall)",
         "artist": "Dua Lipa",
-        "blended_score": 0.64,
+        "blended_score": 0.643333,
         "source_ranks": {
-          "apple": 74,
+          "apple": 75,
           "shazam": 17,
           "kworb": null
         },
@@ -364,6 +372,7 @@
         "peak_rank": 11,
         "rank_history": [
           11,
+          11,
           11
         ],
         "source_overlap": 2,
@@ -372,14 +381,43 @@
           "shazam"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": 57,
+        "apple_shazam_gap": 58,
         "_synthetic": false
       },
       {
         "rank": 12,
-        "song_id": "s32",
-        "title": "Stay with Me",
-        "artist": "Akcent",
+        "song_id": "s2353",
+        "title": "Bala Alojada",
+        "artist": "Gusttavo Lima",
+        "blended_score": 0.646667,
+        "source_ranks": {
+          "apple": 39,
+          "shazam": null,
+          "kworb": 54
+        },
+        "movement": 29,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 12,
+        "rank_history": [
+          41,
+          12
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 29.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 13,
+        "song_id": "s93",
+        "title": "Raindance",
+        "artist": "Dave & Tems",
         "blended_score": 0.676667,
         "source_ranks": {
           "apple": null,
@@ -390,21 +428,22 @@
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 12,
+        "peak_rank": 13,
         "rank_history": [
-          13,
-          12
+          16,
+          14,
+          13
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 1.0,
+        "rise_velocity": 1.5,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 13,
+        "rank": 14,
         "song_id": "s2418",
         "title": "Postinho de Gasolina (w/ Grelo )",
         "artist": "João Gustavo e Murilo",
@@ -414,53 +453,55 @@
           "shazam": null,
           "kworb": 1
         },
-        "movement": 1,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 13,
         "rank_history": [
           14,
-          13
+          13,
+          14
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 1.0,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 14,
-        "song_id": "s93",
-        "title": "Raindance",
-        "artist": "Dave & Tems",
+        "rank": 15,
+        "song_id": "s32",
+        "title": "Stay with Me",
+        "artist": "Akcent",
         "blended_score": 0.68,
         "source_ranks": {
           "apple": null,
           "shazam": 2,
           "kworb": null
         },
-        "movement": 2,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 14,
+        "peak_rank": 12,
         "rank_history": [
-          16,
-          14
+          13,
+          12,
+          15
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 2.0,
+        "rise_velocity": -1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 15,
+        "rank": 16,
         "song_id": "s2419",
         "title": "Cuida do Pet (w/ Mc Iguinho Ct , MC Willian , Aaron Modesto , Mc Negão Original , DU'L , Dj Aladin GDB )",
         "artist": "Oldilla",
@@ -470,25 +511,54 @@
           "shazam": null,
           "kworb": 2
         },
-        "movement": 3,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 15,
         "rank_history": [
           18,
-          15
+          15,
+          16
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 3.0,
+        "rise_velocity": 1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 16,
+        "rank": 17,
+        "song_id": "s13178",
+        "title": "BAD GOOD",
+        "artist": "Pabllo Vittar",
+        "blended_score": 0.68,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": 18,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 17,
+        "rank_history": [
+          35,
+          17
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": 18.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 18,
         "song_id": "s42",
         "title": "STORM II",
         "artist": "GENER8ION & Yung Lean",
@@ -498,53 +568,26 @@
           "shazam": 3,
           "kworb": null
         },
-        "movement": 3,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 16,
         "rank_history": [
           19,
-          16
+          16,
+          18
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 3.0,
+        "rise_velocity": 0.5,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 17,
-        "song_id": "s433",
-        "title": "Pink Clouding",
-        "artist": "Taylor Swift",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": 3,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 17,
-        "rank_history": [
-          17,
-          17
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 18,
+        "rank": 19,
         "song_id": "s2420",
         "title": "Cadeira Cativa - Ao Vivo",
         "artist": "Zé Neto & Cristiano",
@@ -554,53 +597,83 @@
           "shazam": null,
           "kworb": 3
         },
-        "movement": 2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 18,
         "rank_history": [
           20,
-          18
+          18,
+          19
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 2.0,
+        "rise_velocity": 0.5,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 19,
-        "song_id": "s34",
-        "title": "Smalltown Boy",
-        "artist": "Bronski Beat",
+        "rank": 20,
+        "song_id": "s13177",
+        "title": "ROCKSTAR",
+        "artist": "Pabllo Vittar & Villano Antillano",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": 12,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 20,
+        "rank_history": [
+          32,
+          20
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": 12.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 21,
+        "song_id": "s19",
+        "title": "Purple Rain",
+        "artist": "Prince & The Revolution",
         "blended_score": 0.686667,
         "source_ranks": {
           "apple": null,
           "shazam": 4,
           "kworb": null
         },
-        "movement": 2,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 19,
+        "peak_rank": 21,
         "rank_history": [
+          24,
           21,
-          19
+          21
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 2.0,
+        "rise_velocity": 1.5,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 20,
+        "rank": 22,
         "song_id": "s2421",
         "title": "Ta Pedindo Toma (w/ MC Murilo MT , Mc DR , DJ JHOW BEATS , MC RN do Capão , Mc Pelourinho )",
         "artist": "MC Leozinho ZS",
@@ -610,155 +683,44 @@
           "shazam": null,
           "kworb": 4
         },
-        "movement": 3,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 20,
         "rank_history": [
           23,
-          20
+          20,
+          22
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 3.0,
+        "rise_velocity": 0.5,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 21,
-        "song_id": "s19",
-        "title": "Purple Rain",
-        "artist": "Prince & The Revolution",
+        "rank": 23,
+        "song_id": "s1043",
+        "title": "dont tell your dreams to everybody",
+        "artist": "LOVIXX & STOSLIV",
         "blended_score": 0.69,
         "source_ranks": {
           "apple": null,
           "shazam": 5,
           "kworb": null
         },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 21,
-        "rank_history": [
-          24,
-          21
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 3.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 22,
-        "song_id": "s431",
-        "title": "Babylon",
-        "artist": "Taylor Swift",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": 5,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 22,
-        "rank_history": [
-          22,
-          22
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 23,
-        "song_id": "s2424",
-        "title": "Um Peão Desse (w/ Mari Fernandez )",
-        "artist": "CountryBeat",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 5
-        },
-        "movement": 6,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 23,
         "rank_history": [
-          29,
-          23
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 6.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 24,
-        "song_id": "s134",
-        "title": "Die With A Smile",
-        "artist": "Lady Gaga & Bruno Mars",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": 56,
-          "shazam": 50,
-          "kworb": null
-        },
-        "movement": -9,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 15,
-        "rank_history": [
-          15,
-          24
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -9.0,
-        "apple_shazam_gap": 6,
-        "_synthetic": false
-      },
-      {
-        "rank": 25,
-        "song_id": "s1043",
-        "title": "dont tell your dreams to everybody",
-        "artist": "LOVIXX & STOSLIV",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 6,
-          "kworb": null
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 25,
-        "rank_history": [
           27,
-          25
+          25,
+          23
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -769,56 +731,115 @@
         "_synthetic": false
       },
       {
-        "rank": 26,
+        "rank": 24,
         "song_id": "s2427",
         "title": "Peão Todo Tatuado (w/ Mariana Fagundes )",
         "artist": "Jeninho",
+        "blended_score": 0.69,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 5
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 24,
+        "rank_history": [
+          37,
+          26,
+          24
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 6.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
+        "song_id": "s13179",
+        "title": "FUTURE",
+        "artist": "Pabllo Vittar",
+        "blended_score": 0.69,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": 18,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 25,
+        "rank_history": [
+          43,
+          25
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": 18.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 26,
+        "song_id": "s34",
+        "title": "Smalltown Boy",
+        "artist": "Bronski Beat",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 6,
+          "kworb": null
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 19,
+        "rank_history": [
+          21,
+          19,
+          26
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -2.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 27,
+        "song_id": "s2422",
+        "title": "EXAGERADO (w/ MC Meno K , Mc Rodrigo do CN , DJ Glenner )",
+        "artist": "MC Jvila",
         "blended_score": 0.693333,
         "source_ranks": {
           "apple": null,
           "shazam": null,
           "kworb": 6
         },
-        "movement": 11,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 26,
+        "peak_rank": 25,
         "rank_history": [
-          37,
-          26
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 11.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 27,
-        "song_id": "s432",
-        "title": "Cleveland!",
-        "artist": "Taylor Swift",
-        "blended_score": 0.696667,
-        "source_ranks": {
-          "apple": 7,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 26,
-        "rank_history": [
-          26,
+          25,
+          28,
           27
         ],
         "source_overlap": 1,
         "sources_present": [
-          "apple"
+          "kworb"
         ],
         "rise_velocity": -1.0,
         "apple_shazam_gap": null,
@@ -826,109 +847,51 @@
       },
       {
         "rank": 28,
-        "song_id": "s2422",
-        "title": "EXAGERADO (w/ MC Meno K , Mc Rodrigo do CN , DJ Glenner )",
-        "artist": "MC Jvila",
+        "song_id": "s13181",
+        "title": "ATTENTION",
+        "artist": "Pabllo Vittar",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": 6,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 28,
+        "rank_history": [
+          28
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
+        "song_id": "s2424",
+        "title": "Um Peão Desse (w/ Mari Fernandez )",
+        "artist": "CountryBeat",
         "blended_score": 0.696667,
         "source_ranks": {
           "apple": null,
           "shazam": null,
           "kworb": 7
         },
-        "movement": -3,
+        "movement": -6,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 25,
+        "peak_rank": 23,
         "rank_history": [
-          25,
-          28
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -3.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 29,
-        "song_id": "s8",
-        "title": "HOTEL LOBBY (Unc & Phew) [A COLORS SHOW]",
-        "artist": "Quavo & Takeoff",
-        "blended_score": 0.7,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 8,
-          "kworb": null
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 29,
-        "rank_history": [
-          30,
+          29,
+          23,
           29
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 30,
-        "song_id": "s161",
-        "title": "Ain't In LA",
-        "artist": "ADÉLA",
-        "blended_score": 0.7,
-        "source_ranks": {
-          "apple": 4,
-          "shazam": 96,
-          "kworb": 110
-        },
-        "movement": -18,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 12,
-        "rank_history": [
-          12,
-          30
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -18.0,
-        "apple_shazam_gap": -92,
-        "_synthetic": false
-      },
-      {
-        "rank": 31,
-        "song_id": "s2425",
-        "title": "Pau Pra Toda Obra (w/ MC Ryan SP , Mc Lele JP , Mc IG )",
-        "artist": "Mc Jacaré",
-        "blended_score": 0.7,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 8
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 31,
-        "rank_history": [
-          31,
-          31
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -939,10 +902,95 @@
         "_synthetic": false
       },
       {
+        "rank": 30,
+        "song_id": "s13182",
+        "title": "FRIENDS WITH...",
+        "artist": "Pabllo Vittar",
+        "blended_score": 0.696667,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 30,
+        "rank_history": [
+          30
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 31,
+        "song_id": "s2355",
+        "title": "Mentira ou Verdade (feat. Ian Durso)",
+        "artist": "DJ Biel do Furduncinho, MC Jvila, $CAM & DJ Dael",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 8,
+          "kworb": null
+        },
+        "movement": 5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 31,
+        "rank_history": [
+          36,
+          36,
+          31
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 2.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
         "rank": 32,
-        "song_id": "s13177",
-        "title": "ROCKSTAR",
-        "artist": "Pabllo Vittar & Villano Antillano",
+        "song_id": "s2423",
+        "title": "Eu Te Seguro - Ao Vivo (w/ MJ Records )",
+        "artist": "Panda",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 8
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 28,
+        "rank_history": [
+          28,
+          34,
+          32
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 33,
+        "song_id": "s13180",
+        "title": "BODY TYPE",
+        "artist": "Pabllo Vittar & Urias",
         "blended_score": 0.7,
         "source_ranks": {
           "apple": 8,
@@ -953,9 +1001,610 @@
         "is_new": true,
         "is_reentry": false,
         "weeks_on_chart": 1,
+        "peak_rank": 33,
+        "rank_history": [
+          33
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 34,
+        "song_id": "s47",
+        "title": "Nicole Kidman",
+        "artist": "ADÉLA",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": 78,
+          "kworb": 129
+        },
+        "movement": -25,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 8,
+        "rank_history": [
+          8,
+          9,
+          34
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -13.0,
+        "apple_shazam_gap": -74,
+        "_synthetic": false
+      },
+      {
+        "rank": 35,
+        "song_id": "s2434",
+        "title": "Flash - Ao Vivo",
+        "artist": "Hugo & Guilherme",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 9
+        },
+        "movement": 10,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 35,
+        "rank_history": [
+          45,
+          35
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 10.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 36,
+        "song_id": "s2",
+        "title": "Bad Times (Extended Version)",
+        "artist": "Imael Angel",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 10,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
         "peak_rank": 32,
         "rank_history": [
-          32
+          32,
+          33,
+          36
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s433",
+        "title": "Pink Clouding",
+        "artist": "Taylor Swift",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": 10,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": -20,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 17,
+        "rank_history": [
+          17,
+          17,
+          37
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -10.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
+        "song_id": "s2425",
+        "title": "Pau Pra Toda Obra (w/ MC Ryan SP , Mc Lele JP , Mc IG )",
+        "artist": "Mc Jacaré",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 10
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 31,
+        "rank_history": [
+          31,
+          31,
+          38
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -3.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 39,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 11,
+          "kworb": null
+        },
+        "movement": 7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 39,
+        "rank_history": [
+          44,
+          46,
+          39
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 2.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 40,
+        "song_id": "s2426",
+        "title": "Puxa o Lança (w/ KayBlack , Veigh , Vulgo FK , Honaiser , Nagalli , Stick , Toledo )",
+        "artist": "MC Jvila",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 11
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 33,
+        "rank_history": [
+          33,
+          37,
+          40
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -3.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 41,
+        "song_id": "s13183",
+        "title": "BETTER THAN A FEELING",
+        "artist": "Pabllo Vittar",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": 11,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 41,
+        "rank_history": [
+          41
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 42,
+        "song_id": "s1333",
+        "title": "Another Day In Paradise",
+        "artist": "Phil Collins",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 12,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 39,
+        "rank_history": [
+          39,
+          39,
+          42
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -1.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 43,
+        "song_id": "s2432",
+        "title": "GRWM (w/ Dj Aladin GDB , MC Willian , MC LUUKY , MC GP , DU'L )",
+        "artist": "Mc Iguinho Ct",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 12
+        },
+        "movement": 7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 43,
+        "rank_history": [
+          49,
+          50,
+          43
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 3.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 44,
+        "song_id": "s134",
+        "title": "Die With A Smile",
+        "artist": "Lady Gaga & Bruno Mars",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": 61,
+          "shazam": 53,
+          "kworb": null
+        },
+        "movement": -20,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 15,
+        "rank_history": [
+          15,
+          24,
+          44
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -14.5,
+        "apple_shazam_gap": 8,
+        "_synthetic": false
+      },
+      {
+        "rank": 45,
+        "song_id": "s2433",
+        "title": "Só Com Ela - Ao Vivo (w/ Matheus Fernandes )",
+        "artist": "Murilo Huff",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 13
+        },
+        "movement": 3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 45,
+        "rank_history": [
+          48,
+          45
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 3.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 46,
+        "song_id": "s13184",
+        "title": "POLIZIA",
+        "artist": "Pabllo Vittar & Mahmood",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 46,
+        "rank_history": [
+          46
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 47,
+        "song_id": "s71",
+        "title": "On And On (When the Lights Go Down)",
+        "artist": "Akcent",
+        "blended_score": 0.72,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 14,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 47,
+        "rank_history": [
+          47
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s431",
+        "title": "Babylon",
+        "artist": "Taylor Swift",
+        "blended_score": 0.72,
+        "source_ranks": {
+          "apple": 14,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": -26,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 22,
+        "rank_history": [
+          22,
+          22,
+          48
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -13.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s2448",
+        "title": "Aproveita Que Eu Tô Brigado - Ao Vivo (w/ Zé Vaqueiro )",
+        "artist": "NATTAN",
+        "blended_score": 0.72,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 14
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 49,
+        "rank_history": [
+          49
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s8",
+        "title": "HOTEL LOBBY (Unc & Phew) [A COLORS SHOW]",
+        "artist": "Quavo & Takeoff",
+        "blended_score": 0.723333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 15,
+          "kworb": null
+        },
+        "movement": -21,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 29,
+        "rank_history": [
+          30,
+          29,
+          50
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -10.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      }
+    ]
+  },
+  "hero": {
+    "rank": 12,
+    "song_id": "s2353",
+    "title": "Bala Alojada",
+    "artist": "Gusttavo Lima",
+    "blended_score": 0.646667,
+    "source_ranks": {
+      "apple": 39,
+      "shazam": null,
+      "kworb": 54
+    },
+    "movement": 29,
+    "is_new": false,
+    "is_reentry": false,
+    "weeks_on_chart": 1,
+    "peak_rank": 12,
+    "rank_history": [
+      41,
+      12
+    ],
+    "source_overlap": 2,
+    "sources_present": [
+      "apple",
+      "kworb"
+    ],
+    "rise_velocity": 29.0,
+    "apple_shazam_gap": null,
+    "_synthetic": false
+  },
+  "sections": {
+    "newcomers": [
+      {
+        "rank": 9,
+        "song_id": "s88",
+        "title": "Sign of the Times",
+        "artist": "Harry Styles",
+        "blended_score": 0.613333,
+        "source_ranks": {
+          "apple": 57,
+          "shazam": 26,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 9,
+        "rank_history": [
+          9
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 31,
+        "_synthetic": false
+      },
+      {
+        "rank": 28,
+        "song_id": "s13181",
+        "title": "ATTENTION",
+        "artist": "Pabllo Vittar",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": 6,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 28,
+        "rank_history": [
+          28
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 30,
+        "song_id": "s13182",
+        "title": "FRIENDS WITH...",
+        "artist": "Pabllo Vittar",
+        "blended_score": 0.696667,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 30,
+        "rank_history": [
+          30
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -967,540 +1616,9 @@
       },
       {
         "rank": 33,
-        "song_id": "s2",
-        "title": "Bad Times (Extended Version)",
-        "artist": "Imael Angel",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 9,
-          "kworb": null
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 32,
-        "rank_history": [
-          32,
-          33
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 34,
-        "song_id": "s2423",
-        "title": "Eu Te Seguro - Ao Vivo (w/ MJ Records )",
-        "artist": "Panda",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 9
-        },
-        "movement": -6,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 28,
-        "rank_history": [
-          28,
-          34
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -6.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 35,
-        "song_id": "s13178",
-        "title": "BAD GOOD",
-        "artist": "Pabllo Vittar",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": 9,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 35,
-        "rank_history": [
-          35
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 36,
-        "song_id": "s2355",
-        "title": "Mentira ou Verdade (feat. Ian Durso)",
-        "artist": "DJ Biel do Furduncinho, MC Jvila, $CAM & DJ Dael",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 10,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 36,
-        "rank_history": [
-          36,
-          36
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 37,
-        "song_id": "s2426",
-        "title": "Puxa o Lança (w/ KayBlack , Veigh , Vulgo FK , Honaiser , Nagalli , Stick , Toledo )",
-        "artist": "MC Jvila",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 10
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 33,
-        "rank_history": [
-          33,
-          37
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -4.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 38,
-        "song_id": "s322",
-        "title": "the cure",
-        "artist": "Olivia Rodrigo",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": 11,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 38,
-        "rank_history": [
-          38
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 39,
-        "song_id": "s1333",
-        "title": "Another Day In Paradise",
-        "artist": "Phil Collins",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 11,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 39,
-        "rank_history": [
-          39,
-          39
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 40,
-        "song_id": "s2428",
-        "title": "Menos Foco Mais Ansiedade (Ce Ta Nervosa) (w/ Mc Jacaré , MC Ryan SP , MC LUUKY , Mc Lele JP , ZANOLINI )",
-        "artist": "dj andreoli",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 11
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 40,
-        "rank_history": [
-          40,
-          40
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 41,
-        "song_id": "s2353",
-        "title": "Bala Alojada",
-        "artist": "Gusttavo Lima",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": 60,
-          "shazam": null,
-          "kworb": 53
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 41,
-        "rank_history": [
-          41
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 42,
-        "song_id": "s2429",
-        "title": "Oi, Tudo Bem? - Ao Vivo",
-        "artist": "Zé Neto & Cristiano",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 12
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 41,
-        "rank_history": [
-          41,
-          42
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 43,
-        "song_id": "s13179",
-        "title": "FUTURE",
-        "artist": "Pabllo Vittar",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": 12,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 43,
-        "rank_history": [
-          43
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 44,
-        "song_id": "s2300",
-        "title": "Melatonin",
-        "artist": "Tinashe",
-        "blended_score": 0.716667,
-        "source_ranks": {
-          "apple": 13,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 42,
-        "rank_history": [
-          42,
-          44
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": -2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 45,
-        "song_id": "s2434",
-        "title": "Flash - Ao Vivo",
-        "artist": "Hugo & Guilherme",
-        "blended_score": 0.716667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 13
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 45,
-        "rank_history": [
-          45
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 46,
-        "song_id": "s16",
-        "title": "Movin' To The Sun",
-        "artist": "HUGEL, Imael Angel & Ultra Naté",
-        "blended_score": 0.72,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 14,
-          "kworb": null
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 44,
-        "rank_history": [
-          44,
-          46
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": -2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 47,
-        "song_id": "s2299",
-        "title": "Você Já Sabe",
-        "artist": "Anitta & Los Brasileros",
-        "blended_score": 0.72,
-        "source_ranks": {
-          "apple": 14,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": -13,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 34,
-        "rank_history": [
-          34,
-          47
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": -13.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 48,
-        "song_id": "s2433",
-        "title": "Só Com Ela - Ao Vivo (w/ Matheus Fernandes )",
-        "artist": "Murilo Huff",
-        "blended_score": 0.72,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 14
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 48,
-        "rank_history": [
-          48
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 49,
-        "song_id": "s2356",
-        "title": "Sexo, Violencia y Llantas",
-        "artist": "ROSALÍA",
-        "blended_score": 0.723333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 15,
-          "kworb": null
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 48,
-        "rank_history": [
-          48,
-          49
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 50,
-        "song_id": "s2432",
-        "title": "GRWM (w/ Dj Aladin GDB , MC Willian , MC LUUKY , MC GP , DU'L )",
-        "artist": "Mc Iguinho Ct",
-        "blended_score": 0.723333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 15
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 49,
-        "rank_history": [
-          49,
-          50
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      }
-    ]
-  },
-  "hero": {
-    "rank": 26,
-    "song_id": "s2427",
-    "title": "Peão Todo Tatuado (w/ Mariana Fagundes )",
-    "artist": "Jeninho",
-    "blended_score": 0.693333,
-    "source_ranks": {
-      "apple": null,
-      "shazam": null,
-      "kworb": 6
-    },
-    "movement": 11,
-    "is_new": false,
-    "is_reentry": false,
-    "weeks_on_chart": 1,
-    "peak_rank": 26,
-    "rank_history": [
-      37,
-      26
-    ],
-    "source_overlap": 1,
-    "sources_present": [
-      "kworb"
-    ],
-    "rise_velocity": 11.0,
-    "apple_shazam_gap": null,
-    "_synthetic": false
-  },
-  "sections": {
-    "newcomers": [
-      {
-        "rank": 32,
-        "song_id": "s13177",
-        "title": "ROCKSTAR",
-        "artist": "Pabllo Vittar & Villano Antillano",
+        "song_id": "s13180",
+        "title": "BODY TYPE",
+        "artist": "Pabllo Vittar & Urias",
         "blended_score": 0.7,
         "source_ranks": {
           "apple": 8,
@@ -1511,63 +1629,9 @@
         "is_new": true,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 32,
+        "peak_rank": 33,
         "rank_history": [
-          32
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 35,
-        "song_id": "s13178",
-        "title": "BAD GOOD",
-        "artist": "Pabllo Vittar",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": 9,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 35,
-        "rank_history": [
-          35
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 38,
-        "song_id": "s322",
-        "title": "the cure",
-        "artist": "Olivia Rodrigo",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": 11,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 38,
-        "rank_history": [
-          38
+          33
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1579,14 +1643,14 @@
       },
       {
         "rank": 41,
-        "song_id": "s2353",
-        "title": "Bala Alojada",
-        "artist": "Gusttavo Lima",
-        "blended_score": 0.713333,
+        "song_id": "s13183",
+        "title": "BETTER THAN A FEELING",
+        "artist": "Pabllo Vittar",
+        "blended_score": 0.71,
         "source_ranks": {
-          "apple": 60,
+          "apple": 11,
           "shazam": null,
-          "kworb": 53
+          "kworb": null
         },
         "movement": null,
         "is_new": true,
@@ -1595,34 +1659,6 @@
         "peak_rank": 41,
         "rank_history": [
           41
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 43,
-        "song_id": "s13179",
-        "title": "FUTURE",
-        "artist": "Pabllo Vittar",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": 12,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 43,
-        "rank_history": [
-          43
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1633,37 +1669,64 @@
         "_synthetic": false
       },
       {
-        "rank": 45,
-        "song_id": "s2434",
-        "title": "Flash - Ao Vivo",
-        "artist": "Hugo & Guilherme",
+        "rank": 46,
+        "song_id": "s13184",
+        "title": "POLIZIA",
+        "artist": "Pabllo Vittar & Mahmood",
         "blended_score": 0.716667,
         "source_ranks": {
-          "apple": null,
+          "apple": 13,
           "shazam": null,
-          "kworb": 13
+          "kworb": null
         },
         "movement": null,
         "is_new": true,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 45,
+        "peak_rank": 46,
         "rank_history": [
-          45
+          46
         ],
         "source_overlap": 1,
         "sources_present": [
-          "kworb"
+          "apple"
         ],
         "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 48,
-        "song_id": "s2433",
-        "title": "Só Com Ela - Ao Vivo (w/ Matheus Fernandes )",
-        "artist": "Murilo Huff",
+        "rank": 47,
+        "song_id": "s71",
+        "title": "On And On (When the Lights Go Down)",
+        "artist": "Akcent",
+        "blended_score": 0.72,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 14,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 47,
+        "rank_history": [
+          47
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s2448",
+        "title": "Aproveita Que Eu Tô Brigado - Ao Vivo (w/ Zé Vaqueiro )",
+        "artist": "NATTAN",
         "blended_score": 0.72,
         "source_ranks": {
           "apple": null,
@@ -1674,9 +1737,9 @@
         "is_new": true,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 48,
+        "peak_rank": 49,
         "rank_history": [
-          48
+          49
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1689,54 +1752,25 @@
     ],
     "droppers": [
       {
-        "rank": 30,
-        "song_id": "s161",
-        "title": "Ain't In LA",
-        "artist": "ADÉLA",
-        "blended_score": 0.7,
-        "source_ranks": {
-          "apple": 4,
-          "shazam": 96,
-          "kworb": 110
-        },
-        "movement": -18,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 12,
-        "rank_history": [
-          12,
-          30
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -18.0,
-        "apple_shazam_gap": -92,
-        "_synthetic": false
-      },
-      {
-        "rank": 47,
-        "song_id": "s2299",
-        "title": "Você Já Sabe",
-        "artist": "Anitta & Los Brasileros",
+        "rank": 48,
+        "song_id": "s431",
+        "title": "Babylon",
+        "artist": "Taylor Swift",
         "blended_score": 0.72,
         "source_ranks": {
           "apple": 14,
           "shazam": null,
           "kworb": null
         },
-        "movement": -13,
+        "movement": -26,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 34,
+        "peak_rank": 22,
         "rank_history": [
-          34,
-          47
+          22,
+          22,
+          48
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1747,195 +1781,25 @@
         "_synthetic": false
       },
       {
-        "rank": 24,
-        "song_id": "s134",
-        "title": "Die With A Smile",
-        "artist": "Lady Gaga & Bruno Mars",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": 56,
-          "shazam": 50,
-          "kworb": null
-        },
-        "movement": -9,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 15,
-        "rank_history": [
-          15,
-          24
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -9.0,
-        "apple_shazam_gap": 6,
-        "_synthetic": false
-      },
-      {
         "rank": 34,
-        "song_id": "s2423",
-        "title": "Eu Te Seguro - Ao Vivo (w/ MJ Records )",
-        "artist": "Panda",
+        "song_id": "s47",
+        "title": "Nicole Kidman",
+        "artist": "ADÉLA",
         "blended_score": 0.703333,
         "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 9
+          "apple": 4,
+          "shazam": 78,
+          "kworb": 129
         },
-        "movement": -6,
+        "movement": -25,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 28,
+        "peak_rank": 8,
         "rank_history": [
-          28,
+          8,
+          9,
           34
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -6.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 37,
-        "song_id": "s2426",
-        "title": "Puxa o Lança (w/ KayBlack , Veigh , Vulgo FK , Honaiser , Nagalli , Stick , Toledo )",
-        "artist": "MC Jvila",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 10
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 33,
-        "rank_history": [
-          33,
-          37
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -4.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 28,
-        "song_id": "s2422",
-        "title": "EXAGERADO (w/ MC Meno K , Mc Rodrigo do CN , DJ Glenner )",
-        "artist": "MC Jvila",
-        "blended_score": 0.696667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 7
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 25,
-        "rank_history": [
-          25,
-          28
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -3.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 44,
-        "song_id": "s2300",
-        "title": "Melatonin",
-        "artist": "Tinashe",
-        "blended_score": 0.716667,
-        "source_ranks": {
-          "apple": 13,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 42,
-        "rank_history": [
-          42,
-          44
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": -2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 46,
-        "song_id": "s16",
-        "title": "Movin' To The Sun",
-        "artist": "HUGEL, Imael Angel & Ultra Naté",
-        "blended_score": 0.72,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 14,
-          "kworb": null
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 44,
-        "rank_history": [
-          44,
-          46
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": -2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      }
-    ],
-    "long_runners": [
-      {
-        "rank": 1,
-        "song_id": "s282",
-        "title": "Patient Zero",
-        "artist": "Taylor Swift",
-        "blended_score": 0.396667,
-        "source_ranks": {
-          "apple": 1,
-          "shazam": 56,
-          "kworb": 62
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 1,
-        "rank_history": [
-          1,
-          1
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -1943,48 +1807,257 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -55,
+        "rise_velocity": -13.0,
+        "apple_shazam_gap": -74,
         "_synthetic": false
       },
       {
-        "rank": 2,
-        "song_id": "s2306",
-        "title": "Puxa o Lança (feat. Honaiser, Nagalli, Stick & Toledo)",
-        "artist": "MC Jvila, Kayblack, Veigh & Vulgo FK",
-        "blended_score": 0.476667,
+        "rank": 50,
+        "song_id": "s8",
+        "title": "HOTEL LOBBY (Unc & Phew) [A COLORS SHOW]",
+        "artist": "Quavo & Takeoff",
+        "blended_score": 0.723333,
         "source_ranks": {
-          "apple": 24,
-          "shazam": 18,
+          "apple": null,
+          "shazam": 15,
           "kworb": null
         },
-        "movement": 1,
+        "movement": -21,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 2,
+        "peak_rank": 29,
         "rank_history": [
-          3,
-          2
+          30,
+          29,
+          50
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -10.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s433",
+        "title": "Pink Clouding",
+        "artist": "Taylor Swift",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": 10,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": -20,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 17,
+        "rank_history": [
+          17,
+          17,
+          37
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -10.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 44,
+        "song_id": "s134",
+        "title": "Die With A Smile",
+        "artist": "Lady Gaga & Bruno Mars",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": 61,
+          "shazam": 53,
+          "kworb": null
+        },
+        "movement": -20,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 15,
+        "rank_history": [
+          15,
+          24,
+          44
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": 6,
+        "rise_velocity": -14.5,
+        "apple_shazam_gap": 8,
+        "_synthetic": false
+      },
+      {
+        "rank": 26,
+        "song_id": "s34",
+        "title": "Smalltown Boy",
+        "artist": "Bronski Beat",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 6,
+          "kworb": null
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 19,
+        "rank_history": [
+          21,
+          19,
+          26
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -2.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
+        "song_id": "s2425",
+        "title": "Pau Pra Toda Obra (w/ MC Ryan SP , Mc Lele JP , Mc IG )",
+        "artist": "Mc Jacaré",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 10
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 31,
+        "rank_history": [
+          31,
+          31,
+          38
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -3.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
+        "song_id": "s2424",
+        "title": "Um Peão Desse (w/ Mari Fernandez )",
+        "artist": "CountryBeat",
+        "blended_score": 0.696667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 7
+        },
+        "movement": -6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 23,
+        "rank_history": [
+          29,
+          23,
+          29
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      }
+    ],
+    "long_runners": [
+      {
+        "rank": 1,
+        "song_id": "s2314",
+        "title": "Postinho de Gasolina",
+        "artist": "João Gustavo e Murilo & Grelo",
+        "blended_score": 0.473333,
+        "source_ranks": {
+          "apple": 34,
+          "shazam": 7,
+          "kworb": null
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 1,
+        "rank_history": [
+          2,
+          3,
+          1
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 0.5,
+        "apple_shazam_gap": 27,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
+        "song_id": "s282",
+        "title": "Patient Zero",
+        "artist": "Taylor Swift",
+        "blended_score": 0.476667,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 45,
+          "kworb": 97
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 1,
+        "rank_history": [
+          1,
+          1,
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.5,
+        "apple_shazam_gap": -44,
         "_synthetic": false
       },
       {
         "rank": 3,
-        "song_id": "s2314",
-        "title": "Postinho de Gasolina",
-        "artist": "João Gustavo e Murilo & Grelo",
-        "blended_score": 0.476667,
+        "song_id": "s2306",
+        "title": "Puxa o Lança (feat. Honaiser, Nagalli, Stick & Toledo)",
+        "artist": "MC Jvila, Kayblack, Veigh & Vulgo FK",
+        "blended_score": 0.516667,
         "source_ranks": {
           "apple": 35,
-          "shazam": 7,
+          "shazam": 19,
           "kworb": null
         },
         "movement": -1,
@@ -1993,6 +2066,7 @@
         "weeks_on_chart": 1,
         "peak_rank": 2,
         "rank_history": [
+          3,
           2,
           3
         ],
@@ -2001,8 +2075,8 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": 28,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 16,
         "_synthetic": false
       },
       {
@@ -2010,19 +2084,20 @@
         "song_id": "s2298",
         "title": "Cuida do Pet (feat. Mc Negão Original, DU'L & Dj Aladin GDB)",
         "artist": "Oldilla, Mc Iguinho Ct, MC Willian & Aaron Modesto",
-        "blended_score": 0.496667,
+        "blended_score": 0.523333,
         "source_ranks": {
-          "apple": 10,
-          "shazam": 38,
+          "apple": 15,
+          "shazam": 41,
           "kworb": null
         },
-        "movement": 1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 4,
         "rank_history": [
           5,
+          4,
           4
         ],
         "source_overlap": 2,
@@ -2030,58 +2105,59 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": -28,
+        "rise_velocity": 0.5,
+        "apple_shazam_gap": -26,
         "_synthetic": false
       },
       {
         "rank": 5,
-        "song_id": "s98",
-        "title": "The Fate of Ophelia",
-        "artist": "Taylor Swift",
-        "blended_score": 0.546667,
+        "song_id": "s2318",
+        "title": "Última Saudade (Ao Vivo)",
+        "artist": "Henrique & Juliano",
+        "blended_score": 0.566667,
         "source_ranks": {
-          "apple": 6,
-          "shazam": 19,
-          "kworb": 139
+          "apple": 38,
+          "shazam": null,
+          "kworb": 31
         },
-        "movement": -1,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 4,
+        "peak_rank": 5,
         "rank_history": [
-          4,
+          6,
+          7,
           5
         ],
-        "source_overlap": 3,
+        "source_overlap": 2,
         "sources_present": [
           "apple",
-          "shazam",
           "kworb"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": -13,
+        "rise_velocity": 0.5,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 6,
-        "song_id": "s2308",
-        "title": "Peão Todo Tatuado",
-        "artist": "Jeninho & Mariana Fagundes",
-        "blended_score": 0.593333,
+        "song_id": "s2331",
+        "title": "Menos Foco Mais Ansiedade (Ce Tá Nervosa)",
+        "artist": "Mc Jacaré, MC Ryan SP, Mc Lele JP & MC LUUKY",
+        "blended_score": 0.573333,
         "source_ranks": {
-          "apple": 31,
-          "shazam": 46,
+          "apple": 62,
+          "shazam": 9,
           "kworb": null
         },
-        "movement": 1,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 6,
         "rank_history": [
-          7,
+          9,
+          8,
           6
         ],
         "source_overlap": 2,
@@ -2089,20 +2165,20 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": -15,
+        "rise_velocity": 1.5,
+        "apple_shazam_gap": 53,
         "_synthetic": false
       },
       {
         "rank": 7,
-        "song_id": "s2318",
-        "title": "Última Saudade (Ao Vivo)",
-        "artist": "Henrique & Juliano",
-        "blended_score": 0.593333,
+        "song_id": "s2308",
+        "title": "Peão Todo Tatuado",
+        "artist": "Jeninho & Mariana Fagundes",
+        "blended_score": 0.6,
         "source_ranks": {
-          "apple": 44,
-          "shazam": null,
-          "kworb": 33
+          "apple": 31,
+          "shazam": 48,
+          "kworb": null
         },
         "movement": -1,
         "is_new": false,
@@ -2110,36 +2186,38 @@
         "weeks_on_chart": 1,
         "peak_rank": 6,
         "rank_history": [
+          7,
           6,
           7
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
-          "kworb"
+          "shazam"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -17,
         "_synthetic": false
       },
       {
         "rank": 8,
-        "song_id": "s2331",
-        "title": "Menos Foco Mais Ansiedade (Ce Tá Nervosa)",
-        "artist": "Mc Jacaré, MC Ryan SP, Mc Lele JP & MC LUUKY",
-        "blended_score": 0.593333,
+        "song_id": "s2322",
+        "title": "Pau Pra Toda Obra (feat. Mc Lele JP)",
+        "artist": "Mc Jacaré, MC Ryan SP & Mc IG",
+        "blended_score": 0.61,
         "source_ranks": {
-          "apple": 65,
-          "shazam": 12,
+          "apple": 43,
+          "shazam": 39,
           "kworb": null
         },
-        "movement": 1,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 8,
         "rank_history": [
-          9,
+          10,
+          10,
           8
         ],
         "source_overlap": 2,
@@ -2148,54 +2226,77 @@
           "shazam"
         ],
         "rise_velocity": 1.0,
-        "apple_shazam_gap": 53,
+        "apple_shazam_gap": 4,
         "_synthetic": false
       }
     ],
     "dominant_artists": [
       {
-        "artist": "Taylor Swift",
+        "artist": "Pabllo Vittar",
         "song_count": 5,
-        "best_rank": 1
+        "best_rank": 17
       },
       {
-        "artist": "ADÉLA",
-        "song_count": 2,
-        "best_rank": 9
+        "artist": "Taylor Swift",
+        "song_count": 4,
+        "best_rank": 2
       },
       {
-        "artist": "Zé Neto & Cristiano",
+        "artist": "Akcent",
         "song_count": 2,
-        "best_rank": 18
+        "best_rank": 15
       },
       {
         "artist": "MC Jvila",
         "song_count": 2,
-        "best_rank": 28
+        "best_rank": 27
       },
       {
-        "artist": "Pabllo Vittar",
-        "song_count": 2,
-        "best_rank": 35
+        "artist": "João Gustavo e Murilo & Grelo",
+        "song_count": 1,
+        "best_rank": 1
       },
       {
         "artist": "MC Jvila, Kayblack, Veigh & Vulgo FK",
         "song_count": 1,
-        "best_rank": 2
+        "best_rank": 3
       }
     ]
   },
   "songs_index": [
+    {
+      "song_id": "s2314",
+      "title": "Postinho de Gasolina",
+      "artist": "João Gustavo e Murilo & Grelo",
+      "weeks_on_chart": 1,
+      "peak_rank": 1,
+      "latest_rank": 1,
+      "rank_history": [
+        2,
+        3,
+        1
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 1
+        }
+      ],
+      "_synthetic": false
+    },
     {
       "song_id": "s282",
       "title": "Patient Zero",
       "artist": "Taylor Swift",
       "weeks_on_chart": 1,
       "peak_rank": 1,
-      "latest_rank": 1,
+      "latest_rank": 2,
       "rank_history": [
         1,
-        1
+        1,
+        2
       ],
       "appearances": [
         {
@@ -2213,29 +2314,9 @@
       "artist": "MC Jvila, Kayblack, Veigh & Vulgo FK",
       "weeks_on_chart": 1,
       "peak_rank": 2,
-      "latest_rank": 2,
-      "rank_history": [
-        3,
-        2
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 2
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s2314",
-      "title": "Postinho de Gasolina",
-      "artist": "João Gustavo e Murilo & Grelo",
-      "weeks_on_chart": 1,
-      "peak_rank": 2,
       "latest_rank": 3,
       "rank_history": [
+        3,
         2,
         3
       ],
@@ -2243,7 +2324,7 @@
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-01",
+          "chart_date": "2026-10-02",
           "rank": 2
         }
       ],
@@ -2258,35 +2339,59 @@
       "latest_rank": 4,
       "rank_history": [
         5,
+        4,
         4
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
+          "chart_date": "2026-10-03",
           "rank": 4
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s98",
-      "title": "The Fate of Ophelia",
-      "artist": "Taylor Swift",
+      "song_id": "s2318",
+      "title": "Última Saudade (Ao Vivo)",
+      "artist": "Henrique & Juliano",
       "weeks_on_chart": 1,
-      "peak_rank": 4,
+      "peak_rank": 5,
       "latest_rank": 5,
       "rank_history": [
-        4,
+        6,
+        7,
         5
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 4
+          "chart_date": "2026-10-03",
+          "rank": 5
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2331",
+      "title": "Menos Foco Mais Ansiedade (Ce Tá Nervosa)",
+      "artist": "Mc Jacaré, MC Ryan SP, Mc Lele JP & MC LUUKY",
+      "weeks_on_chart": 1,
+      "peak_rank": 6,
+      "latest_rank": 6,
+      "rank_history": [
+        9,
+        8,
+        6
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 6
         }
       ],
       "_synthetic": false
@@ -2297,29 +2402,9 @@
       "artist": "Jeninho & Mariana Fagundes",
       "weeks_on_chart": 1,
       "peak_rank": 6,
-      "latest_rank": 6,
-      "rank_history": [
-        7,
-        6
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 6
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s2318",
-      "title": "Última Saudade (Ao Vivo)",
-      "artist": "Henrique & Juliano",
-      "weeks_on_chart": 1,
-      "peak_rank": 6,
       "latest_rank": 7,
       "rank_history": [
+        7,
         6,
         7
       ],
@@ -2327,50 +2412,8 @@
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 6
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s2331",
-      "title": "Menos Foco Mais Ansiedade (Ce Tá Nervosa)",
-      "artist": "Mc Jacaré, MC Ryan SP, Mc Lele JP & MC LUUKY",
-      "weeks_on_chart": 1,
-      "peak_rank": 8,
-      "latest_rank": 8,
-      "rank_history": [
-        9,
-        8
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
           "chart_date": "2026-10-02",
-          "rank": 8
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s47",
-      "title": "Nicole Kidman",
-      "artist": "ADÉLA",
-      "weeks_on_chart": 1,
-      "peak_rank": 8,
-      "latest_rank": 9,
-      "rank_history": [
-        8,
-        9
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 8
+          "rank": 6
         }
       ],
       "_synthetic": false
@@ -2380,18 +2423,61 @@
       "title": "Pau Pra Toda Obra (feat. Mc Lele JP)",
       "artist": "Mc Jacaré, MC Ryan SP & Mc IG",
       "weeks_on_chart": 1,
-      "peak_rank": 10,
-      "latest_rank": 10,
+      "peak_rank": 8,
+      "latest_rank": 8,
       "rank_history": [
         10,
+        10,
+        8
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 8
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s88",
+      "title": "Sign of the Times",
+      "artist": "Harry Styles",
+      "weeks_on_chart": 1,
+      "peak_rank": 9,
+      "latest_rank": 9,
+      "rank_history": [
+        9
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 9
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s98",
+      "title": "The Fate of Ophelia",
+      "artist": "Taylor Swift",
+      "weeks_on_chart": 1,
+      "peak_rank": 4,
+      "latest_rank": 10,
+      "rank_history": [
+        4,
+        5,
         10
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 10
+          "chart_date": "2026-10-01",
+          "rank": 4
         }
       ],
       "_synthetic": false
@@ -2405,35 +2491,58 @@
       "latest_rank": 11,
       "rank_history": [
         11,
+        11,
         11
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
+          "chart_date": "2026-10-03",
           "rank": 11
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s32",
-      "title": "Stay with Me",
-      "artist": "Akcent",
+      "song_id": "s2353",
+      "title": "Bala Alojada",
+      "artist": "Gusttavo Lima",
       "weeks_on_chart": 1,
       "peak_rank": 12,
       "latest_rank": 12,
       "rank_history": [
-        13,
+        41,
         12
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
+          "chart_date": "2026-10-03",
           "rank": 12
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s93",
+      "title": "Raindance",
+      "artist": "Dave & Tems",
+      "weeks_on_chart": 1,
+      "peak_rank": 13,
+      "latest_rank": 13,
+      "rank_history": [
+        16,
+        14,
+        13
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 13
         }
       ],
       "_synthetic": false
@@ -2444,10 +2553,11 @@
       "artist": "João Gustavo e Murilo",
       "weeks_on_chart": 1,
       "peak_rank": 13,
-      "latest_rank": 13,
+      "latest_rank": 14,
       "rank_history": [
         14,
-        13
+        13,
+        14
       ],
       "appearances": [
         {
@@ -2460,22 +2570,23 @@
       "_synthetic": false
     },
     {
-      "song_id": "s93",
-      "title": "Raindance",
-      "artist": "Dave & Tems",
+      "song_id": "s32",
+      "title": "Stay with Me",
+      "artist": "Akcent",
       "weeks_on_chart": 1,
-      "peak_rank": 14,
-      "latest_rank": 14,
+      "peak_rank": 12,
+      "latest_rank": 15,
       "rank_history": [
-        16,
-        14
+        13,
+        12,
+        15
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-02",
-          "rank": 14
+          "rank": 12
         }
       ],
       "_synthetic": false
@@ -2486,10 +2597,11 @@
       "artist": "Oldilla",
       "weeks_on_chart": 1,
       "peak_rank": 15,
-      "latest_rank": 15,
+      "latest_rank": 16,
       "rank_history": [
         18,
-        15
+        15,
+        16
       ],
       "appearances": [
         {
@@ -2502,15 +2614,37 @@
       "_synthetic": false
     },
     {
+      "song_id": "s13178",
+      "title": "BAD GOOD",
+      "artist": "Pabllo Vittar",
+      "weeks_on_chart": 1,
+      "peak_rank": 17,
+      "latest_rank": 17,
+      "rank_history": [
+        35,
+        17
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 17
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s42",
       "title": "STORM II",
       "artist": "GENER8ION & Yung Lean",
       "weeks_on_chart": 1,
       "peak_rank": 16,
-      "latest_rank": 16,
+      "latest_rank": 18,
       "rank_history": [
         19,
-        16
+        16,
+        18
       ],
       "appearances": [
         {
@@ -2523,36 +2657,16 @@
       "_synthetic": false
     },
     {
-      "song_id": "s433",
-      "title": "Pink Clouding",
-      "artist": "Taylor Swift",
-      "weeks_on_chart": 1,
-      "peak_rank": 17,
-      "latest_rank": 17,
-      "rank_history": [
-        17,
-        17
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 17
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s2420",
       "title": "Cadeira Cativa - Ao Vivo",
       "artist": "Zé Neto & Cristiano",
       "weeks_on_chart": 1,
       "peak_rank": 18,
-      "latest_rank": 18,
+      "latest_rank": 19,
       "rank_history": [
         20,
-        18
+        18,
+        19
       ],
       "appearances": [
         {
@@ -2565,42 +2679,21 @@
       "_synthetic": false
     },
     {
-      "song_id": "s34",
-      "title": "Smalltown Boy",
-      "artist": "Bronski Beat",
-      "weeks_on_chart": 1,
-      "peak_rank": 19,
-      "latest_rank": 19,
-      "rank_history": [
-        21,
-        19
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 19
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s2421",
-      "title": "Ta Pedindo Toma (w/ MC Murilo MT , Mc DR , DJ JHOW BEATS , MC RN do Capão , Mc Pelourinho )",
-      "artist": "MC Leozinho ZS",
+      "song_id": "s13177",
+      "title": "ROCKSTAR",
+      "artist": "Pabllo Vittar & Villano Antillano",
       "weeks_on_chart": 1,
       "peak_rank": 20,
       "latest_rank": 20,
       "rank_history": [
-        23,
+        32,
         20
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
+          "chart_date": "2026-10-03",
           "rank": 20
         }
       ],
@@ -2615,27 +2708,29 @@
       "latest_rank": 21,
       "rank_history": [
         24,
+        21,
         21
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
+          "chart_date": "2026-10-03",
           "rank": 21
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s431",
-      "title": "Babylon",
-      "artist": "Taylor Swift",
+      "song_id": "s2421",
+      "title": "Ta Pedindo Toma (w/ MC Murilo MT , Mc DR , DJ JHOW BEATS , MC RN do Capão , Mc Pelourinho )",
+      "artist": "MC Leozinho ZS",
       "weeks_on_chart": 1,
-      "peak_rank": 22,
+      "peak_rank": 20,
       "latest_rank": 22,
       "rank_history": [
-        22,
+        23,
+        20,
         22
       ],
       "appearances": [
@@ -2643,49 +2738,7 @@
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-02",
-          "rank": 22
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s2424",
-      "title": "Um Peão Desse (w/ Mari Fernandez )",
-      "artist": "CountryBeat",
-      "weeks_on_chart": 1,
-      "peak_rank": 23,
-      "latest_rank": 23,
-      "rank_history": [
-        29,
-        23
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 23
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s134",
-      "title": "Die With A Smile",
-      "artist": "Lady Gaga & Bruno Mars",
-      "weeks_on_chart": 1,
-      "peak_rank": 15,
-      "latest_rank": 24,
-      "rank_history": [
-        15,
-        24
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 15
+          "rank": 20
         }
       ],
       "_synthetic": false
@@ -2695,18 +2748,19 @@
       "title": "dont tell your dreams to everybody",
       "artist": "LOVIXX & STOSLIV",
       "weeks_on_chart": 1,
-      "peak_rank": 25,
-      "latest_rank": 25,
+      "peak_rank": 23,
+      "latest_rank": 23,
       "rank_history": [
         27,
-        25
+        25,
+        23
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 25
+          "chart_date": "2026-10-03",
+          "rank": 23
         }
       ],
       "_synthetic": false
@@ -2716,10 +2770,54 @@
       "title": "Peão Todo Tatuado (w/ Mariana Fagundes )",
       "artist": "Jeninho",
       "weeks_on_chart": 1,
-      "peak_rank": 26,
-      "latest_rank": 26,
+      "peak_rank": 24,
+      "latest_rank": 24,
       "rank_history": [
         37,
+        26,
+        24
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s13179",
+      "title": "FUTURE",
+      "artist": "Pabllo Vittar",
+      "weeks_on_chart": 1,
+      "peak_rank": 25,
+      "latest_rank": 25,
+      "rank_history": [
+        43,
+        25
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 25
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s34",
+      "title": "Smalltown Boy",
+      "artist": "Bronski Beat",
+      "weeks_on_chart": 1,
+      "peak_rank": 19,
+      "latest_rank": 26,
+      "rank_history": [
+        21,
+        19,
         26
       ],
       "appearances": [
@@ -2727,7 +2825,29 @@
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-02",
-          "rank": 26
+          "rank": 19
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2422",
+      "title": "EXAGERADO (w/ MC Meno K , Mc Rodrigo do CN , DJ Glenner )",
+      "artist": "MC Jvila",
+      "weeks_on_chart": 1,
+      "peak_rank": 25,
+      "latest_rank": 27,
+      "rank_history": [
+        25,
+        28,
+        27
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 25
         }
       ],
       "_synthetic": false
@@ -2741,7 +2861,8 @@
       "latest_rank": 27,
       "rank_history": [
         26,
-        27
+        27,
+        null
       ],
       "appearances": [
         {
@@ -2754,35 +2875,35 @@
       "_synthetic": false
     },
     {
-      "song_id": "s2422",
-      "title": "EXAGERADO (w/ MC Meno K , Mc Rodrigo do CN , DJ Glenner )",
-      "artist": "MC Jvila",
+      "song_id": "s13181",
+      "title": "ATTENTION",
+      "artist": "Pabllo Vittar",
       "weeks_on_chart": 1,
-      "peak_rank": 25,
+      "peak_rank": 28,
       "latest_rank": 28,
       "rank_history": [
-        25,
         28
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 25
+          "chart_date": "2026-10-03",
+          "rank": 28
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s8",
-      "title": "HOTEL LOBBY (Unc & Phew) [A COLORS SHOW]",
-      "artist": "Quavo & Takeoff",
+      "song_id": "s2424",
+      "title": "Um Peão Desse (w/ Mari Fernandez )",
+      "artist": "CountryBeat",
       "weeks_on_chart": 1,
-      "peak_rank": 29,
+      "peak_rank": 23,
       "latest_rank": 29,
       "rank_history": [
-        30,
+        29,
+        23,
         29
       ],
       "appearances": [
@@ -2790,7 +2911,27 @@
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-02",
-          "rank": 29
+          "rank": 23
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s13182",
+      "title": "FRIENDS WITH...",
+      "artist": "Pabllo Vittar",
+      "weeks_on_chart": 1,
+      "peak_rank": 30,
+      "latest_rank": 30,
+      "rank_history": [
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 30
         }
       ],
       "_synthetic": false
@@ -2804,7 +2945,8 @@
       "latest_rank": 30,
       "rank_history": [
         12,
-        30
+        30,
+        null
       ],
       "appearances": [
         {
@@ -2817,63 +2959,23 @@
       "_synthetic": false
     },
     {
-      "song_id": "s2425",
-      "title": "Pau Pra Toda Obra (w/ MC Ryan SP , Mc Lele JP , Mc IG )",
-      "artist": "Mc Jacaré",
+      "song_id": "s2355",
+      "title": "Mentira ou Verdade (feat. Ian Durso)",
+      "artist": "DJ Biel do Furduncinho, MC Jvila, $CAM & DJ Dael",
       "weeks_on_chart": 1,
       "peak_rank": 31,
       "latest_rank": 31,
       "rank_history": [
-        31,
+        36,
+        36,
         31
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
+          "chart_date": "2026-10-03",
           "rank": 31
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s13177",
-      "title": "ROCKSTAR",
-      "artist": "Pabllo Vittar & Villano Antillano",
-      "weeks_on_chart": 1,
-      "peak_rank": 32,
-      "latest_rank": 32,
-      "rank_history": [
-        32
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 32
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s2",
-      "title": "Bad Times (Extended Version)",
-      "artist": "Imael Angel",
-      "weeks_on_chart": 1,
-      "peak_rank": 32,
-      "latest_rank": 33,
-      "rank_history": [
-        32,
-        33
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 32
         }
       ],
       "_synthetic": false
@@ -2884,10 +2986,11 @@
       "artist": "Panda",
       "weeks_on_chart": 1,
       "peak_rank": 28,
-      "latest_rank": 34,
+      "latest_rank": 32,
       "rank_history": [
         28,
-        34
+        34,
+        32
       ],
       "appearances": [
         {
@@ -2900,21 +3003,43 @@
       "_synthetic": false
     },
     {
-      "song_id": "s13178",
-      "title": "BAD GOOD",
-      "artist": "Pabllo Vittar",
+      "song_id": "s13180",
+      "title": "BODY TYPE",
+      "artist": "Pabllo Vittar & Urias",
       "weeks_on_chart": 1,
-      "peak_rank": 35,
-      "latest_rank": 35,
+      "peak_rank": 33,
+      "latest_rank": 33,
       "rank_history": [
-        35
+        33
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 35
+          "chart_date": "2026-10-03",
+          "rank": 33
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s47",
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
+      "weeks_on_chart": 1,
+      "peak_rank": 8,
+      "latest_rank": 34,
+      "rank_history": [
+        8,
+        9,
+        34
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 8
         }
       ],
       "_synthetic": false
@@ -2928,6 +3053,7 @@
       "latest_rank": 35,
       "rank_history": [
         35,
+        null,
         null
       ],
       "appearances": [
@@ -2941,43 +3067,66 @@
       "_synthetic": false
     },
     {
-      "song_id": "s2355",
-      "title": "Mentira ou Verdade (feat. Ian Durso)",
-      "artist": "DJ Biel do Furduncinho, MC Jvila, $CAM & DJ Dael",
+      "song_id": "s2434",
+      "title": "Flash - Ao Vivo",
+      "artist": "Hugo & Guilherme",
       "weeks_on_chart": 1,
-      "peak_rank": 36,
+      "peak_rank": 35,
+      "latest_rank": 35,
+      "rank_history": [
+        45,
+        35
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 35
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2",
+      "title": "Bad Times (Extended Version)",
+      "artist": "Imael Angel",
+      "weeks_on_chart": 1,
+      "peak_rank": 32,
       "latest_rank": 36,
       "rank_history": [
-        36,
+        32,
+        33,
         36
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 36
+          "chart_date": "2026-10-01",
+          "rank": 32
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s2426",
-      "title": "Puxa o Lança (w/ KayBlack , Veigh , Vulgo FK , Honaiser , Nagalli , Stick , Toledo )",
-      "artist": "MC Jvila",
+      "song_id": "s433",
+      "title": "Pink Clouding",
+      "artist": "Taylor Swift",
       "weeks_on_chart": 1,
-      "peak_rank": 33,
+      "peak_rank": 17,
       "latest_rank": 37,
       "rank_history": [
-        33,
+        17,
+        17,
         37
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 33
+          "chart_date": "2026-10-02",
+          "rank": 17
         }
       ],
       "_synthetic": false
@@ -2991,6 +3140,7 @@
       "latest_rank": 38,
       "rank_history": [
         38,
+        null,
         null
       ],
       "appearances": [
@@ -3004,6 +3154,28 @@
       "_synthetic": false
     },
     {
+      "song_id": "s2425",
+      "title": "Pau Pra Toda Obra (w/ MC Ryan SP , Mc Lele JP , Mc IG )",
+      "artist": "Mc Jacaré",
+      "weeks_on_chart": 1,
+      "peak_rank": 31,
+      "latest_rank": 38,
+      "rank_history": [
+        31,
+        31,
+        38
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 31
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s322",
       "title": "the cure",
       "artist": "Olivia Rodrigo",
@@ -3011,7 +3183,8 @@
       "peak_rank": 38,
       "latest_rank": 38,
       "rank_history": [
-        38
+        38,
+        null
       ],
       "appearances": [
         {
@@ -3024,22 +3197,45 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1333",
-      "title": "Another Day In Paradise",
-      "artist": "Phil Collins",
+      "song_id": "s16",
+      "title": "Movin' To The Sun",
+      "artist": "HUGEL, Imael Angel & Ultra Naté",
       "weeks_on_chart": 1,
       "peak_rank": 39,
       "latest_rank": 39,
       "rank_history": [
-        39,
+        44,
+        46,
         39
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
+          "chart_date": "2026-10-03",
           "rank": 39
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2426",
+      "title": "Puxa o Lança (w/ KayBlack , Veigh , Vulgo FK , Honaiser , Nagalli , Stick , Toledo )",
+      "artist": "MC Jvila",
+      "weeks_on_chart": 1,
+      "peak_rank": 33,
+      "latest_rank": 40,
+      "rank_history": [
+        33,
+        37,
+        40
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 33
         }
       ],
       "_synthetic": false
@@ -3053,7 +3249,8 @@
       "latest_rank": 40,
       "rank_history": [
         40,
-        40
+        40,
+        null
       ],
       "appearances": [
         {
@@ -3066,9 +3263,9 @@
       "_synthetic": false
     },
     {
-      "song_id": "s2353",
-      "title": "Bala Alojada",
-      "artist": "Gusttavo Lima",
+      "song_id": "s13183",
+      "title": "BETTER THAN A FEELING",
+      "artist": "Pabllo Vittar",
       "weeks_on_chart": 1,
       "peak_rank": 41,
       "latest_rank": 41,
@@ -3079,8 +3276,30 @@
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
+          "chart_date": "2026-10-03",
           "rank": 41
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1333",
+      "title": "Another Day In Paradise",
+      "artist": "Phil Collins",
+      "weeks_on_chart": 1,
+      "peak_rank": 39,
+      "latest_rank": 42,
+      "rank_history": [
+        39,
+        39,
+        42
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 39
         }
       ],
       "_synthetic": false
@@ -3094,7 +3313,8 @@
       "latest_rank": 42,
       "rank_history": [
         41,
-        42
+        42,
+        null
       ],
       "appearances": [
         {
@@ -3102,26 +3322,6 @@
           "week": 40,
           "chart_date": "2026-10-01",
           "rank": 41
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s13179",
-      "title": "FUTURE",
-      "artist": "Pabllo Vittar",
-      "weeks_on_chart": 1,
-      "peak_rank": 43,
-      "latest_rank": 43,
-      "rank_history": [
-        43
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 43
         }
       ],
       "_synthetic": false
@@ -3135,6 +3335,7 @@
       "latest_rank": 43,
       "rank_history": [
         43,
+        null,
         null
       ],
       "appearances": [
@@ -3148,6 +3349,50 @@
       "_synthetic": false
     },
     {
+      "song_id": "s2432",
+      "title": "GRWM (w/ Dj Aladin GDB , MC Willian , MC LUUKY , MC GP , DU'L )",
+      "artist": "Mc Iguinho Ct",
+      "weeks_on_chart": 1,
+      "peak_rank": 43,
+      "latest_rank": 43,
+      "rank_history": [
+        49,
+        50,
+        43
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 43
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s134",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga & Bruno Mars",
+      "weeks_on_chart": 1,
+      "peak_rank": 15,
+      "latest_rank": 44,
+      "rank_history": [
+        15,
+        24,
+        44
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s2300",
       "title": "Melatonin",
       "artist": "Tinashe",
@@ -3156,7 +3401,8 @@
       "latest_rank": 44,
       "rank_history": [
         42,
-        44
+        44,
+        null
       ],
       "appearances": [
         {
@@ -3177,6 +3423,7 @@
       "latest_rank": 45,
       "rank_history": [
         45,
+        null,
         null
       ],
       "appearances": [
@@ -3190,42 +3437,42 @@
       "_synthetic": false
     },
     {
-      "song_id": "s2434",
-      "title": "Flash - Ao Vivo",
-      "artist": "Hugo & Guilherme",
+      "song_id": "s2433",
+      "title": "Só Com Ela - Ao Vivo (w/ Matheus Fernandes )",
+      "artist": "Murilo Huff",
       "weeks_on_chart": 1,
       "peak_rank": 45,
       "latest_rank": 45,
       "rank_history": [
+        48,
         45
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
+          "chart_date": "2026-10-03",
           "rank": 45
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s16",
-      "title": "Movin' To The Sun",
-      "artist": "HUGEL, Imael Angel & Ultra Naté",
+      "song_id": "s13184",
+      "title": "POLIZIA",
+      "artist": "Pabllo Vittar & Mahmood",
       "weeks_on_chart": 1,
-      "peak_rank": 44,
+      "peak_rank": 46,
       "latest_rank": 46,
       "rank_history": [
-        44,
         46
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 44
+          "chart_date": "2026-10-03",
+          "rank": 46
         }
       ],
       "_synthetic": false
@@ -3239,6 +3486,7 @@
       "latest_rank": 46,
       "rank_history": [
         46,
+        null,
         null
       ],
       "appearances": [
@@ -3260,7 +3508,8 @@
       "latest_rank": 47,
       "rank_history": [
         34,
-        47
+        47,
+        null
       ],
       "appearances": [
         {
@@ -3281,6 +3530,7 @@
       "latest_rank": 47,
       "rank_history": [
         47,
+        null,
         null
       ],
       "appearances": [
@@ -3294,13 +3544,35 @@
       "_synthetic": false
     },
     {
-      "song_id": "s2433",
-      "title": "Só Com Ela - Ao Vivo (w/ Matheus Fernandes )",
-      "artist": "Murilo Huff",
+      "song_id": "s71",
+      "title": "On And On (When the Lights Go Down)",
+      "artist": "Akcent",
       "weeks_on_chart": 1,
-      "peak_rank": 48,
+      "peak_rank": 47,
+      "latest_rank": 47,
+      "rank_history": [
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 47
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s431",
+      "title": "Babylon",
+      "artist": "Taylor Swift",
+      "weeks_on_chart": 1,
+      "peak_rank": 22,
       "latest_rank": 48,
       "rank_history": [
+        22,
+        22,
         48
       ],
       "appearances": [
@@ -3308,7 +3580,7 @@
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-02",
-          "rank": 48
+          "rank": 22
         }
       ],
       "_synthetic": false
@@ -3322,7 +3594,8 @@
       "latest_rank": 49,
       "rank_history": [
         48,
-        49
+        49,
+        null
       ],
       "appearances": [
         {
@@ -3330,6 +3603,26 @@
           "week": 40,
           "chart_date": "2026-10-01",
           "rank": 48
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2448",
+      "title": "Aproveita Que Eu Tô Brigado - Ao Vivo (w/ Zé Vaqueiro )",
+      "artist": "NATTAN",
+      "weeks_on_chart": 1,
+      "peak_rank": 49,
+      "latest_rank": 49,
+      "rank_history": [
+        49
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 49
         }
       ],
       "_synthetic": false
@@ -3343,6 +3636,7 @@
       "latest_rank": 50,
       "rank_history": [
         50,
+        null,
         null
       ],
       "appearances": [
@@ -3356,22 +3650,23 @@
       "_synthetic": false
     },
     {
-      "song_id": "s2432",
-      "title": "GRWM (w/ Dj Aladin GDB , MC Willian , MC LUUKY , MC GP , DU'L )",
-      "artist": "Mc Iguinho Ct",
+      "song_id": "s8",
+      "title": "HOTEL LOBBY (Unc & Phew) [A COLORS SHOW]",
+      "artist": "Quavo & Takeoff",
       "weeks_on_chart": 1,
-      "peak_rank": 49,
+      "peak_rank": 29,
       "latest_rank": 50,
       "rank_history": [
-        49,
+        30,
+        29,
         50
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 49
+          "chart_date": "2026-10-02",
+          "rank": 29
         }
       ],
       "_synthetic": false
