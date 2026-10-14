@@ -32,6 +32,34 @@ Free public routes only. One polite fetch per source per territory per day.
 cd web && npm install && npm run dev
 ```
 
+### Python sync (local)
+
+Requires Python 3.12.
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env            # optional overrides (IMC_* variables)
+
+# Optional: start from the latest nightly DB instead of an empty one
+gh release download data-latest -p charts.sqlite -D data
+
+PYTHONPATH=src python -m pulse_charts sync --countries IL -v
+PYTHONPATH=src python -m pulse_charts status --limit 10
+PYTHONPATH=src python -m pulse_charts export-page --countries IL   # writes web/src/data/live/IL.json
+```
+
+The SQLite DB (`data/charts.sqlite`) is not tracked in git. The nightly workflow
+(`.github/workflows/nightly-sync.yml`) restores it from the `data-latest` GitHub
+Release asset, syncs, exports the per-country JSON the site reads, commits only
+that JSON, and uploads the updated DB back to the release.
+
+### Naming
+
+The product is **Blend**. Some internal identifiers keep earlier names for
+compatibility: the Python package `pulse_charts`, the `IMC_*` environment
+variables (used by the workflow), and `chart-pulse-*` browser localStorage keys.
+
 Repo: [github.com/netanelavr/blend](https://github.com/netanelavr/blend)
 
 ## Discoverability

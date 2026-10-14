@@ -59,6 +59,17 @@ jobs:
           restore-keys: |
             charts-data-${{ github.repository }}-
 
+      - name: Restore SQLite from data-latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p data
+          if gh release download data-latest -R "$GITHUB_REPOSITORY" -p charts.sqlite -D data --clobber; then
+            echo "Restored charts.sqlite from release asset"
+          else
+            echo "No release asset yet; using cache (if any)"
+          fi
+
       - name: Guard — exit early if today's sync already complete
         id: guard
         env:
@@ -120,7 +131,17 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
 
-      - name: Commit DB + live JSON snapshots
+      - name: Publish SQLite to data-latest release
+        if: steps.guard.outputs.skip != 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f data/charts.sqlite ] || exit 0
+          gh release view data-latest -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create data-latest -R "$GITHUB_REPOSITORY" --title "Latest chart DB" --notes "Nightly charts.sqlite (overwritten each run)." --latest=false
+          gh release upload data-latest data/charts.sqlite -R "$GITHUB_REPOSITORY" --clobber
+
+      - name: Commit live JSON snapshots
         if: steps.guard.outputs.skip != 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
           IMC_COUNTRIES: ${{ github.event.inputs.countries || 'IL,AE,AR,AT,AU,BE,BG,BR,BY,CA,CH,CL,CO,CR,CZ,DE,DK,EC,EG,ES,FI,FR,GB,GR,HU,ID,IE,IN,IT,JP,KR,KZ,MA,MX,MY,NG,NL,NO,NZ,PE,PH,PL,PT,RO,RU,SA,SE,SG,TH,TR,TW,UA,US,UY,VE,VN,ZA' }}
@@ -128,9 +149,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p data web/src/data/live
-          if [ -f data/charts.sqlite ]; then
-            git add -f data/charts.sqlite
-          fi
           IFS=',' read -ra CCS <<< "$IMC_COUNTRIES"
           for cc in "${CCS[@]}"; do
             cc="$(echo "$cc" | tr '[:lower:]' '[:upper:]' | tr -d '[:space:]')"
@@ -140,9 +158,9 @@ jobs:
             fi
           done
           if git diff --cached --quiet; then
-            echo "No DB / live JSON changes to commit"
+            echo "No live JSON changes to commit"
           else
-            git commit -m "chore(sync): nightly SQLite + live $(date -u +%Y-%m-%d)"
+            git commit -m "chore(sync): nightly live $(date -u +%Y-%m-%d)"
             # Rebase onto latest main before push so concurrent commits
             # (e.g. rename / progress-log) do not fail the job with non-FF.
             git pull --rebase origin main

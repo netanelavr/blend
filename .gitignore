@@ -18,14 +18,15 @@ venv/
 .ruff_cache/
 
 # Runtime data
-# charts.sqlite IS tracked so Gate 1 consecutive nightly runs are visible in-repo.
+# charts.sqlite is NOT tracked; the nightly workflow stores it as the
+# 'data-latest' GitHub Release asset (gh release download data-latest -p charts.sqlite -D data).
+data/*.sqlite
 data/*.sqlite-*
 data/*.db
 data/charts.local.sqlite
 archives/**
 !archives/.gitkeep
 !data/.gitkeep
-!data/charts.sqlite
 
 # OS / IDE
 .DS_Store
