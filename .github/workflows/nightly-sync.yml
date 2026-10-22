@@ -129,7 +129,7 @@ jobs:
             archives
             web/src/data/live
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 3
 
       - name: Publish SQLite to data-latest release
         if: steps.guard.outputs.skip != 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
