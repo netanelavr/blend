@@ -5,7 +5,7 @@
   "manifest": {
     "_synthetic": false,
     "_label": "Live IL manifest from SQLite",
-    "generated_at": "2026-10-24T05:25:24+00:00",
+    "generated_at": "2026-10-25T08:51:11+00:00",
     "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
     "gate": "LIVE_SQLITE",
     "country": "IL",
@@ -35,13 +35,14 @@
       "2026-10-21",
       "2026-10-22",
       "2026-10-23",
-      "2026-10-24"
+      "2026-10-24",
+      "2026-10-25"
     ],
     "latest": {
       "year": 2026,
       "week": 43,
-      "chart_date": "2026-10-24",
-      "hero_song_id": "s150"
+      "chart_date": "2026-10-25",
+      "hero_song_id": "s22"
     },
     "blend_formula": {
       "name": "avg_normalized_ranks",
@@ -58,13 +59,13 @@
   },
   "latest_week": {
     "_synthetic": false,
-    "_label": "Live IL chart from SQLite (2026-10-24)",
+    "_label": "Live IL chart from SQLite (2026-10-25)",
     "country": "IL",
     "week": 43,
     "year": 2026,
     "week_label": "שבוע 43",
-    "chart_date": "2026-10-24",
-    "chart_date_display": "24.10.2026",
+    "chart_date": "2026-10-25",
+    "chart_date_display": "25.10.2026",
     "sources": [
       "apple",
       "shazam",
@@ -84,8 +85,8 @@
         "artist": "רואי אדם",
         "blended_score": 0.03,
         "source_ranks": {
-          "apple": 4,
-          "shazam": 3,
+          "apple": 3,
+          "shazam": 4,
           "kworb": 2
         },
         "movement": 0,
@@ -95,7 +96,6 @@
         "peak_rank": 1,
         "rank_history": [
           3,
-          3,
           2,
           2,
           2,
@@ -104,6 +104,7 @@
           1,
           2,
           2,
+          1,
           1,
           1
         ],
@@ -114,7 +115,7 @@
           "kworb"
         ],
         "rise_velocity": 0.333,
-        "apple_shazam_gap": 1,
+        "apple_shazam_gap": -1,
         "_synthetic": false
       },
       {
@@ -122,11 +123,11 @@
         "song_id": "s3",
         "title": "נתתי לך בית",
         "artist": "Ofek Adanek",
-        "blended_score": 0.043333,
+        "blended_score": 0.046667,
         "source_ranks": {
           "apple": 2,
-          "shazam": 8,
-          "kworb": 3
+          "shazam": 11,
+          "kworb": 1
         },
         "movement": 0,
         "is_new": false,
@@ -140,10 +141,10 @@
           1,
           1,
           1,
-          1,
           2,
           1,
           1,
+          2,
           2,
           2
         ],
@@ -154,7 +155,7 @@
           "kworb"
         ],
         "rise_velocity": -0.333,
-        "apple_shazam_gap": -6,
+        "apple_shazam_gap": -9,
         "_synthetic": false
       },
       {
@@ -162,10 +163,10 @@
         "song_id": "s4",
         "title": "פאפית",
         "artist": "Odeya",
-        "blended_score": 0.046667,
+        "blended_score": 0.053333,
         "source_ranks": {
-          "apple": 3,
-          "shazam": 7,
+          "apple": 4,
+          "shazam": 8,
           "kworb": 4
         },
         "movement": 0,
@@ -175,7 +176,7 @@
         "peak_rank": 2,
         "rank_history": [
           2,
-          2,
+          3,
           3,
           3,
           3,
@@ -202,10 +203,10 @@
         "song_id": "s9",
         "title": "דאון",
         "artist": "Osher Cohen",
-        "blended_score": 0.106667,
+        "blended_score": 0.096667,
         "source_ranks": {
           "apple": 6,
-          "shazam": 21,
+          "shazam": 18,
           "kworb": 5
         },
         "movement": 0,
@@ -220,8 +221,8 @@
           4,
           4,
           4,
-          4,
           5,
+          4,
           4,
           4,
           4,
@@ -234,27 +235,66 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": -15,
+        "apple_shazam_gap": -12,
         "_synthetic": false
       },
       {
         "rank": 5,
+        "song_id": "s1",
+        "title": "Great Expectation",
+        "artist": "SIENNA SPIRO",
+        "blended_score": 0.123333,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": 3,
+          "kworb": 21
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 5,
+        "rank_history": [
+          6,
+          5,
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 10,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
         "song_id": "s13",
         "title": "קילומטר קדימה",
         "artist": "רואי אדם",
-        "blended_score": 0.12,
+        "blended_score": 0.14,
         "source_ranks": {
           "apple": 5,
-          "shazam": 20,
-          "kworb": 11
+          "shazam": 23,
+          "kworb": 14
         },
-        "movement": 0,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 4,
         "rank_history": [
-          6,
           5,
           6,
           5,
@@ -265,46 +305,7 @@
           5,
           5,
           5,
-          5
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -15,
-        "_synthetic": false
-      },
-      {
-        "rank": 6,
-        "song_id": "s1",
-        "title": "Great Expectation",
-        "artist": "SIENNA SPIRO",
-        "blended_score": 0.126667,
-        "source_ranks": {
-          "apple": 14,
-          "shazam": 2,
-          "kworb": 22
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 5,
-        "rank_history": [
           5,
-          6,
-          5,
-          6,
-          6,
-          5,
-          5,
-          6,
-          6,
-          6,
-          6,
           6
         ],
         "source_overlap": 3,
@@ -313,22 +314,57 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": 12,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -18,
         "_synthetic": false
       },
       {
         "rank": 7,
+        "song_id": "s19278",
+        "title": "Housewife",
+        "artist": "Tate McRae",
+        "blended_score": 0.206667,
+        "source_ranks": {
+          "apple": 18,
+          "shazam": 17,
+          "kworb": 27
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 7,
+        "rank_history": [
+          48,
+          null,
+          15,
+          10,
+          8,
+          8,
+          7
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 1.0,
+        "apple_shazam_gap": 1,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
         "song_id": "s74",
         "title": "שחור לבן",
         "artist": "young buta",
-        "blended_score": 0.22,
+        "blended_score": 0.226667,
         "source_ranks": {
           "apple": 12,
-          "shazam": 47,
+          "shazam": 49,
           "kworb": 7
         },
-        "movement": 0,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
@@ -345,40 +381,6 @@
           7,
           7,
           7,
-          7
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -35,
-        "_synthetic": false
-      },
-      {
-        "rank": 8,
-        "song_id": "s19278",
-        "title": "Housewife",
-        "artist": "Tate McRae",
-        "blended_score": 0.25,
-        "source_ranks": {
-          "apple": 20,
-          "shazam": 25,
-          "kworb": 30
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 8,
-        "rank_history": [
-          48,
-          null,
-          15,
-          10,
-          8,
           8
         ],
         "source_overlap": 3,
@@ -387,8 +389,8 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 2.333,
-        "apple_shazam_gap": -5,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -37,
         "_synthetic": false
       },
       {
@@ -396,13 +398,13 @@
         "song_id": "s18050",
         "title": "רוקד כל כך יפה",
         "artist": "LIAD MEIR",
-        "blended_score": 0.296667,
+        "blended_score": 0.283333,
         "source_ranks": {
           "apple": 30,
-          "shazam": 34,
-          "kworb": 25
+          "shazam": 31,
+          "kworb": 24
         },
-        "movement": 1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -418,6 +420,7 @@
           10,
           11,
           10,
+          9,
           9
         ],
         "source_overlap": 3,
@@ -426,8 +429,8 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": -4,
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": -1,
         "_synthetic": false
       },
       {
@@ -435,19 +438,18 @@
         "song_id": "s60",
         "title": "לא קונה אותי",
         "artist": "Mor",
-        "blended_score": 0.3,
+        "blended_score": 0.296667,
         "source_ranks": {
           "apple": 10,
-          "shazam": 68,
-          "kworb": 12
+          "shazam": 69,
+          "kworb": 10
         },
-        "movement": -1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 7,
         "rank_history": [
-          9,
           8,
           8,
           9,
@@ -458,6 +460,7 @@
           8,
           8,
           9,
+          10,
           10
         ],
         "source_overlap": 3,
@@ -467,7 +470,7 @@
           "kworb"
         ],
         "rise_velocity": -0.667,
-        "apple_shazam_gap": -58,
+        "apple_shazam_gap": -59,
         "_synthetic": false
       },
       {
@@ -475,11 +478,11 @@
         "song_id": "s73",
         "title": "כולם גנבים",
         "artist": "Osher Cohen",
-        "blended_score": 0.346667,
+        "blended_score": 0.323333,
         "source_ranks": {
           "apple": 9,
-          "shazam": 86,
-          "kworb": 9
+          "shazam": 77,
+          "kworb": 11
         },
         "movement": 0,
         "is_new": false,
@@ -487,7 +490,6 @@
         "weeks_on_chart": 4,
         "peak_rank": 7,
         "rank_history": [
-          8,
           9,
           9,
           8,
@@ -498,6 +500,7 @@
           9,
           9,
           11,
+          11,
           11
         ],
         "source_overlap": 3,
@@ -507,7 +510,7 @@
           "kworb"
         ],
         "rise_velocity": -0.667,
-        "apple_shazam_gap": -77,
+        "apple_shazam_gap": -68,
         "_synthetic": false
       },
       {
@@ -515,10 +518,10 @@
         "song_id": "s20169",
         "title": "קאט לדבר הבא",
         "artist": "Nadav Hanzis",
-        "blended_score": 0.353333,
+        "blended_score": 0.346667,
         "source_ranks": {
           "apple": 1,
-          "shazam": 4,
+          "shazam": 2,
           "kworb": null
         },
         "movement": 0,
@@ -531,6 +534,7 @@
           11,
           12,
           12,
+          12,
           12
         ],
         "source_overlap": 2,
@@ -538,8 +542,8 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -3,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -1,
         "_synthetic": false
       },
       {
@@ -547,10 +551,10 @@
         "song_id": "s30",
         "title": "מחול",
         "artist": "Eden Ben Zaken & Sasson Efram Shaulov",
-        "blended_score": 0.396667,
+        "blended_score": 0.406667,
         "source_ranks": {
           "apple": 7,
-          "shazam": 11,
+          "shazam": 14,
           "kworb": null
         },
         "movement": 0,
@@ -564,10 +568,10 @@
           10,
           10,
           10,
-          10,
           11,
           11,
           12,
+          13,
           13,
           13,
           13
@@ -577,67 +581,27 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -4,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -7,
         "_synthetic": false
       },
       {
         "rank": 14,
-        "song_id": "s11",
-        "title": "ילדה מטורפת",
-        "artist": "Bar Tzabari",
-        "blended_score": 0.45,
-        "source_ranks": {
-          "apple": 15,
-          "shazam": 19,
-          "kworb": null
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 10,
-        "rank_history": [
-          11,
-          11,
-          11,
-          11,
-          11,
-          13,
-          13,
-          13,
-          14,
-          15,
-          15,
-          14
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -4,
-        "_synthetic": false
-      },
-      {
-        "rank": 15,
         "song_id": "s47",
         "title": "Nicole Kidman",
         "artist": "ADÉLA",
-        "blended_score": 0.47,
+        "blended_score": 0.44,
         "source_ranks": {
-          "apple": 74,
-          "shazam": 6,
-          "kworb": 61
+          "apple": 69,
+          "shazam": 5,
+          "kworb": 58
         },
         "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 3,
-        "peak_rank": 15,
+        "peak_rank": 14,
         "rank_history": [
-          26,
           31,
           38,
           33,
@@ -648,7 +612,8 @@
           23,
           18,
           16,
-          15
+          15,
+          14
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -656,28 +621,106 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 2.667,
-        "apple_shazam_gap": 68,
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": 64,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
+        "song_id": "s11",
+        "title": "ילדה מטורפת",
+        "artist": "Bar Tzabari",
+        "blended_score": 0.44,
+        "source_ranks": {
+          "apple": 15,
+          "shazam": 16,
+          "kworb": null
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 10,
+        "rank_history": [
+          11,
+          11,
+          11,
+          11,
+          13,
+          13,
+          13,
+          14,
+          15,
+          15,
+          14,
+          15
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -1,
         "_synthetic": false
       },
       {
         "rank": 16,
-        "song_id": "s209",
-        "title": "03",
-        "artist": "Itay Levi",
-        "blended_score": 0.486667,
+        "song_id": "s150",
+        "title": "תאהב אותי ככה",
+        "artist": "Mor",
+        "blended_score": 0.48,
         "source_ranks": {
-          "apple": 17,
-          "shazam": null,
-          "kworb": 28
+          "apple": 19,
+          "shazam": 109,
+          "kworb": 16
         },
-        "movement": 2,
+        "movement": 5,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 14,
         "rank_history": [
-          null,
+          38,
+          36,
+          24,
+          22,
+          26,
+          27,
+          25,
+          30,
+          29,
+          35,
+          21,
+          16
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 4.333,
+        "apple_shazam_gap": -90,
+        "_synthetic": false
+      },
+      {
+        "rank": 17,
+        "song_id": "s209",
+        "title": "03",
+        "artist": "Itay Levi",
+        "blended_score": 0.49,
+        "source_ranks": {
+          "apple": 17,
+          "shazam": null,
+          "kworb": 29
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 14,
+        "rank_history": [
           null,
           null,
           48,
@@ -688,7 +731,8 @@
           null,
           null,
           18,
-          16
+          16,
+          17
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -700,23 +744,22 @@
         "_synthetic": false
       },
       {
-        "rank": 17,
+        "rank": 18,
         "song_id": "s14",
         "title": "אם לא את",
         "artist": "Hateomim",
-        "blended_score": 0.496667,
+        "blended_score": 0.493333,
         "source_ranks": {
           "apple": 22,
-          "shazam": 26,
+          "shazam": 25,
           "kworb": null
         },
-        "movement": 0,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 11,
         "rank_history": [
-          13,
           13,
           13,
           13,
@@ -727,27 +770,67 @@
           17,
           17,
           17,
-          17
+          17,
+          18
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -4,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -3,
         "_synthetic": false
       },
       {
-        "rank": 18,
-        "song_id": "s215",
-        "title": "המבט בעיניך",
-        "artist": "Agam Buhbut",
-        "blended_score": 0.516667,
+        "rank": 19,
+        "song_id": "s22",
+        "title": "מונולוג",
+        "artist": "Stilla & Ness",
+        "blended_score": 0.52,
         "source_ranks": {
-          "apple": 34,
-          "shazam": null,
-          "kworb": 20
+          "apple": 11,
+          "shazam": 44,
+          "kworb": null
+        },
+        "movement": 6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 12,
+        "rank_history": [
+          16,
+          16,
+          15,
+          15,
+          16,
+          17,
+          18,
+          19,
+          23,
+          22,
+          25,
+          19
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": -33,
+        "_synthetic": false
+      },
+      {
+        "rank": 20,
+        "song_id": "s39",
+        "title": "איך שהיא רוקדת",
+        "artist": "Eden Hason, Ofek Adanek & Agam Buhbut",
+        "blended_score": 0.53,
+        "source_ranks": {
+          "apple": 20,
+          "shazam": 38,
+          "kworb": null
         },
         "movement": 2,
         "is_new": false,
@@ -755,7 +838,45 @@
         "weeks_on_chart": 4,
         "peak_rank": 18,
         "rank_history": [
+          23,
+          24,
+          21,
           20,
+          22,
+          18,
+          19,
+          22,
+          21,
+          24,
+          22,
+          20
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": -18,
+        "_synthetic": false
+      },
+      {
+        "rank": 21,
+        "song_id": "s215",
+        "title": "המבט בעיניך",
+        "artist": "Agam Buhbut",
+        "blended_score": 0.53,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": null,
+          "kworb": 23
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 18,
+        "rank_history": [
           32,
           32,
           28,
@@ -766,74 +887,35 @@
           20,
           22,
           20,
-          18
+          18,
+          21
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": 0.667,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 19,
-        "song_id": "s31",
-        "title": "כבר לא שמח",
-        "artist": "Nadav Hanzis & Ofek Adanek",
-        "blended_score": 0.523333,
-        "source_ranks": {
-          "apple": 8,
-          "shazam": 48,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 13,
-        "rank_history": [
-          15,
-          20,
-          20,
-          19,
-          16,
-          18,
-          16,
-          16,
-          18,
-          19,
-          19,
-          19
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -40,
-        "_synthetic": false
-      },
-      {
-        "rank": 20,
+        "rank": 22,
         "song_id": "s218",
         "title": "אהבת השם",
         "artist": "Ben Zur",
         "blended_score": 0.53,
         "source_ranks": {
-          "apple": 25,
+          "apple": 28,
           "shazam": null,
-          "kworb": 33
+          "kworb": 30
         },
-        "movement": 1,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 15,
         "rank_history": [
-          16,
           17,
           15,
           18,
@@ -844,165 +926,8 @@
           28,
           24,
           21,
-          20
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 2.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 21,
-        "song_id": "s150",
-        "title": "תאהב אותי ככה",
-        "artist": "Mor",
-        "blended_score": 0.533333,
-        "source_ranks": {
-          "apple": 19,
-          "shazam": 124,
-          "kworb": 17
-        },
-        "movement": 14,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 14,
-        "rank_history": [
-          40,
-          38,
-          36,
-          24,
-          22,
-          26,
-          27,
-          25,
-          30,
-          29,
-          35,
-          21
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 3.0,
-        "apple_shazam_gap": -105,
-        "_synthetic": false
-      },
-      {
-        "rank": 22,
-        "song_id": "s39",
-        "title": "איך שהיא רוקדת",
-        "artist": "Eden Hason, Ofek Adanek & Agam Buhbut",
-        "blended_score": 0.54,
-        "source_ranks": {
-          "apple": 18,
-          "shazam": 43,
-          "kworb": null
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 18,
-        "rank_history": [
-          21,
-          23,
-          24,
-          21,
           20,
-          22,
-          18,
-          19,
-          22,
-          21,
-          24,
           22
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -25,
-        "_synthetic": false
-      },
-      {
-        "rank": 23,
-        "song_id": "s114",
-        "title": "אהבת חיי",
-        "artist": "רואי אדם",
-        "blended_score": 0.55,
-        "source_ranks": {
-          "apple": 28,
-          "shazam": 119,
-          "kworb": 18
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 17,
-        "rank_history": [
-          23,
-          18,
-          18,
-          22,
-          23,
-          19,
-          19,
-          17,
-          29,
-          26,
-          25,
-          23
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": -91,
-        "_synthetic": false
-      },
-      {
-        "rank": 24,
-        "song_id": "s213",
-        "title": "תקופה חרא",
-        "artist": "Omer Adam",
-        "blended_score": 0.55,
-        "source_ranks": {
-          "apple": 32,
-          "shazam": null,
-          "kworb": 32
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 17,
-        "rank_history": [
-          17,
-          19,
-          21,
-          25,
-          27,
-          27,
-          21,
-          22,
-          26,
-          27,
-          26,
-          24
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -1014,42 +939,120 @@
         "_synthetic": false
       },
       {
-        "rank": 25,
-        "song_id": "s22",
-        "title": "מונולוג",
-        "artist": "Stilla & Ness",
-        "blended_score": 0.55,
+        "rank": 23,
+        "song_id": "s31",
+        "title": "כבר לא שמח",
+        "artist": "Nadav Hanzis & Ofek Adanek",
+        "blended_score": 0.533333,
         "source_ranks": {
-          "apple": 11,
-          "shazam": 53,
+          "apple": 8,
+          "shazam": 51,
           "kworb": null
         },
-        "movement": -3,
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
-        "peak_rank": 12,
+        "peak_rank": 13,
         "rank_history": [
-          14,
+          20,
+          20,
+          19,
+          16,
+          18,
           16,
           16,
-          15,
-          15,
-          16,
-          17,
           18,
           19,
-          23,
-          22,
-          25
+          19,
+          19,
+          23
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": -2.0,
-        "apple_shazam_gap": -42,
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -43,
+        "_synthetic": false
+      },
+      {
+        "rank": 24,
+        "song_id": "s216",
+        "title": "השיר שאת אהבת",
+        "artist": "Omer Adam",
+        "blended_score": 0.533333,
+        "source_ranks": {
+          "apple": 24,
+          "shazam": null,
+          "kworb": 35
+        },
+        "movement": 3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 18,
+        "rank_history": [
+          21,
+          19,
+          20,
+          18,
+          21,
+          23,
+          23,
+          27,
+          28,
+          29,
+          27,
+          24
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
+        "song_id": "s211",
+        "title": "רולקס וקסקט",
+        "artist": "Eden Ben Zaken",
+        "blended_score": 0.536667,
+        "source_ranks": {
+          "apple": 26,
+          "shazam": null,
+          "kworb": 34
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 4,
+        "peak_rank": 14,
+        "rank_history": [
+          14,
+          14,
+          17,
+          17,
+          20,
+          null,
+          20,
+          24,
+          20,
+          null,
+          null,
+          25
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
@@ -1063,13 +1066,12 @@
           "shazam": null,
           "kworb": 44
         },
-        "movement": -3,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 21,
         "rank_history": [
-          25,
           36,
           27,
           30,
@@ -1080,6 +1082,7 @@
           21,
           25,
           23,
+          26,
           26
         ],
         "source_overlap": 2,
@@ -1087,106 +1090,27 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.667,
+        "rise_velocity": -0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 27,
-        "song_id": "s216",
-        "title": "השיר שאת אהבת",
-        "artist": "Omer Adam",
-        "blended_score": 0.556667,
+        "song_id": "s58",
+        "title": "אבל את",
+        "artist": "Meir Banai & Eviatar Banai",
+        "blended_score": 0.56,
         "source_ranks": {
-          "apple": 24,
-          "shazam": null,
-          "kworb": 42
+          "apple": 39,
+          "shazam": 28,
+          "kworb": null
         },
         "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
-        "peak_rank": 18,
+        "peak_rank": 27,
         "rank_history": [
-          22,
-          21,
-          19,
-          20,
-          18,
-          21,
-          23,
-          23,
-          27,
-          28,
-          29,
-          27
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 28,
-        "song_id": "s223",
-        "title": "מלכת הדור",
-        "artist": "Omer Adam",
-        "blended_score": 0.56,
-        "source_ranks": {
-          "apple": 27,
-          "shazam": null,
-          "kworb": 40
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 18,
-        "rank_history": [
-          18,
-          22,
-          22,
-          26,
-          25,
-          24,
-          24,
-          29,
-          41,
-          32,
-          27,
-          28
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 4.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 29,
-        "song_id": "s58",
-        "title": "אבל את",
-        "artist": "Meir Banai & Eviatar Banai",
-        "blended_score": 0.57,
-        "source_ranks": {
-          "apple": 41,
-          "shazam": 29,
-          "kworb": null
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 28,
-        "rank_history": [
-          37,
           41,
           41,
           40,
@@ -1197,35 +1121,35 @@
           37,
           31,
           32,
-          29
+          29,
+          27
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 2.667,
-        "apple_shazam_gap": 12,
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": 11,
         "_synthetic": false
       },
       {
-        "rank": 30,
+        "rank": 28,
         "song_id": "s212",
         "title": "06",
         "artist": "Itay Levi",
-        "blended_score": 0.573333,
+        "blended_score": 0.563333,
         "source_ranks": {
-          "apple": 39,
-          "shazam": 107,
-          "kworb": 26
+          "apple": 41,
+          "shazam": 100,
+          "kworb": 28
         },
-        "movement": -2,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 10,
         "rank_history": [
-          28,
           24,
           26,
           14,
@@ -1236,6 +1160,86 @@
           13,
           14,
           28,
+          30,
+          28
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -4.667,
+        "apple_shazam_gap": -59,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
+        "song_id": "s213",
+        "title": "תקופה חרא",
+        "artist": "Omer Adam",
+        "blended_score": 0.566667,
+        "source_ranks": {
+          "apple": 32,
+          "shazam": null,
+          "kworb": 37
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 17,
+        "rank_history": [
+          19,
+          21,
+          25,
+          27,
+          27,
+          21,
+          22,
+          26,
+          27,
+          26,
+          24,
+          29
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 30,
+        "song_id": "s187",
+        "title": "עשר רמות מעליו",
+        "artist": "Odeya",
+        "blended_score": 0.576667,
+        "source_ranks": {
+          "apple": 14,
+          "shazam": 140,
+          "kworb": 19
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 4,
+        "peak_rank": 11,
+        "rank_history": [
+          12,
+          12,
+          12,
+          40,
+          14,
+          14,
+          14,
+          16,
+          16,
+          14,
+          null,
           30
         ],
         "source_overlap": 3,
@@ -1244,38 +1248,38 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -5.667,
-        "apple_shazam_gap": -68,
+        "rise_velocity": -4.667,
+        "apple_shazam_gap": -126,
         "_synthetic": false
       },
       {
         "rank": 31,
-        "song_id": "s229",
-        "title": "לופ שלא נגמר",
-        "artist": "Eden Ben Zaken",
-        "blended_score": 0.573333,
+        "song_id": "s223",
+        "title": "מלכת הדור",
+        "artist": "Omer Adam",
+        "blended_score": 0.576667,
         "source_ranks": {
-          "apple": 33,
+          "apple": 25,
           "shazam": null,
-          "kworb": 38
+          "kworb": 47
         },
-        "movement": -1,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
-        "peak_rank": 27,
+        "peak_rank": 18,
         "rank_history": [
-          27,
-          33,
-          28,
-          32,
-          28,
+          22,
+          22,
+          26,
+          25,
+          24,
+          24,
           29,
-          29,
-          27,
+          41,
           32,
-          30,
-          30,
+          27,
+          28,
           31
         ],
         "source_overlap": 2,
@@ -1289,41 +1293,41 @@
       },
       {
         "rank": 32,
-        "song_id": "s36",
-        "title": "ילדה מטורפת (מיוחד למצעד השנתי תשפו)",
-        "artist": "Itay Levy, Mor & כאן גימל",
-        "blended_score": 0.606667,
+        "song_id": "s229",
+        "title": "לופ שלא נגמר",
+        "artist": "Eden Ben Zaken",
+        "blended_score": 0.583333,
         "source_ranks": {
-          "apple": 23,
-          "shazam": 58,
-          "kworb": null
+          "apple": 33,
+          "shazam": null,
+          "kworb": 41
         },
         "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
-        "peak_rank": 18,
+        "peak_rank": 27,
         "rank_history": [
-          30,
-          29,
-          29,
-          29,
-          26,
-          32,
           33,
+          28,
+          32,
+          28,
+          29,
+          29,
+          27,
+          32,
           30,
-          34,
-          35,
+          30,
           31,
           32
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
-          "shazam"
+          "kworb"
         ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": -35,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
@@ -1331,11 +1335,11 @@
         "song_id": "s28",
         "title": "לאב סונג",
         "artist": "Noa Kirel",
-        "blended_score": 0.61,
+        "blended_score": 0.593333,
         "source_ranks": {
-          "apple": 91,
-          "shazam": 27,
-          "kworb": 65
+          "apple": 92,
+          "shazam": 29,
+          "kworb": 57
         },
         "movement": 0,
         "is_new": false,
@@ -1343,7 +1347,6 @@
         "weeks_on_chart": 4,
         "peak_rank": 9,
         "rank_history": [
-          19,
           15,
           17,
           16,
@@ -1354,6 +1357,7 @@
           39,
           40,
           33,
+          33,
           33
         ],
         "source_overlap": 3,
@@ -1362,28 +1366,67 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": 64,
+        "rise_velocity": 2.333,
+        "apple_shazam_gap": 63,
         "_synthetic": false
       },
       {
         "rank": 34,
+        "song_id": "s114",
+        "title": "אהבת חיי",
+        "artist": "רואי אדם",
+        "blended_score": 0.593333,
+        "source_ranks": {
+          "apple": 27,
+          "shazam": 129,
+          "kworb": 22
+        },
+        "movement": -11,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 17,
+        "rank_history": [
+          18,
+          18,
+          22,
+          23,
+          19,
+          19,
+          17,
+          29,
+          26,
+          25,
+          23,
+          34
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.667,
+        "apple_shazam_gap": -102,
+        "_synthetic": false
+      },
+      {
+        "rank": 35,
         "song_id": "s265",
         "title": "סחרחורות",
         "artist": "Mor",
-        "blended_score": 0.616667,
+        "blended_score": 0.603333,
         "source_ranks": {
           "apple": 29,
           "shazam": null,
-          "kworb": 55
+          "kworb": 51
         },
-        "movement": 4,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 23,
         "rank_history": [
-          24,
           26,
           23,
           27,
@@ -1394,47 +1437,16 @@
           25,
           33,
           38,
-          34
+          34,
+          35
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -3.0,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 35,
-        "song_id": "s20170",
-        "title": "מאוהב בגשם",
-        "artist": "Itay Levi",
-        "blended_score": 0.616667,
-        "source_ranks": {
-          "apple": 52,
-          "shazam": 41,
-          "kworb": 92
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 1,
-        "peak_rank": 35,
-        "rank_history": [
-          36,
-          null,
-          null,
-          35
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 11,
         "_synthetic": false
       },
       {
@@ -1448,13 +1460,12 @@
           "shazam": null,
           "kworb": 54
         },
-        "movement": 1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 36,
         "rank_history": [
-          38,
           37,
           37,
           38,
@@ -1465,6 +1476,7 @@
           40,
           38,
           37,
+          36,
           36
         ],
         "source_overlap": 2,
@@ -1472,28 +1484,66 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": 1.333,
+        "rise_velocity": 0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 37,
+        "song_id": "s36",
+        "title": "ילדה מטורפת (מיוחד למצעד השנתי תשפו)",
+        "artist": "Itay Levy, Mor & כאן גימל",
+        "blended_score": 0.636667,
+        "source_ranks": {
+          "apple": 23,
+          "shazam": 67,
+          "kworb": null
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 18,
+        "rank_history": [
+          29,
+          29,
+          29,
+          26,
+          32,
+          33,
+          30,
+          34,
+          35,
+          31,
+          32,
+          37
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -44,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
         "song_id": "s219",
         "title": "אולפנה של צביה",
         "artist": "Mor",
-        "blended_score": 0.636667,
+        "blended_score": 0.64,
         "source_ranks": {
-          "apple": 61,
+          "apple": 60,
           "shazam": null,
-          "kworb": 29
+          "kworb": 31
         },
-        "movement": 2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 25,
         "rank_history": [
-          29,
           35,
           31,
           34,
@@ -1504,35 +1554,107 @@
           35,
           37,
           39,
-          37
+          37,
+          38
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -0.667,
+        "rise_velocity": -0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 38,
+        "rank": 39,
+        "song_id": "s5",
+        "title": "BbY WOW",
+        "artist": "KAROL G, Judeline & rusowsky",
+        "blended_score": 0.673333,
+        "source_ranks": {
+          "apple": 100,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 39,
+        "rank_history": [
+          47,
+          48,
+          47,
+          47,
+          45,
+          44,
+          42,
+          44,
+          41,
+          41,
+          40,
+          39
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": 99,
+        "_synthetic": false
+      },
+      {
+        "rank": 40,
+        "song_id": "s20170",
+        "title": "מאוהב בגשם",
+        "artist": "Itay Levi",
+        "blended_score": 0.676667,
+        "source_ranks": {
+          "apple": 53,
+          "shazam": 34,
+          "kworb": 116
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 35,
+        "rank_history": [
+          36,
+          null,
+          null,
+          35,
+          40
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 19,
+        "_synthetic": false
+      },
+      {
+        "rank": 41,
         "song_id": "s220",
         "title": "איש הפלא",
         "artist": "Ben Zur",
-        "blended_score": 0.64,
+        "blended_score": 0.68,
         "source_ranks": {
-          "apple": 54,
+          "apple": 61,
           "shazam": null,
-          "kworb": 37
+          "kworb": 42
         },
-        "movement": -2,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 25,
         "rank_history": [
-          32,
           25,
           25,
           31,
@@ -1543,7 +1665,8 @@
           31,
           34,
           36,
-          38
+          38,
+          41
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -1555,23 +1678,22 @@
         "_synthetic": false
       },
       {
-        "rank": 39,
+        "rank": 42,
         "song_id": "s226",
         "title": "ריו דה ז'נרו",
         "artist": "Omer Adam",
-        "blended_score": 0.666667,
+        "blended_score": 0.68,
         "source_ranks": {
-          "apple": 46,
+          "apple": 43,
           "shazam": null,
-          "kworb": 53
+          "kworb": 60
         },
-        "movement": 6,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 35,
         "rank_history": [
-          null,
           null,
           null,
           null,
@@ -1582,7 +1704,8 @@
           null,
           null,
           45,
-          39
+          39,
+          42
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -1594,55 +1717,17 @@
         "_synthetic": false
       },
       {
-        "rank": 40,
-        "song_id": "s5",
-        "title": "BbY WOW",
-        "artist": "KAROL G, Judeline & rusowsky",
-        "blended_score": 0.676667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 1,
-          "kworb": null
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 40,
-        "rank_history": [
-          45,
-          47,
-          48,
-          47,
-          47,
-          45,
-          44,
-          42,
-          44,
-          41,
-          41,
-          40
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 1.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 41,
+        "rank": 43,
         "song_id": "s20503",
         "title": "קאט לדבר הבא",
         "artist": "נדב חנציס",
-        "blended_score": 0.676667,
+        "blended_score": 0.683333,
         "source_ranks": {
           "apple": null,
           "shazam": null,
-          "kworb": 1
+          "kworb": 3
         },
-        "movement": 1,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
@@ -1651,127 +1736,51 @@
           50,
           47,
           42,
-          41
+          41,
+          43
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 3.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 42,
-        "song_id": "s45",
-        "title": "הלוואי",
-        "artist": "Peer Tasi & Hanan Ben Ari",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": 47,
-          "shazam": 57,
-          "kworb": null
-        },
-        "movement": 4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 31,
-        "rank_history": [
-          33,
-          40,
-          39,
-          39,
-          39,
-          38,
-          36,
-          41,
-          45,
-          43,
-          46,
-          42
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": -10,
-        "_synthetic": false
-      },
-      {
-        "rank": 43,
-        "song_id": "s145",
-        "title": "רוצי ילדה",
-        "artist": "Odeya",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": 56,
-          "shazam": null,
-          "kworb": 48
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 24,
-        "rank_history": [
-          34,
-          30,
-          34,
-          37,
-          38,
-          43,
-          43,
-          39,
-          43,
-          39,
-          40,
-          43
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
+        "rise_velocity": 1.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 44,
-        "song_id": "s2",
-        "title": "BAD TIMES",
-        "artist": "Imael Angel",
-        "blended_score": 0.69,
+        "song_id": "s29",
+        "title": "Self Aware",
+        "artist": "Temper City",
+        "blended_score": 0.693333,
         "source_ranks": {
           "apple": null,
-          "shazam": 5,
-          "kworb": null
+          "shazam": 52,
+          "kworb": 55
         },
-        "movement": -1,
+        "movement": null,
         "is_new": false,
-        "is_reentry": false,
+        "is_reentry": true,
         "weeks_on_chart": 4,
-        "peak_rank": 40,
+        "peak_rank": 19,
         "rank_history": [
+          27,
+          33,
+          35,
+          29,
+          33,
+          31,
+          34,
+          38,
+          46,
           44,
-          46,
-          46,
-          49,
-          49,
-          48,
-          46,
-          43,
-          46,
-          45,
-          43,
+          null,
           44
         ],
-        "source_overlap": 1,
+        "source_overlap": 2,
         "sources_present": [
-          "shazam"
+          "shazam",
+          "kworb"
         ],
         "rise_velocity": 0.667,
         "apple_shazam_gap": null,
@@ -1779,45 +1788,6 @@
       },
       {
         "rank": 45,
-        "song_id": "s54",
-        "title": "יוצאת מן הכלל",
-        "artist": "Liad Meir & Ofek Adanek",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": 16,
-          "shazam": 91,
-          "kworb": null
-        },
-        "movement": -11,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 26,
-        "rank_history": [
-          46,
-          null,
-          50,
-          44,
-          35,
-          37,
-          34,
-          33,
-          33,
-          36,
-          34,
-          45
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -4.0,
-        "apple_shazam_gap": -75,
-        "_synthetic": false
-      },
-      {
-        "rank": 46,
         "song_id": "s200",
         "title": "כבר לא שמח (w/ Ofek Adanek )",
         "artist": "נדב חנציס",
@@ -1833,7 +1803,6 @@
         "weeks_on_chart": 4,
         "peak_rank": 42,
         "rank_history": [
-          47,
           null,
           null,
           null,
@@ -1844,437 +1813,99 @@
           47,
           48,
           47,
-          46
+          46,
+          45
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 0.333,
+        "rise_velocity": 1.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 46,
+        "song_id": "s20879",
+        "title": "דרך העושים מאהבה",
+        "artist": "Ishay Ribo & Zusha",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 6,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 46,
+        "rank_history": [
+          46
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 47,
-        "song_id": "s236",
-        "title": "כל עכבה לטובה",
-        "artist": "Ben Zur",
+        "song_id": "s2",
+        "title": "BAD TIMES (Long Version)",
+        "artist": "Imael Angel",
         "blended_score": 0.696667,
         "source_ranks": {
-          "apple": 57,
-          "shazam": null,
-          "kworb": 51
+          "apple": null,
+          "shazam": 7,
+          "kworb": null
         },
-        "movement": null,
+        "movement": -3,
         "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 3,
-        "peak_rank": 38,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 40,
         "rank_history": [
-          42,
-          43,
-          43,
-          42,
-          45,
           46,
-          null,
-          38,
-          42,
+          46,
+          49,
+          49,
+          48,
+          46,
+          43,
+          46,
+          45,
+          43,
           44,
-          null,
           47
         ],
-        "source_overlap": 2,
+        "source_overlap": 1,
         "sources_present": [
-          "apple",
-          "kworb"
+          "shazam"
         ],
-        "rise_velocity": -1.667,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 48,
-        "song_id": "s202",
-        "title": "ילדה מטורפת",
-        "artist": "Bar Tzabary",
-        "blended_score": 0.7,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 8
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 45,
-        "rank_history": [
-          48,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          48,
-          null,
-          null,
-          49,
-          48
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 49,
-        "song_id": "s20878",
-        "title": "Dame Hombro",
-        "artist": "Bulin 47, Kevin Wai & Breyco En Producidera",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 9,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 49,
-        "rank_history": [
-          49
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 50,
-        "song_id": "s10",
-        "title": "Beni Al (Ta Ki Seni Görene Kadar) [Afro House Remix]",
-        "artist": "Ankara Echoes",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 10,
-          "kworb": null
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 47,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          49,
-          47,
-          49,
-          50,
-          48,
-          50
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      }
-    ]
-  },
-  "hero": {
-    "rank": 21,
-    "song_id": "s150",
-    "title": "תאהב אותי ככה",
-    "artist": "Mor",
-    "blended_score": 0.533333,
-    "source_ranks": {
-      "apple": 19,
-      "shazam": 124,
-      "kworb": 17
-    },
-    "movement": 14,
-    "is_new": false,
-    "is_reentry": false,
-    "weeks_on_chart": 4,
-    "peak_rank": 14,
-    "rank_history": [
-      40,
-      38,
-      36,
-      24,
-      22,
-      26,
-      27,
-      25,
-      30,
-      29,
-      35,
-      21
-    ],
-    "source_overlap": 3,
-    "sources_present": [
-      "apple",
-      "shazam",
-      "kworb"
-    ],
-    "rise_velocity": 3.0,
-    "apple_shazam_gap": -105,
-    "_synthetic": false
-  },
-  "sections": {
-    "newcomers": [
-      {
-        "rank": 35,
-        "song_id": "s20170",
-        "title": "מאוהב בגשם",
-        "artist": "Itay Levi",
-        "blended_score": 0.616667,
-        "source_ranks": {
-          "apple": 52,
-          "shazam": 41,
-          "kworb": 92
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 1,
-        "peak_rank": 35,
-        "rank_history": [
-          36,
-          null,
-          null,
-          35
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 11,
-        "_synthetic": false
-      },
-      {
-        "rank": 47,
-        "song_id": "s236",
-        "title": "כל עכבה לטובה",
-        "artist": "Ben Zur",
-        "blended_score": 0.696667,
-        "source_ranks": {
-          "apple": 57,
-          "shazam": null,
-          "kworb": 51
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 3,
-        "peak_rank": 38,
-        "rank_history": [
-          42,
-          43,
-          43,
-          42,
-          45,
-          46,
-          null,
-          38,
-          42,
-          44,
-          null,
-          47
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 49,
-        "song_id": "s20878",
-        "title": "Dame Hombro",
-        "artist": "Bulin 47, Kevin Wai & Breyco En Producidera",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 9,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 49,
-        "rank_history": [
-          49
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      }
-    ],
-    "droppers": [
-      {
-        "rank": 45,
-        "song_id": "s54",
-        "title": "יוצאת מן הכלל",
-        "artist": "Liad Meir & Ofek Adanek",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": 16,
-          "shazam": 91,
-          "kworb": null
-        },
-        "movement": -11,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 26,
-        "rank_history": [
-          46,
-          null,
-          50,
-          44,
-          35,
-          37,
-          34,
-          33,
-          33,
-          36,
-          34,
-          45
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -4.0,
-        "apple_shazam_gap": -75,
-        "_synthetic": false
-      },
-      {
-        "rank": 25,
-        "song_id": "s22",
-        "title": "מונולוג",
-        "artist": "Stilla & Ness",
-        "blended_score": 0.55,
-        "source_ranks": {
-          "apple": 11,
-          "shazam": 53,
-          "kworb": null
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 12,
-        "rank_history": [
-          14,
-          16,
-          16,
-          15,
-          15,
-          16,
-          17,
-          18,
-          19,
-          23,
-          22,
-          25
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -2.0,
-        "apple_shazam_gap": -42,
-        "_synthetic": false
-      },
-      {
-        "rank": 26,
-        "song_id": "s241",
-        "title": "באמת של האמת",
-        "artist": "Osher Cohen",
-        "blended_score": 0.553333,
-        "source_ranks": {
-          "apple": 21,
-          "shazam": null,
-          "kworb": 44
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 21,
-        "rank_history": [
-          25,
-          36,
-          27,
-          30,
-          31,
-          31,
-          30,
-          26,
-          21,
-          25,
-          23,
-          26
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 43,
         "song_id": "s145",
         "title": "רוצי ילדה",
         "artist": "Odeya",
-        "blended_score": 0.683333,
+        "blended_score": 0.696667,
         "source_ranks": {
-          "apple": 56,
+          "apple": 59,
           "shazam": null,
-          "kworb": 48
+          "kworb": 49
         },
-        "movement": -3,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 24,
         "rank_history": [
-          34,
           30,
           34,
           37,
@@ -2285,45 +1916,204 @@
           43,
           39,
           40,
-          43
+          43,
+          48
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": 0.0,
+        "rise_velocity": -3.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s202",
+        "title": "ילדה מטורפת",
+        "artist": "Bar Tzabary",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 8
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 45,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          48,
+          null,
+          null,
+          49,
+          48,
+          49
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s204",
+        "title": "מחול (w/ ששון איפרם שאולוב )",
+        "artist": "Eden Ben Zaken",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 9
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 2,
+        "peak_rank": 47,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          50,
+          null,
+          null,
+          null,
+          50,
+          null,
+          50
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      }
+    ]
+  },
+  "hero": {
+    "rank": 19,
+    "song_id": "s22",
+    "title": "מונולוג",
+    "artist": "Stilla & Ness",
+    "blended_score": 0.52,
+    "source_ranks": {
+      "apple": 11,
+      "shazam": 44,
+      "kworb": null
+    },
+    "movement": 6,
+    "is_new": false,
+    "is_reentry": false,
+    "weeks_on_chart": 4,
+    "peak_rank": 12,
+    "rank_history": [
+      16,
+      16,
+      15,
+      15,
+      16,
+      17,
+      18,
+      19,
+      23,
+      22,
+      25,
+      19
+    ],
+    "source_overlap": 2,
+    "sources_present": [
+      "apple",
+      "shazam"
+    ],
+    "rise_velocity": 1.333,
+    "apple_shazam_gap": -33,
+    "_synthetic": false
+  },
+  "sections": {
+    "newcomers": [
+      {
+        "rank": 25,
+        "song_id": "s211",
+        "title": "רולקס וקסקט",
+        "artist": "Eden Ben Zaken",
+        "blended_score": 0.536667,
+        "source_ranks": {
+          "apple": 26,
+          "shazam": null,
+          "kworb": 34
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 4,
+        "peak_rank": 14,
+        "rank_history": [
+          14,
+          14,
+          17,
+          17,
+          20,
+          null,
+          20,
+          24,
+          20,
+          null,
+          null,
+          25
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -1.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 30,
-        "song_id": "s212",
-        "title": "06",
-        "artist": "Itay Levi",
-        "blended_score": 0.573333,
+        "song_id": "s187",
+        "title": "עשר רמות מעליו",
+        "artist": "Odeya",
+        "blended_score": 0.576667,
         "source_ranks": {
-          "apple": 39,
-          "shazam": 107,
-          "kworb": 26
+          "apple": 14,
+          "shazam": 140,
+          "kworb": 19
         },
-        "movement": -2,
+        "movement": null,
         "is_new": false,
-        "is_reentry": false,
+        "is_reentry": true,
         "weeks_on_chart": 4,
-        "peak_rank": 10,
+        "peak_rank": 11,
         "rank_history": [
-          28,
-          24,
-          26,
+          12,
+          12,
+          12,
+          40,
           14,
-          12,
-          12,
-          12,
-          12,
-          13,
           14,
-          28,
+          14,
+          16,
+          16,
+          14,
+          null,
           30
         ],
         "source_overlap": 3,
@@ -2332,64 +2122,91 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -5.667,
-        "apple_shazam_gap": -68,
+        "rise_velocity": -4.667,
+        "apple_shazam_gap": -126,
         "_synthetic": false
       },
       {
-        "rank": 38,
-        "song_id": "s220",
-        "title": "איש הפלא",
-        "artist": "Ben Zur",
-        "blended_score": 0.64,
+        "rank": 44,
+        "song_id": "s29",
+        "title": "Self Aware",
+        "artist": "Temper City",
+        "blended_score": 0.693333,
         "source_ranks": {
-          "apple": 54,
-          "shazam": null,
-          "kworb": 37
+          "apple": null,
+          "shazam": 52,
+          "kworb": 55
         },
-        "movement": -2,
+        "movement": null,
         "is_new": false,
-        "is_reentry": false,
+        "is_reentry": true,
         "weeks_on_chart": 4,
-        "peak_rank": 25,
+        "peak_rank": 19,
         "rank_history": [
-          32,
-          25,
-          25,
-          31,
-          37,
-          39,
-          38,
-          31,
+          27,
+          33,
+          35,
+          29,
+          33,
           31,
           34,
-          36,
-          38
+          38,
+          46,
+          44,
+          null,
+          44
         ],
         "source_overlap": 2,
         "sources_present": [
-          "apple",
+          "shazam",
           "kworb"
         ],
-        "rise_velocity": -2.333,
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 46,
+        "song_id": "s20879",
+        "title": "דרך העושים מאהבה",
+        "artist": "Ishay Ribo & Zusha",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 6,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 46,
+        "rank_history": [
+          46
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 50,
-        "song_id": "s10",
-        "title": "Beni Al (Ta Ki Seni Görene Kadar) [Afro House Remix]",
-        "artist": "Ankara Echoes",
-        "blended_score": 0.706667,
+        "song_id": "s204",
+        "title": "מחול (w/ ששון איפרם שאולוב )",
+        "artist": "Eden Ben Zaken",
+        "blended_score": 0.703333,
         "source_ranks": {
           "apple": null,
-          "shazam": 10,
-          "kworb": null
+          "shazam": null,
+          "kworb": 9
         },
-        "movement": -2,
+        "movement": null,
         "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
+        "is_reentry": true,
+        "weeks_on_chart": 2,
         "peak_rank": 47,
         "rank_history": [
           null,
@@ -2397,51 +2214,53 @@
           null,
           null,
           null,
-          null,
-          49,
-          47,
-          49,
           50,
-          48,
+          null,
+          null,
+          null,
+          50,
+          null,
           50
         ],
         "source_overlap": 1,
         "sources_present": [
-          "shazam"
+          "kworb"
         ],
-        "rise_velocity": -0.333,
+        "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
-      },
+      }
+    ],
+    "droppers": [
       {
-        "rank": 10,
-        "song_id": "s60",
-        "title": "לא קונה אותי",
-        "artist": "Mor",
-        "blended_score": 0.3,
+        "rank": 34,
+        "song_id": "s114",
+        "title": "אהבת חיי",
+        "artist": "רואי אדם",
+        "blended_score": 0.593333,
         "source_ranks": {
-          "apple": 10,
-          "shazam": 68,
-          "kworb": 12
+          "apple": 27,
+          "shazam": 129,
+          "kworb": 22
         },
-        "movement": -1,
+        "movement": -11,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
-        "peak_rank": 7,
+        "peak_rank": 17,
         "rank_history": [
-          9,
-          8,
-          8,
-          9,
-          9,
-          9,
-          9,
-          9,
-          8,
-          8,
-          9,
-          10
+          18,
+          18,
+          22,
+          23,
+          19,
+          19,
+          17,
+          29,
+          26,
+          25,
+          23,
+          34
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2449,8 +2268,275 @@
           "shazam",
           "kworb"
         ],
+        "rise_velocity": -2.667,
+        "apple_shazam_gap": -102,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
+        "song_id": "s213",
+        "title": "תקופה חרא",
+        "artist": "Omer Adam",
+        "blended_score": 0.566667,
+        "source_ranks": {
+          "apple": 32,
+          "shazam": null,
+          "kworb": 37
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 17,
+        "rank_history": [
+          19,
+          21,
+          25,
+          27,
+          27,
+          21,
+          22,
+          26,
+          27,
+          26,
+          24,
+          29
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
         "rise_velocity": -0.667,
-        "apple_shazam_gap": -58,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s36",
+        "title": "ילדה מטורפת (מיוחד למצעד השנתי תשפו)",
+        "artist": "Itay Levy, Mor & כאן גימל",
+        "blended_score": 0.636667,
+        "source_ranks": {
+          "apple": 23,
+          "shazam": 67,
+          "kworb": null
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 18,
+        "rank_history": [
+          29,
+          29,
+          29,
+          26,
+          32,
+          33,
+          30,
+          34,
+          35,
+          31,
+          32,
+          37
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -44,
+        "_synthetic": false
+      },
+      {
+        "rank": 40,
+        "song_id": "s20170",
+        "title": "מאוהב בגשם",
+        "artist": "Itay Levi",
+        "blended_score": 0.676667,
+        "source_ranks": {
+          "apple": 53,
+          "shazam": 34,
+          "kworb": 116
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 35,
+        "rank_history": [
+          36,
+          null,
+          null,
+          35,
+          40
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 19,
+        "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s145",
+        "title": "רוצי ילדה",
+        "artist": "Odeya",
+        "blended_score": 0.696667,
+        "source_ranks": {
+          "apple": 59,
+          "shazam": null,
+          "kworb": 49
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 24,
+        "rank_history": [
+          30,
+          34,
+          37,
+          38,
+          43,
+          43,
+          39,
+          43,
+          39,
+          40,
+          43,
+          48
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -3.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 23,
+        "song_id": "s31",
+        "title": "כבר לא שמח",
+        "artist": "Nadav Hanzis & Ofek Adanek",
+        "blended_score": 0.533333,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 51,
+          "kworb": null
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 13,
+        "rank_history": [
+          20,
+          20,
+          19,
+          16,
+          18,
+          16,
+          16,
+          18,
+          19,
+          19,
+          19,
+          23
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -43,
+        "_synthetic": false
+      },
+      {
+        "rank": 21,
+        "song_id": "s215",
+        "title": "המבט בעיניך",
+        "artist": "Agam Buhbut",
+        "blended_score": 0.53,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": null,
+          "kworb": 23
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 18,
+        "rank_history": [
+          32,
+          32,
+          28,
+          34,
+          30,
+          28,
+          null,
+          20,
+          22,
+          20,
+          18,
+          21
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 31,
+        "song_id": "s223",
+        "title": "מלכת הדור",
+        "artist": "Omer Adam",
+        "blended_score": 0.576667,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": null,
+          "kworb": 47
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 18,
+        "rank_history": [
+          22,
+          22,
+          26,
+          25,
+          24,
+          24,
+          29,
+          41,
+          32,
+          27,
+          28,
+          31
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": null,
         "_synthetic": false
       }
     ],
@@ -2462,8 +2548,8 @@
         "artist": "רואי אדם",
         "blended_score": 0.03,
         "source_ranks": {
-          "apple": 4,
-          "shazam": 3,
+          "apple": 3,
+          "shazam": 4,
           "kworb": 2
         },
         "movement": 0,
@@ -2473,7 +2559,6 @@
         "peak_rank": 1,
         "rank_history": [
           3,
-          3,
           2,
           2,
           2,
@@ -2482,6 +2567,7 @@
           1,
           2,
           2,
+          1,
           1,
           1
         ],
@@ -2492,7 +2578,7 @@
           "kworb"
         ],
         "rise_velocity": 0.333,
-        "apple_shazam_gap": 1,
+        "apple_shazam_gap": -1,
         "_synthetic": false
       },
       {
@@ -2500,11 +2586,11 @@
         "song_id": "s3",
         "title": "נתתי לך בית",
         "artist": "Ofek Adanek",
-        "blended_score": 0.043333,
+        "blended_score": 0.046667,
         "source_ranks": {
           "apple": 2,
-          "shazam": 8,
-          "kworb": 3
+          "shazam": 11,
+          "kworb": 1
         },
         "movement": 0,
         "is_new": false,
@@ -2518,10 +2604,10 @@
           1,
           1,
           1,
-          1,
           2,
           1,
           1,
+          2,
           2,
           2
         ],
@@ -2532,7 +2618,7 @@
           "kworb"
         ],
         "rise_velocity": -0.333,
-        "apple_shazam_gap": -6,
+        "apple_shazam_gap": -9,
         "_synthetic": false
       },
       {
@@ -2540,10 +2626,10 @@
         "song_id": "s4",
         "title": "פאפית",
         "artist": "Odeya",
-        "blended_score": 0.046667,
+        "blended_score": 0.053333,
         "source_ranks": {
-          "apple": 3,
-          "shazam": 7,
+          "apple": 4,
+          "shazam": 8,
           "kworb": 4
         },
         "movement": 0,
@@ -2553,7 +2639,7 @@
         "peak_rank": 2,
         "rank_history": [
           2,
-          2,
+          3,
           3,
           3,
           3,
@@ -2580,10 +2666,10 @@
         "song_id": "s9",
         "title": "דאון",
         "artist": "Osher Cohen",
-        "blended_score": 0.106667,
+        "blended_score": 0.096667,
         "source_ranks": {
           "apple": 6,
-          "shazam": 21,
+          "shazam": 18,
           "kworb": 5
         },
         "movement": 0,
@@ -2598,8 +2684,8 @@
           4,
           4,
           4,
-          4,
           5,
+          4,
           4,
           4,
           4,
@@ -2612,27 +2698,66 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": -15,
+        "apple_shazam_gap": -12,
         "_synthetic": false
       },
       {
         "rank": 5,
+        "song_id": "s1",
+        "title": "Great Expectation",
+        "artist": "SIENNA SPIRO",
+        "blended_score": 0.123333,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": 3,
+          "kworb": 21
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 5,
+        "rank_history": [
+          6,
+          5,
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 10,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
         "song_id": "s13",
         "title": "קילומטר קדימה",
         "artist": "רואי אדם",
-        "blended_score": 0.12,
+        "blended_score": 0.14,
         "source_ranks": {
           "apple": 5,
-          "shazam": 20,
-          "kworb": 11
+          "shazam": 23,
+          "kworb": 14
         },
-        "movement": 0,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 4,
         "rank_history": [
-          6,
           5,
           6,
           5,
@@ -2643,46 +2768,7 @@
           5,
           5,
           5,
-          5
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -15,
-        "_synthetic": false
-      },
-      {
-        "rank": 6,
-        "song_id": "s1",
-        "title": "Great Expectation",
-        "artist": "SIENNA SPIRO",
-        "blended_score": 0.126667,
-        "source_ranks": {
-          "apple": 14,
-          "shazam": 2,
-          "kworb": 22
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 5,
-        "rank_history": [
           5,
-          6,
-          5,
-          6,
-          6,
-          5,
-          5,
-          6,
-          6,
-          6,
-          6,
           6
         ],
         "source_overlap": 3,
@@ -2691,60 +2777,20 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": 12,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -18,
         "_synthetic": false
       },
       {
-        "rank": 7,
+        "rank": 8,
         "song_id": "s74",
         "title": "שחור לבן",
         "artist": "young buta",
-        "blended_score": 0.22,
+        "blended_score": 0.226667,
         "source_ranks": {
           "apple": 12,
-          "shazam": 47,
+          "shazam": 49,
           "kworb": 7
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 7,
-        "rank_history": [
-          7,
-          7,
-          7,
-          7,
-          7,
-          7,
-          7,
-          7,
-          7,
-          7,
-          7,
-          7
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -35,
-        "_synthetic": false
-      },
-      {
-        "rank": 10,
-        "song_id": "s60",
-        "title": "לא קונה אותי",
-        "artist": "Mor",
-        "blended_score": 0.3,
-        "source_ranks": {
-          "apple": 10,
-          "shazam": 68,
-          "kworb": 12
         },
         "movement": -1,
         "is_new": false,
@@ -2752,7 +2798,46 @@
         "weeks_on_chart": 4,
         "peak_rank": 7,
         "rank_history": [
-          9,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          8
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -37,
+        "_synthetic": false
+      },
+      {
+        "rank": 10,
+        "song_id": "s60",
+        "title": "לא קונה אותי",
+        "artist": "Mor",
+        "blended_score": 0.296667,
+        "source_ranks": {
+          "apple": 10,
+          "shazam": 69,
+          "kworb": 10
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 7,
+        "rank_history": [
           8,
           8,
           9,
@@ -2763,6 +2848,7 @@
           8,
           8,
           9,
+          10,
           10
         ],
         "source_overlap": 3,
@@ -2772,11 +2858,16 @@
           "kworb"
         ],
         "rise_velocity": -0.667,
-        "apple_shazam_gap": -58,
+        "apple_shazam_gap": -59,
         "_synthetic": false
       }
     ],
     "dominant_artists": [
+      {
+        "artist": "Odeya",
+        "song_count": 4,
+        "best_rank": 3
+      },
       {
         "artist": "Mor",
         "song_count": 4,
@@ -2793,11 +2884,6 @@
         "best_rank": 1
       },
       {
-        "artist": "Odeya",
-        "song_count": 3,
-        "best_rank": 3
-      },
-      {
         "artist": "Osher Cohen",
         "song_count": 3,
         "best_rank": 4
@@ -2805,7 +2891,7 @@
       {
         "artist": "Itay Levi",
         "song_count": 3,
-        "best_rank": 16
+        "best_rank": 17
       }
     ]
   },
@@ -2819,7 +2905,6 @@
       "latest_rank": 1,
       "rank_history": [
         3,
-        3,
         2,
         2,
         2,
@@ -2828,6 +2913,7 @@
         1,
         2,
         2,
+        1,
         1,
         1
       ],
@@ -2853,7 +2939,7 @@
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-24",
+          "chart_date": "2026-10-25",
           "rank": 1
         }
       ],
@@ -2873,10 +2959,10 @@
         1,
         1,
         1,
-        1,
         2,
         1,
         1,
+        2,
         2,
         2
       ],
@@ -2917,7 +3003,7 @@
       "latest_rank": 3,
       "rank_history": [
         2,
-        2,
+        3,
         3,
         3,
         3,
@@ -2951,7 +3037,7 @@
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-24",
+          "chart_date": "2026-10-25",
           "rank": 3
         }
       ],
@@ -2971,8 +3057,8 @@
         4,
         4,
         4,
-        4,
         5,
+        4,
         4,
         4,
         4,
@@ -3000,8 +3086,57 @@
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-24",
+          "chart_date": "2026-10-25",
           "rank": 4
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1",
+      "title": "Great Expectation",
+      "artist": "SIENNA SPIRO",
+      "weeks_on_chart": 4,
+      "peak_rank": 5,
+      "latest_rank": 5,
+      "rank_history": [
+        6,
+        5,
+        6,
+        6,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 5
         }
       ],
       "_synthetic": false
@@ -3012,9 +3147,8 @@
       "artist": "רואי אדם",
       "weeks_on_chart": 4,
       "peak_rank": 4,
-      "latest_rank": 5,
+      "latest_rank": 6,
       "rank_history": [
-        6,
         5,
         6,
         5,
@@ -3025,7 +3159,8 @@
         5,
         5,
         5,
-        5
+        5,
+        6
       ],
       "appearances": [
         {
@@ -3056,50 +3191,27 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1",
-      "title": "Great Expectation",
-      "artist": "SIENNA SPIRO",
-      "weeks_on_chart": 4,
-      "peak_rank": 5,
-      "latest_rank": 6,
+      "song_id": "s19278",
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "weeks_on_chart": 1,
+      "peak_rank": 7,
+      "latest_rank": 7,
       "rank_history": [
-        5,
-        6,
-        5,
-        6,
-        6,
-        5,
-        5,
-        6,
-        6,
-        6,
-        6,
-        6
+        48,
+        null,
+        15,
+        10,
+        8,
+        8,
+        7
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 5
-        },
-        {
-          "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 5
+          "chart_date": "2026-10-25",
+          "rank": 7
         }
       ],
       "_synthetic": false
@@ -3110,7 +3222,7 @@
       "artist": "young buta",
       "weeks_on_chart": 4,
       "peak_rank": 7,
-      "latest_rank": 7,
+      "latest_rank": 8,
       "rank_history": [
         7,
         7,
@@ -3123,7 +3235,7 @@
         7,
         7,
         7,
-        7
+        8
       ],
       "appearances": [
         {
@@ -3149,31 +3261,6 @@
           "week": 43,
           "chart_date": "2026-10-24",
           "rank": 7
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s19278",
-      "title": "Housewife",
-      "artist": "Tate McRae",
-      "weeks_on_chart": 1,
-      "peak_rank": 8,
-      "latest_rank": 8,
-      "rank_history": [
-        48,
-        null,
-        15,
-        10,
-        8,
-        8
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 8
         }
       ],
       "_synthetic": false
@@ -3227,6 +3314,7 @@
         10,
         11,
         10,
+        9,
         9
       ],
       "appearances": [
@@ -3239,7 +3327,7 @@
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-24",
+          "chart_date": "2026-10-25",
           "rank": 9
         }
       ],
@@ -3253,7 +3341,6 @@
       "peak_rank": 7,
       "latest_rank": 10,
       "rank_history": [
-        9,
         8,
         8,
         9,
@@ -3264,6 +3351,7 @@
         8,
         8,
         9,
+        10,
         10
       ],
       "appearances": [
@@ -3302,7 +3390,6 @@
       "peak_rank": 7,
       "latest_rank": 11,
       "rank_history": [
-        8,
         9,
         9,
         8,
@@ -3312,6 +3399,7 @@
         8,
         9,
         9,
+        11,
         11,
         11
       ],
@@ -3355,6 +3443,7 @@
         11,
         12,
         12,
+        12,
         12
       ],
       "appearances": [
@@ -3380,10 +3469,10 @@
         10,
         10,
         10,
-        10,
         11,
         11,
         12,
+        13,
         13,
         13,
         13
@@ -3417,14 +3506,56 @@
       "_synthetic": false
     },
     {
+      "song_id": "s47",
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
+      "weeks_on_chart": 3,
+      "peak_rank": 14,
+      "latest_rank": 14,
+      "rank_history": [
+        31,
+        38,
+        33,
+        30,
+        35,
+        26,
+        32,
+        23,
+        18,
+        16,
+        15,
+        14
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s11",
       "title": "ילדה מטורפת",
       "artist": "Bar Tzabari",
       "weeks_on_chart": 4,
       "peak_rank": 10,
-      "latest_rank": 14,
+      "latest_rank": 15,
       "rank_history": [
-        11,
         11,
         11,
         11,
@@ -3435,7 +3566,8 @@
         14,
         15,
         15,
-        14
+        14,
+        15
       ],
       "appearances": [
         {
@@ -3466,93 +3598,50 @@
       "_synthetic": false
     },
     {
-      "song_id": "s187",
-      "title": "עשר רמות מעליו",
-      "artist": "Odeya",
+      "song_id": "s150",
+      "title": "תאהב אותי ככה",
+      "artist": "Mor",
       "weeks_on_chart": 4,
-      "peak_rank": 11,
-      "latest_rank": 14,
+      "peak_rank": 14,
+      "latest_rank": 16,
       "rank_history": [
-        12,
-        12,
-        12,
-        12,
-        40,
-        14,
-        14,
-        14,
-        16,
-        16,
-        14,
-        null
+        38,
+        36,
+        24,
+        22,
+        26,
+        27,
+        25,
+        30,
+        29,
+        35,
+        21,
+        16
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-04",
-          "rank": 26
+          "rank": 20
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-16",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-23",
+          "chart_date": "2026-10-09",
           "rank": 14
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s47",
-      "title": "Nicole Kidman",
-      "artist": "ADÉLA",
-      "weeks_on_chart": 3,
-      "peak_rank": 15,
-      "latest_rank": 15,
-      "rank_history": [
-        26,
-        31,
-        38,
-        33,
-        30,
-        35,
-        26,
-        32,
-        23,
-        18,
-        16,
-        15
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 35
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 26
+          "chart_date": "2026-10-17",
+          "rank": 22
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 15
+          "chart_date": "2026-10-25",
+          "rank": 16
         }
       ],
       "_synthetic": false
@@ -3563,9 +3652,8 @@
       "artist": "Itay Levi",
       "weeks_on_chart": 4,
       "peak_rank": 14,
-      "latest_rank": 16,
+      "latest_rank": 17,
       "rank_history": [
-        null,
         null,
         null,
         48,
@@ -3576,7 +3664,8 @@
         null,
         null,
         18,
-        16
+        16,
+        17
       ],
       "appearances": [
         {
@@ -3602,55 +3691,6 @@
           "week": 43,
           "chart_date": "2026-10-24",
           "rank": 16
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s14",
-      "title": "אם לא את",
-      "artist": "Hateomim",
-      "weeks_on_chart": 4,
-      "peak_rank": 11,
-      "latest_rank": 17,
-      "rank_history": [
-        13,
-        13,
-        13,
-        13,
-        14,
-        15,
-        15,
-        15,
-        17,
-        17,
-        17,
-        17
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-16",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 15
         }
       ],
       "_synthetic": false
@@ -3687,393 +3727,50 @@
       "_synthetic": false
     },
     {
-      "song_id": "s215",
-      "title": "המבט בעיניך",
-      "artist": "Agam Buhbut",
+      "song_id": "s14",
+      "title": "אם לא את",
+      "artist": "Hateomim",
       "weeks_on_chart": 4,
-      "peak_rank": 18,
+      "peak_rank": 11,
       "latest_rank": 18,
       "rank_history": [
-        20,
-        32,
-        32,
-        28,
-        34,
-        30,
-        28,
-        null,
-        20,
-        22,
-        20,
+        13,
+        13,
+        13,
+        14,
+        15,
+        15,
+        15,
+        17,
+        17,
+        17,
+        17,
         18
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 18
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s31",
-      "title": "כבר לא שמח",
-      "artist": "Nadav Hanzis & Ofek Adanek",
-      "weeks_on_chart": 4,
-      "peak_rank": 13,
-      "latest_rank": 19,
-      "rank_history": [
-        15,
-        20,
-        20,
-        19,
-        16,
-        18,
-        16,
-        16,
-        18,
-        19,
-        19,
-        19
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 14
+          "chart_date": "2026-10-03",
+          "rank": 12
         },
         {
           "year": 2026,
           "week": 41,
           "chart_date": "2026-10-08",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-16",
           "rank": 13
         },
         {
           "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 15
-        },
-        {
-          "year": 2026,
           "week": 43,
           "chart_date": "2026-10-20",
-          "rank": 16
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s211",
-      "title": "רולקס וקסקט",
-      "artist": "Eden Ben Zaken",
-      "weeks_on_chart": 4,
-      "peak_rank": 14,
-      "latest_rank": 20,
-      "rank_history": [
-        null,
-        14,
-        14,
-        17,
-        17,
-        20,
-        null,
-        20,
-        24,
-        20,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-15",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-22",
-          "rank": 20
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s218",
-      "title": "אהבת השם",
-      "artist": "Ben Zur",
-      "weeks_on_chart": 4,
-      "peak_rank": 15,
-      "latest_rank": 20,
-      "rank_history": [
-        16,
-        17,
-        15,
-        18,
-        19,
-        23,
-        22,
-        21,
-        28,
-        24,
-        21,
-        20
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-09-30",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-15",
           "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 20
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s150",
-      "title": "תאהב אותי ככה",
-      "artist": "Mor",
-      "weeks_on_chart": 4,
-      "peak_rank": 14,
-      "latest_rank": 21,
-      "rank_history": [
-        40,
-        38,
-        36,
-        24,
-        22,
-        26,
-        27,
-        25,
-        30,
-        29,
-        35,
-        21
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-09",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 21
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s39",
-      "title": "איך שהיא רוקדת",
-      "artist": "Eden Hason, Ofek Adanek & Agam Buhbut",
-      "weeks_on_chart": 4,
-      "peak_rank": 18,
-      "latest_rank": 22,
-      "rank_history": [
-        21,
-        23,
-        24,
-        21,
-        20,
-        22,
-        18,
-        19,
-        22,
-        21,
-        24,
-        22
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-09-30",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 18
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s114",
-      "title": "אהבת חיי",
-      "artist": "רואי אדם",
-      "weeks_on_chart": 4,
-      "peak_rank": 17,
-      "latest_rank": 23,
-      "rank_history": [
-        23,
-        18,
-        18,
-        22,
-        23,
-        19,
-        19,
-        17,
-        29,
-        26,
-        25,
-        23
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-06",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-15",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 17
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s213",
-      "title": "תקופה חרא",
-      "artist": "Omer Adam",
-      "weeks_on_chart": 4,
-      "peak_rank": 17,
-      "latest_rank": 24,
-      "rank_history": [
-        17,
-        19,
-        21,
-        25,
-        27,
-        27,
-        21,
-        22,
-        26,
-        27,
-        26,
-        24
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-09-29",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 21
         }
       ],
       "_synthetic": false
@@ -4084,9 +3781,8 @@
       "artist": "Stilla & Ness",
       "weeks_on_chart": 4,
       "peak_rank": 12,
-      "latest_rank": 25,
+      "latest_rank": 19,
       "rank_history": [
-        14,
         16,
         16,
         15,
@@ -4097,7 +3793,8 @@
         19,
         23,
         22,
-        25
+        25,
+        19
       ],
       "appearances": [
         {
@@ -4128,6 +3825,300 @@
       "_synthetic": false
     },
     {
+      "song_id": "s39",
+      "title": "איך שהיא רוקדת",
+      "artist": "Eden Hason, Ofek Adanek & Agam Buhbut",
+      "weeks_on_chart": 4,
+      "peak_rank": 18,
+      "latest_rank": 20,
+      "rank_history": [
+        23,
+        24,
+        21,
+        20,
+        22,
+        18,
+        19,
+        22,
+        21,
+        24,
+        22,
+        20
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-30",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-05",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 18
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s215",
+      "title": "המבט בעיניך",
+      "artist": "Agam Buhbut",
+      "weeks_on_chart": 4,
+      "peak_rank": 18,
+      "latest_rank": 21,
+      "rank_history": [
+        32,
+        32,
+        28,
+        34,
+        30,
+        28,
+        null,
+        20,
+        22,
+        20,
+        18,
+        21
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 18
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s218",
+      "title": "אהבת השם",
+      "artist": "Ben Zur",
+      "weeks_on_chart": 4,
+      "peak_rank": 15,
+      "latest_rank": 22,
+      "rank_history": [
+        17,
+        15,
+        18,
+        19,
+        23,
+        22,
+        21,
+        28,
+        24,
+        21,
+        20,
+        22
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-30",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-15",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 20
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s31",
+      "title": "כבר לא שמח",
+      "artist": "Nadav Hanzis & Ofek Adanek",
+      "weeks_on_chart": 4,
+      "peak_rank": 13,
+      "latest_rank": 23,
+      "rank_history": [
+        20,
+        20,
+        19,
+        16,
+        18,
+        16,
+        16,
+        18,
+        19,
+        19,
+        19,
+        23
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 16
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s216",
+      "title": "השיר שאת אהבת",
+      "artist": "Omer Adam",
+      "weeks_on_chart": 4,
+      "peak_rank": 18,
+      "latest_rank": 24,
+      "rank_history": [
+        21,
+        19,
+        20,
+        18,
+        21,
+        23,
+        23,
+        27,
+        28,
+        29,
+        27,
+        24
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-30",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 23
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s211",
+      "title": "רולקס וקסקט",
+      "artist": "Eden Ben Zaken",
+      "weeks_on_chart": 4,
+      "peak_rank": 14,
+      "latest_rank": 25,
+      "rank_history": [
+        14,
+        14,
+        17,
+        17,
+        20,
+        null,
+        20,
+        24,
+        20,
+        null,
+        null,
+        25
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-15",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-22",
+          "rank": 20
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s241",
       "title": "באמת של האמת",
       "artist": "Osher Cohen",
@@ -4135,7 +4126,6 @@
       "peak_rank": 21,
       "latest_rank": 26,
       "rank_history": [
-        25,
         36,
         27,
         30,
@@ -4146,6 +4136,7 @@
         21,
         25,
         23,
+        26,
         26
       ],
       "appearances": [
@@ -4177,112 +4168,13 @@
       "_synthetic": false
     },
     {
-      "song_id": "s216",
-      "title": "השיר שאת אהבת",
-      "artist": "Omer Adam",
-      "weeks_on_chart": 4,
-      "peak_rank": 18,
-      "latest_rank": 27,
-      "rank_history": [
-        22,
-        21,
-        19,
-        20,
-        18,
-        21,
-        23,
-        23,
-        27,
-        28,
-        29,
-        27
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-09-30",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 23
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s223",
-      "title": "מלכת הדור",
-      "artist": "Omer Adam",
-      "weeks_on_chart": 4,
-      "peak_rank": 18,
-      "latest_rank": 28,
-      "rank_history": [
-        18,
-        22,
-        22,
-        26,
-        25,
-        24,
-        24,
-        29,
-        41,
-        32,
-        27,
-        28
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 24
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s58",
       "title": "אבל את",
       "artist": "Meir Banai & Eviatar Banai",
       "weeks_on_chart": 4,
-      "peak_rank": 28,
-      "latest_rank": 29,
+      "peak_rank": 27,
+      "latest_rank": 27,
       "rank_history": [
-        37,
         41,
         41,
         40,
@@ -4293,7 +4185,8 @@
         37,
         31,
         32,
-        29
+        29,
+        27
       ],
       "appearances": [
         {
@@ -4317,8 +4210,8 @@
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 28
+          "chart_date": "2026-10-25",
+          "rank": 27
         }
       ],
       "_synthetic": false
@@ -4329,9 +4222,8 @@
       "artist": "Itay Levi",
       "weeks_on_chart": 4,
       "peak_rank": 10,
-      "latest_rank": 30,
+      "latest_rank": 28,
       "rank_history": [
-        28,
         24,
         26,
         14,
@@ -4342,7 +4234,8 @@
         13,
         14,
         28,
-        30
+        30,
+        28
       ],
       "appearances": [
         {
@@ -4373,14 +4266,160 @@
       "_synthetic": false
     },
     {
+      "song_id": "s213",
+      "title": "תקופה חרא",
+      "artist": "Omer Adam",
+      "weeks_on_chart": 4,
+      "peak_rank": 17,
+      "latest_rank": 29,
+      "rank_history": [
+        19,
+        21,
+        25,
+        27,
+        27,
+        21,
+        22,
+        26,
+        27,
+        26,
+        24,
+        29
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-29",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 21
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s187",
+      "title": "עשר רמות מעליו",
+      "artist": "Odeya",
+      "weeks_on_chart": 4,
+      "peak_rank": 11,
+      "latest_rank": 30,
+      "rank_history": [
+        12,
+        12,
+        12,
+        40,
+        14,
+        14,
+        14,
+        16,
+        16,
+        14,
+        null,
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-16",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s223",
+      "title": "מלכת הדור",
+      "artist": "Omer Adam",
+      "weeks_on_chart": 4,
+      "peak_rank": 18,
+      "latest_rank": 31,
+      "rank_history": [
+        22,
+        22,
+        26,
+        25,
+        24,
+        24,
+        29,
+        41,
+        32,
+        27,
+        28,
+        31
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s229",
       "title": "לופ שלא נגמר",
       "artist": "Eden Ben Zaken",
       "weeks_on_chart": 4,
       "peak_rank": 27,
-      "latest_rank": 31,
+      "latest_rank": 32,
       "rank_history": [
-        27,
         33,
         28,
         32,
@@ -4391,7 +4430,8 @@
         32,
         30,
         30,
-        31
+        31,
+        32
       ],
       "appearances": [
         {
@@ -4422,55 +4462,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s36",
-      "title": "ילדה מטורפת (מיוחד למצעד השנתי תשפו)",
-      "artist": "Itay Levy, Mor & כאן גימל",
-      "weeks_on_chart": 4,
-      "peak_rank": 18,
-      "latest_rank": 32,
-      "rank_history": [
-        30,
-        29,
-        29,
-        29,
-        26,
-        32,
-        33,
-        30,
-        34,
-        35,
-        31,
-        32
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-09-29",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 30
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s28",
       "title": "לאב סונג",
       "artist": "Noa Kirel",
@@ -4478,7 +4469,6 @@
       "peak_rank": 9,
       "latest_rank": 33,
       "rank_history": [
-        19,
         15,
         17,
         16,
@@ -4488,6 +4478,7 @@
         35,
         39,
         40,
+        33,
         33,
         33
       ],
@@ -4520,14 +4511,62 @@
       "_synthetic": false
     },
     {
+      "song_id": "s114",
+      "title": "אהבת חיי",
+      "artist": "רואי אדם",
+      "weeks_on_chart": 4,
+      "peak_rank": 17,
+      "latest_rank": 34,
+      "rank_history": [
+        18,
+        18,
+        22,
+        23,
+        19,
+        19,
+        17,
+        29,
+        26,
+        25,
+        23,
+        34
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-06",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-15",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 17
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s265",
       "title": "סחרחורות",
       "artist": "Mor",
       "weeks_on_chart": 4,
       "peak_rank": 23,
-      "latest_rank": 34,
+      "latest_rank": 35,
       "rank_history": [
-        24,
         26,
         23,
         27,
@@ -4538,7 +4577,8 @@
         25,
         33,
         38,
-        34
+        34,
+        35
       ],
       "appearances": [
         {
@@ -4569,29 +4609,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s20170",
-      "title": "מאוהב בגשם",
-      "artist": "Itay Levi",
-      "weeks_on_chart": 1,
-      "peak_rank": 35,
-      "latest_rank": 35,
-      "rank_history": [
-        36,
-        null,
-        null,
-        35
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 35
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s258",
       "title": "ואן דאם",
       "artist": "Odeya",
@@ -4599,7 +4616,6 @@
       "peak_rank": 36,
       "latest_rank": 36,
       "rank_history": [
-        38,
         37,
         37,
         38,
@@ -4610,6 +4626,7 @@
         40,
         38,
         37,
+        36,
         36
       ],
       "appearances": [
@@ -4634,8 +4651,57 @@
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-24",
+          "chart_date": "2026-10-25",
           "rank": 36
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s36",
+      "title": "ילדה מטורפת (מיוחד למצעד השנתי תשפו)",
+      "artist": "Itay Levy, Mor & כאן גימל",
+      "weeks_on_chart": 4,
+      "peak_rank": 18,
+      "latest_rank": 37,
+      "rank_history": [
+        29,
+        29,
+        29,
+        26,
+        32,
+        33,
+        30,
+        34,
+        35,
+        31,
+        32,
+        37
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-29",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 30
         }
       ],
       "_synthetic": false
@@ -4646,9 +4712,8 @@
       "artist": "Mor",
       "weeks_on_chart": 4,
       "peak_rank": 25,
-      "latest_rank": 37,
+      "latest_rank": 38,
       "rank_history": [
-        29,
         35,
         31,
         34,
@@ -4659,7 +4724,8 @@
         35,
         37,
         39,
-        37
+        37,
+        38
       ],
       "appearances": [
         {
@@ -4690,98 +4756,49 @@
       "_synthetic": false
     },
     {
-      "song_id": "s220",
-      "title": "איש הפלא",
-      "artist": "Ben Zur",
+      "song_id": "s5",
+      "title": "BbY WOW",
+      "artist": "KAROL G, Judeline & rusowsky",
       "weeks_on_chart": 4,
-      "peak_rank": 25,
-      "latest_rank": 38,
-      "rank_history": [
-        32,
-        25,
-        25,
-        31,
-        37,
-        39,
-        38,
-        31,
-        31,
-        34,
-        36,
-        38
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-09-30",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-15",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 31
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s226",
-      "title": "ריו דה ז'נרו",
-      "artist": "Omer Adam",
-      "weeks_on_chart": 4,
-      "peak_rank": 35,
+      "peak_rank": 39,
       "latest_rank": 39,
       "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        44,
-        null,
-        null,
-        null,
-        null,
+        47,
+        48,
+        47,
+        47,
         45,
+        44,
+        42,
+        44,
+        41,
+        41,
+        40,
         39
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-09-29",
-          "rank": 35
+          "chart_date": "2026-10-04",
+          "rank": 41
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 37
+          "chart_date": "2026-10-08",
+          "rank": 42
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 44
+          "chart_date": "2026-10-12",
+          "rank": 43
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-24",
+          "chart_date": "2026-10-25",
           "rank": 39
         }
       ],
@@ -4819,6 +4836,30 @@
       "_synthetic": false
     },
     {
+      "song_id": "s20170",
+      "title": "מאוהב בגשם",
+      "artist": "Itay Levi",
+      "weeks_on_chart": 1,
+      "peak_rank": 35,
+      "latest_rank": 40,
+      "rank_history": [
+        36,
+        null,
+        null,
+        35,
+        40
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 35
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s225",
       "title": "בית ביפו",
       "artist": "Dudu Tassa",
@@ -4827,12 +4868,12 @@
       "latest_rank": 40,
       "rank_history": [
         50,
-        50,
         49,
         45,
         46,
         42,
         40,
+        null,
         null,
         null,
         null,
@@ -4875,7 +4916,6 @@
       "peak_rank": 28,
       "latest_rank": 40,
       "rank_history": [
-        35,
         39,
         40,
         null,
@@ -4883,6 +4923,7 @@
         41,
         39,
         40,
+        null,
         null,
         null,
         null,
@@ -4917,73 +4958,50 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5",
-      "title": "BbY WOW",
-      "artist": "KAROL G, Judeline & rusowsky",
+      "song_id": "s220",
+      "title": "איש הפלא",
+      "artist": "Ben Zur",
       "weeks_on_chart": 4,
-      "peak_rank": 40,
-      "latest_rank": 40,
-      "rank_history": [
-        45,
-        47,
-        48,
-        47,
-        47,
-        45,
-        44,
-        42,
-        44,
-        41,
-        41,
-        40
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 43
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 40
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s20503",
-      "title": "קאט לדבר הבא",
-      "artist": "נדב חנציס",
-      "weeks_on_chart": 1,
-      "peak_rank": 41,
+      "peak_rank": 25,
       "latest_rank": 41,
       "rank_history": [
-        50,
-        47,
-        42,
+        25,
+        25,
+        31,
+        37,
+        39,
+        38,
+        31,
+        31,
+        34,
+        36,
+        38,
         41
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-30",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-15",
+          "rank": 25
+        },
+        {
+          "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 41
+          "chart_date": "2026-10-21",
+          "rank": 31
         }
       ],
       "_synthetic": false
@@ -5027,13 +5045,13 @@
       "peak_rank": 14,
       "latest_rank": 42,
       "rank_history": [
-        31,
         34,
         35,
         36,
         32,
         34,
         42,
+        null,
         null,
         null,
         null,
@@ -5063,6 +5081,55 @@
       "_synthetic": false
     },
     {
+      "song_id": "s226",
+      "title": "ריו דה ז'נרו",
+      "artist": "Omer Adam",
+      "weeks_on_chart": 4,
+      "peak_rank": 35,
+      "latest_rank": 42,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        44,
+        null,
+        null,
+        null,
+        null,
+        45,
+        39,
+        42
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-09-29",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 39
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s244",
       "title": "הוויה",
       "artist": "Ben Zur",
@@ -5070,7 +5137,6 @@
       "peak_rank": 33,
       "latest_rank": 42,
       "rank_history": [
-        43,
         45,
         42,
         43,
@@ -5080,6 +5146,7 @@
         49,
         48,
         42,
+        null,
         null,
         null
       ],
@@ -5119,7 +5186,6 @@
       "peak_rank": 31,
       "latest_rank": 42,
       "rank_history": [
-        33,
         40,
         39,
         39,
@@ -5130,7 +5196,8 @@
         45,
         43,
         46,
-        42
+        42,
+        null
       ],
       "appearances": [
         {
@@ -5161,50 +5228,25 @@
       "_synthetic": false
     },
     {
-      "song_id": "s145",
-      "title": "רוצי ילדה",
-      "artist": "Odeya",
-      "weeks_on_chart": 4,
-      "peak_rank": 24,
+      "song_id": "s20503",
+      "title": "קאט לדבר הבא",
+      "artist": "נדב חנציס",
+      "weeks_on_chart": 1,
+      "peak_rank": 41,
       "latest_rank": 43,
       "rank_history": [
-        34,
-        30,
-        34,
-        37,
-        38,
-        43,
-        43,
-        39,
-        43,
-        39,
-        40,
+        50,
+        47,
+        42,
+        41,
         43
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-07",
-          "rank": 26
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-14",
-          "rank": 30
-        },
-        {
-          "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-22",
-          "rank": 39
+          "chart_date": "2026-10-24",
+          "rank": 41
         }
       ],
       "_synthetic": false
@@ -5217,8 +5259,8 @@
       "peak_rank": 32,
       "latest_rank": 44,
       "rank_history": [
-        39,
         44,
+        null,
         null,
         null,
         null,
@@ -5253,55 +5295,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s2",
-      "title": "BAD TIMES",
-      "artist": "Imael Angel",
-      "weeks_on_chart": 4,
-      "peak_rank": 40,
-      "latest_rank": 44,
-      "rank_history": [
-        44,
-        46,
-        46,
-        49,
-        49,
-        48,
-        46,
-        43,
-        46,
-        45,
-        43,
-        44
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 40
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 43
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s29",
       "title": "Self Aware",
       "artist": "Temper City",
@@ -5309,7 +5302,6 @@
       "peak_rank": 19,
       "latest_rank": 44,
       "rank_history": [
-        36,
         27,
         33,
         35,
@@ -5320,7 +5312,8 @@
         38,
         46,
         44,
-        null
+        null,
+        44
       ],
       "appearances": [
         {
@@ -5351,6 +5344,55 @@
       "_synthetic": false
     },
     {
+      "song_id": "s200",
+      "title": "כבר לא שמח (w/ Ofek Adanek )",
+      "artist": "נדב חנציס",
+      "weeks_on_chart": 4,
+      "peak_rank": 42,
+      "latest_rank": 45,
+      "rank_history": [
+        null,
+        null,
+        null,
+        50,
+        50,
+        47,
+        44,
+        47,
+        48,
+        47,
+        46,
+        45
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 44
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s233",
       "title": "עוף מוזר",
       "artist": "Peer Tasi",
@@ -5364,8 +5406,8 @@
         null,
         null,
         null,
-        null,
         45,
+        null,
         null,
         null,
         null,
@@ -5402,12 +5444,12 @@
       "latest_rank": 45,
       "rank_history": [
         49,
-        49,
         47,
         50,
         null,
         49,
         45,
+        null,
         null,
         null,
         null,
@@ -5450,7 +5492,6 @@
       "peak_rank": 26,
       "latest_rank": 45,
       "rank_history": [
-        46,
         null,
         50,
         44,
@@ -5461,7 +5502,8 @@
         33,
         36,
         34,
-        45
+        45,
+        null
       ],
       "appearances": [
         {
@@ -5523,50 +5565,21 @@
       "_synthetic": false
     },
     {
-      "song_id": "s200",
-      "title": "כבר לא שמח (w/ Ofek Adanek )",
-      "artist": "נדב חנציס",
-      "weeks_on_chart": 4,
-      "peak_rank": 42,
+      "song_id": "s20879",
+      "title": "דרך העושים מאהבה",
+      "artist": "Ishay Ribo & Zusha",
+      "weeks_on_chart": 1,
+      "peak_rank": 46,
       "latest_rank": 46,
       "rank_history": [
-        47,
-        null,
-        null,
-        null,
-        50,
-        50,
-        47,
-        44,
-        47,
-        48,
-        47,
         46
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 45
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 45
-        },
-        {
-          "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 44
+          "chart_date": "2026-10-25",
+          "rank": 46
         }
       ],
       "_synthetic": false
@@ -5579,12 +5592,12 @@
       "peak_rank": 38,
       "latest_rank": 47,
       "rank_history": [
-        41,
         42,
         45,
         41,
         44,
         47,
+        null,
         null,
         null,
         null,
@@ -5604,6 +5617,55 @@
           "week": 42,
           "chart_date": "2026-10-12",
           "rank": 38
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2",
+      "title": "BAD TIMES (Long Version)",
+      "artist": "Imael Angel",
+      "weeks_on_chart": 4,
+      "peak_rank": 40,
+      "latest_rank": 47,
+      "rank_history": [
+        46,
+        46,
+        49,
+        49,
+        48,
+        46,
+        43,
+        46,
+        45,
+        43,
+        44,
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 43
         }
       ],
       "_synthetic": false
@@ -5659,7 +5721,6 @@
       "peak_rank": 38,
       "latest_rank": 47,
       "rank_history": [
-        42,
         43,
         43,
         42,
@@ -5670,7 +5731,8 @@
         42,
         44,
         null,
-        47
+        47,
+        null
       ],
       "appearances": [
         {
@@ -5726,50 +5788,50 @@
       "_synthetic": false
     },
     {
-      "song_id": "s202",
-      "title": "ילדה מטורפת",
-      "artist": "Bar Tzabary",
+      "song_id": "s145",
+      "title": "רוצי ילדה",
+      "artist": "Odeya",
       "weeks_on_chart": 4,
-      "peak_rank": 45,
+      "peak_rank": 24,
       "latest_rank": 48,
       "rank_history": [
-        48,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        48,
-        null,
-        null,
-        49,
+        30,
+        34,
+        37,
+        38,
+        43,
+        43,
+        39,
+        43,
+        39,
+        40,
+        43,
         48
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 45
+          "chart_date": "2026-10-02",
+          "rank": 24
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 48
+          "chart_date": "2026-10-07",
+          "rank": 26
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 48
+          "chart_date": "2026-10-14",
+          "rank": 30
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 48
+          "chart_date": "2026-10-22",
+          "rank": 39
         }
       ],
       "_synthetic": false
@@ -5782,11 +5844,11 @@
       "peak_rank": 43,
       "latest_rank": 48,
       "rank_history": [
-        null,
         48,
         44,
         46,
         48,
+        null,
         null,
         null,
         null,
@@ -5818,6 +5880,55 @@
       "_synthetic": false
     },
     {
+      "song_id": "s202",
+      "title": "ילדה מטורפת",
+      "artist": "Bar Tzabary",
+      "weeks_on_chart": 4,
+      "peak_rank": 45,
+      "latest_rank": 49,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        48,
+        null,
+        null,
+        49,
+        48,
+        49
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 48
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s203",
       "title": "איך שהיא רוקדת (w/ Ofek Adanek , Agam Buhbut )",
       "artist": "Eden Hason",
@@ -5833,8 +5944,8 @@
         null,
         null,
         null,
-        null,
         49,
+        null,
         null,
         null
       ],
@@ -5874,7 +5985,8 @@
       "peak_rank": 49,
       "latest_rank": 49,
       "rank_history": [
-        49
+        49,
+        null
       ],
       "appearances": [
         {
@@ -5899,13 +6011,13 @@
         null,
         null,
         null,
-        null,
         49,
         47,
         49,
         50,
         48,
-        50
+        50,
+        null
       ],
       "appearances": [
         {
@@ -5947,6 +6059,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -5972,13 +6085,13 @@
         null,
         null,
         null,
-        null,
         50,
         null,
         null,
         null,
         50,
-        null
+        null,
+        50
       ],
       "appearances": [
         {
@@ -5990,7 +6103,7 @@
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-23",
+          "chart_date": "2026-10-25",
           "rank": 50
         }
       ],
