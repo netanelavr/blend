@@ -5,7 +5,7 @@
   "manifest": {
     "_synthetic": false,
     "_label": "Live DK manifest from SQLite",
-    "generated_at": "2026-11-01T07:23:41+00:00",
+    "generated_at": "2026-11-02T07:20:41+00:00",
     "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
     "gate": "LIVE_SQLITE",
     "country": "DK",
@@ -41,13 +41,14 @@
       "2026-10-29",
       "2026-10-30",
       "2026-10-31",
-      "2026-11-01"
+      "2026-11-01",
+      "2026-11-02"
     ],
     "latest": {
       "year": 2026,
-      "week": 44,
-      "chart_date": "2026-11-01",
-      "hero_song_id": "s282"
+      "week": 45,
+      "chart_date": "2026-11-02",
+      "hero_song_id": "s13955"
     },
     "blend_formula": {
       "name": "avg_normalized_ranks",
@@ -64,13 +65,13 @@
   },
   "latest_week": {
     "_synthetic": false,
-    "_label": "Live DK chart from SQLite (2026-11-01)",
+    "_label": "Live DK chart from SQLite (2026-11-02)",
     "country": "DK",
-    "week": 44,
+    "week": 45,
     "year": 2026,
-    "week_label": "Week 44",
-    "chart_date": "2026-11-01",
-    "chart_date_display": "1.11.2026",
+    "week_label": "Week 45",
+    "chart_date": "2026-11-02",
+    "chart_date_display": "2.11.2026",
     "sources": [
       "apple",
       "shazam",
@@ -85,6 +86,86 @@
     "chart": [
       {
         "rank": 1,
+        "song_id": "s3992",
+        "title": "Shen Mao",
+        "artist": "Kundo",
+        "blended_score": 0.076667,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": 12,
+          "kworb": 6
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 1,
+        "rank_history": [
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          3,
+          3,
+          2,
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": -7,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
+        "song_id": "s765",
+        "title": "Babydoll",
+        "artist": "Jamie Miller",
+        "blended_score": 0.083333,
+        "source_ranks": {
+          "apple": 17,
+          "shazam": 5,
+          "kworb": 3
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 1,
+        "rank_history": [
+          11,
+          8,
+          6,
+          6,
+          6,
+          5,
+          3,
+          2,
+          1,
+          1,
+          3,
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": 12,
+        "_synthetic": false
+      },
+      {
+        "rank": 3,
         "song_id": "s19278",
         "title": "Housewife",
         "artist": "Tate McRae",
@@ -94,13 +175,12 @@
           "shazam": 23,
           "kworb": 1
         },
-        "movement": 1,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
+        "weeks_on_chart": 4,
         "peak_rank": 1,
         "rank_history": [
-          10,
           10,
           7,
           3,
@@ -111,85 +191,6 @@
           1,
           2,
           2,
-          1
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -22,
-        "_synthetic": false
-      },
-      {
-        "rank": 2,
-        "song_id": "s3992",
-        "title": "Shen Mao",
-        "artist": "Kundo",
-        "blended_score": 0.086667,
-        "source_ranks": {
-          "apple": 7,
-          "shazam": 12,
-          "kworb": 7
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 1,
-        "rank_history": [
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          4,
-          3,
-          3,
-          2
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": -5,
-        "_synthetic": false
-      },
-      {
-        "rank": 3,
-        "song_id": "s765",
-        "title": "Babydoll",
-        "artist": "Jamie Miller",
-        "blended_score": 0.093333,
-        "source_ranks": {
-          "apple": 20,
-          "shazam": 5,
-          "kworb": 3
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 1,
-        "rank_history": [
-          11,
-          11,
-          8,
-          6,
-          6,
-          6,
-          5,
-          3,
-          2,
-          1,
           1,
           3
         ],
@@ -200,7 +201,7 @@
           "kworb"
         ],
         "rise_velocity": -0.333,
-        "apple_shazam_gap": 15,
+        "apple_shazam_gap": -22,
         "_synthetic": false
       },
       {
@@ -208,19 +209,18 @@
         "song_id": "s19392",
         "title": "Hvis Jeg Er Uden Dig",
         "artist": "Annika",
-        "blended_score": 0.126667,
+        "blended_score": 0.12,
         "source_ranks": {
-          "apple": 4,
+          "apple": 2,
           "shazam": 32,
           "kworb": 2
         },
-        "movement": 1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
+        "weeks_on_chart": 4,
         "peak_rank": 1,
         "rank_history": [
-          4,
           2,
           1,
           1,
@@ -231,6 +231,7 @@
           3,
           6,
           5,
+          4,
           4
         ],
         "source_overlap": 3,
@@ -239,28 +240,67 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -28,
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": -30,
         "_synthetic": false
       },
       {
         "rank": 5,
+        "song_id": "s3998",
+        "title": "Elsker Dig Så Meget Jeg Ku' Gå I Stykker",
+        "artist": "Christopher",
+        "blended_score": 0.16,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": 31,
+          "kworb": 4
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 3,
+        "rank_history": [
+          7,
+          11,
+          9,
+          7,
+          7,
+          9,
+          10,
+          9,
+          7,
+          9,
+          6,
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": -18,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
         "song_id": "s17214",
         "title": "Ude Fra Indre (w/ Freyy )",
         "artist": "Noah Carter",
-        "blended_score": 0.17,
+        "blended_score": 0.173333,
         "source_ranks": {
-          "apple": 35,
+          "apple": 36,
           "shazam": 6,
           "kworb": 10
         },
         "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
+        "weeks_on_chart": 5,
         "peak_rank": 4,
         "rank_history": [
-          23,
           17,
           18,
           15,
@@ -271,46 +311,7 @@
           5,
           4,
           4,
-          5
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": 29,
-        "_synthetic": false
-      },
-      {
-        "rank": 6,
-        "song_id": "s3998",
-        "title": "Elsker Dig Så Meget Jeg Ku' Gå I Stykker",
-        "artist": "Christopher",
-        "blended_score": 0.173333,
-        "source_ranks": {
-          "apple": 16,
-          "shazam": 31,
-          "kworb": 5
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 3,
-        "rank_history": [
           5,
-          7,
-          11,
-          9,
-          7,
-          7,
-          9,
-          10,
-          9,
-          7,
-          9,
           6
         ],
         "source_overlap": 3,
@@ -319,8 +320,8 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": -15,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 30,
         "_synthetic": false
       },
       {
@@ -328,19 +329,18 @@
         "song_id": "s1",
         "title": "Great Expectation",
         "artist": "SIENNA SPIRO",
-        "blended_score": 0.186667,
+        "blended_score": 0.18,
         "source_ranks": {
-          "apple": 10,
+          "apple": 4,
           "shazam": 22,
-          "kworb": 24
+          "kworb": 28
         },
-        "movement": -1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 2,
         "rank_history": [
-          2,
           3,
           3,
           4,
@@ -351,6 +351,7 @@
           6,
           5,
           6,
+          7,
           7
         ],
         "source_overlap": 3,
@@ -359,38 +360,38 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -12,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -18,
         "_synthetic": false
       },
       {
         "rank": 8,
-        "song_id": "s17226",
-        "title": "Sygt jeg stadig savner dig",
-        "artist": "Karoline Mousing",
-        "blended_score": 0.19,
+        "song_id": "s17211",
+        "title": "Larger Than Life ft. Benjamin Hav (w/ Benjamin Hav )",
+        "artist": "Christopher",
+        "blended_score": 0.183333,
         "source_ranks": {
-          "apple": 22,
-          "shazam": 27,
-          "kworb": 8
+          "apple": 16,
+          "shazam": 15,
+          "kworb": 24
         },
-        "movement": -1,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
+        "weeks_on_chart": 5,
         "peak_rank": 3,
         "rank_history": [
-          3,
+          5,
           4,
-          6,
+          5,
+          8,
+          8,
+          7,
+          9,
           8,
           9,
+          8,
           10,
-          8,
-          8,
-          7,
-          8,
-          7,
           8
         ],
         "source_overlap": 3,
@@ -399,38 +400,38 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -5,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 1,
         "_synthetic": false
       },
       {
         "rank": 9,
-        "song_id": "s3994",
-        "title": "Ringer Om Natten",
-        "artist": "Christopher",
-        "blended_score": 0.196667,
+        "song_id": "s17226",
+        "title": "Sygt jeg stadig savner dig",
+        "artist": "Karoline Mousing",
+        "blended_score": 0.183333,
         "source_ranks": {
-          "apple": 8,
-          "shazam": 42,
-          "kworb": 9
+          "apple": 20,
+          "shazam": 27,
+          "kworb": 8
         },
-        "movement": 2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 5,
         "peak_rank": 3,
         "rank_history": [
-          8,
+          4,
           6,
-          10,
-          10,
-          11,
+          8,
           9,
-          11,
-          11,
-          11,
-          11,
-          11,
+          10,
+          8,
+          8,
+          7,
+          8,
+          7,
+          8,
           9
         ],
         "source_overlap": 3,
@@ -439,38 +440,38 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": -34,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -7,
         "_synthetic": false
       },
       {
         "rank": 10,
-        "song_id": "s17211",
-        "title": "Larger Than Life ft. Benjamin Hav (w/ Benjamin Hav )",
+        "song_id": "s3994",
+        "title": "Ringer Om Natten",
         "artist": "Christopher",
-        "blended_score": 0.203333,
+        "blended_score": 0.186667,
         "source_ranks": {
-          "apple": 23,
-          "shazam": 15,
-          "kworb": 23
+          "apple": 7,
+          "shazam": 42,
+          "kworb": 7
         },
-        "movement": -2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
+        "weeks_on_chart": 6,
         "peak_rank": 3,
         "rank_history": [
           6,
-          5,
-          4,
-          5,
-          8,
-          8,
-          7,
+          10,
+          10,
+          11,
           9,
-          8,
+          11,
+          11,
+          11,
+          11,
+          11,
           9,
-          8,
           10
         ],
         "source_overlap": 3,
@@ -479,37 +480,37 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": 8,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": -35,
         "_synthetic": false
       },
       {
         "rank": 11,
-        "song_id": "s4009",
-        "title": "9mm",
-        "artist": "The Minds Of 99",
-        "blended_score": 0.236667,
+        "song_id": "s47",
+        "title": "Nicole Kidman",
+        "artist": "ADÉLA",
+        "blended_score": 0.213333,
         "source_ranks": {
-          "apple": 36,
-          "shazam": 19,
-          "kworb": 16
+          "apple": 10,
+          "shazam": 24,
+          "kworb": 30
         },
         "movement": 1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 3,
         "rank_history": [
-          9,
-          9,
-          9,
-          11,
+          8,
+          5,
+          7,
+          5,
+          5,
+          6,
+          7,
           10,
-          11,
-          12,
-          12,
-          12,
-          12,
+          10,
+          10,
           12,
           11
         ],
@@ -519,38 +520,38 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 17,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -14,
         "_synthetic": false
       },
       {
         "rank": 12,
-        "song_id": "s47",
-        "title": "Nicole Kidman",
-        "artist": "ADÉLA",
-        "blended_score": 0.243333,
+        "song_id": "s4009",
+        "title": "9mm",
+        "artist": "The Minds Of 99",
+        "blended_score": 0.226667,
         "source_ranks": {
-          "apple": 15,
-          "shazam": 24,
-          "kworb": 34
+          "apple": 33,
+          "shazam": 19,
+          "kworb": 16
         },
-        "movement": -2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 3,
         "rank_history": [
-          7,
-          8,
-          5,
-          7,
-          5,
-          5,
-          6,
-          7,
+          9,
+          9,
+          11,
           10,
-          10,
-          10,
+          11,
+          12,
+          12,
+          12,
+          12,
+          12,
+          11,
           12
         ],
         "source_overlap": 3,
@@ -559,47 +560,48 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -9,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 14,
         "_synthetic": false
       },
       {
         "rank": 13,
-        "song_id": "s16",
-        "title": "Movin' To The Sun",
-        "artist": "HUGEL, Imael Angel & Ultra Naté",
-        "blended_score": 0.423333,
+        "song_id": "s52",
+        "title": "Just Give Me a Reason (w/ Nate Ruess )",
+        "artist": "P!nk",
+        "blended_score": 0.39,
         "source_ranks": {
-          "apple": 24,
-          "shazam": 2,
-          "kworb": null
+          "apple": 44,
+          "shazam": 34,
+          "kworb": 39
         },
-        "movement": 5,
+        "movement": 4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 8,
+        "weeks_on_chart": 6,
+        "peak_rank": 13,
         "rank_history": [
+          20,
+          19,
+          17,
           17,
           16,
+          17,
+          14,
           16,
-          16,
-          13,
-          15,
-          15,
-          15,
-          15,
-          16,
-          18,
+          14,
+          14,
+          17,
           13
         ],
-        "source_overlap": 2,
+        "source_overlap": 3,
         "sources_present": [
           "apple",
-          "shazam"
+          "shazam",
+          "kworb"
         ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": 22,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 10,
         "_synthetic": false
       },
       {
@@ -607,19 +609,18 @@
         "song_id": "s13215",
         "title": "Shotta's.",
         "artist": "Season 25",
-        "blended_score": 0.426667,
+        "blended_score": 0.41,
         "source_ranks": {
-          "apple": 77,
+          "apple": 68,
           "shazam": 9,
-          "kworb": 42
+          "kworb": 46
         },
-        "movement": -1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
+        "weeks_on_chart": 4,
         "peak_rank": 13,
         "rank_history": [
-          35,
           29,
           29,
           26,
@@ -630,6 +631,7 @@
           14,
           13,
           13,
+          14,
           14
         ],
         "source_overlap": 3,
@@ -638,28 +640,66 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": 68,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": 59,
         "_synthetic": false
       },
       {
         "rank": 15,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "blended_score": 0.413333,
+        "source_ranks": {
+          "apple": 21,
+          "shazam": 2,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 8,
+        "rank_history": [
+          16,
+          16,
+          16,
+          13,
+          15,
+          15,
+          15,
+          15,
+          16,
+          18,
+          13,
+          15
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 19,
+        "_synthetic": false
+      },
+      {
+        "rank": 16,
         "song_id": "s3993",
         "title": "Hold Mit Tempo",
         "artist": "Lamin",
-        "blended_score": 0.436667,
+        "blended_score": 0.426667,
         "source_ranks": {
           "apple": 6,
           "shazam": 110,
-          "kworb": 15
+          "kworb": 12
         },
-        "movement": 1,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 10,
         "rank_history": [
-          32,
           34,
           33,
           32,
@@ -670,7 +710,8 @@
           18,
           17,
           16,
-          15
+          15,
+          16
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -678,28 +719,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 1.0,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": -104,
         "_synthetic": false
       },
       {
-        "rank": 16,
+        "rank": 17,
         "song_id": "s4006",
         "title": "Livsforladt",
         "artist": "Annika",
-        "blended_score": 0.443333,
+        "blended_score": 0.43,
         "source_ranks": {
-          "apple": 31,
+          "apple": 27,
           "shazam": 80,
           "kworb": 22
         },
-        "movement": 5,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 10,
         "rank_history": [
-          15,
           14,
           12,
           13,
@@ -710,46 +750,7 @@
           21,
           22,
           21,
-          16
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 1.667,
-        "apple_shazam_gap": -49,
-        "_synthetic": false
-      },
-      {
-        "rank": 17,
-        "song_id": "s52",
-        "title": "Just Give Me a Reason (w/ Nate Ruess )",
-        "artist": "P!nk",
-        "blended_score": 0.453333,
-        "source_ranks": {
-          "apple": 64,
-          "shazam": 34,
-          "kworb": 38
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 13,
-        "rank_history": [
-          18,
-          20,
-          19,
-          17,
-          17,
           16,
-          17,
-          14,
-          16,
-          14,
-          14,
           17
         ],
         "source_overlap": 3,
@@ -758,8 +759,8 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": 30,
+        "rise_velocity": 1.667,
+        "apple_shazam_gap": -53,
         "_synthetic": false
       },
       {
@@ -767,19 +768,18 @@
         "song_id": "s3997",
         "title": "Desperado",
         "artist": "Annika",
-        "blended_score": 0.473333,
+        "blended_score": 0.443333,
         "source_ranks": {
-          "apple": 12,
+          "apple": 9,
           "shazam": 113,
-          "kworb": 17
+          "kworb": 11
         },
-        "movement": -1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 8,
         "rank_history": [
-          13,
           13,
           23,
           28,
@@ -790,6 +790,7 @@
           20,
           18,
           17,
+          18,
           18
         ],
         "source_overlap": 3,
@@ -798,27 +799,38 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": -101,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -104,
         "_synthetic": false
       },
       {
         "rank": 19,
-        "song_id": "s24116",
-        "title": "Lad Det Brænde",
-        "artist": "MAS",
-        "blended_score": 0.48,
+        "song_id": "s4002",
+        "title": "En drøm om et menneske",
+        "artist": "APHACA",
+        "blended_score": 0.443333,
         "source_ranks": {
-          "apple": 39,
+          "apple": 18,
           "shazam": null,
-          "kworb": 4
+          "kworb": 14
         },
-        "movement": null,
-        "is_new": true,
+        "movement": 2,
+        "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 19,
+        "weeks_on_chart": 6,
+        "peak_rank": 13,
         "rank_history": [
+          19,
+          21,
+          19,
+          18,
+          17,
+          22,
+          22,
+          22,
+          23,
+          22,
+          21,
           19
         ],
         "source_overlap": 2,
@@ -826,7 +838,7 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": null,
+        "rise_velocity": 1.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -835,19 +847,18 @@
         "song_id": "s94",
         "title": "Dai Dai",
         "artist": "Shakira & Burna Boy",
-        "blended_score": 0.493333,
+        "blended_score": 0.46,
         "source_ranks": {
-          "apple": 21,
+          "apple": 11,
           "shazam": 26,
           "kworb": null
         },
-        "movement": 3,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 14,
         "rank_history": [
-          19,
           21,
           20,
           20,
@@ -858,6 +869,7 @@
           27,
           27,
           23,
+          20,
           20
         ],
         "source_overlap": 2,
@@ -866,37 +878,27 @@
           "shazam"
         ],
         "rise_velocity": 2.333,
-        "apple_shazam_gap": -5,
+        "apple_shazam_gap": -15,
         "_synthetic": false
       },
       {
         "rank": 21,
-        "song_id": "s4002",
-        "title": "En drøm om et menneske",
-        "artist": "APHACA",
-        "blended_score": 0.493333,
+        "song_id": "s20462",
+        "title": "This Is Halloween",
+        "artist": "The Citizens of Halloween",
+        "blended_score": 0.483333,
         "source_ranks": {
-          "apple": 27,
+          "apple": 23,
           "shazam": null,
-          "kworb": 20
+          "kworb": 21
         },
-        "movement": 1,
+        "movement": 15,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 13,
+        "weeks_on_chart": 2,
+        "peak_rank": 21,
         "rank_history": [
-          null,
-          19,
-          21,
-          19,
-          18,
-          17,
-          22,
-          22,
-          22,
-          23,
-          22,
+          36,
           21
         ],
         "source_overlap": 2,
@@ -904,38 +906,28 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": 0.333,
+        "rise_velocity": 15.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 22,
-        "song_id": "s17213",
-        "title": "Ingen Kommentar",
-        "artist": "Noah Carter",
-        "blended_score": 0.5,
+        "song_id": "s13955",
+        "title": "Thriller",
+        "artist": "Michael Jackson",
+        "blended_score": 0.483333,
         "source_ranks": {
-          "apple": 81,
-          "shazam": 51,
-          "kworb": 18
+          "apple": 3,
+          "shazam": 133,
+          "kworb": 9
         },
-        "movement": -7,
+        "movement": 19,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 12,
+        "weeks_on_chart": 2,
+        "peak_rank": 22,
         "rank_history": [
-          27,
-          30,
-          30,
-          34,
           41,
-          50,
-          19,
-          13,
-          13,
-          15,
-          15,
           22
         ],
         "source_overlap": 3,
@@ -944,136 +936,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -3.0,
-        "apple_shazam_gap": 30,
+        "rise_velocity": 19.0,
+        "apple_shazam_gap": -130,
         "_synthetic": false
       },
       {
         "rank": 23,
-        "song_id": "s1358",
-        "title": "Somebody's Watching Me",
-        "artist": "Rockwell",
-        "blended_score": 0.503333,
-        "source_ranks": {
-          "apple": 13,
-          "shazam": 37,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 23,
-        "rank_history": [
-          23
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": -24,
-        "_synthetic": false
-      },
-      {
-        "rank": 24,
-        "song_id": "s65",
-        "title": "Choosin' Texas",
-        "artist": "Ella Langley",
-        "blended_score": 0.513333,
-        "source_ranks": {
-          "apple": 33,
-          "shazam": 14,
-          "kworb": 107
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 12,
-        "rank_history": [
-          24,
-          24,
-          15,
-          14,
-          15,
-          13,
-          13,
-          19,
-          19,
-          19,
-          20,
-          24
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": 19,
-        "_synthetic": false
-      },
-      {
-        "rank": 25,
-        "song_id": "s4023",
-        "title": "Hvem er det der græder nu?",
-        "artist": "Berg",
-        "blended_score": 0.526667,
-        "source_ranks": {
-          "apple": 95,
-          "shazam": 4,
-          "kworb": 59
-        },
-        "movement": -6,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 7,
-        "rank_history": [
-          14,
-          15,
-          14,
-          18,
-          19,
-          19,
-          20,
-          21,
-          17,
-          21,
-          19,
-          25
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -2.667,
-        "apple_shazam_gap": 91,
-        "_synthetic": false
-      },
-      {
-        "rank": 26,
         "song_id": "s4004",
         "title": "Ham Med Guitaren",
         "artist": "Christopher",
-        "blended_score": 0.526667,
+        "blended_score": 0.506667,
         "source_ranks": {
-          "apple": 30,
+          "apple": 26,
           "shazam": null,
-          "kworb": 27
+          "kworb": 25
         },
-        "movement": -1,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 15,
         "rank_history": [
-          21,
           23,
           25,
           24,
@@ -1084,74 +967,104 @@
           29,
           28,
           25,
-          26
+          26,
+          23
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": 1.0,
+        "rise_velocity": 1.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 27,
-        "song_id": "s3996",
-        "title": "Falder Fra Månen (w/ D1MA )",
-        "artist": "Gilli",
-        "blended_score": 0.55,
+        "rank": 24,
+        "song_id": "s24116",
+        "title": "Lad Det Brænde",
+        "artist": "MAS",
+        "blended_score": 0.516667,
         "source_ranks": {
-          "apple": 45,
+          "apple": 35,
           "shazam": null,
           "kworb": 19
         },
-        "movement": -3,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 10,
+        "weeks_on_chart": 2,
+        "peak_rank": 19,
         "rank_history": [
-          22,
-          22,
-          22,
-          23,
-          25,
-          26,
-          27,
-          27,
-          28,
-          26,
-          24,
-          27
+          19,
+          24
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": 0.333,
+        "rise_velocity": -5.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 28,
+        "rank": 25,
+        "song_id": "s65",
+        "title": "Choosin' Texas",
+        "artist": "Ella Langley",
+        "blended_score": 0.52,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": 14,
+          "kworb": 117
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 12,
+        "rank_history": [
+          24,
+          15,
+          14,
+          15,
+          13,
+          13,
+          19,
+          19,
+          19,
+          20,
+          24,
+          25
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": 11,
+        "_synthetic": false
+      },
+      {
+        "rank": 26,
         "song_id": "s282",
         "title": "Patient Zero",
         "artist": "Taylor Swift",
-        "blended_score": 0.56,
+        "blended_score": 0.55,
         "source_ranks": {
-          "apple": 34,
+          "apple": 31,
           "shazam": 33,
           "kworb": null
         },
-        "movement": 18,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 4,
         "rank_history": [
-          16,
           18,
           17,
           21,
@@ -1162,32 +1075,33 @@
           37,
           36,
           46,
-          28
+          28,
+          26
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 3.0,
-        "apple_shazam_gap": 1,
+        "rise_velocity": 3.333,
+        "apple_shazam_gap": -2,
         "_synthetic": false
       },
       {
-        "rank": 29,
+        "rank": 27,
         "song_id": "s21867",
         "title": "Alle Kender Nogen",
         "artist": "Alex Vargas, Annika, Ella Augusta, Guldimund, Lea Romea, Lord Siva, Malte Ebert, MAS, Mekdes, Mille, ozzy, Peter A.G., Sanne Salomonsen, Soleima & Thomas Helmig",
-        "blended_score": 0.573333,
+        "blended_score": 0.56,
         "source_ranks": {
-          "apple": 18,
+          "apple": 14,
           "shazam": 53,
           "kworb": null
         },
-        "movement": -3,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 2,
+        "weeks_on_chart": 3,
         "peak_rank": 20,
         "rank_history": [
           35,
@@ -1197,74 +1111,35 @@
           23,
           20,
           26,
-          29
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -2.0,
-        "apple_shazam_gap": -35,
-        "_synthetic": false
-      },
-      {
-        "rank": 30,
-        "song_id": "s2",
-        "title": "BAD TIMES (Long Version)",
-        "artist": "Imael Angel",
-        "blended_score": 0.58,
-        "source_ranks": {
-          "apple": 70,
-          "shazam": 3,
-          "kworb": null
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 20,
-        "rank_history": [
-          28,
-          26,
-          24,
-          22,
-          22,
-          25,
-          26,
           29,
-          30,
-          25,
-          27,
-          30
+          27
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": 67,
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": -39,
         "_synthetic": false
       },
       {
-        "rank": 31,
+        "rank": 28,
         "song_id": "s462",
         "title": "Man I Need",
         "artist": "Olivia Dean",
-        "blended_score": 0.603333,
+        "blended_score": 0.573333,
         "source_ranks": {
-          "apple": 19,
+          "apple": 12,
           "shazam": 127,
-          "kworb": 35
+          "kworb": 33
         },
-        "movement": -2,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 10,
         "rank_history": [
-          12,
           12,
           13,
           12,
@@ -1275,7 +1150,8 @@
           26,
           29,
           29,
-          31
+          31,
+          28
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -1283,28 +1159,185 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": -108,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": -115,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
+        "song_id": "s3996",
+        "title": "Falder Fra Månen (w/ D1MA )",
+        "artist": "Gilli",
+        "blended_score": 0.573333,
+        "source_ranks": {
+          "apple": 48,
+          "shazam": null,
+          "kworb": 23
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 10,
+        "rank_history": [
+          22,
+          22,
+          23,
+          25,
+          26,
+          27,
+          27,
+          28,
+          26,
+          24,
+          27,
+          29
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 30,
+        "song_id": "s4023",
+        "title": "Hvem er det der græder nu?",
+        "artist": "Berg",
+        "blended_score": 0.573333,
+        "source_ranks": {
+          "apple": 100,
+          "shazam": 4,
+          "kworb": 68
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 7,
+        "rank_history": [
+          15,
+          14,
+          18,
+          19,
+          19,
+          20,
+          21,
+          17,
+          21,
+          19,
+          25,
+          30
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -3.0,
+        "apple_shazam_gap": 96,
+        "_synthetic": false
+      },
+      {
+        "rank": 31,
+        "song_id": "s2",
+        "title": "BAD TIMES (Long Version)",
+        "artist": "Imael Angel",
+        "blended_score": 0.583333,
+        "source_ranks": {
+          "apple": 71,
+          "shazam": 3,
+          "kworb": null
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 20,
+        "rank_history": [
+          26,
+          24,
+          22,
+          22,
+          25,
+          26,
+          29,
+          30,
+          25,
+          27,
+          30,
+          31
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": 68,
         "_synthetic": false
       },
       {
         "rank": 32,
-        "song_id": "s4013",
-        "title": "Flue i et spind",
-        "artist": "APHACA",
-        "blended_score": 0.653333,
+        "song_id": "s17213",
+        "title": "Ingen Kommentar",
+        "artist": "Noah Carter",
+        "blended_score": 0.586667,
         "source_ranks": {
-          "apple": 48,
-          "shazam": 107,
-          "kworb": 41
+          "apple": 98,
+          "shazam": 51,
+          "kworb": 27
         },
-        "movement": -4,
+        "movement": -10,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 5,
+        "peak_rank": 12,
+        "rank_history": [
+          30,
+          30,
+          34,
+          41,
+          50,
+          19,
+          13,
+          13,
+          15,
+          15,
+          22,
+          32
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -5.667,
+        "apple_shazam_gap": 47,
+        "_synthetic": false
+      },
+      {
+        "rank": 33,
+        "song_id": "s4013",
+        "title": "Flue i et spind",
+        "artist": "APHACA",
+        "blended_score": 0.616667,
+        "source_ranks": {
+          "apple": 42,
+          "shazam": 107,
+          "kworb": 36
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
         "peak_rank": 8,
         "rank_history": [
-          20,
           25,
           26,
           25,
@@ -1315,7 +1348,8 @@
           24,
           24,
           28,
-          32
+          32,
+          33
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -1323,39 +1357,165 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -2.667,
-        "apple_shazam_gap": -59,
+        "rise_velocity": -3.0,
+        "apple_shazam_gap": -65,
         "_synthetic": false
       },
       {
-        "rank": 33,
-        "song_id": "s4051",
-        "title": "Dét Der Udenfor",
-        "artist": "The Minds Of 99",
-        "blended_score": 0.673333,
+        "rank": 34,
+        "song_id": "s20460",
+        "title": "Monster Mash",
+        "artist": "Bobby \"Boris\" Pickett",
+        "blended_score": 0.62,
         "source_ranks": {
-          "apple": 88,
+          "apple": 51,
           "shazam": null,
-          "kworb": 13
+          "kworb": 34
         },
-        "movement": 6,
+        "movement": 8,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
-        "peak_rank": 33,
+        "peak_rank": 34,
+        "rank_history": [
+          42,
+          34
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 8.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 35,
+        "song_id": "s37",
+        "title": "Animal",
+        "artist": "KATSEYE",
+        "blended_score": 0.643333,
+        "source_ranks": {
+          "apple": 38,
+          "shazam": 54,
+          "kworb": null
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 23,
+        "rank_history": [
+          38,
+          43,
+          43,
+          33,
+          null,
+          null,
+          50,
+          null,
+          null,
+          49,
+          37,
+          35
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -16,
+        "_synthetic": false
+      },
+      {
+        "rank": 36,
+        "song_id": "s1358",
+        "title": "Somebody's Watching Me",
+        "artist": "Rockwell",
+        "blended_score": 0.656667,
+        "source_ranks": {
+          "apple": 59,
+          "shazam": 37,
+          "kworb": null
+        },
+        "movement": -13,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 23,
+        "rank_history": [
+          23,
+          36
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -13.0,
+        "apple_shazam_gap": 22,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s20461",
+        "title": "Ghostbusters",
+        "artist": "Ray Parker Jr.",
+        "blended_score": 0.663333,
+        "source_ranks": {
+          "apple": 29,
+          "shazam": 157,
+          "kworb": 13
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 37,
+        "rank_history": [
+          37
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -128,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
+        "song_id": "s289",
+        "title": "Billie Jean",
+        "artist": "Michael Jackson",
+        "blended_score": 0.666667,
+        "source_ranks": {
+          "apple": 39,
+          "shazam": null,
+          "kworb": 60
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 32,
         "rank_history": [
           null,
           null,
           null,
           null,
+          46,
           null,
           null,
           null,
           null,
           null,
           null,
-          39,
-          33
+          38
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -1367,7 +1527,7 @@
         "_synthetic": false
       },
       {
-        "rank": 34,
+        "rank": 39,
         "song_id": "s5",
         "title": "BbY WOW",
         "artist": "KAROL G, Judeline & rusowsky",
@@ -1377,13 +1537,12 @@
           "shazam": 1,
           "kworb": null
         },
-        "movement": 3,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
+        "weeks_on_chart": 4,
         "peak_rank": 34,
         "rank_history": [
-          46,
           42,
           45,
           41,
@@ -1394,482 +1553,46 @@
           40,
           40,
           37,
-          34
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 35,
-        "song_id": "s3995",
-        "title": "Herinde (w/ Hans Philip )",
-        "artist": "Gilli",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": 38,
-          "shazam": null,
-          "kworb": 66
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 7,
-        "rank_history": [
-          29,
-          31,
-          31,
-          30,
-          30,
-          30,
-          32,
-          31,
-          32,
-          32,
-          31,
-          35
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 36,
-        "song_id": "s20462",
-        "title": "This Is Halloween",
-        "artist": "The Citizens of Halloween",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": 3,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 36,
-        "rank_history": [
-          36
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 37,
-        "song_id": "s37",
-        "title": "Animal",
-        "artist": "KATSEYE",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": 52,
-          "shazam": 54,
-          "kworb": null
-        },
-        "movement": 12,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 23,
-        "rank_history": [
-          38,
-          38,
-          43,
-          43,
-          33,
-          null,
-          null,
-          50,
-          null,
-          null,
-          49,
-          37
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": -2,
-        "_synthetic": false
-      },
-      {
-        "rank": 38,
-        "song_id": "s4125",
-        "title": "Vil du noget? (w/ Saveus )",
-        "artist": "Guldimund",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 6
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 38,
-        "rank_history": [
-          44,
-          44,
-          47,
-          45,
-          50,
-          41,
-          42,
-          41,
-          43,
-          41,
-          40,
-          38
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 1.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 39,
-        "song_id": "s4072",
-        "title": "GØR NOGET",
-        "artist": "Mille",
-        "blended_score": 0.696667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 56,
-          "kworb": 52
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 28,
-        "rank_history": [
-          33,
-          37,
-          37,
-          37,
-          38,
           34,
-          36,
-          32,
-          36,
-          38,
-          36,
           39
         ],
-        "source_overlap": 2,
+        "source_overlap": 1,
         "sources_present": [
-          "shazam",
-          "kworb"
+          "shazam"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 40,
-        "song_id": "s4056",
-        "title": "En Som Dig",
-        "artist": "Rune Rask, Hampenberg, Blæst, ADAAM & Back to Back",
-        "blended_score": 0.706667,
+        "song_id": "s4125",
+        "title": "Vil du noget? (w/ Saveus )",
+        "artist": "Guldimund",
+        "blended_score": 0.69,
         "source_ranks": {
           "apple": null,
-          "shazam": 10,
-          "kworb": null
+          "shazam": null,
+          "kworb": 5
         },
-        "movement": 3,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 37,
+        "weeks_on_chart": 6,
+        "peak_rank": 38,
         "rank_history": [
+          44,
           47,
-          46,
-          null,
-          47,
-          48,
-          44,
           45,
-          45,
-          48,
-          43,
-          43,
-          40
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 2.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 41,
-        "song_id": "s13955",
-        "title": "Thriller",
-        "artist": "Michael Jackson",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": 2,
-          "shazam": 133,
-          "kworb": 77
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 41,
-        "rank_history": [
-          41
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": -131,
-        "_synthetic": false
-      },
-      {
-        "rank": 42,
-        "song_id": "s20460",
-        "title": "Monster Mash",
-        "artist": "Bobby \"Boris\" Pickett",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": 11,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 42,
-        "rank_history": [
-          42
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 43,
-        "song_id": "s24555",
-        "title": "Herunder Mælkevejen - Det Dér Udenfor B-side",
-        "artist": "The Minds Of 99",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 11
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 43,
-        "rank_history": [
-          43
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 44,
-        "song_id": "s22331",
-        "title": "se på mig (w/ Lamin )",
-        "artist": "Lea Romea",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 12
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 43,
-        "rank_history": [
-          44,
-          45,
-          44,
-          43,
-          46,
-          45,
-          44,
-          44
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 45,
-        "song_id": "s29",
-        "title": "Self Aware",
-        "artist": "Temper City",
-        "blended_score": 0.716667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 13,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 5,
-        "peak_rank": 32,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          46,
+          50,
+          41,
           42,
-          null,
-          null,
-          null,
-          null,
-          null,
-          45
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 46,
-        "song_id": "s4019",
-        "title": "Cohiba",
-        "artist": "Lamin",
-        "blended_score": 0.72,
-        "source_ranks": {
-          "apple": 60,
-          "shazam": null,
-          "kworb": 55
-        },
-        "movement": -13,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 27,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          41,
+          43,
+          41,
           40,
-          42,
-          37,
-          33,
-          46
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 47,
-        "song_id": "s22056",
-        "title": "Spooky, Scary Skeletons",
-        "artist": "Andrew Gold",
-        "blended_score": 0.72,
-        "source_ranks": {
-          "apple": 14,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 47,
-        "rank_history": [
-          47
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 48,
-        "song_id": "s22332",
-        "title": "Alle Kender Nogen (w/ Annika , Ella Augusta , Guldimund , Knæk Cancer , Lea Romea , Lord Siva , Malte Ebert , MAS , Mekdes , Mille , ozzy , Peter A.G. , Sanne Salomonsen , Soleima , Thomas Helmig )",
-        "artist": "Alex Vargas",
-        "blended_score": 0.72,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 14
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 45,
-        "rank_history": [
-          49,
-          null,
-          46,
-          null,
-          49,
-          47,
-          45,
-          48
+          38,
+          40
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1880,39 +1603,228 @@
         "_synthetic": false
       },
       {
-        "rank": 49,
+        "rank": 41,
         "song_id": "s22817",
         "title": "Pissoir",
         "artist": "Søn",
-        "blended_score": 0.723333,
+        "blended_score": 0.703333,
         "source_ranks": {
-          "apple": 79,
+          "apple": 73,
           "shazam": null,
           "kworb": 37
         },
-        "movement": -8,
+        "movement": 8,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
+        "weeks_on_chart": 2,
         "peak_rank": 35,
         "rank_history": [
           38,
           39,
           35,
           41,
-          49
+          49,
+          41
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -3.333,
+        "rise_velocity": -2.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 50,
+        "rank": 42,
+        "song_id": "s4056",
+        "title": "En Som Dig",
+        "artist": "Rune Rask, Hampenberg, Blæst, ADAAM & Back to Back",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 10,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 37,
+        "rank_history": [
+          46,
+          null,
+          47,
+          48,
+          44,
+          45,
+          45,
+          48,
+          43,
+          43,
+          40,
+          42
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 43,
+        "song_id": "s4072",
+        "title": "GØR NOGET",
+        "artist": "Mille",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 56,
+          "kworb": 56
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 28,
+        "rank_history": [
+          37,
+          37,
+          37,
+          38,
+          34,
+          36,
+          32,
+          36,
+          38,
+          36,
+          39,
+          43
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 44,
+        "song_id": "s29",
+        "title": "Self Aware",
+        "artist": "Temper City",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 13,
+          "kworb": null
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 32,
+        "rank_history": [
+          null,
+          null,
+          null,
+          46,
+          42,
+          null,
+          null,
+          null,
+          null,
+          null,
+          45,
+          44
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 45,
+        "song_id": "s4001",
+        "title": "Drukner",
+        "artist": "Kesi & Annika",
+        "blended_score": 0.723333,
+        "source_ranks": {
+          "apple": 15,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 45,
+        "rank_history": [
+          48,
+          null,
+          50,
+          null,
+          48,
+          49,
+          47,
+          50,
+          null,
+          null,
+          null,
+          45
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 46,
+        "song_id": "s22332",
+        "title": "Alle Kender Nogen (w/ Annika , Ella Augusta , Guldimund , Knæk Cancer , Lea Romea , Lord Siva , Malte Ebert , MAS , Mekdes , Mille , ozzy , Peter A.G. , Sanne Salomonsen , Soleima , Thomas Helmig )",
+        "artist": "Alex Vargas",
+        "blended_score": 0.723333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 15
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 45,
+        "rank_history": [
+          49,
+          null,
+          46,
+          null,
+          49,
+          47,
+          45,
+          48,
+          46
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 47,
         "song_id": "s4058",
         "title": "Lille hus i Jylland (feat. Dahlin)",
         "artist": "Albert Heath",
@@ -1922,10 +1834,10 @@
           "shazam": 16,
           "kworb": null
         },
-        "movement": 0,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
+        "weeks_on_chart": 4,
         "peak_rank": 42,
         "rank_history": [
           null,
@@ -1936,9 +1848,120 @@
           null,
           null,
           null,
-          null,
           48,
           50,
+          50,
+          47
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s18",
+        "title": "Jamaican (Bam Bam)",
+        "artist": "HUGEL & SOLTO (FR)",
+        "blended_score": 0.73,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 17,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 48,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          49,
+          null,
+          null,
+          48
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s22331",
+        "title": "se på mig (w/ Lamin )",
+        "artist": "Lea Romea",
+        "blended_score": 0.73,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 17
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 43,
+        "rank_history": [
+          44,
+          45,
+          44,
+          43,
+          46,
+          45,
+          44,
+          44,
+          49
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s15",
+        "title": "Loser",
+        "artist": "Tame Impala",
+        "blended_score": 0.733333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 18,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 17,
+        "rank_history": [
+          null,
+          46,
+          null,
+          null,
+          null,
+          null,
+          null,
+          47,
+          null,
+          48,
+          null,
           50
         ],
         "source_overlap": 1,
@@ -1952,147 +1975,55 @@
     ]
   },
   "hero": {
-    "rank": 28,
-    "song_id": "s282",
-    "title": "Patient Zero",
-    "artist": "Taylor Swift",
-    "blended_score": 0.56,
+    "rank": 22,
+    "song_id": "s13955",
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "blended_score": 0.483333,
     "source_ranks": {
-      "apple": 34,
-      "shazam": 33,
-      "kworb": null
+      "apple": 3,
+      "shazam": 133,
+      "kworb": 9
     },
-    "movement": 18,
+    "movement": 19,
     "is_new": false,
     "is_reentry": false,
-    "weeks_on_chart": 5,
-    "peak_rank": 4,
+    "weeks_on_chart": 2,
+    "peak_rank": 22,
     "rank_history": [
-      16,
-      18,
-      17,
-      21,
-      36,
-      47,
-      47,
-      44,
-      37,
-      36,
-      46,
-      28
+      41,
+      22
     ],
-    "source_overlap": 2,
+    "source_overlap": 3,
     "sources_present": [
       "apple",
-      "shazam"
+      "shazam",
+      "kworb"
     ],
-    "rise_velocity": 3.0,
-    "apple_shazam_gap": 1,
+    "rise_velocity": 19.0,
+    "apple_shazam_gap": -130,
     "_synthetic": false
   },
   "sections": {
     "newcomers": [
       {
-        "rank": 19,
-        "song_id": "s24116",
-        "title": "Lad Det Brænde",
-        "artist": "MAS",
-        "blended_score": 0.48,
+        "rank": 37,
+        "song_id": "s20461",
+        "title": "Ghostbusters",
+        "artist": "Ray Parker Jr.",
+        "blended_score": 0.663333,
         "source_ranks": {
-          "apple": 39,
-          "shazam": null,
-          "kworb": 4
+          "apple": 29,
+          "shazam": 157,
+          "kworb": 13
         },
         "movement": null,
         "is_new": true,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 19,
+        "peak_rank": 37,
         "rank_history": [
-          19
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 23,
-        "song_id": "s1358",
-        "title": "Somebody's Watching Me",
-        "artist": "Rockwell",
-        "blended_score": 0.503333,
-        "source_ranks": {
-          "apple": 13,
-          "shazam": 37,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 23,
-        "rank_history": [
-          23
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": -24,
-        "_synthetic": false
-      },
-      {
-        "rank": 36,
-        "song_id": "s20462",
-        "title": "This Is Halloween",
-        "artist": "The Citizens of Halloween",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": 3,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 36,
-        "rank_history": [
-          36
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 41,
-        "song_id": "s13955",
-        "title": "Thriller",
-        "artist": "Michael Jackson",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": 2,
-          "shazam": 133,
-          "kworb": 77
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 41,
-        "rank_history": [
-          41
+          37
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2101,57 +2032,42 @@
           "kworb"
         ],
         "rise_velocity": null,
-        "apple_shazam_gap": -131,
+        "apple_shazam_gap": -128,
         "_synthetic": false
       },
       {
-        "rank": 42,
-        "song_id": "s20460",
-        "title": "Monster Mash",
-        "artist": "Bobby \"Boris\" Pickett",
-        "blended_score": 0.71,
+        "rank": 38,
+        "song_id": "s289",
+        "title": "Billie Jean",
+        "artist": "Michael Jackson",
+        "blended_score": 0.666667,
         "source_ranks": {
-          "apple": 11,
+          "apple": 39,
           "shazam": null,
-          "kworb": null
+          "kworb": 60
         },
         "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 42,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 32,
         "rank_history": [
-          42
+          null,
+          null,
+          null,
+          null,
+          46,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          38
         ],
-        "source_overlap": 1,
+        "source_overlap": 2,
         "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 43,
-        "song_id": "s24555",
-        "title": "Herunder Mælkevejen - Det Dér Udenfor B-side",
-        "artist": "The Minds Of 99",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 11
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 43,
-        "rank_history": [
-          43
-        ],
-        "source_overlap": 1,
-        "sources_present": [
+          "apple",
           "kworb"
         ],
         "rise_velocity": null,
@@ -2160,60 +2076,33 @@
       },
       {
         "rank": 45,
-        "song_id": "s29",
-        "title": "Self Aware",
-        "artist": "Temper City",
-        "blended_score": 0.716667,
+        "song_id": "s4001",
+        "title": "Drukner",
+        "artist": "Kesi & Annika",
+        "blended_score": 0.723333,
         "source_ranks": {
-          "apple": null,
-          "shazam": 13,
+          "apple": 15,
+          "shazam": null,
           "kworb": null
         },
         "movement": null,
         "is_new": false,
         "is_reentry": true,
         "weeks_on_chart": 5,
-        "peak_rank": 32,
+        "peak_rank": 45,
         "rank_history": [
+          48,
           null,
+          50,
           null,
-          null,
-          null,
-          46,
-          42,
-          null,
-          null,
+          48,
+          49,
+          47,
+          50,
           null,
           null,
           null,
           45
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 47,
-        "song_id": "s22056",
-        "title": "Spooky, Scary Skeletons",
-        "artist": "Andrew Gold",
-        "blended_score": 0.72,
-        "source_ranks": {
-          "apple": 14,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 47,
-        "rank_history": [
-          47
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -2222,98 +2111,131 @@
         "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s18",
+        "title": "Jamaican (Bam Bam)",
+        "artist": "HUGEL & SOLTO (FR)",
+        "blended_score": 0.73,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 17,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 48,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          49,
+          null,
+          null,
+          48
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s15",
+        "title": "Loser",
+        "artist": "Tame Impala",
+        "blended_score": 0.733333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 18,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 17,
+        "rank_history": [
+          null,
+          46,
+          null,
+          null,
+          null,
+          null,
+          null,
+          47,
+          null,
+          48,
+          null,
+          50
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
       }
     ],
     "droppers": [
       {
-        "rank": 46,
-        "song_id": "s4019",
-        "title": "Cohiba",
-        "artist": "Lamin",
-        "blended_score": 0.72,
+        "rank": 36,
+        "song_id": "s1358",
+        "title": "Somebody's Watching Me",
+        "artist": "Rockwell",
+        "blended_score": 0.656667,
         "source_ranks": {
-          "apple": 60,
-          "shazam": null,
-          "kworb": 55
+          "apple": 59,
+          "shazam": 37,
+          "kworb": null
         },
         "movement": -13,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 27,
+        "weeks_on_chart": 2,
+        "peak_rank": 23,
         "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          40,
-          42,
-          37,
-          33,
-          46
+          23,
+          36
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
-          "kworb"
+          "shazam"
         ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": null,
+        "rise_velocity": -13.0,
+        "apple_shazam_gap": 22,
         "_synthetic": false
       },
       {
-        "rank": 49,
-        "song_id": "s22817",
-        "title": "Pissoir",
-        "artist": "Søn",
-        "blended_score": 0.723333,
-        "source_ranks": {
-          "apple": 79,
-          "shazam": null,
-          "kworb": 37
-        },
-        "movement": -8,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 35,
-        "rank_history": [
-          38,
-          39,
-          35,
-          41,
-          49
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -3.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 22,
+        "rank": 32,
         "song_id": "s17213",
         "title": "Ingen Kommentar",
         "artist": "Noah Carter",
-        "blended_score": 0.5,
+        "blended_score": 0.586667,
         "source_ranks": {
-          "apple": 81,
+          "apple": 98,
           "shazam": 51,
-          "kworb": 18
+          "kworb": 27
         },
-        "movement": -7,
+        "movement": -10,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
+        "weeks_on_chart": 5,
         "peak_rank": 12,
         "rank_history": [
-          27,
           30,
           30,
           34,
@@ -2324,126 +2246,7 @@
           13,
           15,
           15,
-          22
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -3.0,
-        "apple_shazam_gap": 30,
-        "_synthetic": false
-      },
-      {
-        "rank": 25,
-        "song_id": "s4023",
-        "title": "Hvem er det der græder nu?",
-        "artist": "Berg",
-        "blended_score": 0.526667,
-        "source_ranks": {
-          "apple": 95,
-          "shazam": 4,
-          "kworb": 59
-        },
-        "movement": -6,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 7,
-        "rank_history": [
-          14,
-          15,
-          14,
-          18,
-          19,
-          19,
-          20,
-          21,
-          17,
-          21,
-          19,
-          25
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -2.667,
-        "apple_shazam_gap": 91,
-        "_synthetic": false
-      },
-      {
-        "rank": 24,
-        "song_id": "s65",
-        "title": "Choosin' Texas",
-        "artist": "Ella Langley",
-        "blended_score": 0.513333,
-        "source_ranks": {
-          "apple": 33,
-          "shazam": 14,
-          "kworb": 107
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 12,
-        "rank_history": [
-          24,
-          24,
-          15,
-          14,
-          15,
-          13,
-          13,
-          19,
-          19,
-          19,
-          20,
-          24
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": 19,
-        "_synthetic": false
-      },
-      {
-        "rank": 32,
-        "song_id": "s4013",
-        "title": "Flue i et spind",
-        "artist": "APHACA",
-        "blended_score": 0.653333,
-        "source_ranks": {
-          "apple": 48,
-          "shazam": 107,
-          "kworb": 41
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 8,
-        "rank_history": [
-          20,
-          25,
-          26,
-          25,
-          24,
-          23,
-          25,
-          26,
-          24,
-          24,
-          28,
+          22,
           32
         ],
         "source_overlap": 3,
@@ -2452,78 +2255,68 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -2.667,
-        "apple_shazam_gap": -59,
+        "rise_velocity": -5.667,
+        "apple_shazam_gap": 47,
         "_synthetic": false
       },
       {
-        "rank": 35,
-        "song_id": "s3995",
-        "title": "Herinde (w/ Hans Philip )",
-        "artist": "Gilli",
-        "blended_score": 0.683333,
+        "rank": 24,
+        "song_id": "s24116",
+        "title": "Lad Det Brænde",
+        "artist": "MAS",
+        "blended_score": 0.516667,
         "source_ranks": {
-          "apple": 38,
+          "apple": 35,
           "shazam": null,
-          "kworb": 66
+          "kworb": 19
         },
-        "movement": -4,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 7,
+        "weeks_on_chart": 2,
+        "peak_rank": 19,
         "rank_history": [
-          29,
-          31,
-          31,
-          30,
-          30,
-          30,
-          32,
-          31,
-          32,
-          32,
-          31,
-          35
+          19,
+          24
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": -5.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 17,
-        "song_id": "s52",
-        "title": "Just Give Me a Reason (w/ Nate Ruess )",
-        "artist": "P!nk",
-        "blended_score": 0.453333,
+        "rank": 30,
+        "song_id": "s4023",
+        "title": "Hvem er det der græder nu?",
+        "artist": "Berg",
+        "blended_score": 0.573333,
         "source_ranks": {
-          "apple": 64,
-          "shazam": 34,
-          "kworb": 38
+          "apple": 100,
+          "shazam": 4,
+          "kworb": 68
         },
-        "movement": -3,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 13,
+        "weeks_on_chart": 6,
+        "peak_rank": 7,
         "rank_history": [
+          15,
+          14,
           18,
-          20,
           19,
+          19,
+          20,
+          21,
           17,
-          17,
-          16,
-          17,
-          14,
-          16,
-          14,
-          14,
-          17
+          21,
+          19,
+          25,
+          30
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2531,79 +2324,149 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": 30,
+        "rise_velocity": -3.0,
+        "apple_shazam_gap": 96,
         "_synthetic": false
-      }
-    ],
-    "long_runners": [
+      },
       {
-        "rank": 2,
-        "song_id": "s3992",
-        "title": "Shen Mao",
-        "artist": "Kundo",
-        "blended_score": 0.086667,
+        "rank": 39,
+        "song_id": "s5",
+        "title": "BbY WOW",
+        "artist": "KAROL G, Judeline & rusowsky",
+        "blended_score": 0.676667,
         "source_ranks": {
-          "apple": 7,
-          "shazam": 12,
-          "kworb": 7
+          "apple": null,
+          "shazam": 1,
+          "kworb": null
         },
-        "movement": 1,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 1,
+        "weeks_on_chart": 4,
+        "peak_rank": 34,
         "rank_history": [
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          4,
-          3,
-          3,
-          2
+          42,
+          45,
+          41,
+          39,
+          37,
+          38,
+          37,
+          40,
+          40,
+          37,
+          34,
+          39
         ],
-        "source_overlap": 3,
+        "source_overlap": 1,
         "sources_present": [
-          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s22331",
+        "title": "se på mig (w/ Lamin )",
+        "artist": "Lea Romea",
+        "blended_score": 0.73,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 17
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 43,
+        "rank_history": [
+          44,
+          45,
+          44,
+          43,
+          46,
+          45,
+          44,
+          44,
+          49
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 43,
+        "song_id": "s4072",
+        "title": "GØR NOGET",
+        "artist": "Mille",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 56,
+          "kworb": 56
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 28,
+        "rank_history": [
+          37,
+          37,
+          37,
+          38,
+          34,
+          36,
+          32,
+          36,
+          38,
+          36,
+          39,
+          43
+        ],
+        "source_overlap": 2,
+        "sources_present": [
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": -5,
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 3,
-        "song_id": "s765",
-        "title": "Babydoll",
-        "artist": "Jamie Miller",
-        "blended_score": 0.093333,
+        "song_id": "s19278",
+        "title": "Housewife",
+        "artist": "Tate McRae",
+        "blended_score": 0.083333,
         "source_ranks": {
-          "apple": 20,
-          "shazam": 5,
-          "kworb": 3
+          "apple": 1,
+          "shazam": 23,
+          "kworb": 1
         },
         "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 4,
         "peak_rank": 1,
         "rank_history": [
-          11,
-          11,
-          8,
-          6,
-          6,
-          6,
-          5,
+          10,
+          7,
           3,
           2,
+          2,
+          2,
           1,
+          1,
+          2,
+          2,
           1,
           3
         ],
@@ -2614,66 +2477,30 @@
           "kworb"
         ],
         "rise_velocity": -0.333,
-        "apple_shazam_gap": 15,
+        "apple_shazam_gap": -22,
         "_synthetic": false
-      },
+      }
+    ],
+    "long_runners": [
       {
-        "rank": 6,
-        "song_id": "s3998",
-        "title": "Elsker Dig Så Meget Jeg Ku' Gå I Stykker",
-        "artist": "Christopher",
-        "blended_score": 0.173333,
+        "rank": 1,
+        "song_id": "s3992",
+        "title": "Shen Mao",
+        "artist": "Kundo",
+        "blended_score": 0.076667,
         "source_ranks": {
-          "apple": 16,
-          "shazam": 31,
-          "kworb": 5
+          "apple": 5,
+          "shazam": 12,
+          "kworb": 6
         },
-        "movement": 3,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 3,
+        "weeks_on_chart": 6,
+        "peak_rank": 1,
         "rank_history": [
-          5,
-          7,
-          11,
-          9,
-          7,
-          7,
-          9,
-          10,
-          9,
-          7,
-          9,
-          6
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": -15,
-        "_synthetic": false
-      },
-      {
-        "rank": 7,
-        "song_id": "s1",
-        "title": "Great Expectation",
-        "artist": "SIENNA SPIRO",
-        "blended_score": 0.186667,
-        "source_ranks": {
-          "apple": 10,
-          "shazam": 22,
-          "kworb": 24
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 2,
-        "rank_history": [
+          1,
+          2,
           2,
           3,
           3,
@@ -2681,51 +2508,9 @@
           4,
           4,
           3,
-          6,
-          6,
-          5,
-          6,
-          7
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -12,
-        "_synthetic": false
-      },
-      {
-        "rank": 9,
-        "song_id": "s3994",
-        "title": "Ringer Om Natten",
-        "artist": "Christopher",
-        "blended_score": 0.196667,
-        "source_ranks": {
-          "apple": 8,
-          "shazam": 42,
-          "kworb": 9
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 3,
-        "rank_history": [
-          8,
-          6,
-          10,
-          10,
-          11,
-          9,
-          11,
-          11,
-          11,
-          11,
-          11,
-          9
+          3,
+          2,
+          1
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2734,36 +2519,196 @@
           "kworb"
         ],
         "rise_velocity": 0.667,
-        "apple_shazam_gap": -34,
+        "apple_shazam_gap": -7,
         "_synthetic": false
       },
       {
-        "rank": 11,
-        "song_id": "s4009",
-        "title": "9mm",
-        "artist": "The Minds Of 99",
-        "blended_score": 0.236667,
+        "rank": 2,
+        "song_id": "s765",
+        "title": "Babydoll",
+        "artist": "Jamie Miller",
+        "blended_score": 0.083333,
         "source_ranks": {
-          "apple": 36,
-          "shazam": 19,
-          "kworb": 16
+          "apple": 17,
+          "shazam": 5,
+          "kworb": 3
         },
         "movement": 1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
+        "peak_rank": 1,
+        "rank_history": [
+          11,
+          8,
+          6,
+          6,
+          6,
+          5,
+          3,
+          2,
+          1,
+          1,
+          3,
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": 12,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
+        "song_id": "s3998",
+        "title": "Elsker Dig Så Meget Jeg Ku' Gå I Stykker",
+        "artist": "Christopher",
+        "blended_score": 0.16,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": 31,
+          "kworb": 4
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
         "peak_rank": 3,
         "rank_history": [
-          9,
-          9,
-          9,
+          7,
           11,
+          9,
+          7,
+          7,
+          9,
+          10,
+          9,
+          7,
+          9,
+          6,
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": -18,
+        "_synthetic": false
+      },
+      {
+        "rank": 7,
+        "song_id": "s1",
+        "title": "Great Expectation",
+        "artist": "SIENNA SPIRO",
+        "blended_score": 0.18,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": 22,
+          "kworb": 28
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 2,
+        "rank_history": [
+          3,
+          3,
+          4,
+          4,
+          4,
+          3,
+          6,
+          6,
+          5,
+          6,
+          7,
+          7
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -18,
+        "_synthetic": false
+      },
+      {
+        "rank": 10,
+        "song_id": "s3994",
+        "title": "Ringer Om Natten",
+        "artist": "Christopher",
+        "blended_score": 0.186667,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": 42,
+          "kworb": 7
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 3,
+        "rank_history": [
+          6,
+          10,
           10,
           11,
-          12,
-          12,
-          12,
-          12,
+          9,
+          11,
+          11,
+          11,
+          11,
+          11,
+          9,
+          10
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": -35,
+        "_synthetic": false
+      },
+      {
+        "rank": 11,
+        "song_id": "s47",
+        "title": "Nicole Kidman",
+        "artist": "ADÉLA",
+        "blended_score": 0.213333,
+        "source_ranks": {
+          "apple": 10,
+          "shazam": 24,
+          "kworb": 30
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 3,
+        "rank_history": [
+          8,
+          5,
+          7,
+          5,
+          5,
+          6,
+          7,
+          10,
+          10,
+          10,
           12,
           11
         ],
@@ -2773,38 +2718,38 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 17,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -14,
         "_synthetic": false
       },
       {
         "rank": 12,
-        "song_id": "s47",
-        "title": "Nicole Kidman",
-        "artist": "ADÉLA",
-        "blended_score": 0.243333,
+        "song_id": "s4009",
+        "title": "9mm",
+        "artist": "The Minds Of 99",
+        "blended_score": 0.226667,
         "source_ranks": {
-          "apple": 15,
-          "shazam": 24,
-          "kworb": 34
+          "apple": 33,
+          "shazam": 19,
+          "kworb": 16
         },
-        "movement": -2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 3,
         "rank_history": [
-          7,
-          8,
-          5,
-          7,
-          5,
-          5,
-          6,
-          7,
+          9,
+          9,
+          11,
           10,
-          10,
-          10,
+          11,
+          12,
+          12,
+          12,
+          12,
+          12,
+          11,
           12
         ],
         "source_overlap": 3,
@@ -2813,47 +2758,48 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -9,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 14,
         "_synthetic": false
       },
       {
         "rank": 13,
-        "song_id": "s16",
-        "title": "Movin' To The Sun",
-        "artist": "HUGEL, Imael Angel & Ultra Naté",
-        "blended_score": 0.423333,
+        "song_id": "s52",
+        "title": "Just Give Me a Reason (w/ Nate Ruess )",
+        "artist": "P!nk",
+        "blended_score": 0.39,
         "source_ranks": {
-          "apple": 24,
-          "shazam": 2,
-          "kworb": null
+          "apple": 44,
+          "shazam": 34,
+          "kworb": 39
         },
-        "movement": 5,
+        "movement": 4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 8,
+        "weeks_on_chart": 6,
+        "peak_rank": 13,
         "rank_history": [
+          20,
+          19,
+          17,
           17,
           16,
+          17,
+          14,
           16,
-          16,
-          13,
-          15,
-          15,
-          15,
-          15,
-          16,
-          18,
+          14,
+          14,
+          17,
           13
         ],
-        "source_overlap": 2,
+        "source_overlap": 3,
         "sources_present": [
           "apple",
-          "shazam"
+          "shazam",
+          "kworb"
         ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": 22,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 10,
         "_synthetic": false
       }
     ],
@@ -2861,7 +2807,7 @@
       {
         "artist": "Christopher",
         "song_count": 4,
-        "best_rank": 6
+        "best_rank": 5
       },
       {
         "artist": "Annika",
@@ -2869,81 +2815,37 @@
         "best_rank": 4
       },
       {
-        "artist": "The Minds Of 99",
-        "song_count": 3,
-        "best_rank": 11
-      },
-      {
         "artist": "Noah Carter",
         "song_count": 2,
-        "best_rank": 5
-      },
-      {
-        "artist": "Lamin",
-        "song_count": 2,
-        "best_rank": 15
+        "best_rank": 6
       },
       {
         "artist": "APHACA",
         "song_count": 2,
-        "best_rank": 21
+        "best_rank": 19
+      },
+      {
+        "artist": "Michael Jackson",
+        "song_count": 2,
+        "best_rank": 22
+      },
+      {
+        "artist": "Kundo",
+        "song_count": 1,
+        "best_rank": 1
       }
     ]
   },
   "songs_index": [
     {
-      "song_id": "s19278",
-      "title": "Housewife",
-      "artist": "Tate McRae",
-      "weeks_on_chart": 3,
-      "peak_rank": 1,
-      "latest_rank": 1,
-      "rank_history": [
-        10,
-        10,
-        7,
-        3,
-        2,
-        2,
-        2,
-        1,
-        1,
-        2,
-        2,
-        1
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 1
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s3992",
       "title": "Shen Mao",
       "artist": "Kundo",
-      "weeks_on_chart": 5,
+      "weeks_on_chart": 6,
       "peak_rank": 1,
-      "latest_rank": 2,
+      "latest_rank": 1,
       "rank_history": [
         1,
-        1,
         2,
         2,
         3,
@@ -2953,7 +2855,8 @@
         4,
         3,
         3,
-        2
+        2,
+        1
       ],
       "appearances": [
         {
@@ -2985,6 +2888,12 @@
           "week": 44,
           "chart_date": "2026-11-01",
           "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 1
         }
       ],
       "_synthetic": false
@@ -2993,11 +2902,10 @@
       "song_id": "s765",
       "title": "Babydoll",
       "artist": "Jamie Miller",
-      "weeks_on_chart": 5,
+      "weeks_on_chart": 6,
       "peak_rank": 1,
-      "latest_rank": 3,
+      "latest_rank": 2,
       "rank_history": [
-        11,
         11,
         8,
         6,
@@ -3008,7 +2916,8 @@
         2,
         1,
         1,
-        3
+        3,
+        2
       ],
       "appearances": [
         {
@@ -3040,6 +2949,61 @@
           "week": 44,
           "chart_date": "2026-10-31",
           "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 2
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s19278",
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "weeks_on_chart": 4,
+      "peak_rank": 1,
+      "latest_rank": 3,
+      "rank_history": [
+        10,
+        7,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        3
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 3
         }
       ],
       "_synthetic": false
@@ -3048,11 +3012,10 @@
       "song_id": "s19392",
       "title": "Hvis Jeg Er Uden Dig",
       "artist": "Annika",
-      "weeks_on_chart": 3,
+      "weeks_on_chart": 4,
       "peak_rank": 1,
       "latest_rank": 4,
       "rank_history": [
-        4,
         2,
         1,
         1,
@@ -3063,6 +3026,7 @@
         3,
         6,
         5,
+        4,
         4
       ],
       "appearances": [
@@ -3083,54 +3047,11 @@
           "week": 44,
           "chart_date": "2026-10-27",
           "rank": 1
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s17214",
-      "title": "Ude Fra Indre (w/ Freyy )",
-      "artist": "Noah Carter",
-      "weeks_on_chart": 4,
-      "peak_rank": 4,
-      "latest_rank": 5,
-      "rank_history": [
-        23,
-        17,
-        18,
-        15,
-        16,
-        20,
-        10,
-        5,
-        5,
-        4,
-        4,
-        5
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 11
         },
         {
           "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-14",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
+          "week": 45,
+          "chart_date": "2026-11-02",
           "rank": 4
         }
       ],
@@ -3140,11 +3061,10 @@
       "song_id": "s3998",
       "title": "Elsker Dig Så Meget Jeg Ku' Gå I Stykker",
       "artist": "Christopher",
-      "weeks_on_chart": 5,
+      "weeks_on_chart": 6,
       "peak_rank": 3,
-      "latest_rank": 6,
+      "latest_rank": 5,
       "rank_history": [
-        5,
         7,
         11,
         9,
@@ -3155,7 +3075,8 @@
         9,
         7,
         9,
-        6
+        6,
+        5
       ],
       "appearances": [
         {
@@ -3187,6 +3108,67 @@
           "week": 44,
           "chart_date": "2026-11-01",
           "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 5
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s17214",
+      "title": "Ude Fra Indre (w/ Freyy )",
+      "artist": "Noah Carter",
+      "weeks_on_chart": 5,
+      "peak_rank": 4,
+      "latest_rank": 6,
+      "rank_history": [
+        17,
+        18,
+        15,
+        16,
+        20,
+        10,
+        5,
+        5,
+        4,
+        4,
+        5,
+        6
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-14",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 6
         }
       ],
       "_synthetic": false
@@ -3195,11 +3177,10 @@
       "song_id": "s1",
       "title": "Great Expectation",
       "artist": "SIENNA SPIRO",
-      "weeks_on_chart": 5,
+      "weeks_on_chart": 6,
       "peak_rank": 2,
       "latest_rank": 7,
       "rank_history": [
-        2,
         3,
         3,
         4,
@@ -3210,6 +3191,7 @@
         6,
         5,
         6,
+        7,
         7
       ],
       "appearances": [
@@ -3242,6 +3224,67 @@
           "week": 44,
           "chart_date": "2026-10-27",
           "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 7
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s17211",
+      "title": "Larger Than Life ft. Benjamin Hav (w/ Benjamin Hav )",
+      "artist": "Christopher",
+      "weeks_on_chart": 5,
+      "peak_rank": 3,
+      "latest_rank": 8,
+      "rank_history": [
+        5,
+        4,
+        5,
+        8,
+        8,
+        7,
+        9,
+        8,
+        9,
+        8,
+        10,
+        8
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 8
         }
       ],
       "_synthetic": false
@@ -3250,11 +3293,10 @@
       "song_id": "s17226",
       "title": "Sygt jeg stadig savner dig",
       "artist": "Karoline Mousing",
-      "weeks_on_chart": 4,
+      "weeks_on_chart": 5,
       "peak_rank": 3,
-      "latest_rank": 8,
+      "latest_rank": 9,
       "rank_history": [
-        3,
         4,
         6,
         8,
@@ -3265,7 +3307,8 @@
         7,
         8,
         7,
-        8
+        8,
+        9
       ],
       "appearances": [
         {
@@ -3291,6 +3334,12 @@
           "week": 44,
           "chart_date": "2026-10-31",
           "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 9
         }
       ],
       "_synthetic": false
@@ -3299,11 +3348,10 @@
       "song_id": "s3994",
       "title": "Ringer Om Natten",
       "artist": "Christopher",
-      "weeks_on_chart": 5,
+      "weeks_on_chart": 6,
       "peak_rank": 3,
-      "latest_rank": 9,
+      "latest_rank": 10,
       "rank_history": [
-        8,
         6,
         10,
         10,
@@ -3314,7 +3362,8 @@
         11,
         11,
         11,
-        9
+        9,
+        10
       ],
       "appearances": [
         {
@@ -3346,55 +3395,73 @@
           "week": 44,
           "chart_date": "2026-11-01",
           "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 10
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s17211",
-      "title": "Larger Than Life ft. Benjamin Hav (w/ Benjamin Hav )",
-      "artist": "Christopher",
-      "weeks_on_chart": 4,
+      "song_id": "s47",
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
+      "weeks_on_chart": 6,
       "peak_rank": 3,
-      "latest_rank": 10,
+      "latest_rank": 11,
       "rank_history": [
-        6,
-        5,
-        4,
-        5,
         8,
-        8,
+        5,
         7,
-        9,
-        8,
-        9,
-        8,
-        10
+        5,
+        5,
+        6,
+        7,
+        10,
+        10,
+        10,
+        12,
+        11
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 5
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 17
         },
         {
           "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
+          "week": 41,
+          "chart_date": "2026-10-10",
           "rank": 3
         },
         {
           "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 5
+        },
+        {
+          "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 4
+          "chart_date": "2026-10-25",
+          "rank": 5
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 7
+          "chart_date": "2026-10-26",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 11
         }
       ],
       "_synthetic": false
@@ -3403,11 +3470,10 @@
       "song_id": "s4009",
       "title": "9mm",
       "artist": "The Minds Of 99",
-      "weeks_on_chart": 5,
+      "weeks_on_chart": 6,
       "peak_rank": 3,
-      "latest_rank": 11,
+      "latest_rank": 12,
       "rank_history": [
-        9,
         9,
         9,
         11,
@@ -3418,7 +3484,8 @@
         12,
         12,
         12,
-        11
+        11,
+        12
       ],
       "appearances": [
         {
@@ -3450,269 +3517,12 @@
           "week": 44,
           "chart_date": "2026-11-01",
           "rank": 11
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s47",
-      "title": "Nicole Kidman",
-      "artist": "ADÉLA",
-      "weeks_on_chart": 5,
-      "peak_rank": 3,
-      "latest_rank": 12,
-      "rank_history": [
-        7,
-        8,
-        5,
-        7,
-        5,
-        5,
-        6,
-        7,
-        10,
-        10,
-        10,
-        12
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 17
         },
         {
           "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 5
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s16",
-      "title": "Movin' To The Sun",
-      "artist": "HUGEL, Imael Angel & Ultra Naté",
-      "weeks_on_chart": 5,
-      "peak_rank": 8,
-      "latest_rank": 13,
-      "rank_history": [
-        17,
-        16,
-        16,
-        16,
-        13,
-        15,
-        15,
-        15,
-        15,
-        16,
-        18,
-        13
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
+          "week": 45,
+          "chart_date": "2026-11-02",
           "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-15",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 13
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s13215",
-      "title": "Shotta's.",
-      "artist": "Season 25",
-      "weeks_on_chart": 3,
-      "peak_rank": 13,
-      "latest_rank": 14,
-      "rank_history": [
-        35,
-        29,
-        29,
-        26,
-        27,
-        24,
-        18,
-        18,
-        14,
-        13,
-        13,
-        14
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 49
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 26
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 13
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s3993",
-      "title": "Hold Mit Tempo",
-      "artist": "Lamin",
-      "weeks_on_chart": 5,
-      "peak_rank": 10,
-      "latest_rank": 15,
-      "rank_history": [
-        32,
-        34,
-        33,
-        32,
-        12,
-        12,
-        14,
-        16,
-        18,
-        17,
-        16,
-        15
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-16",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 12
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s4006",
-      "title": "Livsforladt",
-      "artist": "Annika",
-      "weeks_on_chart": 5,
-      "peak_rank": 10,
-      "latest_rank": 16,
-      "rank_history": [
-        15,
-        14,
-        12,
-        13,
-        14,
-        14,
-        16,
-        17,
-        21,
-        22,
-        21,
-        16
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 14
         }
       ],
       "_synthetic": false
@@ -3721,11 +3531,10 @@
       "song_id": "s52",
       "title": "Just Give Me a Reason (w/ Nate Ruess )",
       "artist": "P!nk",
-      "weeks_on_chart": 5,
+      "weeks_on_chart": 6,
       "peak_rank": 13,
-      "latest_rank": 17,
+      "latest_rank": 13,
       "rank_history": [
-        18,
         20,
         19,
         17,
@@ -3736,7 +3545,8 @@
         16,
         14,
         14,
-        17
+        17,
+        13
       ],
       "appearances": [
         {
@@ -3768,6 +3578,244 @@
           "week": 44,
           "chart_date": "2026-10-31",
           "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 13
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s13215",
+      "title": "Shotta's.",
+      "artist": "Season 25",
+      "weeks_on_chart": 4,
+      "peak_rank": 13,
+      "latest_rank": 14,
+      "rank_history": [
+        29,
+        29,
+        26,
+        27,
+        24,
+        18,
+        18,
+        14,
+        13,
+        13,
+        14,
+        14
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s16",
+      "title": "Movin' To The Sun",
+      "artist": "HUGEL, Imael Angel & Ultra Naté",
+      "weeks_on_chart": 6,
+      "peak_rank": 8,
+      "latest_rank": 15,
+      "rank_history": [
+        16,
+        16,
+        16,
+        13,
+        15,
+        15,
+        15,
+        15,
+        16,
+        18,
+        13,
+        15
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-15",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s3993",
+      "title": "Hold Mit Tempo",
+      "artist": "Lamin",
+      "weeks_on_chart": 6,
+      "peak_rank": 10,
+      "latest_rank": 16,
+      "rank_history": [
+        34,
+        33,
+        32,
+        12,
+        12,
+        14,
+        16,
+        18,
+        17,
+        16,
+        15,
+        16
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-05",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-16",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 16
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s4006",
+      "title": "Livsforladt",
+      "artist": "Annika",
+      "weeks_on_chart": 6,
+      "peak_rank": 10,
+      "latest_rank": 17,
+      "rank_history": [
+        14,
+        12,
+        13,
+        14,
+        14,
+        16,
+        17,
+        21,
+        22,
+        21,
+        16,
+        17
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 17
         }
       ],
       "_synthetic": false
@@ -3776,11 +3824,10 @@
       "song_id": "s3997",
       "title": "Desperado",
       "artist": "Annika",
-      "weeks_on_chart": 5,
+      "weeks_on_chart": 6,
       "peak_rank": 8,
       "latest_rank": 18,
       "rank_history": [
-        13,
         13,
         23,
         28,
@@ -3791,6 +3838,7 @@
         20,
         18,
         17,
+        18,
         18
       ],
       "appearances": [
@@ -3823,25 +3871,72 @@
           "week": 44,
           "chart_date": "2026-10-31",
           "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 18
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s24116",
-      "title": "Lad Det Brænde",
-      "artist": "MAS",
-      "weeks_on_chart": 1,
-      "peak_rank": 19,
+      "song_id": "s4002",
+      "title": "En drøm om et menneske",
+      "artist": "APHACA",
+      "weeks_on_chart": 6,
+      "peak_rank": 13,
       "latest_rank": 19,
       "rank_history": [
+        19,
+        21,
+        19,
+        18,
+        17,
+        22,
+        22,
+        22,
+        23,
+        22,
+        21,
         19
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 18
+        },
+        {
+          "year": 2026,
           "week": 44,
-          "chart_date": "2026-11-01",
+          "chart_date": "2026-10-26",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
           "rank": 19
         }
       ],
@@ -3851,11 +3946,10 @@
       "song_id": "s94",
       "title": "Dai Dai",
       "artist": "Shakira & Burna Boy",
-      "weeks_on_chart": 5,
+      "weeks_on_chart": 6,
       "peak_rank": 14,
       "latest_rank": 20,
       "rank_history": [
-        19,
         21,
         20,
         20,
@@ -3866,6 +3960,7 @@
         27,
         27,
         23,
+        20,
         20
       ],
       "appearances": [
@@ -3898,240 +3993,66 @@
           "week": 44,
           "chart_date": "2026-11-01",
           "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 20
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s4002",
-      "title": "En drøm om et menneske",
-      "artist": "APHACA",
-      "weeks_on_chart": 5,
-      "peak_rank": 13,
+      "song_id": "s20462",
+      "title": "This Is Halloween",
+      "artist": "The Citizens of Halloween",
+      "weeks_on_chart": 2,
+      "peak_rank": 21,
       "latest_rank": 21,
       "rank_history": [
-        null,
-        19,
-        21,
-        19,
-        18,
-        17,
-        22,
-        22,
-        22,
-        23,
-        22,
+        36,
         21
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 17
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s17213",
-      "title": "Ingen Kommentar",
-      "artist": "Noah Carter",
-      "weeks_on_chart": 4,
-      "peak_rank": 12,
-      "latest_rank": 22,
-      "rank_history": [
-        27,
-        30,
-        30,
-        34,
-        41,
-        50,
-        19,
-        13,
-        13,
-        15,
-        15,
-        22
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-29",
-          "rank": 13
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s1358",
-      "title": "Somebody's Watching Me",
-      "artist": "Rockwell",
-      "weeks_on_chart": 1,
-      "peak_rank": 23,
-      "latest_rank": 23,
-      "rank_history": [
-        23
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 44,
           "chart_date": "2026-11-01",
-          "rank": 23
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 21
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s65",
-      "title": "Choosin' Texas",
-      "artist": "Ella Langley",
-      "weeks_on_chart": 5,
-      "peak_rank": 12,
-      "latest_rank": 24,
+      "song_id": "s13955",
+      "title": "Thriller",
+      "artist": "Michael Jackson",
+      "weeks_on_chart": 2,
+      "peak_rank": 22,
+      "latest_rank": 22,
       "rank_history": [
-        24,
-        24,
-        15,
-        14,
-        15,
-        13,
-        13,
-        19,
-        19,
-        19,
-        20,
-        24
+        41,
+        22
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-09",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 30
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 14
-        },
-        {
-          "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 13
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s4023",
-      "title": "Hvem er det der græder nu?",
-      "artist": "Berg",
-      "weeks_on_chart": 5,
-      "peak_rank": 7,
-      "latest_rank": 25,
-      "rank_history": [
-        14,
-        15,
-        14,
-        18,
-        19,
-        19,
-        20,
-        21,
-        17,
-        21,
-        19,
-        25
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 7
+          "chart_date": "2026-11-01",
+          "rank": 41
         },
         {
           "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-06",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-29",
-          "rank": 17
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 22
         }
       ],
       "_synthetic": false
@@ -4140,11 +4061,10 @@
       "song_id": "s4004",
       "title": "Ham Med Guitaren",
       "artist": "Christopher",
-      "weeks_on_chart": 5,
+      "weeks_on_chart": 6,
       "peak_rank": 15,
-      "latest_rank": 26,
+      "latest_rank": 23,
       "rank_history": [
-        21,
         23,
         25,
         24,
@@ -4155,7 +4075,8 @@
         29,
         28,
         25,
-        26
+        26,
+        23
       ],
       "appearances": [
         {
@@ -4187,6 +4108,161 @@
           "week": 44,
           "chart_date": "2026-10-26",
           "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 23
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s24116",
+      "title": "Lad Det Brænde",
+      "artist": "MAS",
+      "weeks_on_chart": 2,
+      "peak_rank": 19,
+      "latest_rank": 24,
+      "rank_history": [
+        19,
+        24
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s65",
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "weeks_on_chart": 6,
+      "peak_rank": 12,
+      "latest_rank": 25,
+      "rank_history": [
+        24,
+        15,
+        14,
+        15,
+        13,
+        13,
+        19,
+        19,
+        19,
+        20,
+        24,
+        25
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-09",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 25
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s282",
+      "title": "Patient Zero",
+      "artist": "Taylor Swift",
+      "weeks_on_chart": 6,
+      "peak_rank": 4,
+      "latest_rank": 26,
+      "rank_history": [
+        18,
+        17,
+        21,
+        36,
+        47,
+        47,
+        44,
+        37,
+        36,
+        46,
+        28,
+        26
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 26
         }
       ],
       "_synthetic": false
@@ -4223,14 +4299,114 @@
       "_synthetic": false
     },
     {
+      "song_id": "s21867",
+      "title": "Alle Kender Nogen",
+      "artist": "Alex Vargas, Annika, Ella Augusta, Guldimund, Lea Romea, Lord Siva, Malte Ebert, MAS, Mekdes, Mille, ozzy, Peter A.G., Sanne Salomonsen, Soleima & Thomas Helmig",
+      "weeks_on_chart": 3,
+      "peak_rank": 20,
+      "latest_rank": 27,
+      "rank_history": [
+        35,
+        32,
+        29,
+        25,
+        23,
+        20,
+        26,
+        29,
+        27
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 27
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s462",
+      "title": "Man I Need",
+      "artist": "Olivia Dean",
+      "weeks_on_chart": 6,
+      "peak_rank": 10,
+      "latest_rank": 28,
+      "rank_history": [
+        12,
+        13,
+        12,
+        21,
+        18,
+        21,
+        20,
+        26,
+        29,
+        29,
+        31,
+        28
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 28
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s3996",
       "title": "Falder Fra Månen (w/ D1MA )",
       "artist": "Gilli",
-      "weeks_on_chart": 5,
+      "weeks_on_chart": 6,
       "peak_rank": 10,
-      "latest_rank": 27,
+      "latest_rank": 29,
       "rank_history": [
-        22,
         22,
         22,
         23,
@@ -4241,7 +4417,8 @@
         28,
         26,
         24,
-        27
+        27,
+        29
       ],
       "appearances": [
         {
@@ -4273,143 +4450,12 @@
           "week": 44,
           "chart_date": "2026-10-31",
           "rank": 24
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s282",
-      "title": "Patient Zero",
-      "artist": "Taylor Swift",
-      "weeks_on_chart": 5,
-      "peak_rank": 4,
-      "latest_rank": 28,
-      "rank_history": [
-        16,
-        18,
-        17,
-        21,
-        36,
-        47,
-        47,
-        44,
-        37,
-        36,
-        46,
-        28
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 4
         },
         {
           "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 28
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s21867",
-      "title": "Alle Kender Nogen",
-      "artist": "Alex Vargas, Annika, Ella Augusta, Guldimund, Lea Romea, Lord Siva, Malte Ebert, MAS, Mekdes, Mille, ozzy, Peter A.G., Sanne Salomonsen, Soleima & Thomas Helmig",
-      "weeks_on_chart": 2,
-      "peak_rank": 20,
-      "latest_rank": 29,
-      "rank_history": [
-        35,
-        32,
-        29,
-        25,
-        23,
-        20,
-        26,
-        29
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 20
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s2",
-      "title": "BAD TIMES (Long Version)",
-      "artist": "Imael Angel",
-      "weeks_on_chart": 4,
-      "peak_rank": 20,
-      "latest_rank": 30,
-      "rank_history": [
-        28,
-        26,
-        24,
-        22,
-        22,
-        25,
-        26,
-        29,
-        30,
-        25,
-        27,
-        30
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-06",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 25
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 29
         }
       ],
       "_synthetic": false
@@ -4422,7 +4468,6 @@
       "peak_rank": 25,
       "latest_rank": 30,
       "rank_history": [
-        36,
         33,
         36,
         38,
@@ -4433,6 +4478,7 @@
         34,
         33,
         30,
+        null,
         null
       ],
       "appearances": [
@@ -4477,13 +4523,13 @@
       "peak_rank": 21,
       "latest_rank": 30,
       "rank_history": [
-        42,
         null,
         null,
         31,
         29,
         27,
         30,
+        null,
         null,
         null,
         null,
@@ -4525,6 +4571,122 @@
       "_synthetic": false
     },
     {
+      "song_id": "s4023",
+      "title": "Hvem er det der græder nu?",
+      "artist": "Berg",
+      "weeks_on_chart": 6,
+      "peak_rank": 7,
+      "latest_rank": 30,
+      "rank_history": [
+        15,
+        14,
+        18,
+        19,
+        19,
+        20,
+        21,
+        17,
+        21,
+        19,
+        25,
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-06",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-29",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 30
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2",
+      "title": "BAD TIMES (Long Version)",
+      "artist": "Imael Angel",
+      "weeks_on_chart": 5,
+      "peak_rank": 20,
+      "latest_rank": 31,
+      "rank_history": [
+        26,
+        24,
+        22,
+        22,
+        25,
+        26,
+        29,
+        30,
+        25,
+        27,
+        30,
+        31
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-06",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 31
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s21482",
       "title": "Lighter (w/ Gilli )",
       "artist": "Lord Siva",
@@ -4538,6 +4700,7 @@
         28,
         null,
         31,
+        null,
         null,
         null,
         null
@@ -4559,56 +4722,82 @@
       "_synthetic": false
     },
     {
-      "song_id": "s462",
-      "title": "Man I Need",
-      "artist": "Olivia Dean",
+      "song_id": "s17213",
+      "title": "Ingen Kommentar",
+      "artist": "Noah Carter",
       "weeks_on_chart": 5,
-      "peak_rank": 10,
-      "latest_rank": 31,
+      "peak_rank": 12,
+      "latest_rank": 32,
       "rank_history": [
-        12,
-        12,
+        30,
+        30,
+        34,
+        41,
+        50,
+        19,
         13,
-        12,
-        21,
-        18,
-        21,
-        20,
-        26,
-        29,
-        29,
-        31
+        13,
+        15,
+        15,
+        22,
+        32
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 25
-        },
-        {
-          "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 19
+          "chart_date": "2026-10-11",
+          "rank": 12
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 17
+          "chart_date": "2026-10-13",
+          "rank": 15
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 10
+          "chart_date": "2026-10-21",
+          "rank": 27
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 18
+          "chart_date": "2026-10-29",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 32
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s639",
+      "title": "Stop The Wedding!",
+      "artist": "Ashe",
+      "weeks_on_chart": 1,
+      "peak_rank": 32,
+      "latest_rank": 32,
+      "rank_history": [
+        40,
+        42,
+        44,
+        34,
+        32,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 32
         }
       ],
       "_synthetic": false
@@ -4617,11 +4806,10 @@
       "song_id": "s4013",
       "title": "Flue i et spind",
       "artist": "APHACA",
-      "weeks_on_chart": 5,
+      "weeks_on_chart": 6,
       "peak_rank": 8,
-      "latest_rank": 32,
+      "latest_rank": 33,
       "rank_history": [
-        20,
         25,
         26,
         25,
@@ -4632,7 +4820,8 @@
         24,
         24,
         28,
-        32
+        32,
+        33
       ],
       "appearances": [
         {
@@ -4664,31 +4853,12 @@
           "week": 44,
           "chart_date": "2026-10-26",
           "rank": 23
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s639",
-      "title": "Stop The Wedding!",
-      "artist": "Ashe",
-      "weeks_on_chart": 1,
-      "peak_rank": 32,
-      "latest_rank": 32,
-      "rank_history": [
-        40,
-        42,
-        44,
-        34,
-        32,
-        null
-      ],
-      "appearances": [
+        },
         {
           "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 32
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 33
         }
       ],
       "_synthetic": false
@@ -4710,9 +4880,9 @@
         null,
         null,
         null,
-        null,
         39,
-        33
+        33,
+        null
       ],
       "appearances": [
         {
@@ -4738,13 +4908,13 @@
       "peak_rank": 22,
       "latest_rank": 34,
       "rank_history": [
-        30,
         32,
         35,
         33,
         47,
         39,
         34,
+        null,
         null,
         null,
         null,
@@ -4774,6 +4944,33 @@
           "year": 2026,
           "week": 44,
           "chart_date": "2026-10-27",
+          "rank": 34
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s20460",
+      "title": "Monster Mash",
+      "artist": "Bobby \"Boris\" Pickett",
+      "weeks_on_chart": 2,
+      "peak_rank": 34,
+      "latest_rank": 34,
+      "rank_history": [
+        42,
+        34
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
           "rank": 34
         }
       ],
@@ -4811,49 +5008,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5",
-      "title": "BbY WOW",
-      "artist": "KAROL G, Judeline & rusowsky",
-      "weeks_on_chart": 3,
-      "peak_rank": 34,
-      "latest_rank": 34,
-      "rank_history": [
-        46,
-        42,
-        45,
-        41,
-        39,
-        37,
-        38,
-        37,
-        40,
-        40,
-        37,
-        34
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 47
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 34
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s524",
       "title": "My Body Isn't Ready",
       "artist": "sombr",
@@ -4861,7 +5015,6 @@
       "peak_rank": 25,
       "latest_rank": 34,
       "rank_history": [
-        null,
         43,
         39,
         42,
@@ -4872,6 +5025,7 @@
         33,
         31,
         34,
+        null,
         null
       ],
       "appearances": [
@@ -4916,7 +5070,6 @@
       "peak_rank": 11,
       "latest_rank": 35,
       "rank_history": [
-        41,
         null,
         32,
         36,
@@ -4927,6 +5080,7 @@
         25,
         30,
         35,
+        null,
         null
       ],
       "appearances": [
@@ -4964,6 +5118,67 @@
       "_synthetic": false
     },
     {
+      "song_id": "s37",
+      "title": "Animal",
+      "artist": "KATSEYE",
+      "weeks_on_chart": 6,
+      "peak_rank": 23,
+      "latest_rank": 35,
+      "rank_history": [
+        38,
+        43,
+        43,
+        33,
+        null,
+        null,
+        50,
+        null,
+        null,
+        49,
+        37,
+        35
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-07",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 35
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s3995",
       "title": "Herinde (w/ Hans Philip )",
       "artist": "Gilli",
@@ -4971,7 +5186,6 @@
       "peak_rank": 7,
       "latest_rank": 35,
       "rank_history": [
-        29,
         31,
         31,
         30,
@@ -4982,7 +5196,8 @@
         32,
         32,
         31,
-        35
+        35,
+        null
       ],
       "appearances": [
         {
@@ -5014,6 +5229,33 @@
           "week": 44,
           "chart_date": "2026-10-26",
           "rank": 30
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1358",
+      "title": "Somebody's Watching Me",
+      "artist": "Rockwell",
+      "weeks_on_chart": 2,
+      "peak_rank": 23,
+      "latest_rank": 36,
+      "rank_history": [
+        23,
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 36
         }
       ],
       "_synthetic": false
@@ -5056,26 +5298,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s20462",
-      "title": "This Is Halloween",
-      "artist": "The Citizens of Halloween",
-      "weeks_on_chart": 1,
-      "peak_rank": 36,
-      "latest_rank": 36,
-      "rank_history": [
-        36
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 36
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s17224",
       "title": "Brug For",
       "artist": "Noah Carter",
@@ -5107,55 +5329,20 @@
       "_synthetic": false
     },
     {
-      "song_id": "s37",
-      "title": "Animal",
-      "artist": "KATSEYE",
-      "weeks_on_chart": 5,
-      "peak_rank": 23,
+      "song_id": "s20461",
+      "title": "Ghostbusters",
+      "artist": "Ray Parker Jr.",
+      "weeks_on_chart": 1,
+      "peak_rank": 37,
       "latest_rank": 37,
       "rank_history": [
-        38,
-        38,
-        43,
-        43,
-        33,
-        null,
-        null,
-        50,
-        null,
-        null,
-        49,
         37
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-07",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
+          "week": 45,
+          "chart_date": "2026-11-02",
           "rank": 37
         }
       ],
@@ -5236,6 +5423,49 @@
       "_synthetic": false
     },
     {
+      "song_id": "s289",
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "weeks_on_chart": 3,
+      "peak_rank": 32,
+      "latest_rank": 38,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        46,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        38
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-05",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 38
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s4020",
       "title": "Vinden Blæser",
       "artist": "Gilli",
@@ -5274,12 +5504,12 @@
       "peak_rank": 30,
       "latest_rank": 38,
       "rank_history": [
-        48,
         50,
         null,
         null,
         null,
         38,
+        null,
         null,
         null,
         null,
@@ -5316,61 +5546,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s4125",
-      "title": "Vil du noget? (w/ Saveus )",
-      "artist": "Guldimund",
-      "weeks_on_chart": 5,
-      "peak_rank": 38,
-      "latest_rank": 38,
-      "rank_history": [
-        44,
-        44,
-        47,
-        45,
-        50,
-        41,
-        42,
-        41,
-        43,
-        41,
-        40,
-        38
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 45
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 38
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 38
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s530",
       "title": "Mr. Know It All",
       "artist": "Teddy Swims",
@@ -5378,7 +5553,6 @@
       "peak_rank": 26,
       "latest_rank": 38,
       "rank_history": [
-        39,
         39,
         42,
         39,
@@ -5389,6 +5563,7 @@
         38,
         39,
         38,
+        null,
         null
       ],
       "appearances": [
@@ -5531,56 +5706,50 @@
       "_synthetic": false
     },
     {
-      "song_id": "s4072",
-      "title": "GØR NOGET",
-      "artist": "Mille",
-      "weeks_on_chart": 5,
-      "peak_rank": 28,
+      "song_id": "s5",
+      "title": "BbY WOW",
+      "artist": "KAROL G, Judeline & rusowsky",
+      "weeks_on_chart": 4,
+      "peak_rank": 34,
       "latest_rank": 39,
       "rank_history": [
-        33,
-        37,
-        37,
+        42,
+        45,
+        41,
+        39,
         37,
         38,
+        37,
+        40,
+        40,
+        37,
         34,
-        36,
-        32,
-        36,
-        38,
-        36,
         39
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 43
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 28
-        },
-        {
-          "year": 2026,
           "week": 42,
           "chart_date": "2026-10-18",
-          "rank": 32
+          "rank": 47
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 33
+          "chart_date": "2026-10-25",
+          "rank": 39
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 32
+          "chart_date": "2026-11-01",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 39
         }
       ],
       "_synthetic": false
@@ -5593,10 +5762,10 @@
       "peak_rank": 37,
       "latest_rank": 40,
       "rank_history": [
-        37,
         40,
         40,
         40,
+        null,
         null,
         null,
         null,
@@ -5629,24 +5798,24 @@
       "_synthetic": false
     },
     {
-      "song_id": "s4056",
-      "title": "En Som Dig",
-      "artist": "Rune Rask, Hampenberg, Blæst, ADAAM & Back to Back",
-      "weeks_on_chart": 5,
-      "peak_rank": 37,
+      "song_id": "s4125",
+      "title": "Vil du noget? (w/ Saveus )",
+      "artist": "Guldimund",
+      "weeks_on_chart": 6,
+      "peak_rank": 38,
       "latest_rank": 40,
       "rank_history": [
-        47,
-        46,
-        null,
-        47,
-        48,
         44,
+        47,
         45,
-        45,
-        48,
+        50,
+        41,
+        42,
+        41,
         43,
-        43,
+        41,
+        40,
+        38,
         40
       ],
       "appearances": [
@@ -5654,51 +5823,37 @@
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-04",
-          "rank": 44
+          "rank": 45
         },
         {
           "year": 2026,
           "week": 41,
           "chart_date": "2026-10-10",
-          "rank": 37
+          "rank": 38
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 40
+          "chart_date": "2026-10-18",
+          "rank": 42
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-22",
-          "rank": 46
+          "chart_date": "2026-10-20",
+          "rank": 41
         },
         {
           "year": 2026,
           "week": 44,
           "chart_date": "2026-11-01",
-          "rank": 40
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s13955",
-      "title": "Thriller",
-      "artist": "Michael Jackson",
-      "weeks_on_chart": 1,
-      "peak_rank": 41,
-      "latest_rank": 41,
-      "rank_history": [
-        41
-      ],
-      "appearances": [
+          "rank": 38
+        },
         {
           "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 41
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 40
         }
       ],
       "_synthetic": false
@@ -5749,6 +5904,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -5762,6 +5918,37 @@
           "year": 2026,
           "week": 44,
           "chart_date": "2026-10-27",
+          "rank": 41
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s22817",
+      "title": "Pissoir",
+      "artist": "Søn",
+      "weeks_on_chart": 2,
+      "peak_rank": 35,
+      "latest_rank": 41,
+      "rank_history": [
+        38,
+        39,
+        35,
+        41,
+        49,
+        41
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
           "rank": 41
         }
       ],
@@ -5806,7 +5993,6 @@
       "peak_rank": 11,
       "latest_rank": 42,
       "rank_history": [
-        34,
         36,
         38,
         46,
@@ -5816,6 +6002,7 @@
         null,
         null,
         42,
+        null,
         null,
         null
       ],
@@ -6009,11 +6196,11 @@
       "peak_rank": 16,
       "latest_rank": 42,
       "rank_history": [
-        26,
         28,
         28,
         35,
         42,
+        null,
         null,
         null,
         null,
@@ -6034,26 +6221,6 @@
           "week": 43,
           "chart_date": "2026-10-20",
           "rank": 21
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s20460",
-      "title": "Monster Mash",
-      "artist": "Bobby \"Boris\" Pickett",
-      "weeks_on_chart": 1,
-      "peak_rank": 42,
-      "latest_rank": 42,
-      "rank_history": [
-        42
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 42
         }
       ],
       "_synthetic": false
@@ -6090,6 +6257,67 @@
       "_synthetic": false
     },
     {
+      "song_id": "s4056",
+      "title": "En Som Dig",
+      "artist": "Rune Rask, Hampenberg, Blæst, ADAAM & Back to Back",
+      "weeks_on_chart": 6,
+      "peak_rank": 37,
+      "latest_rank": 42,
+      "rank_history": [
+        46,
+        null,
+        47,
+        48,
+        44,
+        45,
+        45,
+        48,
+        43,
+        43,
+        40,
+        42
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-22",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 42
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s468",
       "title": "Boston",
       "artist": "STELLA LEFTY",
@@ -6097,7 +6325,6 @@
       "peak_rank": 39,
       "latest_rank": 42,
       "rank_history": [
-        null,
         null,
         41,
         44,
@@ -6108,6 +6335,7 @@
         41,
         46,
         42,
+        null,
         null
       ],
       "appearances": [
@@ -6239,12 +6467,12 @@
       "peak_rank": 22,
       "latest_rank": 43,
       "rank_history": [
-        31,
         35,
         34,
         null,
         34,
         43,
+        null,
         null,
         null,
         null,
@@ -6282,7 +6510,8 @@
       "peak_rank": 43,
       "latest_rank": 43,
       "rank_history": [
-        43
+        43,
+        null
       ],
       "appearances": [
         {
@@ -6332,6 +6561,67 @@
       "_synthetic": false
     },
     {
+      "song_id": "s4072",
+      "title": "GØR NOGET",
+      "artist": "Mille",
+      "weeks_on_chart": 6,
+      "peak_rank": 28,
+      "latest_rank": 43,
+      "rank_history": [
+        37,
+        37,
+        37,
+        38,
+        34,
+        36,
+        32,
+        36,
+        38,
+        36,
+        39,
+        43
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-21",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-28",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 43
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s17212",
       "title": "Push It",
       "artist": "Noah Carter",
@@ -6339,7 +6629,6 @@
       "peak_rank": 8,
       "latest_rank": 44,
       "rank_history": [
-        25,
         27,
         27,
         27,
@@ -6349,6 +6638,7 @@
         36,
         35,
         44,
+        null,
         null,
         null
       ],
@@ -6467,34 +6757,62 @@
       "_synthetic": false
     },
     {
-      "song_id": "s22331",
-      "title": "se på mig (w/ Lamin )",
-      "artist": "Lea Romea",
-      "weeks_on_chart": 2,
-      "peak_rank": 43,
+      "song_id": "s29",
+      "title": "Self Aware",
+      "artist": "Temper City",
+      "weeks_on_chart": 6,
+      "peak_rank": 32,
       "latest_rank": 44,
       "rank_history": [
-        44,
-        45,
-        44,
-        43,
+        null,
+        null,
+        null,
         46,
+        42,
+        null,
+        null,
+        null,
+        null,
+        null,
         45,
-        44,
         44
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-07",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-14",
+          "rank": 47
+        },
+        {
+          "year": 2026,
           "week": 43,
           "chart_date": "2026-10-25",
-          "rank": 44
+          "rank": 46
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 43
+          "chart_date": "2026-10-26",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 44
         }
       ],
       "_synthetic": false
@@ -6508,8 +6826,8 @@
       "latest_rank": 44,
       "rank_history": [
         null,
-        null,
         44,
+        null,
         null,
         null,
         null,
@@ -6586,21 +6904,21 @@
       "_synthetic": false
     },
     {
-      "song_id": "s29",
-      "title": "Self Aware",
-      "artist": "Temper City",
+      "song_id": "s4001",
+      "title": "Drukner",
+      "artist": "Kesi & Annika",
       "weeks_on_chart": 5,
-      "peak_rank": 32,
+      "peak_rank": 45,
       "latest_rank": 45,
       "rank_history": [
+        48,
         null,
+        50,
         null,
-        null,
-        null,
-        46,
-        42,
-        null,
-        null,
+        48,
+        49,
+        47,
+        50,
         null,
         null,
         null,
@@ -6609,33 +6927,33 @@
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 37
-        },
-        {
-          "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-07",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-14",
+          "chart_date": "2026-10-05",
           "rank": 47
         },
         {
           "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 48
+        },
+        {
+          "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 46
+          "chart_date": "2026-10-22",
+          "rank": 48
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 42
+          "chart_date": "2026-10-28",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 45
         }
       ],
       "_synthetic": false
@@ -6724,6 +7042,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -6743,37 +7062,40 @@
       "_synthetic": false
     },
     {
-      "song_id": "s289",
-      "title": "Billie Jean",
-      "artist": "Michael Jackson",
-      "weeks_on_chart": 2,
-      "peak_rank": 32,
+      "song_id": "s22332",
+      "title": "Alle Kender Nogen (w/ Annika , Ella Augusta , Guldimund , Knæk Cancer , Lea Romea , Lord Siva , Malte Ebert , MAS , Mekdes , Mille , ozzy , Peter A.G. , Sanne Salomonsen , Soleima , Thomas Helmig )",
+      "artist": "Alex Vargas",
+      "weeks_on_chart": 3,
+      "peak_rank": 45,
       "latest_rank": 46,
       "rank_history": [
-        null,
-        null,
-        null,
-        null,
+        49,
         null,
         46,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        49,
+        47,
+        45,
+        48,
+        46
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 32
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 49
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-26",
+          "chart_date": "2026-10-31",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
           "rank": 46
         }
       ],
@@ -6793,12 +7115,12 @@
         null,
         null,
         null,
-        null,
         40,
         42,
         37,
         33,
-        46
+        46,
+        null
       ],
       "appearances": [
         {
@@ -6861,7 +7183,8 @@
       "peak_rank": 47,
       "latest_rank": 47,
       "rank_history": [
-        47
+        47,
+        null
       ],
       "appearances": [
         {
@@ -6881,7 +7204,6 @@
       "peak_rank": 11,
       "latest_rank": 47,
       "rank_history": [
-        50,
         null,
         50,
         null,
@@ -6892,6 +7214,7 @@
         45,
         50,
         47,
+        null,
         null
       ],
       "appearances": [
@@ -6924,6 +7247,55 @@
           "week": 44,
           "chart_date": "2026-10-29",
           "rank": 45
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s4058",
+      "title": "Lille hus i Jylland (feat. Dahlin)",
+      "artist": "Albert Heath",
+      "weeks_on_chart": 4,
+      "peak_rank": 42,
+      "latest_rank": 47,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        48,
+        50,
+        50,
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-16",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 47
         }
       ],
       "_synthetic": false
@@ -7028,55 +7400,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s15",
-      "title": "Loser",
-      "artist": "Tame Impala",
-      "weeks_on_chart": 4,
-      "peak_rank": 17,
-      "latest_rank": 48,
-      "rank_history": [
-        null,
-        null,
-        46,
-        null,
-        null,
-        null,
-        null,
-        null,
-        47,
-        null,
-        48,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-09",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-29",
-          "rank": 47
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s15733",
       "title": "En Som Dig",
       "artist": "APHACA",
@@ -7108,6 +7431,49 @@
       "_synthetic": false
     },
     {
+      "song_id": "s18",
+      "title": "Jamaican (Bam Bam)",
+      "artist": "HUGEL & SOLTO (FR)",
+      "weeks_on_chart": 3,
+      "peak_rank": 48,
+      "latest_rank": 48,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        49,
+        null,
+        null,
+        48
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 48
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s18399",
       "title": "The Funeral",
       "artist": "Band of Horses",
@@ -7116,8 +7482,8 @@
       "latest_rank": 48,
       "rank_history": [
         45,
-        45,
         48,
+        null,
         null,
         null,
         null,
@@ -7160,6 +7526,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -7168,39 +7535,6 @@
           "week": 43,
           "chart_date": "2026-10-24",
           "rank": 48
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s22332",
-      "title": "Alle Kender Nogen (w/ Annika , Ella Augusta , Guldimund , Knæk Cancer , Lea Romea , Lord Siva , Malte Ebert , MAS , Mekdes , Mille , ozzy , Peter A.G. , Sanne Salomonsen , Soleima , Thomas Helmig )",
-      "artist": "Alex Vargas",
-      "weeks_on_chart": 2,
-      "peak_rank": 45,
-      "latest_rank": 48,
-      "rank_history": [
-        49,
-        null,
-        46,
-        null,
-        49,
-        47,
-        45,
-        48
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 49
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 45
         }
       ],
       "_synthetic": false
@@ -7348,62 +7682,41 @@
       "_synthetic": false
     },
     {
-      "song_id": "s18",
-      "title": "Jamaican (Bam Bam)",
-      "artist": "HUGEL & SOLTO (FR)",
-      "weeks_on_chart": 2,
-      "peak_rank": 48,
+      "song_id": "s22331",
+      "title": "se på mig (w/ Lamin )",
+      "artist": "Lea Romea",
+      "weeks_on_chart": 3,
+      "peak_rank": 43,
       "latest_rank": 49,
       "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        49,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 48
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 49
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s22817",
-      "title": "Pissoir",
-      "artist": "Søn",
-      "weeks_on_chart": 1,
-      "peak_rank": 35,
-      "latest_rank": 49,
-      "rank_history": [
-        38,
-        39,
-        35,
-        41,
+        44,
+        45,
+        44,
+        43,
+        46,
+        45,
+        44,
+        44,
         49
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 44
+        },
+        {
+          "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 35
+          "chart_date": "2026-10-28",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 49
         }
       ],
       "_synthetic": false
@@ -7416,9 +7729,9 @@
       "peak_rank": 4,
       "latest_rank": 49,
       "rank_history": [
-        43,
         47,
         49,
+        null,
         null,
         null,
         null,
@@ -7469,8 +7782,8 @@
         null,
         null,
         null,
-        null,
         49,
+        null,
         null,
         null,
         null,
@@ -7551,7 +7864,6 @@
       "peak_rank": 15,
       "latest_rank": 49,
       "rank_history": [
-        40,
         41,
         null,
         null,
@@ -7559,6 +7871,7 @@
         36,
         48,
         49,
+        null,
         null,
         null,
         null,
@@ -7600,7 +7913,7 @@
       "peak_rank": 40,
       "latest_rank": 49,
       "rank_history": [
-        49,
+        null,
         null,
         null,
         null,
@@ -7637,8 +7950,8 @@
       "peak_rank": 31,
       "latest_rank": 49,
       "rank_history": [
-        null,
         49,
+        null,
         null,
         null,
         null,
@@ -7741,6 +8054,61 @@
       "_synthetic": false
     },
     {
+      "song_id": "s15",
+      "title": "Loser",
+      "artist": "Tame Impala",
+      "weeks_on_chart": 5,
+      "peak_rank": 17,
+      "latest_rank": 50,
+      "rank_history": [
+        null,
+        46,
+        null,
+        null,
+        null,
+        null,
+        null,
+        47,
+        null,
+        48,
+        null,
+        50
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-09",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-29",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 50
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s17219",
       "title": "Culture Box (w/ Hans Philip )",
       "artist": "Noah Carter",
@@ -7773,55 +8141,6 @@
           "week": 42,
           "chart_date": "2026-10-13",
           "rank": 27
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s4001",
-      "title": "Drukner",
-      "artist": "Kesi & Annika",
-      "weeks_on_chart": 4,
-      "peak_rank": 47,
-      "latest_rank": 50,
-      "rank_history": [
-        null,
-        48,
-        null,
-        50,
-        null,
-        48,
-        49,
-        47,
-        50,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 47
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 48
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-22",
-          "rank": 48
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 47
         }
       ],
       "_synthetic": false
@@ -7890,49 +8209,6 @@
           "week": 41,
           "chart_date": "2026-10-10",
           "rank": 50
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s4058",
-      "title": "Lille hus i Jylland (feat. Dahlin)",
-      "artist": "Albert Heath",
-      "weeks_on_chart": 3,
-      "peak_rank": 42,
-      "latest_rank": 50,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        48,
-        50,
-        50
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-16",
-          "rank": 49
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 48
         }
       ],
       "_synthetic": false
