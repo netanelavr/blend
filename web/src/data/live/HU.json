@@ -5,7 +5,7 @@
   "manifest": {
     "_synthetic": false,
     "_label": "Live HU manifest from SQLite",
-    "generated_at": "2026-11-02T07:20:44+00:00",
+    "generated_at": "2026-11-03T07:48:03+00:00",
     "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
     "gate": "LIVE_SQLITE",
     "country": "HU",
@@ -42,13 +42,14 @@
       "2026-10-30",
       "2026-10-31",
       "2026-11-01",
-      "2026-11-02"
+      "2026-11-02",
+      "2026-11-03"
     ],
     "latest": {
       "year": 2026,
       "week": 45,
-      "chart_date": "2026-11-02",
-      "hero_song_id": "s5820"
+      "chart_date": "2026-11-03",
+      "hero_song_id": "s5681"
     },
     "blend_formula": {
       "name": "avg_normalized_ranks",
@@ -65,13 +66,13 @@
   },
   "latest_week": {
     "_synthetic": false,
-    "_label": "Live HU chart from SQLite (2026-11-02)",
+    "_label": "Live HU chart from SQLite (2026-11-03)",
     "country": "HU",
     "week": 45,
     "year": 2026,
     "week_label": "Week 45",
-    "chart_date": "2026-11-02",
-    "chart_date_display": "2.11.2026",
+    "chart_date": "2026-11-03",
+    "chart_date_display": "3.11.2026",
     "sources": [
       "apple",
       "shazam",
@@ -86,6 +87,46 @@
     "chart": [
       {
         "rank": 1,
+        "song_id": "s5678",
+        "title": "FÉLTÉGLÁK",
+        "artist": "Mehringer",
+        "blended_score": 0.17,
+        "source_ranks": {
+          "apple": 16,
+          "shazam": 20,
+          "kworb": 15
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 1,
+        "rank_history": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -4,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
         "song_id": "s5660",
         "title": "Analóg fotó (w/ T. Danny )",
         "artist": "Glazzard",
@@ -95,7 +136,7 @@
           "shazam": 34,
           "kworb": 9
         },
-        "movement": 1,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
@@ -109,10 +150,10 @@
           1,
           1,
           1,
+          2,
+          2,
           1,
-          2,
-          2,
-          1
+          2
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -125,55 +166,15 @@
         "_synthetic": false
       },
       {
-        "rank": 2,
-        "song_id": "s5678",
-        "title": "FÉLTÉGLÁK",
-        "artist": "Mehringer",
-        "blended_score": 0.173333,
-        "source_ranks": {
-          "apple": 16,
-          "shazam": 21,
-          "kworb": 15
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 1,
-        "rank_history": [
-          2,
-          2,
-          2,
-          3,
-          3,
-          3,
-          3,
-          2,
-          2,
-          1,
-          1,
-          2
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -5,
-        "_synthetic": false
-      },
-      {
         "rank": 3,
         "song_id": "s19278",
         "title": "Housewife",
         "artist": "Tate McRae",
-        "blended_score": 0.276667,
+        "blended_score": 0.27,
         "source_ranks": {
-          "apple": 11,
-          "shazam": 56,
-          "kworb": 16
+          "apple": 10,
+          "shazam": 57,
+          "kworb": 14
         },
         "movement": 0,
         "is_new": false,
@@ -181,13 +182,13 @@
         "weeks_on_chart": 4,
         "peak_rank": 2,
         "rank_history": [
-          5,
           4,
           3,
           2,
           2,
           2,
           2,
+          3,
           3,
           3,
           3,
@@ -201,7 +202,7 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": -45,
+        "apple_shazam_gap": -47,
         "_synthetic": false
       },
       {
@@ -209,11 +210,11 @@
         "song_id": "s5663",
         "title": "Jól leszek újra (w/ DESH )",
         "artist": "Nagy Bogi",
-        "blended_score": 0.35,
+        "blended_score": 0.316667,
         "source_ranks": {
           "apple": 8,
-          "shazam": 60,
-          "kworb": 37
+          "shazam": 54,
+          "kworb": 33
         },
         "movement": 0,
         "is_new": false,
@@ -221,7 +222,6 @@
         "weeks_on_chart": 6,
         "peak_rank": 2,
         "rank_history": [
-          4,
           5,
           5,
           4,
@@ -231,6 +231,7 @@
           5,
           5,
           5,
+          4,
           4,
           4
         ],
@@ -241,7 +242,7 @@
           "kworb"
         ],
         "rise_velocity": 0.333,
-        "apple_shazam_gap": -52,
+        "apple_shazam_gap": -46,
         "_synthetic": false
       },
       {
@@ -249,10 +250,10 @@
         "song_id": "s5690",
         "title": "BOMBA",
         "artist": "Szilver",
-        "blended_score": 0.36,
+        "blended_score": 0.346667,
         "source_ranks": {
-          "apple": 35,
-          "shazam": 63,
+          "apple": 30,
+          "shazam": 64,
           "kworb": 10
         },
         "movement": 0,
@@ -262,7 +263,6 @@
         "peak_rank": 2,
         "rank_history": [
           3,
-          3,
           4,
           5,
           5,
@@ -271,6 +271,7 @@
           4,
           4,
           4,
+          5,
           5,
           5
         ],
@@ -281,21 +282,61 @@
           "kworb"
         ],
         "rise_velocity": -0.333,
-        "apple_shazam_gap": -28,
+        "apple_shazam_gap": -34,
         "_synthetic": false
       },
       {
         "rank": 6,
+        "song_id": "s5788",
+        "title": "Hullámforma",
+        "artist": "imago mundi",
+        "blended_score": 0.36,
+        "source_ranks": {
+          "apple": 31,
+          "shazam": 40,
+          "kworb": 37
+        },
+        "movement": 6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 6,
+        "rank_history": [
+          29,
+          40,
+          null,
+          null,
+          34,
+          26,
+          20,
+          28,
+          17,
+          13,
+          12,
+          6
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 3.667,
+        "apple_shazam_gap": -9,
+        "_synthetic": false
+      },
+      {
+        "rank": 7,
         "song_id": "s22980",
         "title": "SZALAD EL",
         "artist": "Beton.Hofi, Beatrick & millair",
-        "blended_score": 0.383333,
+        "blended_score": 0.376667,
         "source_ranks": {
           "apple": 2,
-          "shazam": 12,
+          "shazam": 10,
           "kworb": null
         },
-        "movement": 0,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -307,45 +348,7 @@
           10,
           7,
           6,
-          6
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 1.333,
-        "apple_shazam_gap": -10,
-        "_synthetic": false
-      },
-      {
-        "rank": 7,
-        "song_id": "s5661",
-        "title": "HELLO HELLO",
-        "artist": "Beton.Hofi & Hundred Sins",
-        "blended_score": 0.386667,
-        "source_ranks": {
-          "apple": 7,
-          "shazam": 8,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 5,
-        "rank_history": [
-          7,
-          7,
-          7,
           6,
-          7,
-          6,
-          6,
-          6,
-          6,
-          6,
-          7,
           7
         ],
         "source_overlap": 2,
@@ -353,28 +356,66 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -1,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -8,
         "_synthetic": false
       },
       {
         "rank": 8,
+        "song_id": "s5661",
+        "title": "HELLO HELLO",
+        "artist": "Beton.Hofi & Hundred Sins",
+        "blended_score": 0.383333,
+        "source_ranks": {
+          "apple": 7,
+          "shazam": 7,
+          "kworb": null
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 5,
+        "rank_history": [
+          7,
+          7,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7,
+          8
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 0,
+        "_synthetic": false
+      },
+      {
+        "rank": 9,
         "song_id": "s5669",
         "title": "REMÉLEM (feat. Indigo)",
         "artist": "Mehringer & sosehol",
-        "blended_score": 0.41,
+        "blended_score": 0.406667,
         "source_ranks": {
-          "apple": 13,
+          "apple": 12,
           "shazam": 9,
           "kworb": null
         },
-        "movement": 1,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 8,
         "rank_history": [
-          13,
           14,
           15,
           14,
@@ -385,26 +426,27 @@
           8,
           8,
           9,
-          8
+          8,
+          9
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": 4,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": 3,
         "_synthetic": false
       },
       {
-        "rank": 9,
+        "rank": 10,
         "song_id": "s5657",
         "title": "CIA",
         "artist": "Marics Peti, KKevin & DZSINDZSER",
-        "blended_score": 0.416667,
+        "blended_score": 0.423333,
         "source_ranks": {
           "apple": 1,
-          "shazam": 23,
+          "shazam": 25,
           "kworb": null
         },
         "movement": -1,
@@ -415,7 +457,6 @@
         "rank_history": [
           6,
           6,
-          6,
           7,
           6,
           7,
@@ -424,43 +465,7 @@
           9,
           9,
           8,
-          9
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -22,
-        "_synthetic": false
-      },
-      {
-        "rank": 10,
-        "song_id": "s21536",
-        "title": "Tíz Lány",
-        "artist": "T. Danny & Bruno X Spacc",
-        "blended_score": 0.443333,
-        "source_ranks": {
-          "apple": 4,
-          "shazam": 28,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 7,
-        "rank_history": [
-          38,
-          8,
-          8,
-          8,
-          7,
-          7,
-          7,
-          10,
-          10,
+          9,
           10
         ],
         "source_overlap": 2,
@@ -468,7 +473,7 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": -0.333,
         "apple_shazam_gap": -24,
         "_synthetic": false
       },
@@ -491,7 +496,6 @@
         "rank_history": [
           8,
           8,
-          8,
           12,
           10,
           14,
@@ -499,271 +503,9 @@
           null,
           11,
           null,
+          11,
           11,
           11
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 12,
-        "song_id": "s5788",
-        "title": "Hullámforma",
-        "artist": "imago mundi",
-        "blended_score": 0.486667,
-        "source_ranks": {
-          "apple": 44,
-          "shazam": 51,
-          "kworb": 51
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 12,
-        "rank_history": [
-          30,
-          29,
-          40,
-          null,
-          null,
-          34,
-          26,
-          20,
-          28,
-          17,
-          13,
-          12
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 5.333,
-        "apple_shazam_gap": -7,
-        "_synthetic": false
-      },
-      {
-        "rank": 13,
-        "song_id": "s16831",
-        "title": "MEREDEK (w/ T. Danny )",
-        "artist": "Bruno X Spacc",
-        "blended_score": 0.49,
-        "source_ranks": {
-          "apple": 19,
-          "shazam": null,
-          "kworb": 27
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 3,
-        "rank_history": [
-          29,
-          26,
-          24,
-          22,
-          24,
-          null,
-          10,
-          11,
-          12,
-          11,
-          12,
-          13
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 14,
-        "song_id": "s16",
-        "title": "Movin' To The Sun",
-        "artist": "HUGEL, Imael Angel & Ultra Naté",
-        "blended_score": 0.503333,
-        "source_ranks": {
-          "apple": 46,
-          "shazam": 4,
-          "kworb": null
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 7,
-        "rank_history": [
-          9,
-          10,
-          10,
-          13,
-          11,
-          11,
-          13,
-          14,
-          14,
-          13,
-          15,
-          14
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": 42,
-        "_synthetic": false
-      },
-      {
-        "rank": 15,
-        "song_id": "s5656",
-        "title": "SUV 2",
-        "artist": "Desh & Young Fly",
-        "blended_score": 0.503333,
-        "source_ranks": {
-          "apple": 3,
-          "shazam": 47,
-          "kworb": null
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 6,
-        "rank_history": [
-          10,
-          9,
-          9,
-          9,
-          9,
-          9,
-          11,
-          10,
-          13,
-          12,
-          14,
-          15
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -44,
-        "_synthetic": false
-      },
-      {
-        "rank": 16,
-        "song_id": "s5674",
-        "title": "BOTRÁNY",
-        "artist": "VINI",
-        "blended_score": 0.526667,
-        "source_ranks": {
-          "apple": 25,
-          "shazam": null,
-          "kworb": 32
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 8,
-        "rank_history": [
-          11,
-          11,
-          11,
-          10,
-          12,
-          12,
-          14,
-          15,
-          16,
-          14,
-          16,
-          16
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 17,
-        "song_id": "s5686",
-        "title": "BE VAGYOK ZÁRVA",
-        "artist": "Beton.Hofi",
-        "blended_score": 0.56,
-        "source_ranks": {
-          "apple": 31,
-          "shazam": null,
-          "kworb": 36
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 15,
-        "rank_history": [
-          20,
-          23,
-          22,
-          20,
-          20,
-          17,
-          15,
-          16,
-          17,
-          15,
-          17,
-          17
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 18,
-        "song_id": "s13955",
-        "title": "Thriller",
-        "artist": "Michael Jackson",
-        "blended_score": 0.593333,
-        "source_ranks": {
-          "apple": 47,
-          "shazam": null,
-          "kworb": 30
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 18,
-        "rank_history": [
-          18
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -775,15 +517,283 @@
         "_synthetic": false
       },
       {
+        "rank": 12,
+        "song_id": "s21536",
+        "title": "Tíz Lány",
+        "artist": "T. Danny & Bruno X Spacc",
+        "blended_score": 0.46,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": 33,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 7,
+        "rank_history": [
+          38,
+          8,
+          8,
+          8,
+          7,
+          7,
+          7,
+          10,
+          10,
+          10,
+          12
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -29,
+        "_synthetic": false
+      },
+      {
+        "rank": 13,
+        "song_id": "s16831",
+        "title": "MEREDEK (w/ T. Danny )",
+        "artist": "Bruno X Spacc",
+        "blended_score": 0.463333,
+        "source_ranks": {
+          "apple": 17,
+          "shazam": null,
+          "kworb": 21
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 3,
+        "rank_history": [
+          26,
+          24,
+          22,
+          24,
+          null,
+          10,
+          11,
+          12,
+          11,
+          12,
+          13,
+          13
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 14,
+        "song_id": "s5656",
+        "title": "SUV 2",
+        "artist": "Desh & Young Fly",
+        "blended_score": 0.516667,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": 51,
+          "kworb": null
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 6,
+        "rank_history": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          11,
+          10,
+          13,
+          12,
+          14,
+          15,
+          14
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -48,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "blended_score": 0.546667,
+        "source_ranks": {
+          "apple": 58,
+          "shazam": 5,
+          "kworb": null
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 7,
+        "rank_history": [
+          10,
+          10,
+          13,
+          11,
+          11,
+          13,
+          14,
+          14,
+          13,
+          15,
+          14,
+          15
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 53,
+        "_synthetic": false
+      },
+      {
+        "rank": 16,
+        "song_id": "s5686",
+        "title": "BE VAGYOK ZÁRVA",
+        "artist": "Beton.Hofi",
+        "blended_score": 0.55,
+        "source_ranks": {
+          "apple": 29,
+          "shazam": null,
+          "kworb": 35
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 15,
+        "rank_history": [
+          23,
+          22,
+          20,
+          20,
+          17,
+          15,
+          16,
+          17,
+          15,
+          17,
+          17,
+          16
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 17,
+        "song_id": "s22831",
+        "title": "MOVE IT (w/ KKevin )",
+        "artist": "Bruno X Spacc",
+        "blended_score": 0.55,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": null,
+          "kworb": 29
+        },
+        "movement": 6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 13,
+        "rank_history": [
+          20,
+          20,
+          13,
+          20,
+          19,
+          18,
+          23,
+          17
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 18,
+        "song_id": "s5674",
+        "title": "BOTRÁNY",
+        "artist": "VINI",
+        "blended_score": 0.56,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": null,
+          "kworb": 42
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 8,
+        "rank_history": [
+          11,
+          11,
+          10,
+          12,
+          12,
+          14,
+          15,
+          16,
+          14,
+          16,
+          16,
+          18
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
         "rank": 19,
         "song_id": "s5676",
         "title": "MIRE SZÁMÍTOTTÁL (w/ Hundred Sins )",
         "artist": "Beton.Hofi",
-        "blended_score": 0.623333,
+        "blended_score": 0.57,
         "source_ranks": {
-          "apple": 24,
+          "apple": 22,
           "shazam": null,
-          "kworb": 62
+          "kworb": 48
         },
         "movement": 0,
         "is_new": false,
@@ -791,7 +801,6 @@
         "weeks_on_chart": 6,
         "peak_rank": 13,
         "rank_history": [
-          15,
           20,
           21,
           23,
@@ -801,6 +810,7 @@
           17,
           18,
           18,
+          19,
           19,
           19
         ],
@@ -815,16 +825,46 @@
       },
       {
         "rank": 20,
+        "song_id": "s24167",
+        "title": "összevissza (w/ Mehringer )",
+        "artist": "imago mundi",
+        "blended_score": 0.57,
+        "source_ranks": {
+          "apple": 42,
+          "shazam": null,
+          "kworb": 28
+        },
+        "movement": 12,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 20,
+        "rank_history": [
+          23,
+          32,
+          20
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 1.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 21,
         "song_id": "s21218",
         "title": "Életem Szerelme",
         "artist": "mollywood",
-        "blended_score": 0.63,
+        "blended_score": 0.593333,
         "source_ranks": {
-          "apple": 28,
-          "shazam": 148,
+          "apple": 26,
+          "shazam": 139,
           "kworb": 13
         },
-        "movement": 2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 3,
@@ -840,7 +880,8 @@
           38,
           26,
           22,
-          20
+          20,
+          21
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -848,20 +889,20 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 6.0,
-        "apple_shazam_gap": -120,
+        "rise_velocity": 1.667,
+        "apple_shazam_gap": -113,
         "_synthetic": false
       },
       {
-        "rank": 21,
+        "rank": 22,
         "song_id": "s5857",
         "title": "Estelente",
         "artist": "imago mundi",
-        "blended_score": 0.633333,
+        "blended_score": 0.606667,
         "source_ranks": {
-          "apple": 85,
-          "shazam": 39,
-          "kworb": 66
+          "apple": 70,
+          "shazam": 62,
+          "kworb": 50
         },
         "movement": -1,
         "is_new": false,
@@ -874,7 +915,8 @@
           15,
           16,
           20,
-          21
+          21,
+          22
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -883,27 +925,26 @@
           "kworb"
         ],
         "rise_velocity": -2.0,
-        "apple_shazam_gap": 46,
+        "apple_shazam_gap": 8,
         "_synthetic": false
       },
       {
-        "rank": 22,
+        "rank": 23,
         "song_id": "s5",
         "title": "BbY WOW",
         "artist": "KAROL G, Judeline & rusowsky",
-        "blended_score": 0.65,
+        "blended_score": 0.643333,
         "source_ranks": {
-          "apple": 92,
+          "apple": 90,
           "shazam": 2,
           "kworb": null
         },
-        "movement": 2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 22,
         "rank_history": [
-          38,
           36,
           34,
           31,
@@ -914,49 +955,16 @@
           27,
           25,
           24,
-          22
+          22,
+          23
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 1.667,
-        "apple_shazam_gap": 90,
-        "_synthetic": false
-      },
-      {
-        "rank": 23,
-        "song_id": "s22831",
-        "title": "MOVE IT (w/ KKevin )",
-        "artist": "Bruno X Spacc",
-        "blended_score": 0.65,
-        "source_ranks": {
-          "apple": 39,
-          "shazam": null,
-          "kworb": 55
-        },
-        "movement": -5,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 13,
-        "rank_history": [
-          20,
-          20,
-          13,
-          20,
-          19,
-          18,
-          23
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": 88,
         "_synthetic": false
       },
       {
@@ -964,19 +972,18 @@
         "song_id": "s5700",
         "title": "BOSZORKÁNY",
         "artist": "Mehringer",
-        "blended_score": 0.663333,
+        "blended_score": 0.646667,
         "source_ranks": {
-          "apple": 53,
+          "apple": 47,
           "shazam": null,
-          "kworb": 45
+          "kworb": 46
         },
-        "movement": 2,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 18,
         "rank_history": [
-          23,
           19,
           19,
           21,
@@ -987,6 +994,7 @@
           21,
           23,
           26,
+          24,
           24
         ],
         "source_overlap": 2,
@@ -994,90 +1002,12 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": -0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 25,
-        "song_id": "s5735",
-        "title": "AFTERPARTY (w/ mollywood )",
-        "artist": "Bruno X Spacc",
-        "blended_score": 0.663333,
-        "source_ranks": {
-          "apple": 75,
-          "shazam": null,
-          "kworb": 23
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 21,
-        "rank_history": [
-          45,
-          44,
-          29,
-          25,
-          28,
-          47,
-          46,
-          44,
-          34,
-          21,
-          21,
-          25
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 3.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 26,
-        "song_id": "s5695",
-        "title": "Lidokain (w/ ByeAlex és a Slepp )",
-        "artist": "BSW",
-        "blended_score": 0.673333,
-        "source_ranks": {
-          "apple": 40,
-          "shazam": null,
-          "kworb": 61
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 6,
-        "peak_rank": 22,
-        "rank_history": [
-          null,
-          null,
-          null,
-          24,
-          49,
-          22,
-          null,
-          24,
-          36,
-          46,
-          null,
-          26
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 3.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 27,
         "song_id": "s530",
         "title": "Mr. Know It All",
         "artist": "Teddy Swims",
@@ -1087,13 +1017,12 @@
           "shazam": 1,
           "kworb": null
         },
-        "movement": 0,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 3,
-        "peak_rank": 27,
+        "peak_rank": 25,
         "rank_history": [
-          48,
           40,
           36,
           29,
@@ -1104,59 +1033,55 @@
           29,
           28,
           27,
-          27
+          27,
+          25
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
-        ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 28,
-        "song_id": "s5817",
-        "title": "SUV 2 (w/ Young Fly )",
-        "artist": "DESH",
-        "blended_score": 0.676667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 1
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 28,
-        "rank_history": [
-          34,
-          35,
-          32,
-          30,
-          30,
-          30,
-          31,
-          31,
-          31,
-          32,
-          29,
-          28
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
         ],
         "rise_velocity": 1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 29,
+        "rank": 26,
         "song_id": "s23318",
         "title": "SZALAD EL (w/ Beatrick , millair )",
         "artist": "Beton.Hofi",
+        "blended_score": 0.676667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 1
+        },
+        "movement": 3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 26,
+        "rank_history": [
+          29,
+          29,
+          30,
+          30,
+          30,
+          29,
+          26
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 27,
+        "song_id": "s5817",
+        "title": "SUV 2 (w/ Young Fly )",
+        "artist": "DESH",
         "blended_score": 0.68,
         "source_ranks": {
           "apple": null,
@@ -1166,26 +1091,32 @@
         "movement": 1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 29,
+        "weeks_on_chart": 6,
+        "peak_rank": 27,
         "rank_history": [
+          35,
+          32,
+          30,
+          30,
+          30,
+          31,
+          31,
+          31,
+          32,
           29,
-          29,
-          30,
-          30,
-          30,
-          29
+          28,
+          27
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 0.333,
+        "rise_velocity": 1.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 30,
+        "rank": 28,
         "song_id": "s2",
         "title": "BAD TIMES (Long Version)",
         "artist": "Imael Angel",
@@ -1195,13 +1126,12 @@
           "shazam": 3,
           "kworb": null
         },
-        "movement": 1,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 26,
         "rank_history": [
-          33,
           32,
           31,
           34,
@@ -1212,13 +1142,92 @@
           32,
           33,
           31,
-          30
+          30,
+          28
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 0.667,
+        "rise_velocity": 1.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
+        "song_id": "s29",
+        "title": "Self Aware",
+        "artist": "Temper City",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 26,
+          "kworb": 78
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 6,
+        "peak_rank": 22,
+        "rank_history": [
+          null,
+          null,
+          50,
+          38,
+          null,
+          null,
+          32,
+          42,
+          43,
+          null,
+          null,
+          29
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 4.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 30,
+        "song_id": "s5681",
+        "title": "Bulvár",
+        "artist": "Nagy Bogi",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 64,
+          "shazam": null,
+          "kworb": 40
+        },
+        "movement": 13,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 10,
+        "rank_history": [
+          31,
+          28,
+          27,
+          27,
+          26,
+          33,
+          27,
+          33,
+          31,
+          42,
+          43,
+          30
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1233,13 +1242,12 @@
           "shazam": null,
           "kworb": 3
         },
-        "movement": 1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 27,
         "rank_history": [
-          35,
           33,
           33,
           33,
@@ -1250,89 +1258,22 @@
           37,
           35,
           32,
+          31,
           31
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 2.0,
+        "rise_velocity": 1.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 32,
-        "song_id": "s24167",
-        "title": "összevissza (w/ Mehringer )",
-        "artist": "imago mundi",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": 56,
-          "shazam": null,
-          "kworb": 48
-        },
-        "movement": -9,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 23,
-        "rank_history": [
-          23,
-          32
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -9.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 33,
-        "song_id": "s5684",
-        "title": "Klitorisz",
+        "song_id": "s5819",
+        "title": "NEXT N GO (w/ Nagy Bogi )",
         "artist": "VINI",
-        "blended_score": 0.686667,
-        "source_ranks": {
-          "apple": 32,
-          "shazam": null,
-          "kworb": 73
-        },
-        "movement": -8,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 14,
-        "rank_history": [
-          16,
-          17,
-          14,
-          16,
-          16,
-          21,
-          27,
-          22,
-          24,
-          22,
-          25,
-          33
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -3.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 34,
-        "song_id": "s5820",
-        "title": "PRNSTR (w/ Bruno X Spacc , VINI )",
-        "artist": "KKevin",
         "blended_score": 0.686667,
         "source_ranks": {
           "apple": null,
@@ -1343,20 +1284,20 @@
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
-        "peak_rank": 33,
+        "peak_rank": 32,
         "rank_history": [
+          37,
+          37,
+          35,
           39,
-          38,
           35,
           37,
-          37,
           36,
-          38,
-          38,
-          41,
-          41,
-          38,
-          34
+          39,
+          39,
+          36,
+          36,
+          32
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1367,7 +1308,7 @@
         "_synthetic": false
       },
       {
-        "rank": 35,
+        "rank": 33,
         "song_id": "s5658",
         "title": "NEXT N GO",
         "artist": "VINI & Nagy Bogi",
@@ -1377,7 +1318,7 @@
           "shazam": null,
           "kworb": null
         },
-        "movement": 0,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
@@ -1391,107 +1332,31 @@
           null,
           null,
           null,
-          null,
           37,
           35,
-          35
+          35,
+          33
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": null,
+        "rise_velocity": 1.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 36,
-        "song_id": "s5819",
-        "title": "NEXT N GO (w/ Nagy Bogi )",
-        "artist": "VINI",
+        "rank": 34,
+        "song_id": "s21911",
+        "title": "Tíz Lány (w/ Bruno X Spacc )",
+        "artist": "T. Danny",
         "blended_score": 0.69,
         "source_ranks": {
           "apple": null,
           "shazam": null,
           "kworb": 5
         },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 32,
-        "rank_history": [
-          36,
-          37,
-          37,
-          35,
-          39,
-          35,
-          37,
-          36,
-          39,
-          39,
-          36,
-          36
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 37,
-        "song_id": "s768",
-        "title": "FEVER DREAM",
-        "artist": "Alex Warren",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 6,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 31,
-        "rank_history": [
-          42,
-          45,
-          45,
-          40,
-          41,
-          38,
-          39,
-          37,
-          40,
-          40,
-          37,
-          37
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 38,
-        "song_id": "s21911",
-        "title": "Tíz Lány (w/ Bruno X Spacc )",
-        "artist": "T. Danny",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 6
-        },
-        "movement": -4,
+        "movement": 4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 3,
@@ -1505,34 +1370,226 @@
           35,
           36,
           34,
+          38,
+          34
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 35,
+        "song_id": "s768",
+        "title": "FEVER DREAM",
+        "artist": "Alex Warren",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 6,
+          "kworb": null
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 31,
+        "rank_history": [
+          45,
+          45,
+          40,
+          41,
+          38,
+          39,
+          37,
+          40,
+          40,
+          37,
+          37,
+          35
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 1.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 36,
+        "song_id": "s5710",
+        "title": "Deák Ferenc",
+        "artist": "mollywood",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": 54,
+          "shazam": null,
+          "kworb": 53
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 6,
+        "peak_rank": 23,
+        "rank_history": [
+          30,
+          30,
+          28,
+          23,
+          28,
+          30,
+          30,
+          26,
+          24,
+          33,
+          null,
+          36
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -4.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s5820",
+        "title": "PRNSTR (w/ Bruno X Spacc , VINI )",
+        "artist": "KKevin",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 6
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 33,
+        "rank_history": [
+          38,
+          35,
+          37,
+          37,
+          36,
+          38,
+          38,
+          41,
+          41,
+          38,
+          34,
+          37
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
+        "song_id": "s5821",
+        "title": "HELLO HELLO (w/ Hundred Sins )",
+        "artist": "Beton.Hofi",
+        "blended_score": 0.696667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 7
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 36,
+        "rank_history": [
+          41,
+          41,
+          41,
+          42,
+          42,
+          41,
+          39,
+          43,
+          42,
+          40,
+          40,
           38
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": 1.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 39,
+        "song_id": "s5735",
+        "title": "AFTERPARTY (w/ mollywood )",
+        "artist": "Bruno X Spacc",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": 82,
+          "shazam": null,
+          "kworb": 27
+        },
+        "movement": -14,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 21,
+        "rank_history": [
+          44,
+          29,
+          25,
+          28,
+          47,
+          46,
+          44,
+          34,
+          21,
+          21,
+          25,
+          39
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -6.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 40,
         "song_id": "s5749",
         "title": "Bambole (Extended Mix)",
         "artist": "Alex Kenji",
-        "blended_score": 0.696667,
+        "blended_score": 0.7,
         "source_ranks": {
           "apple": null,
-          "shazam": 7,
+          "shazam": 8,
           "kworb": null
         },
-        "movement": 0,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 35,
         "rank_history": [
-          49,
           46,
           47,
           46,
@@ -1543,95 +1600,19 @@
           45,
           44,
           39,
-          39
+          39,
+          40
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 40,
-        "song_id": "s5821",
-        "title": "HELLO HELLO (w/ Hundred Sins )",
-        "artist": "Beton.Hofi",
-        "blended_score": 0.696667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 7
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 36,
-        "rank_history": [
-          41,
-          41,
-          41,
-          41,
-          42,
-          42,
-          41,
-          39,
-          43,
-          42,
-          40,
-          40
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 1.0,
+        "rise_velocity": 1.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 41,
-        "song_id": "s5673",
-        "title": "businessman",
-        "artist": "Szvory & brendy",
-        "blended_score": 0.7,
-        "source_ranks": {
-          "apple": 38,
-          "shazam": 71,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 11,
-        "rank_history": [
-          27,
-          24,
-          20,
-          36,
-          33,
-          41,
-          40,
-          43,
-          48,
-          38,
-          41,
-          41
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 2.333,
-        "apple_shazam_gap": -33,
-        "_synthetic": false
-      },
-      {
-        "rank": 42,
         "song_id": "s5822",
         "title": "Kiskece (w/ Young Fly )",
         "artist": "DESH",
@@ -1647,7 +1628,6 @@
         "weeks_on_chart": 6,
         "peak_rank": 36,
         "rank_history": [
-          46,
           42,
           39,
           39,
@@ -1658,44 +1638,84 @@
           44,
           45,
           43,
-          42
+          42,
+          41
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 0.667,
+        "rise_velocity": 1.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 43,
-        "song_id": "s5681",
-        "title": "Bulvár",
-        "artist": "Nagy Bogi",
-        "blended_score": 0.703333,
+        "rank": 42,
+        "song_id": "s5673",
+        "title": "businessman",
+        "artist": "Szvory & brendy",
+        "blended_score": 0.706667,
         "source_ranks": {
-          "apple": 64,
-          "shazam": null,
-          "kworb": 46
+          "apple": 39,
+          "shazam": 72,
+          "kworb": null
         },
         "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
-        "peak_rank": 10,
+        "peak_rank": 11,
         "rank_history": [
-          31,
-          31,
-          28,
-          27,
-          27,
-          26,
+          24,
+          20,
+          36,
           33,
+          41,
+          40,
+          43,
+          48,
+          38,
+          41,
+          41,
+          42
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -33,
+        "_synthetic": false
+      },
+      {
+        "rank": 43,
+        "song_id": "s5684",
+        "title": "Klitorisz",
+        "artist": "VINI",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": 32,
+          "shazam": null,
+          "kworb": 80
+        },
+        "movement": -10,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 14,
+        "rank_history": [
+          17,
+          14,
+          16,
+          16,
+          21,
           27,
+          22,
+          24,
+          22,
+          25,
           33,
-          31,
-          42,
           43
         ],
         "source_overlap": 2,
@@ -1703,7 +1723,7 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": -3.333,
+        "rise_velocity": -7.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1712,10 +1732,10 @@
         "song_id": "s5760",
         "title": "Live It All",
         "artist": "Lost Frequencies",
-        "blended_score": 0.706667,
+        "blended_score": 0.71,
         "source_ranks": {
           "apple": null,
-          "shazam": 10,
+          "shazam": 11,
           "kworb": null
         },
         "movement": 0,
@@ -1732,6 +1752,7 @@
           47,
           47,
           44,
+          44,
           44
         ],
         "source_overlap": 1,
@@ -1744,16 +1765,54 @@
       },
       {
         "rank": 45,
-        "song_id": "s103",
-        "title": "Rise Slow",
-        "artist": "Kimo Sounds",
+        "song_id": "s5829",
+        "title": "REMÉLEM (w/ sosehol , Indigo )",
+        "artist": "Mehringer",
         "blended_score": 0.71,
         "source_ranks": {
           "apple": null,
-          "shazam": 11,
+          "shazam": null,
+          "kworb": 11
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 45,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          50,
+          46,
+          null,
+          49,
+          47,
+          null,
+          45
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 46,
+        "song_id": "s103",
+        "title": "Rise Slow",
+        "artist": "Kimo Sounds",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 12,
           "kworb": null
         },
-        "movement": 0,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
@@ -1768,9 +1827,9 @@
           null,
           null,
           null,
-          null,
           45,
-          45
+          45,
+          46
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1781,99 +1840,22 @@
         "_synthetic": false
       },
       {
-        "rank": 46,
-        "song_id": "s5823",
-        "title": "TRÉFA (w/ VINI )",
-        "artist": "BELANO",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 11
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 6,
-        "peak_rank": 42,
-        "rank_history": [
-          null,
-          49,
-          44,
-          44,
-          44,
-          45,
-          null,
-          null,
-          null,
-          null,
-          null,
-          46
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
         "rank": 47,
-        "song_id": "s5666",
-        "title": "PANNONIA",
-        "artist": "Desh, Young Fly & Azahriah",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": 12,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 44,
-        "rank_history": [
-          50,
-          50,
-          49,
-          47,
-          47,
-          49,
-          48,
-          47,
-          null,
-          null,
-          46,
-          47
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 48,
         "song_id": "s5683",
         "title": "Gipsyland",
         "artist": "VZS",
         "blended_score": 0.713333,
         "source_ranks": {
-          "apple": 48,
+          "apple": 43,
           "shazam": null,
-          "kworb": 65
+          "kworb": 70
         },
-        "movement": -20,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 10,
         "rank_history": [
-          26,
           21,
           16,
           43,
@@ -1884,46 +1866,47 @@
           23,
           29,
           28,
-          48
+          48,
+          47
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -8.333,
+        "rise_velocity": -6.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 49,
-        "song_id": "s5824",
-        "title": "TIP TIP (w/ Young Fly , Azahriah )",
-        "artist": "DESH",
+        "rank": 48,
+        "song_id": "s5823",
+        "title": "TRÉFA (w/ VINI )",
+        "artist": "BELANO",
         "blended_score": 0.713333,
         "source_ranks": {
           "apple": null,
           "shazam": null,
           "kworb": 12
         },
-        "movement": null,
+        "movement": -2,
         "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 3,
-        "peak_rank": 44,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 42,
         "rank_history": [
+          49,
+          44,
+          44,
+          44,
+          45,
           null,
           null,
           null,
           null,
           null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          49
+          46,
+          48
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1934,33 +1917,60 @@
         "_synthetic": false
       },
       {
+        "rank": 49,
+        "song_id": "s5666",
+        "title": "PANNONIA",
+        "artist": "Desh, Young Fly & Azahriah",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 44,
+        "rank_history": [
+          50,
+          49,
+          47,
+          47,
+          49,
+          48,
+          47,
+          null,
+          null,
+          46,
+          47,
+          49
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
         "rank": 50,
-        "song_id": "s18",
-        "title": "Jamaican (Bam Bam)",
-        "artist": "HUGEL & SOLTO (FR)",
+        "song_id": "s5754",
+        "title": "Tényleg fáj",
+        "artist": "Kuplung",
         "blended_score": 0.716667,
         "source_ranks": {
           "apple": null,
           "shazam": 13,
           "kworb": null
         },
-        "movement": -1,
-        "is_new": false,
+        "movement": null,
+        "is_new": true,
         "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 26,
+        "weeks_on_chart": 1,
+        "peak_rank": 50,
         "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          49,
           50
         ],
         "source_overlap": 1,
@@ -1974,83 +1984,56 @@
     ]
   },
   "hero": {
-    "rank": 34,
-    "song_id": "s5820",
-    "title": "PRNSTR (w/ Bruno X Spacc , VINI )",
-    "artist": "KKevin",
-    "blended_score": 0.686667,
+    "rank": 30,
+    "song_id": "s5681",
+    "title": "Bulvár",
+    "artist": "Nagy Bogi",
+    "blended_score": 0.683333,
     "source_ranks": {
-      "apple": null,
+      "apple": 64,
       "shazam": null,
-      "kworb": 4
+      "kworb": 40
     },
-    "movement": 4,
+    "movement": 13,
     "is_new": false,
     "is_reentry": false,
     "weeks_on_chart": 6,
-    "peak_rank": 33,
+    "peak_rank": 10,
     "rank_history": [
-      39,
-      38,
-      35,
-      37,
-      37,
-      36,
-      38,
-      38,
-      41,
-      41,
-      38,
-      34
+      31,
+      28,
+      27,
+      27,
+      26,
+      33,
+      27,
+      33,
+      31,
+      42,
+      43,
+      30
     ],
-    "source_overlap": 1,
+    "source_overlap": 2,
     "sources_present": [
+      "apple",
       "kworb"
     ],
-    "rise_velocity": 2.333,
+    "rise_velocity": 0.333,
     "apple_shazam_gap": null,
     "_synthetic": false
   },
   "sections": {
     "newcomers": [
       {
-        "rank": 18,
-        "song_id": "s13955",
-        "title": "Thriller",
-        "artist": "Michael Jackson",
-        "blended_score": 0.593333,
+        "rank": 29,
+        "song_id": "s29",
+        "title": "Self Aware",
+        "artist": "Temper City",
+        "blended_score": 0.683333,
         "source_ranks": {
-          "apple": 47,
-          "shazam": null,
-          "kworb": 30
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 18,
-        "rank_history": [
-          18
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 26,
-        "song_id": "s5695",
-        "title": "Lidokain (w/ ByeAlex és a Slepp )",
-        "artist": "BSW",
-        "blended_score": 0.673333,
-        "source_ranks": {
-          "apple": 40,
-          "shazam": null,
-          "kworb": 61
+          "apple": null,
+          "shazam": 26,
+          "kworb": 78
         },
         "movement": null,
         "is_new": false,
@@ -2060,31 +2043,70 @@
         "rank_history": [
           null,
           null,
+          50,
+          38,
           null,
+          null,
+          32,
+          42,
+          43,
+          null,
+          null,
+          29
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 4.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 36,
+        "song_id": "s5710",
+        "title": "Deák Ferenc",
+        "artist": "mollywood",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": 54,
+          "shazam": null,
+          "kworb": 53
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 6,
+        "peak_rank": 23,
+        "rank_history": [
+          30,
+          30,
+          28,
+          23,
+          28,
+          30,
+          30,
+          26,
           24,
-          49,
-          22,
+          33,
           null,
-          24,
-          36,
-          46,
-          null,
-          26
+          36
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": 3.333,
+        "rise_velocity": -4.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 46,
-        "song_id": "s5823",
-        "title": "TRÉFA (w/ VINI )",
-        "artist": "BELANO",
+        "rank": 45,
+        "song_id": "s5829",
+        "title": "REMÉLEM (w/ sosehol , Indigo )",
+        "artist": "Mehringer",
         "blended_score": 0.71,
         "source_ranks": {
           "apple": null,
@@ -2094,10 +2116,269 @@
         "movement": null,
         "is_new": false,
         "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 45,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          50,
+          46,
+          null,
+          49,
+          47,
+          null,
+          45
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s5754",
+        "title": "Tényleg fáj",
+        "artist": "Kuplung",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 13,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 50,
+        "rank_history": [
+          50
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      }
+    ],
+    "droppers": [
+      {
+        "rank": 39,
+        "song_id": "s5735",
+        "title": "AFTERPARTY (w/ mollywood )",
+        "artist": "Bruno X Spacc",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": 82,
+          "shazam": null,
+          "kworb": 27
+        },
+        "movement": -14,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 21,
+        "rank_history": [
+          44,
+          29,
+          25,
+          28,
+          47,
+          46,
+          44,
+          34,
+          21,
+          21,
+          25,
+          39
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -6.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 43,
+        "song_id": "s5684",
+        "title": "Klitorisz",
+        "artist": "VINI",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": 32,
+          "shazam": null,
+          "kworb": 80
+        },
+        "movement": -10,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 14,
+        "rank_history": [
+          17,
+          14,
+          16,
+          16,
+          21,
+          27,
+          22,
+          24,
+          22,
+          25,
+          33,
+          43
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -7.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s5820",
+        "title": "PRNSTR (w/ Bruno X Spacc , VINI )",
+        "artist": "KKevin",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 6
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 33,
+        "rank_history": [
+          38,
+          35,
+          37,
+          37,
+          36,
+          38,
+          38,
+          41,
+          41,
+          38,
+          34,
+          37
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 12,
+        "song_id": "s21536",
+        "title": "Tíz Lány",
+        "artist": "T. Danny & Bruno X Spacc",
+        "blended_score": 0.46,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": 33,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 7,
+        "rank_history": [
+          38,
+          8,
+          8,
+          8,
+          7,
+          7,
+          7,
+          10,
+          10,
+          10,
+          12
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -29,
+        "_synthetic": false
+      },
+      {
+        "rank": 18,
+        "song_id": "s5674",
+        "title": "BOTRÁNY",
+        "artist": "VINI",
+        "blended_score": 0.56,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": null,
+          "kworb": 42
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 8,
+        "rank_history": [
+          11,
+          11,
+          10,
+          12,
+          12,
+          14,
+          15,
+          16,
+          14,
+          16,
+          16,
+          18
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s5823",
+        "title": "TRÉFA (w/ VINI )",
+        "artist": "BELANO",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 12
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 42,
         "rank_history": [
-          null,
           49,
           44,
           44,
@@ -2108,7 +2389,8 @@
           null,
           null,
           null,
-          46
+          46,
+          48
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -2120,269 +2402,52 @@
       },
       {
         "rank": 49,
-        "song_id": "s5824",
-        "title": "TIP TIP (w/ Young Fly , Azahriah )",
-        "artist": "DESH",
-        "blended_score": 0.713333,
+        "song_id": "s5666",
+        "title": "PANNONIA",
+        "artist": "Desh, Young Fly & Azahriah",
+        "blended_score": 0.716667,
         "source_ranks": {
-          "apple": null,
+          "apple": 13,
           "shazam": null,
-          "kworb": 12
+          "kworb": null
         },
-        "movement": null,
+        "movement": -2,
         "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 3,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
         "peak_rank": 44,
         "rank_history": [
+          50,
+          49,
+          47,
+          47,
+          49,
+          48,
+          47,
           null,
           null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          46,
+          47,
           49
         ],
         "source_overlap": 1,
         "sources_present": [
-          "kworb"
+          "apple"
         ],
         "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      }
-    ],
-    "droppers": [
-      {
-        "rank": 48,
-        "song_id": "s5683",
-        "title": "Gipsyland",
-        "artist": "VZS",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": 48,
-          "shazam": null,
-          "kworb": 65
-        },
-        "movement": -20,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 10,
-        "rank_history": [
-          26,
-          21,
-          16,
-          43,
-          36,
-          null,
-          null,
-          null,
-          23,
-          29,
-          28,
-          48
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -8.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 32,
-        "song_id": "s24167",
-        "title": "összevissza (w/ Mehringer )",
-        "artist": "imago mundi",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": 56,
-          "shazam": null,
-          "kworb": 48
-        },
-        "movement": -9,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 23,
-        "rank_history": [
-          23,
-          32
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -9.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 33,
-        "song_id": "s5684",
-        "title": "Klitorisz",
-        "artist": "VINI",
-        "blended_score": 0.686667,
-        "source_ranks": {
-          "apple": 32,
-          "shazam": null,
-          "kworb": 73
-        },
-        "movement": -8,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 14,
-        "rank_history": [
-          16,
-          17,
-          14,
-          16,
-          16,
-          21,
-          27,
-          22,
-          24,
-          22,
-          25,
-          33
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -3.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 23,
-        "song_id": "s22831",
-        "title": "MOVE IT (w/ KKevin )",
-        "artist": "Bruno X Spacc",
-        "blended_score": 0.65,
-        "source_ranks": {
-          "apple": 39,
-          "shazam": null,
-          "kworb": 55
-        },
-        "movement": -5,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 13,
-        "rank_history": [
-          20,
-          20,
-          13,
-          20,
-          19,
-          18,
-          23
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 25,
-        "song_id": "s5735",
-        "title": "AFTERPARTY (w/ mollywood )",
-        "artist": "Bruno X Spacc",
-        "blended_score": 0.663333,
-        "source_ranks": {
-          "apple": 75,
-          "shazam": null,
-          "kworb": 23
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 21,
-        "rank_history": [
-          45,
-          44,
-          29,
-          25,
-          28,
-          47,
-          46,
-          44,
-          34,
-          21,
-          21,
-          25
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 3.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 38,
-        "song_id": "s21911",
-        "title": "Tíz Lány (w/ Bruno X Spacc )",
-        "artist": "T. Danny",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 6
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 31,
-        "rank_history": [
-          32,
-          34,
-          31,
-          36,
-          35,
-          35,
-          36,
-          34,
-          38
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 2,
-        "song_id": "s5678",
-        "title": "FÉLTÉGLÁK",
-        "artist": "Mehringer",
+        "song_id": "s5660",
+        "title": "Analóg fotó (w/ T. Danny )",
+        "artist": "Glazzard",
         "blended_score": 0.173333,
         "source_ranks": {
-          "apple": 16,
-          "shazam": 21,
-          "kworb": 15
+          "apple": 9,
+          "shazam": 34,
+          "kworb": 9
         },
         "movement": -1,
         "is_new": false,
@@ -2390,16 +2455,16 @@
         "weeks_on_chart": 6,
         "peak_rank": 1,
         "rank_history": [
-          2,
-          2,
-          2,
-          3,
-          3,
-          3,
-          3,
-          2,
-          2,
           1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
           1,
           2
         ],
@@ -2410,52 +2475,53 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": -5,
-        "_synthetic": false
-      },
-      {
-        "rank": 9,
-        "song_id": "s5657",
-        "title": "CIA",
-        "artist": "Marics Peti, KKevin & DZSINDZSER",
-        "blended_score": 0.416667,
-        "source_ranks": {
-          "apple": 1,
-          "shazam": 23,
-          "kworb": null
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 4,
-        "rank_history": [
-          6,
-          6,
-          6,
-          7,
-          6,
-          7,
-          8,
-          8,
-          9,
-          9,
-          8,
-          9
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -22,
+        "apple_shazam_gap": -25,
         "_synthetic": false
       }
     ],
     "long_runners": [
       {
         "rank": 1,
+        "song_id": "s5678",
+        "title": "FÉLTÉGLÁK",
+        "artist": "Mehringer",
+        "blended_score": 0.17,
+        "source_ranks": {
+          "apple": 16,
+          "shazam": 20,
+          "kworb": 15
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 1,
+        "rank_history": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -4,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
         "song_id": "s5660",
         "title": "Analóg fotó (w/ T. Danny )",
         "artist": "Glazzard",
@@ -2465,7 +2531,7 @@
           "shazam": 34,
           "kworb": 9
         },
-        "movement": 1,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
@@ -2479,10 +2545,10 @@
           1,
           1,
           1,
+          2,
+          2,
           1,
-          2,
-          2,
-          1
+          2
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2495,55 +2561,15 @@
         "_synthetic": false
       },
       {
-        "rank": 2,
-        "song_id": "s5678",
-        "title": "FÉLTÉGLÁK",
-        "artist": "Mehringer",
-        "blended_score": 0.173333,
-        "source_ranks": {
-          "apple": 16,
-          "shazam": 21,
-          "kworb": 15
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 1,
-        "rank_history": [
-          2,
-          2,
-          2,
-          3,
-          3,
-          3,
-          3,
-          2,
-          2,
-          1,
-          1,
-          2
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -5,
-        "_synthetic": false
-      },
-      {
         "rank": 4,
         "song_id": "s5663",
         "title": "Jól leszek újra (w/ DESH )",
         "artist": "Nagy Bogi",
-        "blended_score": 0.35,
+        "blended_score": 0.316667,
         "source_ranks": {
           "apple": 8,
-          "shazam": 60,
-          "kworb": 37
+          "shazam": 54,
+          "kworb": 33
         },
         "movement": 0,
         "is_new": false,
@@ -2551,7 +2577,6 @@
         "weeks_on_chart": 6,
         "peak_rank": 2,
         "rank_history": [
-          4,
           5,
           5,
           4,
@@ -2561,6 +2586,7 @@
           5,
           5,
           5,
+          4,
           4,
           4
         ],
@@ -2571,7 +2597,7 @@
           "kworb"
         ],
         "rise_velocity": 0.333,
-        "apple_shazam_gap": -52,
+        "apple_shazam_gap": -46,
         "_synthetic": false
       },
       {
@@ -2579,10 +2605,10 @@
         "song_id": "s5690",
         "title": "BOMBA",
         "artist": "Szilver",
-        "blended_score": 0.36,
+        "blended_score": 0.346667,
         "source_ranks": {
-          "apple": 35,
-          "shazam": 63,
+          "apple": 30,
+          "shazam": 64,
           "kworb": 10
         },
         "movement": 0,
@@ -2592,7 +2618,6 @@
         "peak_rank": 2,
         "rank_history": [
           3,
-          3,
           4,
           5,
           5,
@@ -2601,6 +2626,7 @@
           4,
           4,
           4,
+          5,
           5,
           5
         ],
@@ -2611,21 +2637,21 @@
           "kworb"
         ],
         "rise_velocity": -0.333,
-        "apple_shazam_gap": -28,
+        "apple_shazam_gap": -34,
         "_synthetic": false
       },
       {
-        "rank": 7,
+        "rank": 8,
         "song_id": "s5661",
         "title": "HELLO HELLO",
         "artist": "Beton.Hofi & Hundred Sins",
-        "blended_score": 0.386667,
+        "blended_score": 0.383333,
         "source_ranks": {
           "apple": 7,
-          "shazam": 8,
+          "shazam": 7,
           "kworb": null
         },
-        "movement": 0,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
@@ -2633,7 +2659,6 @@
         "rank_history": [
           7,
           7,
-          7,
           6,
           7,
           6,
@@ -2642,35 +2667,35 @@
           6,
           6,
           7,
-          7
+          7,
+          8
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -1,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 0,
         "_synthetic": false
       },
       {
-        "rank": 8,
+        "rank": 9,
         "song_id": "s5669",
         "title": "REMÉLEM (feat. Indigo)",
         "artist": "Mehringer & sosehol",
-        "blended_score": 0.41,
+        "blended_score": 0.406667,
         "source_ranks": {
-          "apple": 13,
+          "apple": 12,
           "shazam": 9,
           "kworb": null
         },
-        "movement": 1,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 8,
         "rank_history": [
-          13,
           14,
           15,
           14,
@@ -2681,26 +2706,27 @@
           8,
           8,
           9,
-          8
+          8,
+          9
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": 4,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": 3,
         "_synthetic": false
       },
       {
-        "rank": 9,
+        "rank": 10,
         "song_id": "s5657",
         "title": "CIA",
         "artist": "Marics Peti, KKevin & DZSINDZSER",
-        "blended_score": 0.416667,
+        "blended_score": 0.423333,
         "source_ranks": {
           "apple": 1,
-          "shazam": 23,
+          "shazam": 25,
           "kworb": null
         },
         "movement": -1,
@@ -2711,7 +2737,6 @@
         "rank_history": [
           6,
           6,
-          6,
           7,
           6,
           7,
@@ -2720,15 +2745,16 @@
           9,
           9,
           8,
-          9
+          9,
+          10
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -22,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -24,
         "_synthetic": false
       },
       {
@@ -2750,7 +2776,6 @@
         "rank_history": [
           8,
           8,
-          8,
           12,
           10,
           14,
@@ -2759,6 +2784,7 @@
           11,
           null,
           11,
+          11,
           11
         ],
         "source_overlap": 2,
@@ -2766,7 +2792,7 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": 0.0,
+        "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
       }
@@ -2780,38 +2806,99 @@
       {
         "artist": "Beton.Hofi",
         "song_count": 4,
-        "best_rank": 17
+        "best_rank": 16
+      },
+      {
+        "artist": "Mehringer",
+        "song_count": 3,
+        "best_rank": 1
       },
       {
         "artist": "imago mundi",
         "song_count": 3,
-        "best_rank": 12
+        "best_rank": 6
       },
       {
         "artist": "VINI",
         "song_count": 3,
-        "best_rank": 16
+        "best_rank": 18
       },
       {
-        "artist": "DESH",
-        "song_count": 3,
-        "best_rank": 28
-      },
-      {
-        "artist": "Mehringer",
+        "artist": "Nagy Bogi",
         "song_count": 2,
-        "best_rank": 2
+        "best_rank": 4
       }
     ]
   },
   "songs_index": [
+    {
+      "song_id": "s5678",
+      "title": "FÉLTÉGLÁK",
+      "artist": "Mehringer",
+      "weeks_on_chart": 6,
+      "peak_rank": 1,
+      "latest_rank": 1,
+      "rank_history": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 1
+        }
+      ],
+      "_synthetic": false
+    },
     {
       "song_id": "s5660",
       "title": "Analóg fotó (w/ T. Danny )",
       "artist": "Glazzard",
       "weeks_on_chart": 6,
       "peak_rank": 1,
-      "latest_rank": 1,
+      "latest_rank": 2,
       "rank_history": [
         1,
         1,
@@ -2821,10 +2908,10 @@
         1,
         1,
         1,
+        2,
+        2,
         1,
-        2,
-        2,
-        1
+        2
       ],
       "appearances": [
         {
@@ -2867,67 +2954,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5678",
-      "title": "FÉLTÉGLÁK",
-      "artist": "Mehringer",
-      "weeks_on_chart": 6,
-      "peak_rank": 1,
-      "latest_rank": 2,
-      "rank_history": [
-        2,
-        2,
-        2,
-        3,
-        3,
-        3,
-        3,
-        2,
-        2,
-        1,
-        1,
-        2
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 2
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s19278",
       "title": "Housewife",
       "artist": "Tate McRae",
@@ -2935,13 +2961,13 @@
       "peak_rank": 2,
       "latest_rank": 3,
       "rank_history": [
-        5,
         4,
         3,
         2,
         2,
         2,
         2,
+        3,
         3,
         3,
         3,
@@ -2970,7 +2996,7 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 3
         }
       ],
@@ -2984,7 +3010,6 @@
       "peak_rank": 2,
       "latest_rank": 4,
       "rank_history": [
-        4,
         5,
         5,
         4,
@@ -2994,6 +3019,7 @@
         5,
         5,
         5,
+        4,
         4,
         4
       ],
@@ -3031,7 +3057,7 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 4
         }
       ],
@@ -3046,7 +3072,6 @@
       "latest_rank": 5,
       "rank_history": [
         3,
-        3,
         4,
         5,
         5,
@@ -3055,6 +3080,7 @@
         4,
         4,
         4,
+        5,
         5,
         5
       ],
@@ -3092,8 +3118,51 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 5
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5788",
+      "title": "Hullámforma",
+      "artist": "imago mundi",
+      "weeks_on_chart": 3,
+      "peak_rank": 6,
+      "latest_rank": 6,
+      "rank_history": [
+        29,
+        40,
+        null,
+        null,
+        34,
+        26,
+        20,
+        28,
+        17,
+        13,
+        12,
+        6
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 6
         }
       ],
       "_synthetic": false
@@ -3104,7 +3173,7 @@
       "artist": "Beton.Hofi, Beatrick & millair",
       "weeks_on_chart": 2,
       "peak_rank": 6,
-      "latest_rank": 6,
+      "latest_rank": 7,
       "rank_history": [
         40,
         19,
@@ -3112,7 +3181,8 @@
         10,
         7,
         6,
-        6
+        6,
+        7
       ],
       "appearances": [
         {
@@ -3136,11 +3206,10 @@
       "artist": "Beton.Hofi & Hundred Sins",
       "weeks_on_chart": 6,
       "peak_rank": 5,
-      "latest_rank": 7,
+      "latest_rank": 8,
       "rank_history": [
         7,
         7,
-        7,
         6,
         7,
         6,
@@ -3149,7 +3218,8 @@
         6,
         6,
         7,
-        7
+        7,
+        8
       ],
       "appearances": [
         {
@@ -3197,9 +3267,8 @@
       "artist": "Mehringer & sosehol",
       "weeks_on_chart": 6,
       "peak_rank": 8,
-      "latest_rank": 8,
+      "latest_rank": 9,
       "rank_history": [
-        13,
         14,
         15,
         14,
@@ -3210,7 +3279,8 @@
         8,
         8,
         9,
-        8
+        8,
+        9
       ],
       "appearances": [
         {
@@ -3258,11 +3328,10 @@
       "artist": "Marics Peti, KKevin & DZSINDZSER",
       "weeks_on_chart": 6,
       "peak_rank": 4,
-      "latest_rank": 9,
+      "latest_rank": 10,
       "rank_history": [
         6,
         6,
-        6,
         7,
         6,
         7,
@@ -3271,7 +3340,8 @@
         9,
         9,
         8,
-        9
+        9,
+        10
       ],
       "appearances": [
         {
@@ -3314,47 +3384,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s21536",
-      "title": "Tíz Lány",
-      "artist": "T. Danny & Bruno X Spacc",
-      "weeks_on_chart": 3,
-      "peak_rank": 7,
-      "latest_rank": 10,
-      "rank_history": [
-        38,
-        8,
-        8,
-        8,
-        7,
-        7,
-        7,
-        10,
-        10,
-        10
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 7
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 10
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s13335",
       "title": "UTCA (w/ KKevin )",
       "artist": "Bruno X Spacc",
@@ -3364,7 +3393,6 @@
       "rank_history": [
         8,
         8,
-        8,
         12,
         10,
         14,
@@ -3372,6 +3400,7 @@
         null,
         11,
         null,
+        11,
         11,
         11
       ],
@@ -3409,8 +3438,50 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 11
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s21536",
+      "title": "Tíz Lány",
+      "artist": "T. Danny & Bruno X Spacc",
+      "weeks_on_chart": 3,
+      "peak_rank": 7,
+      "latest_rank": 12,
+      "rank_history": [
+        38,
+        8,
+        8,
+        8,
+        7,
+        7,
+        7,
+        10,
+        10,
+        10,
+        12
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 10
         }
       ],
       "_synthetic": false
@@ -3423,13 +3494,13 @@
       "peak_rank": 11,
       "latest_rank": 12,
       "rank_history": [
-        12,
         13,
         12,
         11,
         13,
         13,
         12,
+        null,
         null,
         null,
         null,
@@ -3471,49 +3542,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5788",
-      "title": "Hullámforma",
-      "artist": "imago mundi",
-      "weeks_on_chart": 3,
-      "peak_rank": 12,
-      "latest_rank": 12,
-      "rank_history": [
-        30,
-        29,
-        40,
-        null,
-        null,
-        34,
-        26,
-        20,
-        28,
-        17,
-        13,
-        12
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 12
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s16831",
       "title": "MEREDEK (w/ T. Danny )",
       "artist": "Bruno X Spacc",
@@ -3521,7 +3549,6 @@
       "peak_rank": 3,
       "latest_rank": 13,
       "rank_history": [
-        29,
         26,
         24,
         22,
@@ -3532,6 +3559,7 @@
         12,
         11,
         12,
+        13,
         13
       ],
       "appearances": [
@@ -3562,8 +3590,69 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 13
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5656",
+      "title": "SUV 2",
+      "artist": "Desh & Young Fly",
+      "weeks_on_chart": 6,
+      "peak_rank": 6,
+      "latest_rank": 14,
+      "rank_history": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        11,
+        10,
+        13,
+        12,
+        14,
+        15,
+        14
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 14
         }
       ],
       "_synthetic": false
@@ -3574,9 +3663,8 @@
       "artist": "HUGEL, Imael Angel & Ultra Naté",
       "weeks_on_chart": 6,
       "peak_rank": 7,
-      "latest_rank": 14,
+      "latest_rank": 15,
       "rank_history": [
-        9,
         10,
         10,
         13,
@@ -3587,7 +3675,8 @@
         14,
         13,
         15,
-        14
+        14,
+        15
       ],
       "appearances": [
         {
@@ -3630,62 +3719,196 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5656",
-      "title": "SUV 2",
-      "artist": "Desh & Young Fly",
+      "song_id": "s5686",
+      "title": "BE VAGYOK ZÁRVA",
+      "artist": "Beton.Hofi",
       "weeks_on_chart": 6,
-      "peak_rank": 6,
-      "latest_rank": 15,
+      "peak_rank": 15,
+      "latest_rank": 16,
       "rank_history": [
-        10,
-        9,
-        9,
-        9,
-        9,
-        9,
-        11,
-        10,
-        13,
-        12,
-        14,
-        15
+        23,
+        22,
+        20,
+        20,
+        17,
+        15,
+        16,
+        17,
+        15,
+        17,
+        17,
+        16
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-03",
-          "rank": 6
+          "rank": 17
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 8
+          "chart_date": "2026-10-06",
+          "rank": 17
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 9
+          "chart_date": "2026-10-16",
+          "rank": 17
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 9
+          "chart_date": "2026-10-21",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 16
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s22831",
+      "title": "MOVE IT (w/ KKevin )",
+      "artist": "Bruno X Spacc",
+      "weeks_on_chart": 2,
+      "peak_rank": 13,
+      "latest_rank": 17,
+      "rank_history": [
+        20,
+        20,
+        13,
+        20,
+        19,
+        18,
+        23,
+        17
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-29",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 17
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5899",
+      "title": "TOP TIER",
+      "artist": "Bruno X Spacc",
+      "weeks_on_chart": 2,
+      "peak_rank": 4,
+      "latest_rank": 17,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 5
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s13955",
+      "title": "Thriller",
+      "artist": "Michael Jackson",
+      "weeks_on_chart": 1,
+      "peak_rank": 18,
+      "latest_rank": 18,
+      "rank_history": [
+        18,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 18
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s47",
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
+      "weeks_on_chart": 3,
+      "peak_rank": 16,
+      "latest_rank": 18,
+      "rank_history": [
+        16,
+        23,
+        19,
+        18,
+        18,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-14",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 16
         },
         {
           "year": 2026,
           "week": 44,
           "chart_date": "2026-10-27",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 15
+          "rank": 18
         }
       ],
       "_synthetic": false
@@ -3696,9 +3919,8 @@
       "artist": "VINI",
       "weeks_on_chart": 6,
       "peak_rank": 8,
-      "latest_rank": 16,
+      "latest_rank": 18,
       "rank_history": [
-        11,
         11,
         11,
         10,
@@ -3709,7 +3931,8 @@
         16,
         14,
         16,
-        16
+        16,
+        18
       ],
       "appearances": [
         {
@@ -3752,167 +3975,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5686",
-      "title": "BE VAGYOK ZÁRVA",
-      "artist": "Beton.Hofi",
-      "weeks_on_chart": 6,
-      "peak_rank": 15,
-      "latest_rank": 17,
-      "rank_history": [
-        20,
-        23,
-        22,
-        20,
-        20,
-        17,
-        15,
-        16,
-        17,
-        15,
-        17,
-        17
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-06",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-16",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 17
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s5899",
-      "title": "TOP TIER",
-      "artist": "Bruno X Spacc",
-      "weeks_on_chart": 2,
-      "peak_rank": 4,
-      "latest_rank": 17,
-      "rank_history": [
-        17,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 5
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s13955",
-      "title": "Thriller",
-      "artist": "Michael Jackson",
-      "weeks_on_chart": 1,
-      "peak_rank": 18,
-      "latest_rank": 18,
-      "rank_history": [
-        18
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 18
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s47",
-      "title": "Nicole Kidman",
-      "artist": "ADÉLA",
-      "weeks_on_chart": 3,
-      "peak_rank": 16,
-      "latest_rank": 18,
-      "rank_history": [
-        18,
-        16,
-        23,
-        19,
-        18,
-        18,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-14",
-          "rank": 43
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 18
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s5676",
       "title": "MIRE SZÁMÍTOTTÁL (w/ Hundred Sins )",
       "artist": "Beton.Hofi",
@@ -3920,7 +3982,6 @@
       "peak_rank": 13,
       "latest_rank": 19,
       "rank_history": [
-        15,
         20,
         21,
         23,
@@ -3930,6 +3991,7 @@
         17,
         18,
         18,
+        19,
         19,
         19
       ],
@@ -3967,8 +4029,36 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 19
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s24167",
+      "title": "összevissza (w/ Mehringer )",
+      "artist": "imago mundi",
+      "weeks_on_chart": 2,
+      "peak_rank": 20,
+      "latest_rank": 20,
+      "rank_history": [
+        23,
+        32,
+        20
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 20
         }
       ],
       "_synthetic": false
@@ -3979,7 +4069,7 @@
       "artist": "mollywood",
       "weeks_on_chart": 3,
       "peak_rank": 12,
-      "latest_rank": 20,
+      "latest_rank": 21,
       "rank_history": [
         12,
         17,
@@ -3991,7 +4081,8 @@
         38,
         26,
         22,
-        20
+        20,
+        21
       ],
       "appearances": [
         {
@@ -4021,14 +4112,15 @@
       "artist": "imago mundi",
       "weeks_on_chart": 2,
       "peak_rank": 15,
-      "latest_rank": 21,
+      "latest_rank": 22,
       "rank_history": [
         23,
         21,
         15,
         16,
         20,
-        21
+        21,
+        22
       ],
       "appearances": [
         {
@@ -4042,55 +4134,6 @@
           "week": 45,
           "chart_date": "2026-11-02",
           "rank": 21
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s5",
-      "title": "BbY WOW",
-      "artist": "KAROL G, Judeline & rusowsky",
-      "weeks_on_chart": 4,
-      "peak_rank": 22,
-      "latest_rank": 22,
-      "rank_history": [
-        38,
-        36,
-        34,
-        31,
-        31,
-        24,
-        24,
-        25,
-        27,
-        25,
-        24,
-        22
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 22
         }
       ],
       "_synthetic": false
@@ -4133,33 +4176,50 @@
       "_synthetic": false
     },
     {
-      "song_id": "s22831",
-      "title": "MOVE IT (w/ KKevin )",
-      "artist": "Bruno X Spacc",
-      "weeks_on_chart": 2,
-      "peak_rank": 13,
+      "song_id": "s5",
+      "title": "BbY WOW",
+      "artist": "KAROL G, Judeline & rusowsky",
+      "weeks_on_chart": 4,
+      "peak_rank": 22,
       "latest_rank": 23,
       "rank_history": [
-        20,
-        20,
-        13,
-        20,
-        19,
-        18,
+        36,
+        34,
+        31,
+        31,
+        24,
+        24,
+        25,
+        27,
+        25,
+        24,
+        22,
         23
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 31
+        },
+        {
+          "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-29",
-          "rank": 13
+          "chart_date": "2026-11-01",
+          "rank": 24
         },
         {
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-02",
-          "rank": 23
+          "rank": 22
         }
       ],
       "_synthetic": false
@@ -4172,7 +4232,6 @@
       "peak_rank": 18,
       "latest_rank": 24,
       "rank_history": [
-        23,
         19,
         19,
         21,
@@ -4183,6 +4242,7 @@
         21,
         23,
         26,
+        24,
         24
       ],
       "appearances": [
@@ -4219,63 +4279,83 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 24
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s5735",
-      "title": "AFTERPARTY (w/ mollywood )",
-      "artist": "Bruno X Spacc",
-      "weeks_on_chart": 5,
-      "peak_rank": 21,
+      "song_id": "s530",
+      "title": "Mr. Know It All",
+      "artist": "Teddy Swims",
+      "weeks_on_chart": 3,
+      "peak_rank": 25,
       "latest_rank": 25,
       "rank_history": [
-        45,
-        44,
+        40,
+        36,
         29,
-        25,
+        29,
+        29,
         28,
-        47,
-        46,
-        44,
-        34,
-        21,
-        21,
+        28,
+        29,
+        28,
+        27,
+        27,
         25
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 33
-        },
-        {
-          "year": 2026,
           "week": 43,
           "chart_date": "2026-10-25",
-          "rank": 25
+          "rank": 29
         },
         {
           "year": 2026,
           "week": 44,
           "chart_date": "2026-11-01",
-          "rank": 21
+          "rank": 27
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 25
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s23318",
+      "title": "SZALAD EL (w/ Beatrick , millair )",
+      "artist": "Beton.Hofi",
+      "weeks_on_chart": 2,
+      "peak_rank": 26,
+      "latest_rank": 26,
+      "rank_history": [
+        29,
+        29,
+        30,
+        30,
+        30,
+        29,
+        26
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-29",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 26
         }
       ],
       "_synthetic": false
@@ -4290,7 +4370,6 @@
       "rank_history": [
         null,
         null,
-        null,
         24,
         49,
         22,
@@ -4299,7 +4378,8 @@
         36,
         46,
         null,
-        26
+        26,
+        null
       ],
       "appearances": [
         {
@@ -4379,49 +4459,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s530",
-      "title": "Mr. Know It All",
-      "artist": "Teddy Swims",
-      "weeks_on_chart": 3,
-      "peak_rank": 27,
-      "latest_rank": 27,
-      "rank_history": [
-        48,
-        40,
-        36,
-        29,
-        29,
-        29,
-        28,
-        28,
-        29,
-        28,
-        27,
-        27
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 27
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s5662",
       "title": "Kiskece",
       "artist": "Desh & Young Fly",
@@ -4429,7 +4466,6 @@
       "peak_rank": 11,
       "latest_rank": 27,
       "rank_history": [
-        14,
         22,
         18,
         18,
@@ -4439,6 +4475,7 @@
         23,
         25,
         27,
+        null,
         null,
         null
       ],
@@ -4524,10 +4561,9 @@
       "title": "SUV 2 (w/ Young Fly )",
       "artist": "DESH",
       "weeks_on_chart": 6,
-      "peak_rank": 28,
-      "latest_rank": 28,
+      "peak_rank": 27,
+      "latest_rank": 27,
       "rank_history": [
-        34,
         35,
         32,
         30,
@@ -4538,7 +4574,8 @@
         31,
         32,
         29,
-        28
+        28,
+        27
       ],
       "appearances": [
         {
@@ -4574,39 +4611,8 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 28
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s23318",
-      "title": "SZALAD EL (w/ Beatrick , millair )",
-      "artist": "Beton.Hofi",
-      "weeks_on_chart": 2,
-      "peak_rank": 29,
-      "latest_rank": 29,
-      "rank_history": [
-        29,
-        29,
-        30,
-        30,
-        30,
-        29
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-29",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 29
+          "chart_date": "2026-11-03",
+          "rank": 27
         }
       ],
       "_synthetic": false
@@ -4617,9 +4623,8 @@
       "artist": "Imael Angel",
       "weeks_on_chart": 6,
       "peak_rank": 26,
-      "latest_rank": 30,
+      "latest_rank": 28,
       "rank_history": [
-        33,
         32,
         31,
         34,
@@ -4630,7 +4635,8 @@
         32,
         33,
         31,
-        30
+        30,
+        28
       ],
       "appearances": [
         {
@@ -4666,7 +4672,129 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
+          "rank": 28
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s29",
+      "title": "Self Aware",
+      "artist": "Temper City",
+      "weeks_on_chart": 6,
+      "peak_rank": 22,
+      "latest_rank": 29,
+      "rank_history": [
+        null,
+        null,
+        50,
+        38,
+        null,
+        null,
+        32,
+        42,
+        43,
+        null,
+        null,
+        29
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-07",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-29",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 29
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5681",
+      "title": "Bulvár",
+      "artist": "Nagy Bogi",
+      "weeks_on_chart": 6,
+      "peak_rank": 10,
+      "latest_rank": 30,
+      "rank_history": [
+        31,
+        28,
+        27,
+        27,
+        26,
+        33,
+        27,
+        33,
+        31,
+        42,
+        43,
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-05",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
           "rank": 30
         }
       ],
@@ -4680,7 +4808,6 @@
       "peak_rank": 27,
       "latest_rank": 31,
       "rank_history": [
-        35,
         33,
         33,
         33,
@@ -4691,6 +4818,7 @@
         37,
         35,
         32,
+        31,
         31
       ],
       "appearances": [
@@ -4727,151 +4855,159 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 31
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s24167",
-      "title": "összevissza (w/ Mehringer )",
-      "artist": "imago mundi",
-      "weeks_on_chart": 2,
-      "peak_rank": 23,
+      "song_id": "s5819",
+      "title": "NEXT N GO (w/ Nagy Bogi )",
+      "artist": "VINI",
+      "weeks_on_chart": 6,
+      "peak_rank": 32,
       "latest_rank": 32,
       "rank_history": [
-        23,
+        37,
+        37,
+        35,
+        39,
+        35,
+        37,
+        36,
+        39,
+        39,
+        36,
+        36,
         32
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 32
+        },
+        {
+          "year": 2026,
           "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 23
+          "chart_date": "2026-10-27",
+          "rank": 35
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 32
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s5684",
-      "title": "Klitorisz",
-      "artist": "VINI",
-      "weeks_on_chart": 6,
-      "peak_rank": 14,
+      "song_id": "s5658",
+      "title": "NEXT N GO",
+      "artist": "VINI & Nagy Bogi",
+      "weeks_on_chart": 4,
+      "peak_rank": 21,
       "latest_rank": 33,
       "rank_history": [
-        16,
-        17,
-        14,
-        16,
-        16,
-        21,
-        27,
-        22,
-        24,
-        22,
-        25,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        37,
+        35,
+        35,
         33
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 20
+          "chart_date": "2026-10-03",
+          "rank": 21
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 14
+          "chart_date": "2026-10-05",
+          "rank": 23
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 16
+          "chart_date": "2026-11-01",
+          "rank": 35
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 33
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s5710",
-      "title": "Deák Ferenc",
-      "artist": "mollywood",
-      "weeks_on_chart": 5,
-      "peak_rank": 23,
-      "latest_rank": 33,
+      "song_id": "s21911",
+      "title": "Tíz Lány (w/ Bruno X Spacc )",
+      "artist": "T. Danny",
+      "weeks_on_chart": 3,
+      "peak_rank": 31,
+      "latest_rank": 34,
       "rank_history": [
         32,
-        30,
-        30,
-        28,
-        23,
-        28,
-        30,
-        30,
-        26,
-        24,
-        33,
-        null
+        34,
+        31,
+        36,
+        35,
+        35,
+        36,
+        34,
+        38,
+        34
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 26
-        },
-        {
-          "year": 2026,
           "week": 43,
           "chart_date": "2026-10-25",
-          "rank": 28
+          "rank": 32
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 23
+          "chart_date": "2026-10-27",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 34
         }
       ],
       "_synthetic": false
@@ -4884,7 +5020,6 @@
       "peak_rank": 13,
       "latest_rank": 34,
       "rank_history": [
-        24,
         18,
         13,
         15,
@@ -4894,6 +5029,7 @@
         19,
         22,
         34,
+        null,
         null,
         null
       ],
@@ -4969,67 +5105,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5820",
-      "title": "PRNSTR (w/ Bruno X Spacc , VINI )",
-      "artist": "KKevin",
-      "weeks_on_chart": 6,
-      "peak_rank": 33,
-      "latest_rank": 34,
-      "rank_history": [
-        39,
-        38,
-        35,
-        37,
-        37,
-        36,
-        38,
-        38,
-        41,
-        41,
-        38,
-        34
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 34
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 34
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s23",
       "title": "Training Season (Live from the Royal Albert Hall)",
       "artist": "Dua Lipa",
@@ -5092,124 +5167,13 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5658",
-      "title": "NEXT N GO",
-      "artist": "VINI & Nagy Bogi",
-      "weeks_on_chart": 4,
-      "peak_rank": 21,
-      "latest_rank": 35,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        37,
-        35,
-        35
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 35
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s5819",
-      "title": "NEXT N GO (w/ Nagy Bogi )",
-      "artist": "VINI",
-      "weeks_on_chart": 6,
-      "peak_rank": 32,
-      "latest_rank": 36,
-      "rank_history": [
-        36,
-        37,
-        37,
-        35,
-        39,
-        35,
-        37,
-        36,
-        39,
-        39,
-        36,
-        36
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 36
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s768",
       "title": "FEVER DREAM",
       "artist": "Alex Warren",
       "weeks_on_chart": 6,
       "peak_rank": 31,
-      "latest_rank": 37,
+      "latest_rank": 35,
       "rank_history": [
-        42,
         45,
         45,
         40,
@@ -5220,7 +5184,8 @@
         40,
         40,
         37,
-        37
+        37,
+        35
       ],
       "appearances": [
         {
@@ -5256,8 +5221,130 @@
         {
           "year": 2026,
           "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 35
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5710",
+      "title": "Deák Ferenc",
+      "artist": "mollywood",
+      "weeks_on_chart": 6,
+      "peak_rank": 23,
+      "latest_rank": 36,
+      "rank_history": [
+        30,
+        30,
+        28,
+        23,
+        28,
+        30,
+        30,
+        26,
+        24,
+        33,
+        null,
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 36
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5820",
+      "title": "PRNSTR (w/ Bruno X Spacc , VINI )",
+      "artist": "KKevin",
+      "weeks_on_chart": 6,
+      "peak_rank": 33,
+      "latest_rank": 37,
+      "rank_history": [
+        38,
+        35,
+        37,
+        37,
+        36,
+        38,
+        38,
+        41,
+        41,
+        38,
+        34,
+        37
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 45,
           "chart_date": "2026-11-02",
-          "rank": 37
+          "rank": 34
         }
       ],
       "_synthetic": false
@@ -5270,10 +5357,10 @@
       "peak_rank": 8,
       "latest_rank": 38,
       "rank_history": [
-        19,
         25,
         27,
         38,
+        null,
         null,
         null,
         null,
@@ -5306,102 +5393,117 @@
       "_synthetic": false
     },
     {
-      "song_id": "s21911",
-      "title": "Tíz Lány (w/ Bruno X Spacc )",
-      "artist": "T. Danny",
-      "weeks_on_chart": 3,
-      "peak_rank": 31,
+      "song_id": "s5821",
+      "title": "HELLO HELLO (w/ Hundred Sins )",
+      "artist": "Beton.Hofi",
+      "weeks_on_chart": 6,
+      "peak_rank": 36,
       "latest_rank": 38,
       "rank_history": [
-        32,
-        34,
-        31,
-        36,
-        35,
-        35,
-        36,
-        34,
-        38
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 38
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s5749",
-      "title": "Bambole (Extended Mix)",
-      "artist": "Alex Kenji",
-      "weeks_on_chart": 6,
-      "peak_rank": 35,
-      "latest_rank": 39,
-      "rank_history": [
-        49,
-        46,
-        47,
-        46,
-        46,
+        41,
+        41,
+        41,
+        42,
+        42,
+        41,
+        39,
         43,
         42,
         40,
-        45,
-        44,
-        39,
-        39
+        40,
+        38
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-03",
-          "rank": 37
+          "rank": 36
         },
         {
           "year": 2026,
           "week": 41,
           "chart_date": "2026-10-11",
-          "rank": 40
+          "rank": 38
         },
         {
           "year": 2026,
           "week": 42,
           "chart_date": "2026-10-17",
-          "rank": 35
+          "rank": 39
         },
         {
           "year": 2026,
           "week": 43,
           "chart_date": "2026-10-20",
-          "rank": 44
+          "rank": 39
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-11-01",
+          "chart_date": "2026-10-29",
           "rank": 39
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
+          "rank": 38
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5735",
+      "title": "AFTERPARTY (w/ mollywood )",
+      "artist": "Bruno X Spacc",
+      "weeks_on_chart": 5,
+      "peak_rank": 21,
+      "latest_rank": 39,
+      "rank_history": [
+        44,
+        29,
+        25,
+        28,
+        47,
+        46,
+        44,
+        34,
+        21,
+        21,
+        25,
+        39
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
           "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 25
         }
       ],
       "_synthetic": false
@@ -5475,24 +5577,24 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5821",
-      "title": "HELLO HELLO (w/ Hundred Sins )",
-      "artist": "Beton.Hofi",
+      "song_id": "s5749",
+      "title": "Bambole (Extended Mix)",
+      "artist": "Alex Kenji",
       "weeks_on_chart": 6,
-      "peak_rank": 36,
+      "peak_rank": 35,
       "latest_rank": 40,
       "rank_history": [
-        41,
-        41,
-        41,
-        41,
-        42,
-        42,
-        41,
-        39,
+        46,
+        47,
+        46,
+        46,
         43,
         42,
         40,
+        45,
+        44,
+        39,
+        39,
         40
       ],
       "appearances": [
@@ -5500,37 +5602,135 @@
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-03",
-          "rank": 36
+          "rank": 37
         },
         {
           "year": 2026,
           "week": 41,
           "chart_date": "2026-10-11",
-          "rank": 38
+          "rank": 40
         },
         {
           "year": 2026,
           "week": 42,
           "chart_date": "2026-10-17",
-          "rank": 39
+          "rank": 35
         },
         {
           "year": 2026,
           "week": 43,
           "chart_date": "2026-10-20",
-          "rank": 39
+          "rank": 44
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-29",
+          "chart_date": "2026-11-01",
           "rank": 39
         },
         {
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-02",
-          "rank": 40
+          "rank": 39
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5822",
+      "title": "Kiskece (w/ Young Fly )",
+      "artist": "DESH",
+      "weeks_on_chart": 6,
+      "peak_rank": 36,
+      "latest_rank": 41,
+      "rank_history": [
+        42,
+        39,
+        39,
+        40,
+        39,
+        43,
+        41,
+        44,
+        45,
+        43,
+        42,
+        41
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-06",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 41
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s19296",
+      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+      "weeks_on_chart": 2,
+      "peak_rank": 33,
+      "latest_rank": 42,
+      "rank_history": [
+        39,
+        42,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 33
         }
       ],
       "_synthetic": false
@@ -5541,9 +5741,8 @@
       "artist": "Szvory & brendy",
       "weeks_on_chart": 6,
       "peak_rank": 11,
-      "latest_rank": 41,
+      "latest_rank": 42,
       "rank_history": [
-        27,
         24,
         20,
         36,
@@ -5554,7 +5753,8 @@
         48,
         38,
         41,
-        41
+        41,
+        42
       ],
       "appearances": [
         {
@@ -5597,159 +5797,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s19296",
-      "title": "Flower In A Hurricane [from GTAVI]",
-      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-      "weeks_on_chart": 2,
-      "peak_rank": 33,
-      "latest_rank": 42,
-      "rank_history": [
-        37,
-        39,
-        42,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 47
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 33
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s5822",
-      "title": "Kiskece (w/ Young Fly )",
-      "artist": "DESH",
-      "weeks_on_chart": 6,
-      "peak_rank": 36,
-      "latest_rank": 42,
-      "rank_history": [
-        46,
-        42,
-        39,
-        39,
-        40,
-        39,
-        43,
-        41,
-        44,
-        45,
-        43,
-        42
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-06",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 38
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 42
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s29",
-      "title": "Self Aware",
-      "artist": "Temper City",
-      "weeks_on_chart": 5,
-      "peak_rank": 22,
-      "latest_rank": 43,
-      "rank_history": [
-        40,
-        null,
-        null,
-        50,
-        38,
-        null,
-        null,
-        32,
-        42,
-        43,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-07",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 26
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-29",
-          "rank": 32
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s5664",
       "title": "TRÉFA",
       "artist": "BELANO & VINI",
@@ -5787,62 +5834,62 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5681",
-      "title": "Bulvár",
-      "artist": "Nagy Bogi",
+      "song_id": "s5684",
+      "title": "Klitorisz",
+      "artist": "VINI",
       "weeks_on_chart": 6,
-      "peak_rank": 10,
+      "peak_rank": 14,
       "latest_rank": 43,
       "rank_history": [
-        31,
-        31,
-        28,
+        17,
+        14,
+        16,
+        16,
+        21,
         27,
-        27,
-        26,
+        22,
+        24,
+        22,
+        25,
         33,
-        27,
-        33,
-        31,
-        42,
         43
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 10
+          "chart_date": "2026-10-04",
+          "rank": 20
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 11
+          "chart_date": "2026-10-11",
+          "rank": 15
         },
         {
           "year": 2026,
           "week": 42,
           "chart_date": "2026-10-12",
-          "rank": 17
+          "rank": 15
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 20
+          "chart_date": "2026-10-24",
+          "rank": 14
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 26
+          "chart_date": "2026-10-26",
+          "rank": 16
         },
         {
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-02",
-          "rank": 43
+          "rank": 33
         }
       ],
       "_synthetic": false
@@ -5855,7 +5902,7 @@
       "peak_rank": 28,
       "latest_rank": 44,
       "rank_history": [
-        44,
+        null,
         null,
         null,
         null,
@@ -5949,6 +5996,7 @@
         47,
         47,
         44,
+        44,
         44
       ],
       "appearances": [
@@ -5967,8 +6015,51 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 44
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5829",
+      "title": "REMÉLEM (w/ sosehol , Indigo )",
+      "artist": "Mehringer",
+      "weeks_on_chart": 3,
+      "peak_rank": 45,
+      "latest_rank": 45,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        50,
+        46,
+        null,
+        49,
+        47,
+        null,
+        45
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-29",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 45
         }
       ],
       "_synthetic": false
@@ -5979,7 +6070,7 @@
       "artist": "Kimo Sounds",
       "weeks_on_chart": 4,
       "peak_rank": 45,
-      "latest_rank": 45,
+      "latest_rank": 46,
       "rank_history": [
         null,
         null,
@@ -5990,9 +6081,9 @@
         null,
         null,
         null,
-        null,
         45,
-        45
+        45,
+        46
       ],
       "appearances": [
         {
@@ -6061,7 +6152,6 @@
       "peak_rank": 11,
       "latest_rank": 46,
       "rank_history": [
-        25,
         27,
         25,
         26,
@@ -6070,6 +6160,7 @@
         32,
         26,
         46,
+        null,
         null,
         null,
         null
@@ -6109,122 +6200,61 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5823",
-      "title": "TRÉFA (w/ VINI )",
-      "artist": "BELANO",
+      "song_id": "s5683",
+      "title": "Gipsyland",
+      "artist": "VZS",
       "weeks_on_chart": 6,
-      "peak_rank": 42,
-      "latest_rank": 46,
-      "rank_history": [
-        null,
-        49,
-        44,
-        44,
-        44,
-        45,
-        null,
-        null,
-        null,
-        null,
-        null,
-        46
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-06",
-          "rank": 43
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 45
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 44
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 44
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 46
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s5666",
-      "title": "PANNONIA",
-      "artist": "Desh, Young Fly & Azahriah",
-      "weeks_on_chart": 6,
-      "peak_rank": 44,
+      "peak_rank": 10,
       "latest_rank": 47,
       "rank_history": [
-        50,
-        50,
-        49,
-        47,
-        47,
-        49,
+        21,
+        16,
+        43,
+        36,
+        null,
+        null,
+        null,
+        23,
+        29,
+        28,
         48,
-        47,
-        null,
-        null,
-        46,
         47
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 49
+          "chart_date": "2026-10-04",
+          "rank": 18
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-09",
-          "rank": 46
+          "chart_date": "2026-10-11",
+          "rank": 10
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 44
+          "chart_date": "2026-10-12",
+          "rank": 11
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 47
+          "chart_date": "2026-10-24",
+          "rank": 16
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 46
+          "chart_date": "2026-10-30",
+          "rank": 23
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 47
         }
       ],
@@ -6257,43 +6287,6 @@
           "week": 41,
           "chart_date": "2026-10-08",
           "rank": 44
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s5829",
-      "title": "REMÉLEM (w/ sosehol , Indigo )",
-      "artist": "Mehringer",
-      "weeks_on_chart": 2,
-      "peak_rank": 46,
-      "latest_rank": 47,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        50,
-        46,
-        null,
-        49,
-        47,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 50
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-29",
-          "rank": 46
         }
       ],
       "_synthetic": false
@@ -6337,9 +6330,9 @@
       "peak_rank": 24,
       "latest_rank": 48,
       "rank_history": [
-        28,
         34,
         48,
+        null,
         null,
         null,
         null,
@@ -6368,7 +6361,6 @@
       "peak_rank": 15,
       "latest_rank": 48,
       "rank_history": [
-        21,
         15,
         26,
         49,
@@ -6379,6 +6371,7 @@
         19,
         20,
         48,
+        null,
         null
       ],
       "appearances": [
@@ -6404,67 +6397,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5683",
-      "title": "Gipsyland",
-      "artist": "VZS",
-      "weeks_on_chart": 6,
-      "peak_rank": 10,
-      "latest_rank": 48,
-      "rank_history": [
-        26,
-        21,
-        16,
-        43,
-        36,
-        null,
-        null,
-        null,
-        23,
-        29,
-        28,
-        48
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 48
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s5694",
       "title": "pogányinduló",
       "artist": "Pogány Induló",
@@ -6472,8 +6404,8 @@
       "peak_rank": 18,
       "latest_rank": 48,
       "rank_history": [
-        43,
         48,
+        null,
         null,
         null,
         null,
@@ -6525,6 +6457,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -6533,6 +6466,67 @@
           "week": 44,
           "chart_date": "2026-10-29",
           "rank": 48
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5823",
+      "title": "TRÉFA (w/ VINI )",
+      "artist": "BELANO",
+      "weeks_on_chart": 6,
+      "peak_rank": 42,
+      "latest_rank": 48,
+      "rank_history": [
+        49,
+        44,
+        44,
+        44,
+        45,
+        null,
+        null,
+        null,
+        null,
+        null,
+        46,
+        48
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-06",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 46
         }
       ],
       "_synthetic": false
@@ -6548,6 +6542,7 @@
         50,
         null,
         48,
+        null,
         null,
         null
       ],
@@ -6612,6 +6607,7 @@
         44,
         42,
         49,
+        null,
         null,
         null,
         null
@@ -6695,6 +6691,67 @@
       "_synthetic": false
     },
     {
+      "song_id": "s5666",
+      "title": "PANNONIA",
+      "artist": "Desh, Young Fly & Azahriah",
+      "weeks_on_chart": 6,
+      "peak_rank": 44,
+      "latest_rank": 49,
+      "rank_history": [
+        50,
+        49,
+        47,
+        47,
+        49,
+        48,
+        47,
+        null,
+        null,
+        46,
+        47,
+        49
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-09",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 47
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s5824",
       "title": "TIP TIP (w/ Young Fly , Azahriah )",
       "artist": "DESH",
@@ -6712,8 +6769,8 @@
         null,
         null,
         null,
-        null,
-        49
+        49,
+        null
       ],
       "appearances": [
         {
@@ -6745,7 +6802,6 @@
       "peak_rank": 34,
       "latest_rank": 50,
       "rank_history": [
-        47,
         43,
         43,
         42,
@@ -6755,6 +6811,7 @@
         45,
         50,
         50,
+        null,
         null,
         null
       ],
@@ -6809,9 +6866,9 @@
         null,
         null,
         null,
-        null,
         49,
-        50
+        50,
+        null
       ],
       "appearances": [
         {
@@ -6898,7 +6955,6 @@
       "peak_rank": 44,
       "latest_rank": 50,
       "rank_history": [
-        null,
         47,
         50,
         null,
@@ -6909,6 +6965,7 @@
         null,
         null,
         50,
+        null,
         null
       ],
       "appearances": [
@@ -6953,11 +7010,11 @@
       "peak_rank": 21,
       "latest_rank": 50,
       "rank_history": [
-        22,
         28,
         46,
         null,
         50,
+        null,
         null,
         null,
         null,
@@ -7012,8 +7069,8 @@
         null,
         null,
         null,
-        null,
         50,
+        null,
         null,
         null,
         null,
@@ -7044,6 +7101,26 @@
           "year": 2026,
           "week": 44,
           "chart_date": "2026-10-27",
+          "rank": 50
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5754",
+      "title": "Tényleg fáj",
+      "artist": "Kuplung",
+      "weeks_on_chart": 1,
+      "peak_rank": 50,
+      "latest_rank": 50,
+      "rank_history": [
+        50
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
           "rank": 50
         }
       ],

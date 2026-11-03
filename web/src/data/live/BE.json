@@ -5,7 +5,7 @@
   "manifest": {
     "_synthetic": false,
     "_label": "Live BE manifest from SQLite",
-    "generated_at": "2026-11-02T07:20:37+00:00",
+    "generated_at": "2026-11-03T07:47:53+00:00",
     "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
     "gate": "LIVE_SQLITE",
     "country": "BE",
@@ -42,13 +42,14 @@
       "2026-10-30",
       "2026-10-31",
       "2026-11-01",
-      "2026-11-02"
+      "2026-11-02",
+      "2026-11-03"
     ],
     "latest": {
       "year": 2026,
       "week": 45,
-      "chart_date": "2026-11-02",
-      "hero_song_id": "s289"
+      "chart_date": "2026-11-03",
+      "hero_song_id": "s14576"
     },
     "blend_formula": {
       "name": "avg_normalized_ranks",
@@ -65,13 +66,13 @@
   },
   "latest_week": {
     "_synthetic": false,
-    "_label": "Live BE chart from SQLite (2026-11-02)",
+    "_label": "Live BE chart from SQLite (2026-11-03)",
     "country": "BE",
     "week": 45,
     "year": 2026,
     "week_label": "Week 45",
-    "chart_date": "2026-11-02",
-    "chart_date_display": "2.11.2026",
+    "chart_date": "2026-11-03",
+    "chart_date_display": "3.11.2026",
     "sources": [
       "apple",
       "shazam",
@@ -103,7 +104,7 @@
         "rank_history": [
           3,
           3,
-          3,
+          1,
           1,
           1,
           1,
@@ -129,11 +130,11 @@
         "song_id": "s1",
         "title": "Great Expectation",
         "artist": "SIENNA SPIRO",
-        "blended_score": 0.143333,
+        "blended_score": 0.096667,
         "source_ranks": {
-          "apple": 23,
-          "shazam": 7,
-          "kworb": 13
+          "apple": 14,
+          "shazam": 5,
+          "kworb": 10
         },
         "movement": 0,
         "is_new": false,
@@ -161,7 +162,7 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": 16,
+        "apple_shazam_gap": 9,
         "_synthetic": false
       },
       {
@@ -169,11 +170,11 @@
         "song_id": "s1794",
         "title": "Chaussures Roses",
         "artist": "TeddyBear",
-        "blended_score": 0.143333,
+        "blended_score": 0.13,
         "source_ranks": {
           "apple": 3,
           "shazam": 30,
-          "kworb": 10
+          "kworb": 6
         },
         "movement": 0,
         "is_new": false,
@@ -181,7 +182,6 @@
         "weeks_on_chart": 6,
         "peak_rank": 2,
         "rank_history": [
-          5,
           6,
           7,
           7,
@@ -192,6 +192,7 @@
           6,
           4,
           3,
+          3,
           3
         ],
         "source_overlap": 3,
@@ -200,68 +201,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 1.0,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": -27,
         "_synthetic": false
       },
       {
         "rank": 4,
-        "song_id": "s14586",
-        "title": "Habiba",
-        "artist": "Theodora",
-        "blended_score": 0.183333,
-        "source_ranks": {
-          "apple": 11,
-          "shazam": 22,
-          "kworb": 22
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 1,
-        "rank_history": [
-          1,
-          1,
-          1,
-          3,
-          3,
-          3,
-          3,
-          3,
-          3,
-          3,
-          4,
-          4
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -11,
-        "_synthetic": false
-      },
-      {
-        "rank": 5,
         "song_id": "s765",
         "title": "Babydoll",
         "artist": "Jamie Miller",
-        "blended_score": 0.223333,
+        "blended_score": 0.17,
         "source_ranks": {
-          "apple": 62,
+          "apple": 46,
           "shazam": 3,
           "kworb": 2
         },
-        "movement": 0,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
-        "peak_rank": 5,
+        "peak_rank": 4,
         "rank_history": [
-          18,
           16,
           16,
           13,
@@ -272,6 +232,47 @@
           8,
           6,
           5,
+          5,
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": 43,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
+        "song_id": "s14586",
+        "title": "Habiba",
+        "artist": "Theodora",
+        "blended_score": 0.183333,
+        "source_ranks": {
+          "apple": 10,
+          "shazam": 26,
+          "kworb": 19
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 1,
+        "rank_history": [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
           5
         ],
         "source_overlap": 3,
@@ -280,8 +281,8 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": 59,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -16,
         "_synthetic": false
       },
       {
@@ -289,19 +290,18 @@
         "song_id": "s639",
         "title": "Stop The Wedding!",
         "artist": "Ashe",
-        "blended_score": 0.266667,
+        "blended_score": 0.22,
         "source_ranks": {
-          "apple": 42,
-          "shazam": 34,
-          "kworb": 4
+          "apple": 31,
+          "shazam": 32,
+          "kworb": 3
         },
-        "movement": 2,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 5,
         "peak_rank": 6,
         "rank_history": [
-          12,
           14,
           12,
           9,
@@ -312,6 +312,7 @@
           7,
           8,
           8,
+          6,
           6
         ],
         "source_overlap": 3,
@@ -320,38 +321,38 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 8,
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": -1,
         "_synthetic": false
       },
       {
         "rank": 7,
-        "song_id": "s19316",
-        "title": "J'assume",
-        "artist": "RnBoi",
-        "blended_score": 0.276667,
+        "song_id": "s524",
+        "title": "My Body Isn't Ready",
+        "artist": "sombr",
+        "blended_score": 0.25,
         "source_ranks": {
-          "apple": 13,
-          "shazam": 21,
-          "kworb": 49
+          "apple": 58,
+          "shazam": 4,
+          "kworb": 13
         },
-        "movement": -1,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
+        "weeks_on_chart": 6,
         "peak_rank": 4,
         "rank_history": [
           8,
-          7,
+          9,
+          11,
+          8,
           6,
-          5,
-          5,
-          4,
-          4,
-          4,
-          4,
-          5,
-          6,
+          9,
+          9,
+          9,
+          10,
+          10,
+          10,
           7
         ],
         "source_overlap": 3,
@@ -360,37 +361,37 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": -8,
+        "rise_velocity": 1.0,
+        "apple_shazam_gap": 54,
         "_synthetic": false
       },
       {
         "rank": 8,
-        "song_id": "s5160",
-        "title": "4",
-        "artist": "Mauvais djo",
-        "blended_score": 0.293333,
+        "song_id": "s19316",
+        "title": "J'assume",
+        "artist": "RnBoi",
+        "blended_score": 0.26,
         "source_ranks": {
-          "apple": 5,
-          "shazam": 35,
-          "kworb": 48
+          "apple": 12,
+          "shazam": 22,
+          "kworb": 44
         },
         "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
+        "weeks_on_chart": 3,
         "peak_rank": 4,
         "rank_history": [
-          20,
-          5,
-          4,
-          4,
-          4,
-          5,
-          5,
-          5,
-          5,
           7,
+          6,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          5,
+          6,
           7,
           8
         ],
@@ -401,37 +402,37 @@
           "kworb"
         ],
         "rise_velocity": -1.0,
-        "apple_shazam_gap": -30,
+        "apple_shazam_gap": -10,
         "_synthetic": false
       },
       {
         "rank": 9,
-        "song_id": "s13757",
-        "title": "Cuenta (feat. Meryl & Shay)",
-        "artist": "Ronisia",
-        "blended_score": 0.313333,
+        "song_id": "s52",
+        "title": "Just Give Me a Reason (w/ Nate Ruess )",
+        "artist": "P!nk",
+        "blended_score": 0.306667,
         "source_ranks": {
-          "apple": 16,
-          "shazam": 16,
-          "kworb": 62
+          "apple": 49,
+          "shazam": 36,
+          "kworb": 7
         },
-        "movement": 0,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
-        "peak_rank": 3,
+        "peak_rank": 8,
         "rank_history": [
-          9,
-          9,
-          8,
-          8,
-          10,
           13,
-          10,
-          10,
-          10,
-          9,
-          9,
+          11,
+          15,
+          14,
+          16,
+          16,
+          15,
+          15,
+          16,
+          14,
+          11,
           9
         ],
         "source_overlap": 3,
@@ -440,38 +441,38 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 0,
+        "rise_velocity": 2.333,
+        "apple_shazam_gap": 13,
         "_synthetic": false
       },
       {
         "rank": 10,
-        "song_id": "s524",
-        "title": "My Body Isn't Ready",
-        "artist": "sombr",
-        "blended_score": 0.33,
+        "song_id": "s1827",
+        "title": "Le Plus Beau",
+        "artist": "TeddyBear",
+        "blended_score": 0.306667,
         "source_ranks": {
-          "apple": 75,
-          "shazam": 4,
-          "kworb": 20
+          "apple": 8,
+          "shazam": 61,
+          "kworb": 23
         },
-        "movement": 0,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 4,
+        "weeks_on_chart": 5,
+        "peak_rank": 10,
         "rank_history": [
-          6,
-          8,
-          9,
-          11,
-          8,
-          6,
-          9,
-          9,
-          9,
-          10,
-          10,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          21,
+          12,
+          13,
           10
         ],
         "source_overlap": 3,
@@ -480,38 +481,38 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": 71,
+        "rise_velocity": 3.667,
+        "apple_shazam_gap": -53,
         "_synthetic": false
       },
       {
         "rank": 11,
-        "song_id": "s52",
-        "title": "Just Give Me a Reason (w/ Nate Ruess )",
-        "artist": "P!nk",
-        "blended_score": 0.343333,
+        "song_id": "s5160",
+        "title": "4",
+        "artist": "Mauvais djo",
+        "blended_score": 0.306667,
         "source_ranks": {
-          "apple": 59,
-          "shazam": 36,
-          "kworb": 8
+          "apple": 5,
+          "shazam": 39,
+          "kworb": 48
         },
-        "movement": 3,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 8,
+        "weeks_on_chart": 4,
+        "peak_rank": 4,
         "rank_history": [
-          10,
-          13,
-          11,
-          15,
-          14,
-          16,
-          16,
-          15,
-          15,
-          16,
-          14,
+          5,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          7,
+          7,
+          8,
           11
         ],
         "source_overlap": 3,
@@ -520,343 +521,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 1.333,
-        "apple_shazam_gap": 23,
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -34,
         "_synthetic": false
       },
       {
         "rank": 12,
-        "song_id": "s1777",
-        "title": "Mélo Décalé",
-        "artist": "Tiakola",
-        "blended_score": 0.343333,
-        "source_ranks": {
-          "apple": 4,
-          "shazam": 85,
-          "kworb": 14
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 3,
-        "rank_history": [
-          4,
-          4,
-          5,
-          6,
-          6,
-          9,
-          11,
-          13,
-          12,
-          11,
-          11,
-          12
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -81,
-        "_synthetic": false
-      },
-      {
-        "rank": 13,
-        "song_id": "s1827",
-        "title": "Le Plus Beau",
-        "artist": "TeddyBear",
-        "blended_score": 0.386667,
-        "source_ranks": {
-          "apple": 7,
-          "shazam": 65,
-          "kworb": 44
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 12,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          21,
-          12,
-          13
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": -58,
-        "_synthetic": false
-      },
-      {
-        "rank": 14,
-        "song_id": "s5",
-        "title": "BbY WOW",
-        "artist": "KAROL G, Judeline & rusowsky",
-        "blended_score": 0.39,
-        "source_ranks": {
-          "apple": 14,
-          "shazam": 2,
-          "kworb": null
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 13,
-        "rank_history": [
-          15,
-          15,
-          14,
-          14,
-          15,
-          15,
-          14,
-          14,
-          14,
-          13,
-          13,
-          14
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": 12,
-        "_synthetic": false
-      },
-      {
-        "rank": 15,
-        "song_id": "s29",
-        "title": "Self Aware",
-        "artist": "Temper City",
-        "blended_score": 0.413333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 5,
-          "kworb": 18
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 8,
-        "rank_history": [
-          11,
-          12,
-          15,
-          12,
-          13,
-          14,
-          13,
-          11,
-          13,
-          14,
-          15,
-          15
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 16,
-        "song_id": "s1591",
-        "title": "Maladie",
-        "artist": "Mauvais djo",
-        "blended_score": 0.416667,
-        "source_ranks": {
-          "apple": 12,
-          "shazam": null,
-          "kworb": 12
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 12,
-        "rank_history": [
-          19,
-          49,
-          49,
-          49,
-          null,
-          19,
-          null,
-          49,
-          null,
-          null,
-          17,
-          16
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 17,
-        "song_id": "s161",
-        "title": "Ain't In LA",
-        "artist": "ADÉLA",
-        "blended_score": 0.42,
-        "source_ranks": {
-          "apple": 65,
-          "shazam": 40,
-          "kworb": 21
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 5,
-        "rank_history": [
-          7,
-          10,
-          10,
-          10,
-          12,
-          11,
-          12,
-          12,
-          11,
-          12,
-          16,
-          17
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -2.0,
-        "apple_shazam_gap": 25,
-        "_synthetic": false
-      },
-      {
-        "rank": 18,
-        "song_id": "s1775",
-        "title": "Fille à Papa",
-        "artist": "Vacra & La Rvfleuze",
-        "blended_score": 0.45,
-        "source_ranks": {
-          "apple": 1,
-          "shazam": 33,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 8,
-        "rank_history": [
-          16,
-          18,
-          17,
-          16,
-          17,
-          17,
-          17,
-          16,
-          16,
-          15,
-          18,
-          18
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -32,
-        "_synthetic": false
-      },
-      {
-        "rank": 19,
-        "song_id": "s16",
-        "title": "Movin' To The Sun",
-        "artist": "HUGEL, Imael Angel & Ultra Naté",
-        "blended_score": 0.503333,
-        "source_ranks": {
-          "apple": 49,
-          "shazam": 1,
-          "kworb": null
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 14,
-        "rank_history": [
-          27,
-          26,
-          21,
-          22,
-          23,
-          25,
-          25,
-          25,
-          24,
-          20,
-          20,
-          19
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 1.667,
-        "apple_shazam_gap": 48,
-        "_synthetic": false
-      },
-      {
-        "rank": 20,
         "song_id": "s14576",
         "title": "12",
         "artist": "Mauvais djo",
-        "blended_score": 0.503333,
+        "blended_score": 0.316667,
         "source_ranks": {
-          "apple": 6,
+          "apple": 7,
           "shazam": 27,
-          "kworb": 118
+          "kworb": 61
         },
-        "movement": -1,
+        "movement": 8,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 3,
-        "peak_rank": 17,
+        "peak_rank": 12,
         "rank_history": [
-          31,
           24,
           null,
           null,
@@ -867,7 +552,8 @@
           19,
           17,
           19,
-          20
+          20,
+          12
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -875,28 +561,409 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -21,
+        "rise_velocity": 1.667,
+        "apple_shazam_gap": -20,
+        "_synthetic": false
+      },
+      {
+        "rank": 13,
+        "song_id": "s1777",
+        "title": "Mélo Décalé",
+        "artist": "Tiakola",
+        "blended_score": 0.34,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": 86,
+          "kworb": 12
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 3,
+        "rank_history": [
+          4,
+          5,
+          6,
+          6,
+          9,
+          11,
+          13,
+          12,
+          11,
+          11,
+          12,
+          13
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -82,
+        "_synthetic": false
+      },
+      {
+        "rank": 14,
+        "song_id": "s161",
+        "title": "Ain't In LA",
+        "artist": "ADÉLA",
+        "blended_score": 0.343333,
+        "source_ranks": {
+          "apple": 43,
+          "shazam": 43,
+          "kworb": 17
+        },
+        "movement": 3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 5,
+        "rank_history": [
+          10,
+          10,
+          10,
+          12,
+          11,
+          12,
+          12,
+          11,
+          12,
+          16,
+          17,
+          14
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 0,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
+        "song_id": "s13757",
+        "title": "Cuenta (feat. Meryl & Shay)",
+        "artist": "Ronisia",
+        "blended_score": 0.38,
+        "source_ranks": {
+          "apple": 16,
+          "shazam": 17,
+          "kworb": 81
+        },
+        "movement": -6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 3,
+        "rank_history": [
+          9,
+          8,
+          8,
+          10,
+          13,
+          10,
+          10,
+          10,
+          9,
+          9,
+          9,
+          15
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": -1,
+        "_synthetic": false
+      },
+      {
+        "rank": 16,
+        "song_id": "s5",
+        "title": "BbY WOW",
+        "artist": "KAROL G, Judeline & rusowsky",
+        "blended_score": 0.386667,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": 2,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 13,
+        "rank_history": [
+          15,
+          14,
+          14,
+          15,
+          15,
+          14,
+          14,
+          14,
+          13,
+          13,
+          14,
+          16
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": 11,
+        "_synthetic": false
+      },
+      {
+        "rank": 17,
+        "song_id": "s29",
+        "title": "Self Aware",
+        "artist": "Temper City",
+        "blended_score": 0.386667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 6,
+          "kworb": 9
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 8,
+        "rank_history": [
+          12,
+          15,
+          12,
+          13,
+          14,
+          13,
+          11,
+          13,
+          14,
+          15,
+          15,
+          17
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 18,
+        "song_id": "s1591",
+        "title": "Maladie",
+        "artist": "Mauvais djo",
+        "blended_score": 0.433333,
+        "source_ranks": {
+          "apple": 15,
+          "shazam": null,
+          "kworb": 14
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 12,
+        "rank_history": [
+          49,
+          49,
+          49,
+          null,
+          19,
+          null,
+          49,
+          null,
+          null,
+          17,
+          16,
+          18
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 19,
+        "song_id": "s1775",
+        "title": "Fille à Papa",
+        "artist": "Vacra & La Rvfleuze",
+        "blended_score": 0.453333,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 34,
+          "kworb": null
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 8,
+        "rank_history": [
+          18,
+          17,
+          16,
+          17,
+          17,
+          17,
+          16,
+          16,
+          15,
+          18,
+          18,
+          19
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -33,
+        "_synthetic": false
+      },
+      {
+        "rank": 20,
+        "song_id": "s23811",
+        "title": "Wetin Day",
+        "artist": "Zed",
+        "blended_score": 0.453333,
+        "source_ranks": {
+          "apple": 21,
+          "shazam": 14,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 20,
+        "rank_history": [
+          20
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 7,
         "_synthetic": false
       },
       {
         "rank": 21,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "blended_score": 0.53,
+        "source_ranks": {
+          "apple": 57,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 14,
+        "rank_history": [
+          26,
+          21,
+          22,
+          23,
+          25,
+          25,
+          25,
+          24,
+          20,
+          20,
+          19,
+          21
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": 56,
+        "_synthetic": false
+      },
+      {
+        "rank": 22,
+        "song_id": "s15",
+        "title": "Loser",
+        "artist": "Tame Impala",
+        "blended_score": 0.536667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 19,
+          "kworb": 41
+        },
+        "movement": 5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 14,
+        "rank_history": [
+          20,
+          20,
+          20,
+          19,
+          20,
+          21,
+          20,
+          22,
+          22,
+          25,
+          27,
+          22
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 23,
         "song_id": "s47",
         "title": "Nicole Kidman",
         "artist": "ADÉLA",
         "blended_score": 0.54,
         "source_ranks": {
-          "apple": 46,
-          "shazam": 81,
-          "kworb": 35
+          "apple": 40,
+          "shazam": 84,
+          "kworb": 38
         },
-        "movement": 0,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 11,
         "rank_history": [
-          13,
           11,
           13,
           18,
@@ -907,7 +974,8 @@
           17,
           19,
           21,
-          21
+          21,
+          23
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -916,21 +984,61 @@
           "kworb"
         ],
         "rise_velocity": -1.333,
-        "apple_shazam_gap": -35,
+        "apple_shazam_gap": -44,
         "_synthetic": false
       },
       {
-        "rank": 22,
+        "rank": 24,
+        "song_id": "s1809",
+        "title": "Argent Sale - A COLORS SHOW (w/ COLORS )",
+        "artist": "La Rvfleuze",
+        "blended_score": 0.546667,
+        "source_ranks": {
+          "apple": 34,
+          "shazam": 66,
+          "kworb": 64
+        },
+        "movement": 6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 11,
+        "rank_history": [
+          null,
+          39,
+          39,
+          48,
+          48,
+          33,
+          31,
+          20,
+          18,
+          22,
+          30,
+          24
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": -32,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
         "song_id": "s76",
         "title": "No Scrubs",
         "artist": "TLC",
-        "blended_score": 0.553333,
+        "blended_score": 0.55,
         "source_ranks": {
-          "apple": 73,
-          "shazam": 69,
-          "kworb": 24
+          "apple": 74,
+          "shazam": 70,
+          "kworb": 21
         },
-        "movement": 5,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -943,7 +1051,8 @@
           34,
           32,
           27,
-          22
+          22,
+          25
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -951,28 +1060,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 4.0,
+        "rise_velocity": 2.333,
         "apple_shazam_gap": 4,
         "_synthetic": false
       },
       {
-        "rank": 23,
+        "rank": 26,
         "song_id": "s37",
         "title": "Animal",
         "artist": "KATSEYE",
-        "blended_score": 0.556667,
+        "blended_score": 0.563333,
         "source_ranks": {
           "apple": null,
-          "shazam": 32,
-          "kworb": 34
+          "shazam": 33,
+          "kworb": 35
         },
-        "movement": 8,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 21,
         "rank_history": [
-          36,
           25,
           31,
           27,
@@ -983,202 +1091,8 @@
           28,
           29,
           31,
-          23
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 1.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 24,
-        "song_id": "s1586",
-        "title": "BADDIES IN BELGICA",
-        "artist": "Issah",
-        "blended_score": 0.563333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 43,
-          "kworb": 25
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 3,
-        "rank_history": [
-          17,
-          17,
-          19,
-          19,
-          20,
-          22,
-          24,
-          21,
-          29,
-          31,
-          24,
-          24
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 1.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 25,
-        "song_id": "s18",
-        "title": "Jamaican (Bam Bam)",
-        "artist": "HUGEL & SOLTO (FR)",
-        "blended_score": 0.576667,
-        "source_ranks": {
-          "apple": 53,
-          "shazam": 19,
-          "kworb": null
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 13,
-        "rank_history": [
-          26,
-          29,
-          27,
-          24,
-          26,
-          26,
-          28,
-          28,
-          27,
-          26,
           23,
-          25
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": 34,
-        "_synthetic": false
-      },
-      {
-        "rank": 26,
-        "song_id": "s14585",
-        "title": "Bodycount",
-        "artist": "Le Crime & TK",
-        "blended_score": 0.576667,
-        "source_ranks": {
-          "apple": 24,
-          "shazam": 48,
-          "kworb": null
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 23,
-        "rank_history": [
-          32,
-          27,
-          26,
-          23,
-          24,
-          27,
-          26,
-          26,
-          25,
-          24,
-          28,
           26
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -24,
-        "_synthetic": false
-      },
-      {
-        "rank": 27,
-        "song_id": "s15",
-        "title": "Loser",
-        "artist": "Tame Impala",
-        "blended_score": 0.593333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 18,
-          "kworb": 59
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 14,
-        "rank_history": [
-          23,
-          20,
-          20,
-          20,
-          19,
-          20,
-          21,
-          20,
-          22,
-          22,
-          25,
-          27
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 28,
-        "song_id": "s530",
-        "title": "Mr. Know It All",
-        "artist": "Teddy Swims",
-        "blended_score": 0.6,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 42,
-          "kworb": 37
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 18,
-        "rank_history": [
-          28,
-          30,
-          24,
-          26,
-          27,
-          28,
-          30,
-          29,
-          31,
-          25,
-          26,
-          28
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -1190,23 +1104,375 @@
         "_synthetic": false
       },
       {
+        "rank": 27,
+        "song_id": "s1586",
+        "title": "BADDIES IN BELGICA",
+        "artist": "Issah",
+        "blended_score": 0.566667,
+        "source_ranks": {
+          "apple": 99,
+          "shazam": 41,
+          "kworb": 30
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 3,
+        "rank_history": [
+          17,
+          19,
+          19,
+          20,
+          22,
+          24,
+          21,
+          29,
+          31,
+          24,
+          24,
+          27
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": 58,
+        "_synthetic": false
+      },
+      {
+        "rank": 28,
+        "song_id": "s14585",
+        "title": "Bodycount",
+        "artist": "Le Crime & TK",
+        "blended_score": 0.573333,
+        "source_ranks": {
+          "apple": 22,
+          "shazam": 49,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 23,
+        "rank_history": [
+          27,
+          26,
+          23,
+          24,
+          27,
+          26,
+          26,
+          25,
+          24,
+          28,
+          26,
+          28
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -27,
+        "_synthetic": false
+      },
+      {
         "rank": 29,
+        "song_id": "s322",
+        "title": "the cure",
+        "artist": "Olivia Rodrigo",
+        "blended_score": 0.58,
+        "source_ranks": {
+          "apple": 37,
+          "shazam": null,
+          "kworb": 36
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 6,
+        "peak_rank": 25,
+        "rank_history": [
+          32,
+          34,
+          33,
+          33,
+          31,
+          32,
+          32,
+          32,
+          37,
+          null,
+          null,
+          29
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 2.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 30,
+        "song_id": "s957",
+        "title": "UNETHICAL",
+        "artist": "Faouzia",
+        "blended_score": 0.586667,
+        "source_ranks": {
+          "apple": 89,
+          "shazam": 38,
+          "kworb": 49
+        },
+        "movement": 8,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 19,
+        "rank_history": [
+          34,
+          29,
+          28,
+          28,
+          21,
+          19,
+          24,
+          21,
+          23,
+          34,
+          38,
+          30
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": 51,
+        "_synthetic": false
+      },
+      {
+        "rank": 31,
+        "song_id": "s18",
+        "title": "Jamaican (Bam Bam)",
+        "artist": "HUGEL & SOLTO (FR)",
+        "blended_score": 0.61,
+        "source_ranks": {
+          "apple": 61,
+          "shazam": 21,
+          "kworb": null
+        },
+        "movement": -6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 13,
+        "rank_history": [
+          29,
+          27,
+          24,
+          26,
+          26,
+          28,
+          28,
+          27,
+          26,
+          23,
+          25,
+          31
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": 40,
+        "_synthetic": false
+      },
+      {
+        "rank": 32,
+        "song_id": "s468",
+        "title": "Boston",
+        "artist": "STELLA LEFTY",
+        "blended_score": 0.613333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 23,
+          "kworb": 60
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 31,
+        "rank_history": [
+          41,
+          40,
+          35,
+          35,
+          36,
+          34,
+          33,
+          33,
+          35,
+          36,
+          32,
+          32
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 1.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 33,
+        "song_id": "s530",
+        "title": "Mr. Know It All",
+        "artist": "Teddy Swims",
+        "blended_score": 0.613333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 46,
+          "kworb": 37
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 18,
+        "rank_history": [
+          30,
+          24,
+          26,
+          27,
+          28,
+          30,
+          29,
+          31,
+          25,
+          26,
+          28,
+          33
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 34,
+        "song_id": "s42",
+        "title": "STORM II",
+        "artist": "GENER8ION & Yung Lean",
+        "blended_score": 0.65,
+        "source_ranks": {
+          "apple": 78,
+          "shazam": 16,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 13,
+        "rank_history": [
+          23,
+          25,
+          25,
+          25,
+          24,
+          23,
+          23,
+          26,
+          33,
+          33,
+          31,
+          34
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": 62,
+        "_synthetic": false
+      },
+      {
+        "rank": 35,
+        "song_id": "s1795",
+        "title": "Pocahontas",
+        "artist": "PLK",
+        "blended_score": 0.653333,
+        "source_ranks": {
+          "apple": 36,
+          "shazam": null,
+          "kworb": 59
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 18,
+        "rank_history": [
+          35,
+          30,
+          21,
+          22,
+          29,
+          27,
+          27,
+          30,
+          28,
+          29,
+          33,
+          35
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 36,
         "song_id": "s289",
         "title": "Billie Jean",
         "artist": "Michael Jackson",
-        "blended_score": 0.603333,
+        "blended_score": 0.656667,
         "source_ranks": {
-          "apple": 57,
+          "apple": 70,
           "shazam": null,
-          "kworb": 23
+          "kworb": 26
         },
-        "movement": 14,
+        "movement": -7,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 29,
         "rank_history": [
-          null,
           null,
           null,
           null,
@@ -1217,7 +1483,8 @@
           null,
           null,
           43,
-          29
+          29,
+          36
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -1229,219 +1496,100 @@
         "_synthetic": false
       },
       {
-        "rank": 30,
-        "song_id": "s1809",
-        "title": "Argent Sale - A COLORS SHOW (w/ COLORS )",
-        "artist": "La Rvfleuze",
-        "blended_score": 0.61,
+        "rank": 37,
+        "song_id": "s65",
+        "title": "Choosin' Texas",
+        "artist": "Ella Langley",
+        "blended_score": 0.66,
         "source_ranks": {
-          "apple": 31,
-          "shazam": 60,
-          "kworb": 92
+          "apple": null,
+          "shazam": 9,
+          "kworb": 88
         },
-        "movement": -8,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 11,
+        "weeks_on_chart": 5,
+        "peak_rank": 29,
         "rank_history": [
-          41,
-          null,
-          39,
-          39,
-          48,
-          48,
+          37,
+          35,
+          29,
+          29,
           33,
           31,
-          20,
-          18,
-          22,
-          30
+          34,
+          36,
+          36,
+          35,
+          40,
+          37
         ],
-        "source_overlap": 3,
+        "source_overlap": 2,
         "sources_present": [
-          "apple",
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -3.333,
-        "apple_shazam_gap": -29,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 31,
-        "song_id": "s42",
-        "title": "STORM II",
-        "artist": "GENER8ION & Yung Lean",
-        "blended_score": 0.643333,
+        "rank": 38,
+        "song_id": "s1780",
+        "title": "Jet Lag",
+        "artist": "Tiakola & Jorja Smith",
+        "blended_score": 0.66,
         "source_ranks": {
-          "apple": 79,
-          "shazam": 13,
+          "apple": 6,
+          "shazam": 91,
           "kworb": null
         },
-        "movement": 2,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 6,
+        "weeks_on_chart": 5,
         "peak_rank": 13,
         "rank_history": [
-          24,
-          23,
-          25,
-          25,
-          25,
-          24,
-          23,
-          23,
-          26,
-          33,
-          33,
-          31
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          42,
+          41,
+          38
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": 66,
+        "rise_velocity": null,
+        "apple_shazam_gap": -85,
         "_synthetic": false
       },
       {
-        "rank": 32,
-        "song_id": "s468",
-        "title": "Boston",
-        "artist": "STELLA LEFTY",
-        "blended_score": 0.646667,
+        "rank": 39,
+        "song_id": "s62",
+        "title": "Pilé",
+        "artist": "Mauvais djo",
+        "blended_score": 0.666667,
         "source_ranks": {
-          "apple": null,
-          "shazam": 23,
-          "kworb": 70
-        },
-        "movement": 4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 31,
-        "rank_history": [
-          42,
-          41,
-          40,
-          35,
-          35,
-          36,
-          34,
-          33,
-          33,
-          35,
-          36,
-          32
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 33,
-        "song_id": "s1795",
-        "title": "Pocahontas",
-        "artist": "PLK",
-        "blended_score": 0.646667,
-        "source_ranks": {
-          "apple": 36,
-          "shazam": null,
-          "kworb": 57
+          "apple": 23,
+          "shazam": 169,
+          "kworb": 8
         },
         "movement": -4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
-        "peak_rank": 18,
-        "rank_history": [
-          30,
-          35,
-          30,
-          21,
-          22,
-          29,
-          27,
-          27,
-          30,
-          28,
-          29,
-          33
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 34,
-        "song_id": "s1791",
-        "title": "La pétasse",
-        "artist": "Aya Nakamura",
-        "blended_score": 0.66,
-        "source_ranks": {
-          "apple": 28,
-          "shazam": null,
-          "kworb": 69
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 18,
-        "rank_history": [
-          39,
-          40,
-          38,
-          36,
-          37,
-          44,
-          38,
-          35,
-          37,
-          34,
-          32,
-          34
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 35,
-        "song_id": "s62",
-        "title": "Pilé",
-        "artist": "Mauvais djo",
-        "blended_score": 0.67,
-        "source_ranks": {
-          "apple": 19,
-          "shazam": 177,
-          "kworb": 5
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
         "peak_rank": 4,
         "rank_history": [
-          21,
           19,
           18,
           17,
@@ -1452,7 +1600,8 @@
           18,
           30,
           38,
-          35
+          35,
+          39
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -1460,67 +1609,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -5.667,
-        "apple_shazam_gap": -158,
+        "rise_velocity": -3.0,
+        "apple_shazam_gap": -146,
         "_synthetic": false
       },
       {
-        "rank": 36,
-        "song_id": "s94",
-        "title": "Dai Dai",
-        "artist": "Shakira & Burna Boy",
-        "blended_score": 0.676667,
-        "source_ranks": {
-          "apple": 29,
-          "shazam": 73,
-          "kworb": null
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 21,
-        "rank_history": [
-          37,
-          38,
-          36,
-          34,
-          34,
-          42,
-          47,
-          38,
-          42,
-          41,
-          37,
-          36
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": -44,
-        "_synthetic": false
-      },
-      {
-        "rank": 37,
+        "rank": 40,
         "song_id": "s165",
         "title": "Beauty and a Beat (feat. Nicki Minaj)",
         "artist": "Justin Bieber",
-        "blended_score": 0.676667,
+        "blended_score": 0.686667,
         "source_ranks": {
-          "apple": 72,
+          "apple": 71,
           "shazam": null,
-          "kworb": 30
+          "kworb": 34
         },
-        "movement": 2,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 33,
         "rank_history": [
-          null,
           null,
           null,
           null,
@@ -1531,75 +1640,35 @@
           null,
           49,
           39,
-          37
+          37,
+          40
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": null,
+        "rise_velocity": 3.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 38,
-        "song_id": "s957",
-        "title": "UNETHICAL",
-        "artist": "Faouzia",
-        "blended_score": 0.676667,
-        "source_ranks": {
-          "apple": 93,
-          "shazam": 38,
-          "kworb": 72
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 19,
-        "rank_history": [
-          34,
-          34,
-          29,
-          28,
-          28,
-          21,
-          19,
-          24,
-          21,
-          23,
-          34,
-          38
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -5.667,
-        "apple_shazam_gap": 55,
-        "_synthetic": false
-      },
-      {
-        "rank": 39,
+        "rank": 41,
         "song_id": "s1914",
         "title": "Fille à Papa (w/ La Rvfleuze )",
         "artist": "Vacra",
-        "blended_score": 0.683333,
+        "blended_score": 0.686667,
         "source_ranks": {
           "apple": null,
           "shazam": null,
-          "kworb": 3
+          "kworb": 4
         },
-        "movement": 1,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 34,
         "rank_history": [
-          43,
           43,
           41,
           40,
@@ -1610,103 +1679,64 @@
           38,
           38,
           40,
-          39
+          39,
+          41
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -0.333,
+        "rise_velocity": -1.0,
         "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 40,
-        "song_id": "s65",
-        "title": "Choosin' Texas",
-        "artist": "Ella Langley",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 10,
-          "kworb": 96
-        },
-        "movement": -5,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 29,
-        "rank_history": [
-          49,
-          37,
-          35,
-          29,
-          29,
-          33,
-          31,
-          34,
-          36,
-          36,
-          35,
-          40
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 41,
-        "song_id": "s1780",
-        "title": "Jet Lag",
-        "artist": "Tiakola & Jorja Smith",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": 8,
-          "shazam": 98,
-          "kworb": null
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 13,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          42,
-          41
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": -90,
         "_synthetic": false
       },
       {
         "rank": 42,
+        "song_id": "s242",
+        "title": "Dai Dai (w/ Burna Boy )",
+        "artist": "Shakira",
+        "blended_score": 0.69,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 5
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 35,
+        "rank_history": [
+          45,
+          43,
+          41,
+          40,
+          39,
+          42,
+          46,
+          44,
+          46,
+          45,
+          43,
+          42
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 43,
         "song_id": "s2",
         "title": "BAD TIMES (Long Version)",
         "artist": "Imael Angel",
-        "blended_score": 0.693333,
+        "blended_score": 0.696667,
         "source_ranks": {
           "apple": null,
-          "shazam": 6,
+          "shazam": 7,
           "kworb": null
         },
         "movement": -1,
@@ -1716,7 +1746,6 @@
         "peak_rank": 37,
         "rank_history": [
           44,
-          44,
           42,
           48,
           46,
@@ -1726,85 +1755,19 @@
           41,
           43,
           41,
-          42
+          42,
+          43
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 43,
-        "song_id": "s242",
-        "title": "Dai Dai (w/ Burna Boy )",
-        "artist": "Shakira",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 6
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 35,
-        "rank_history": [
-          46,
-          45,
-          43,
-          41,
-          40,
-          39,
-          42,
-          46,
-          44,
-          46,
-          45,
-          43
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 0.333,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 44,
-        "song_id": "s13955",
-        "title": "Thriller",
-        "artist": "Michael Jackson",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": 21,
-          "shazam": 180,
-          "kworb": 7
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 44,
-        "rank_history": [
-          44
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": -159,
-        "_synthetic": false
-      },
-      {
-        "rank": 45,
         "song_id": "s61",
         "title": "Mi Chico (Jason Derulo x Melody Version)",
         "artist": "DJ Goja, Jason Derulo & Melody",
@@ -1814,13 +1777,12 @@
           "shazam": 8,
           "kworb": null
         },
-        "movement": -1,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 40,
         "rank_history": [
-          45,
           46,
           44,
           45,
@@ -1831,133 +1793,19 @@
           40,
           42,
           44,
-          45
+          45,
+          44
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": -1.667,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 46,
-        "song_id": "s550",
-        "title": "Don't Stop Believin' (2022 Remaster)",
-        "artist": "Journey",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 57,
-          "kworb": 53
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 30,
-        "rank_history": [
-          null,
-          null,
-          null,
-          32,
-          30,
-          35,
-          36,
-          37,
-          35,
-          null,
-          49,
-          46
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -3.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 47,
-        "song_id": "s1103",
-        "title": "Mi Chico - Official - Jason Derulo x Melody (w/ Jason Derulo , Melody )",
-        "artist": "DJ Goja",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 9
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 46,
-        "rank_history": [
-          null,
-          48,
-          47,
-          46,
-          47,
-          49,
-          46,
-          47,
-          46,
-          48,
-          50,
-          47
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 48,
-        "song_id": "s1781",
-        "title": "Sexy Nana",
-        "artist": "Aya Nakamura & La Rvfleuze",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": 9,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 40,
-        "rank_history": [
-          47,
-          47,
-          45,
-          44,
-          44,
-          43,
-          43,
-          44,
-          43,
-          45,
-          46,
-          48
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 49,
+        "rank": 45,
         "song_id": "s888",
         "title": "Movin' To The Sun (w/ Imael Angel , Ultra Naté )",
         "artist": "HUGEL",
@@ -1967,13 +1815,12 @@
           "shazam": null,
           "kworb": 11
         },
-        "movement": -2,
+        "movement": 4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 3,
-        "peak_rank": 46,
+        "peak_rank": 45,
         "rank_history": [
-          null,
           null,
           null,
           null,
@@ -1984,315 +1831,520 @@
           49,
           null,
           47,
-          49
+          49,
+          45
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 0.0,
+        "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 50,
-        "song_id": "s1776",
-        "title": "La Nocturne",
-        "artist": "Tiakola & Theodora",
+        "rank": 46,
+        "song_id": "s1781",
+        "title": "Sexy Nana",
+        "artist": "Aya Nakamura & La Rvfleuze",
         "blended_score": 0.71,
         "source_ranks": {
-          "apple": 10,
-          "shazam": 102,
+          "apple": 11,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 40,
+        "rank_history": [
+          47,
+          45,
+          44,
+          44,
+          43,
+          43,
+          44,
+          43,
+          45,
+          46,
+          48,
+          46
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 47,
+        "song_id": "s1828",
+        "title": "BIR HAKEIM",
+        "artist": "Cherry Pie",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": 42,
+          "shazam": 51,
+          "kworb": 120
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 2,
+        "peak_rank": 41,
+        "rank_history": [
+          41,
+          50,
+          44,
+          null,
+          null,
+          47
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": -9,
+        "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s18507",
+        "title": "Where Is Gone?",
+        "artist": "Fontaines D.C. & ROSALÍA",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 11,
           "kworb": null
         },
         "movement": null,
         "is_new": false,
         "is_reentry": true,
-        "weeks_on_chart": 6,
-        "peak_rank": 12,
+        "weeks_on_chart": 4,
+        "peak_rank": 22,
         "rank_history": [
-          33,
-          31,
           28,
-          31,
-          32,
-          34,
-          37,
+          33,
           43,
+          41,
+          40,
+          40,
+          40,
+          45,
+          47,
+          48,
           null,
-          39,
+          48
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s780",
+        "title": "Lush Life",
+        "artist": "Zara Larsson",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": 86,
+          "shazam": null,
+          "kworb": 27
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 2,
+        "peak_rank": 43,
+        "rank_history": [
           null,
-          50
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          49
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
-          "shazam"
+          "kworb"
         ],
         "rise_velocity": null,
-        "apple_shazam_gap": -92,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s1855",
+        "title": "sous influence",
+        "artist": "Eddy de Pretto",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 12,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 2,
+        "peak_rank": 48,
+        "rank_history": [
+          48,
+          50,
+          null,
+          null,
+          50
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": null,
         "_synthetic": false
       }
     ]
   },
   "hero": {
-    "rank": 29,
-    "song_id": "s289",
-    "title": "Billie Jean",
-    "artist": "Michael Jackson",
-    "blended_score": 0.603333,
+    "rank": 12,
+    "song_id": "s14576",
+    "title": "12",
+    "artist": "Mauvais djo",
+    "blended_score": 0.316667,
     "source_ranks": {
-      "apple": 57,
-      "shazam": null,
-      "kworb": 23
+      "apple": 7,
+      "shazam": 27,
+      "kworb": 61
     },
-    "movement": 14,
+    "movement": 8,
     "is_new": false,
     "is_reentry": false,
-    "weeks_on_chart": 4,
-    "peak_rank": 29,
+    "weeks_on_chart": 3,
+    "peak_rank": 12,
     "rank_history": [
+      24,
       null,
       null,
-      null,
-      null,
-      38,
-      null,
-      null,
-      null,
-      null,
-      null,
-      43,
-      29
+      50,
+      32,
+      20,
+      19,
+      19,
+      17,
+      19,
+      20,
+      12
     ],
-    "source_overlap": 2,
+    "source_overlap": 3,
     "sources_present": [
       "apple",
+      "shazam",
       "kworb"
     ],
-    "rise_velocity": null,
-    "apple_shazam_gap": null,
+    "rise_velocity": 1.667,
+    "apple_shazam_gap": -20,
     "_synthetic": false
   },
   "sections": {
     "newcomers": [
       {
-        "rank": 44,
-        "song_id": "s13955",
-        "title": "Thriller",
-        "artist": "Michael Jackson",
-        "blended_score": 0.693333,
+        "rank": 20,
+        "song_id": "s23811",
+        "title": "Wetin Day",
+        "artist": "Zed",
+        "blended_score": 0.453333,
         "source_ranks": {
           "apple": 21,
-          "shazam": 180,
-          "kworb": 7
+          "shazam": 14,
+          "kworb": null
         },
         "movement": null,
         "is_new": true,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 44,
+        "peak_rank": 20,
         "rank_history": [
-          44
+          20
         ],
-        "source_overlap": 3,
+        "source_overlap": 2,
         "sources_present": [
           "apple",
-          "shazam",
-          "kworb"
+          "shazam"
         ],
         "rise_velocity": null,
-        "apple_shazam_gap": -159,
+        "apple_shazam_gap": 7,
         "_synthetic": false
       },
       {
-        "rank": 50,
-        "song_id": "s1776",
-        "title": "La Nocturne",
-        "artist": "Tiakola & Theodora",
-        "blended_score": 0.71,
+        "rank": 29,
+        "song_id": "s322",
+        "title": "the cure",
+        "artist": "Olivia Rodrigo",
+        "blended_score": 0.58,
         "source_ranks": {
-          "apple": 10,
-          "shazam": 102,
-          "kworb": null
+          "apple": 37,
+          "shazam": null,
+          "kworb": 36
         },
         "movement": null,
         "is_new": false,
         "is_reentry": true,
         "weeks_on_chart": 6,
-        "peak_rank": 12,
+        "peak_rank": 25,
         "rank_history": [
-          33,
-          31,
-          28,
-          31,
           32,
           34,
+          33,
+          33,
+          31,
+          32,
+          32,
+          32,
           37,
-          43,
           null,
-          39,
           null,
-          50
+          29
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
+          "kworb"
+        ],
+        "rise_velocity": 2.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 47,
+        "song_id": "s1828",
+        "title": "BIR HAKEIM",
+        "artist": "Cherry Pie",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": 42,
+          "shazam": 51,
+          "kworb": 120
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 2,
+        "peak_rank": 41,
+        "rank_history": [
+          41,
+          50,
+          44,
+          null,
+          null,
+          47
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": -9,
+        "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s18507",
+        "title": "Where Is Gone?",
+        "artist": "Fontaines D.C. & ROSALÍA",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 11,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 4,
+        "peak_rank": 22,
+        "rank_history": [
+          28,
+          33,
+          43,
+          41,
+          40,
+          40,
+          40,
+          45,
+          47,
+          48,
+          null,
+          48
+        ],
+        "source_overlap": 1,
+        "sources_present": [
           "shazam"
         ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s780",
+        "title": "Lush Life",
+        "artist": "Zara Larsson",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": 86,
+          "shazam": null,
+          "kworb": 27
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 2,
+        "peak_rank": 43,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          49
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
         "rise_velocity": null,
-        "apple_shazam_gap": -92,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s1855",
+        "title": "sous influence",
+        "artist": "Eddy de Pretto",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 12,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 2,
+        "peak_rank": 48,
+        "rank_history": [
+          48,
+          50,
+          null,
+          null,
+          50
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": null,
         "_synthetic": false
       }
     ],
     "droppers": [
       {
-        "rank": 30,
-        "song_id": "s1809",
-        "title": "Argent Sale - A COLORS SHOW (w/ COLORS )",
-        "artist": "La Rvfleuze",
-        "blended_score": 0.61,
+        "rank": 36,
+        "song_id": "s289",
+        "title": "Billie Jean",
+        "artist": "Michael Jackson",
+        "blended_score": 0.656667,
         "source_ranks": {
-          "apple": 31,
-          "shazam": 60,
-          "kworb": 92
-        },
-        "movement": -8,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 11,
-        "rank_history": [
-          41,
-          null,
-          39,
-          39,
-          48,
-          48,
-          33,
-          31,
-          20,
-          18,
-          22,
-          30
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -3.333,
-        "apple_shazam_gap": -29,
-        "_synthetic": false
-      },
-      {
-        "rank": 40,
-        "song_id": "s65",
-        "title": "Choosin' Texas",
-        "artist": "Ella Langley",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 10,
-          "kworb": 96
-        },
-        "movement": -5,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 29,
-        "rank_history": [
-          49,
-          37,
-          35,
-          29,
-          29,
-          33,
-          31,
-          34,
-          36,
-          36,
-          35,
-          40
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 33,
-        "song_id": "s1795",
-        "title": "Pocahontas",
-        "artist": "PLK",
-        "blended_score": 0.646667,
-        "source_ranks": {
-          "apple": 36,
+          "apple": 70,
           "shazam": null,
-          "kworb": 57
+          "kworb": 26
         },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 18,
-        "rank_history": [
-          30,
-          35,
-          30,
-          21,
-          22,
-          29,
-          27,
-          27,
-          30,
-          28,
-          29,
-          33
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 38,
-        "song_id": "s957",
-        "title": "UNETHICAL",
-        "artist": "Faouzia",
-        "blended_score": 0.676667,
-        "source_ranks": {
-          "apple": 93,
-          "shazam": 38,
-          "kworb": 72
-        },
-        "movement": -4,
+        "movement": -7,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
-        "peak_rank": 19,
+        "peak_rank": 29,
         "rank_history": [
-          34,
-          34,
+          null,
+          null,
+          null,
+          38,
+          null,
+          null,
+          null,
+          null,
+          null,
+          43,
           29,
-          28,
-          28,
-          21,
-          19,
-          24,
-          21,
-          23,
-          34,
-          38
+          36
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
+        "song_id": "s13757",
+        "title": "Cuenta (feat. Meryl & Shay)",
+        "artist": "Ronisia",
+        "blended_score": 0.38,
+        "source_ranks": {
+          "apple": 16,
+          "shazam": 17,
+          "kworb": 81
+        },
+        "movement": -6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 3,
+        "rank_history": [
+          9,
+          8,
+          8,
+          10,
+          13,
+          10,
+          10,
+          10,
+          9,
+          9,
+          9,
+          15
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2300,28 +2352,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -5.667,
-        "apple_shazam_gap": 55,
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": -1,
         "_synthetic": false
       },
       {
-        "rank": 25,
+        "rank": 31,
         "song_id": "s18",
         "title": "Jamaican (Bam Bam)",
         "artist": "HUGEL & SOLTO (FR)",
-        "blended_score": 0.576667,
+        "blended_score": 0.61,
         "source_ranks": {
-          "apple": 53,
-          "shazam": 19,
+          "apple": 61,
+          "shazam": 21,
           "kworb": null
         },
-        "movement": -2,
+        "movement": -6,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 13,
         "rank_history": [
-          26,
           29,
           27,
           24,
@@ -2332,74 +2383,35 @@
           27,
           26,
           23,
-          25
+          25,
+          31
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": 34,
-        "_synthetic": false
-      },
-      {
-        "rank": 27,
-        "song_id": "s15",
-        "title": "Loser",
-        "artist": "Tame Impala",
-        "blended_score": 0.593333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 18,
-          "kworb": 59
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 14,
-        "rank_history": [
-          23,
-          20,
-          20,
-          20,
-          19,
-          20,
-          21,
-          20,
-          22,
-          22,
-          25,
-          27
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
         "rise_velocity": -1.667,
-        "apple_shazam_gap": null,
+        "apple_shazam_gap": 40,
         "_synthetic": false
       },
       {
-        "rank": 28,
+        "rank": 33,
         "song_id": "s530",
         "title": "Mr. Know It All",
         "artist": "Teddy Swims",
-        "blended_score": 0.6,
+        "blended_score": 0.613333,
         "source_ranks": {
           "apple": null,
-          "shazam": 42,
+          "shazam": 46,
           "kworb": 37
         },
-        "movement": -2,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 18,
         "rank_history": [
-          28,
           30,
           24,
           26,
@@ -2410,50 +2422,168 @@
           31,
           25,
           26,
-          28
+          28,
+          33
         ],
         "source_overlap": 2,
         "sources_present": [
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 1.0,
+        "rise_velocity": -2.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 34,
-        "song_id": "s1791",
-        "title": "La pétasse",
-        "artist": "Aya Nakamura",
-        "blended_score": 0.66,
+        "rank": 39,
+        "song_id": "s62",
+        "title": "Pilé",
+        "artist": "Mauvais djo",
+        "blended_score": 0.666667,
         "source_ranks": {
-          "apple": 28,
-          "shazam": null,
-          "kworb": 69
+          "apple": 23,
+          "shazam": 169,
+          "kworb": 8
         },
-        "movement": -2,
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
-        "peak_rank": 18,
+        "peak_rank": 4,
         "rank_history": [
-          39,
-          40,
-          38,
-          36,
-          37,
-          44,
+          19,
+          18,
+          17,
+          18,
+          18,
+          15,
+          18,
+          18,
+          30,
           38,
           35,
-          37,
+          39
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -3.0,
+        "apple_shazam_gap": -146,
+        "_synthetic": false
+      },
+      {
+        "rank": 11,
+        "song_id": "s5160",
+        "title": "4",
+        "artist": "Mauvais djo",
+        "blended_score": 0.306667,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": 39,
+          "kworb": 48
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 4,
+        "rank_history": [
+          5,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          7,
+          7,
+          8,
+          11
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -34,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
+        "song_id": "s76",
+        "title": "No Scrubs",
+        "artist": "TLC",
+        "blended_score": 0.55,
+        "source_ranks": {
+          "apple": 74,
+          "shazam": 70,
+          "kworb": 21
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 22,
+        "rank_history": [
+          42,
+          46,
+          35,
+          36,
           34,
           32,
-          34
+          27,
+          22,
+          25
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 2.333,
+        "apple_shazam_gap": 4,
+        "_synthetic": false
+      },
+      {
+        "rank": 26,
+        "song_id": "s37",
+        "title": "Animal",
+        "artist": "KATSEYE",
+        "blended_score": 0.563333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 33,
+          "kworb": 35
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 21,
+        "rank_history": [
+          25,
+          31,
+          27,
+          21,
+          23,
+          29,
+          30,
+          28,
+          29,
+          31,
+          23,
+          26
         ],
         "source_overlap": 2,
         "sources_present": [
-          "apple",
+          "shazam",
           "kworb"
         ],
         "rise_velocity": 1.0,
@@ -2467,11 +2597,11 @@
         "song_id": "s1",
         "title": "Great Expectation",
         "artist": "SIENNA SPIRO",
-        "blended_score": 0.143333,
+        "blended_score": 0.096667,
         "source_ranks": {
-          "apple": 23,
-          "shazam": 7,
-          "kworb": 13
+          "apple": 14,
+          "shazam": 5,
+          "kworb": 10
         },
         "movement": 0,
         "is_new": false,
@@ -2499,7 +2629,7 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": 16,
+        "apple_shazam_gap": 9,
         "_synthetic": false
       },
       {
@@ -2507,11 +2637,11 @@
         "song_id": "s1794",
         "title": "Chaussures Roses",
         "artist": "TeddyBear",
-        "blended_score": 0.143333,
+        "blended_score": 0.13,
         "source_ranks": {
           "apple": 3,
           "shazam": 30,
-          "kworb": 10
+          "kworb": 6
         },
         "movement": 0,
         "is_new": false,
@@ -2519,7 +2649,6 @@
         "weeks_on_chart": 6,
         "peak_rank": 2,
         "rank_history": [
-          5,
           6,
           7,
           7,
@@ -2530,6 +2659,7 @@
           6,
           4,
           3,
+          3,
           3
         ],
         "source_overlap": 3,
@@ -2538,28 +2668,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 1.0,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": -27,
         "_synthetic": false
       },
       {
-        "rank": 5,
+        "rank": 4,
         "song_id": "s765",
         "title": "Babydoll",
         "artist": "Jamie Miller",
-        "blended_score": 0.223333,
+        "blended_score": 0.17,
         "source_ranks": {
-          "apple": 62,
+          "apple": 46,
           "shazam": 3,
           "kworb": 2
         },
-        "movement": 0,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
-        "peak_rank": 5,
+        "peak_rank": 4,
         "rank_history": [
-          18,
           16,
           16,
           13,
@@ -2570,7 +2699,48 @@
           8,
           6,
           5,
-          5
+          5,
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": 43,
+        "_synthetic": false
+      },
+      {
+        "rank": 7,
+        "song_id": "s524",
+        "title": "My Body Isn't Ready",
+        "artist": "sombr",
+        "blended_score": 0.25,
+        "source_ranks": {
+          "apple": 58,
+          "shazam": 4,
+          "kworb": 13
+        },
+        "movement": 3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 4,
+        "rank_history": [
+          8,
+          9,
+          11,
+          8,
+          6,
+          9,
+          9,
+          9,
+          10,
+          10,
+          10,
+          7
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2579,37 +2749,37 @@
           "kworb"
         ],
         "rise_velocity": 1.0,
-        "apple_shazam_gap": 59,
+        "apple_shazam_gap": 54,
         "_synthetic": false
       },
       {
         "rank": 9,
-        "song_id": "s13757",
-        "title": "Cuenta (feat. Meryl & Shay)",
-        "artist": "Ronisia",
-        "blended_score": 0.313333,
+        "song_id": "s52",
+        "title": "Just Give Me a Reason (w/ Nate Ruess )",
+        "artist": "P!nk",
+        "blended_score": 0.306667,
         "source_ranks": {
-          "apple": 16,
-          "shazam": 16,
-          "kworb": 62
+          "apple": 49,
+          "shazam": 36,
+          "kworb": 7
         },
-        "movement": 0,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
-        "peak_rank": 3,
+        "peak_rank": 8,
         "rank_history": [
-          9,
-          9,
-          8,
-          8,
-          10,
           13,
-          10,
-          10,
-          10,
-          9,
-          9,
+          11,
+          15,
+          14,
+          16,
+          16,
+          15,
+          15,
+          16,
+          14,
+          11,
           9
         ],
         "source_overlap": 3,
@@ -2618,100 +2788,20 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 0,
+        "rise_velocity": 2.333,
+        "apple_shazam_gap": 13,
         "_synthetic": false
       },
       {
-        "rank": 10,
-        "song_id": "s524",
-        "title": "My Body Isn't Ready",
-        "artist": "sombr",
-        "blended_score": 0.33,
-        "source_ranks": {
-          "apple": 75,
-          "shazam": 4,
-          "kworb": 20
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 4,
-        "rank_history": [
-          6,
-          8,
-          9,
-          11,
-          8,
-          6,
-          9,
-          9,
-          9,
-          10,
-          10,
-          10
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": 71,
-        "_synthetic": false
-      },
-      {
-        "rank": 11,
-        "song_id": "s52",
-        "title": "Just Give Me a Reason (w/ Nate Ruess )",
-        "artist": "P!nk",
-        "blended_score": 0.343333,
-        "source_ranks": {
-          "apple": 59,
-          "shazam": 36,
-          "kworb": 8
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 8,
-        "rank_history": [
-          10,
-          13,
-          11,
-          15,
-          14,
-          16,
-          16,
-          15,
-          15,
-          16,
-          14,
-          11
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 1.333,
-        "apple_shazam_gap": 23,
-        "_synthetic": false
-      },
-      {
-        "rank": 12,
+        "rank": 13,
         "song_id": "s1777",
         "title": "Mélo Décalé",
         "artist": "Tiakola",
-        "blended_score": 0.343333,
+        "blended_score": 0.34,
         "source_ranks": {
           "apple": 4,
-          "shazam": 85,
-          "kworb": 14
+          "shazam": 86,
+          "kworb": 12
         },
         "movement": -1,
         "is_new": false,
@@ -2719,7 +2809,6 @@
         "weeks_on_chart": 6,
         "peak_rank": 3,
         "rank_history": [
-          4,
           4,
           5,
           6,
@@ -2730,7 +2819,8 @@
           12,
           11,
           11,
-          12
+          12,
+          13
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2738,47 +2828,88 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -81,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -82,
         "_synthetic": false
       },
       {
         "rank": 14,
-        "song_id": "s5",
-        "title": "BbY WOW",
-        "artist": "KAROL G, Judeline & rusowsky",
-        "blended_score": 0.39,
+        "song_id": "s161",
+        "title": "Ain't In LA",
+        "artist": "ADÉLA",
+        "blended_score": 0.343333,
         "source_ranks": {
-          "apple": 14,
-          "shazam": 2,
-          "kworb": null
+          "apple": 43,
+          "shazam": 43,
+          "kworb": 17
         },
-        "movement": -1,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
-        "peak_rank": 13,
+        "peak_rank": 5,
         "rank_history": [
-          15,
-          15,
-          14,
-          14,
-          15,
-          15,
-          14,
-          14,
-          14,
-          13,
-          13,
+          10,
+          10,
+          10,
+          12,
+          11,
+          12,
+          12,
+          11,
+          12,
+          16,
+          17,
           14
         ],
-        "source_overlap": 2,
+        "source_overlap": 3,
         "sources_present": [
           "apple",
-          "shazam"
+          "shazam",
+          "kworb"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": 12,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 0,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
+        "song_id": "s13757",
+        "title": "Cuenta (feat. Meryl & Shay)",
+        "artist": "Ronisia",
+        "blended_score": 0.38,
+        "source_ranks": {
+          "apple": 16,
+          "shazam": 17,
+          "kworb": 81
+        },
+        "movement": -6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 3,
+        "rank_history": [
+          9,
+          8,
+          8,
+          10,
+          13,
+          10,
+          10,
+          10,
+          9,
+          9,
+          9,
+          15
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": -1,
         "_synthetic": false
       }
     ],
@@ -2786,7 +2917,7 @@
       {
         "artist": "Mauvais djo",
         "song_count": 4,
-        "best_rank": 8
+        "best_rank": 11
       },
       {
         "artist": "TeddyBear",
@@ -2796,12 +2927,7 @@
       {
         "artist": "ADÉLA",
         "song_count": 2,
-        "best_rank": 17
-      },
-      {
-        "artist": "Michael Jackson",
-        "song_count": 2,
-        "best_rank": 29
+        "best_rank": 14
       },
       {
         "artist": "Tate McRae",
@@ -2812,6 +2938,11 @@
         "artist": "SIENNA SPIRO",
         "song_count": 1,
         "best_rank": 2
+      },
+      {
+        "artist": "Jamie Miller",
+        "song_count": 1,
+        "best_rank": 4
       }
     ]
   },
@@ -2826,7 +2957,7 @@
       "rank_history": [
         3,
         3,
-        3,
+        1,
         1,
         1,
         1,
@@ -2859,7 +2990,7 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 1
         }
       ],
@@ -2920,7 +3051,7 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 2
         }
       ],
@@ -2934,7 +3065,6 @@
       "peak_rank": 2,
       "latest_rank": 3,
       "rank_history": [
-        5,
         6,
         7,
         7,
@@ -2944,6 +3074,7 @@
         8,
         6,
         4,
+        3,
         3,
         3
       ],
@@ -2981,8 +3112,69 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 3
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s765",
+      "title": "Babydoll",
+      "artist": "Jamie Miller",
+      "weeks_on_chart": 6,
+      "peak_rank": 4,
+      "latest_rank": 4,
+      "rank_history": [
+        16,
+        16,
+        13,
+        11,
+        10,
+        8,
+        7,
+        8,
+        6,
+        5,
+        5,
+        4
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 4
         }
       ],
       "_synthetic": false
@@ -2993,9 +3185,8 @@
       "artist": "Theodora",
       "weeks_on_chart": 5,
       "peak_rank": 1,
-      "latest_rank": 4,
+      "latest_rank": 5,
       "rank_history": [
-        1,
         1,
         1,
         3,
@@ -3006,7 +3197,8 @@
         3,
         3,
         4,
-        4
+        4,
+        5
       ],
       "appearances": [
         {
@@ -3043,67 +3235,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s765",
-      "title": "Babydoll",
-      "artist": "Jamie Miller",
-      "weeks_on_chart": 6,
-      "peak_rank": 5,
-      "latest_rank": 5,
-      "rank_history": [
-        18,
-        16,
-        16,
-        13,
-        11,
-        10,
-        8,
-        7,
-        8,
-        6,
-        5,
-        5
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 5
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s639",
       "title": "Stop The Wedding!",
       "artist": "Ashe",
@@ -3111,7 +3242,6 @@
       "peak_rank": 6,
       "latest_rank": 6,
       "rank_history": [
-        12,
         14,
         12,
         9,
@@ -3122,6 +3252,7 @@
         7,
         8,
         8,
+        6,
         6
       ],
       "appearances": [
@@ -3152,161 +3283,8 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 6
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s19316",
-      "title": "J'assume",
-      "artist": "RnBoi",
-      "weeks_on_chart": 3,
-      "peak_rank": 4,
-      "latest_rank": 7,
-      "rank_history": [
-        8,
-        7,
-        6,
-        5,
-        5,
-        4,
-        4,
-        4,
-        4,
-        5,
-        6,
-        7
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 7
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s5160",
-      "title": "4",
-      "artist": "Mauvais djo",
-      "weeks_on_chart": 4,
-      "peak_rank": 4,
-      "latest_rank": 8,
-      "rank_history": [
-        20,
-        5,
-        4,
-        4,
-        4,
-        5,
-        5,
-        5,
-        5,
-        7,
-        7,
-        8
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-16",
-          "rank": 26
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 8
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s13757",
-      "title": "Cuenta (feat. Meryl & Shay)",
-      "artist": "Ronisia",
-      "weeks_on_chart": 6,
-      "peak_rank": 3,
-      "latest_rank": 9,
-      "rank_history": [
-        9,
-        9,
-        8,
-        8,
-        10,
-        13,
-        10,
-        10,
-        10,
-        9,
-        9,
-        9
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 9
         }
       ],
       "_synthetic": false
@@ -3317,9 +3295,8 @@
       "artist": "sombr",
       "weeks_on_chart": 6,
       "peak_rank": 4,
-      "latest_rank": 10,
+      "latest_rank": 7,
       "rank_history": [
-        6,
         8,
         9,
         11,
@@ -3330,7 +3307,8 @@
         9,
         10,
         10,
-        10
+        10,
+        7
       ],
       "appearances": [
         {
@@ -3366,8 +3344,51 @@
         {
           "year": 2026,
           "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 7
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s19316",
+      "title": "J'assume",
+      "artist": "RnBoi",
+      "weeks_on_chart": 3,
+      "peak_rank": 4,
+      "latest_rank": 8,
+      "rank_history": [
+        7,
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 45,
           "chart_date": "2026-11-02",
-          "rank": 10
+          "rank": 7
         }
       ],
       "_synthetic": false
@@ -3378,9 +3399,8 @@
       "artist": "P!nk",
       "weeks_on_chart": 6,
       "peak_rank": 8,
-      "latest_rank": 11,
+      "latest_rank": 9,
       "rank_history": [
-        10,
         13,
         11,
         15,
@@ -3391,7 +3411,8 @@
         15,
         16,
         14,
-        11
+        11,
+        9
       ],
       "appearances": [
         {
@@ -3427,8 +3448,155 @@
         {
           "year": 2026,
           "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 9
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1827",
+      "title": "Le Plus Beau",
+      "artist": "TeddyBear",
+      "weeks_on_chart": 5,
+      "peak_rank": 10,
+      "latest_rank": 10,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        21,
+        12,
+        13,
+        10
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-05",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-14",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 10
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5160",
+      "title": "4",
+      "artist": "Mauvais djo",
+      "weeks_on_chart": 4,
+      "peak_rank": 4,
+      "latest_rank": 11,
+      "rank_history": [
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        7,
+        7,
+        8,
+        11
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-16",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 45,
           "chart_date": "2026-11-02",
-          "rank": 11
+          "rank": 8
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s14576",
+      "title": "12",
+      "artist": "Mauvais djo",
+      "weeks_on_chart": 3,
+      "peak_rank": 12,
+      "latest_rank": 12,
+      "rank_history": [
+        24,
+        null,
+        null,
+        50,
+        32,
+        20,
+        19,
+        19,
+        17,
+        19,
+        20,
+        12
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 12
         }
       ],
       "_synthetic": false
@@ -3439,9 +3607,8 @@
       "artist": "Tiakola",
       "weeks_on_chart": 6,
       "peak_rank": 3,
-      "latest_rank": 12,
+      "latest_rank": 13,
       "rank_history": [
-        4,
         4,
         5,
         6,
@@ -3452,7 +3619,8 @@
         12,
         11,
         11,
-        12
+        12,
+        13
       ],
       "appearances": [
         {
@@ -3495,56 +3663,123 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1827",
-      "title": "Le Plus Beau",
-      "artist": "TeddyBear",
-      "weeks_on_chart": 5,
-      "peak_rank": 12,
-      "latest_rank": 13,
+      "song_id": "s161",
+      "title": "Ain't In LA",
+      "artist": "ADÉLA",
+      "weeks_on_chart": 6,
+      "peak_rank": 5,
+      "latest_rank": 14,
       "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        21,
+        10,
+        10,
+        10,
         12,
-        13
+        11,
+        12,
+        12,
+        11,
+        12,
+        16,
+        17,
+        14
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-07",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s13757",
+      "title": "Cuenta (feat. Meryl & Shay)",
+      "artist": "Ronisia",
+      "weeks_on_chart": 6,
+      "peak_rank": 3,
+      "latest_rank": 15,
+      "rank_history": [
+        9,
+        8,
+        8,
+        10,
+        13,
+        10,
+        10,
+        10,
+        9,
+        9,
+        9,
+        15
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-04",
-          "rank": 19
+          "rank": 8
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 17
+          "chart_date": "2026-10-11",
+          "rank": 5
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-14",
-          "rank": 35
+          "chart_date": "2026-10-17",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-21",
+          "rank": 6
         },
         {
           "year": 2026,
           "week": 44,
           "chart_date": "2026-11-01",
-          "rank": 12
+          "rank": 9
         },
         {
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-02",
-          "rank": 13
+          "rank": 9
         }
       ],
       "_synthetic": false
@@ -3555,10 +3790,9 @@
       "artist": "KAROL G, Judeline & rusowsky",
       "weeks_on_chart": 6,
       "peak_rank": 13,
-      "latest_rank": 14,
+      "latest_rank": 16,
       "rank_history": [
         15,
-        15,
         14,
         14,
         15,
@@ -3568,7 +3802,8 @@
         14,
         13,
         13,
-        14
+        14,
+        16
       ],
       "appearances": [
         {
@@ -3616,9 +3851,8 @@
       "artist": "Temper City",
       "weeks_on_chart": 6,
       "peak_rank": 8,
-      "latest_rank": 15,
+      "latest_rank": 17,
       "rank_history": [
-        11,
         12,
         15,
         12,
@@ -3629,7 +3863,8 @@
         13,
         14,
         15,
-        15
+        15,
+        17
       ],
       "appearances": [
         {
@@ -3677,9 +3912,8 @@
       "artist": "Mauvais djo",
       "weeks_on_chart": 6,
       "peak_rank": 12,
-      "latest_rank": 16,
+      "latest_rank": 18,
       "rank_history": [
-        19,
         49,
         49,
         49,
@@ -3690,7 +3924,8 @@
         null,
         null,
         17,
-        16
+        16,
+        18
       ],
       "appearances": [
         {
@@ -3733,75 +3968,13 @@
       "_synthetic": false
     },
     {
-      "song_id": "s161",
-      "title": "Ain't In LA",
-      "artist": "ADÉLA",
-      "weeks_on_chart": 6,
-      "peak_rank": 5,
-      "latest_rank": 17,
-      "rank_history": [
-        7,
-        10,
-        10,
-        10,
-        12,
-        11,
-        12,
-        12,
-        11,
-        12,
-        16,
-        17
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-07",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 17
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s1775",
       "title": "Fille à Papa",
       "artist": "Vacra & La Rvfleuze",
       "weeks_on_chart": 6,
       "peak_rank": 8,
-      "latest_rank": 18,
+      "latest_rank": 19,
       "rank_history": [
-        16,
         18,
         17,
         16,
@@ -3812,7 +3985,8 @@
         16,
         15,
         18,
-        18
+        18,
+        19
       ],
       "appearances": [
         {
@@ -3855,14 +4029,33 @@
       "_synthetic": false
     },
     {
+      "song_id": "s23811",
+      "title": "Wetin Day",
+      "artist": "Zed",
+      "weeks_on_chart": 1,
+      "peak_rank": 20,
+      "latest_rank": 20,
+      "rank_history": [
+        20
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 20
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s16",
       "title": "Movin' To The Sun",
       "artist": "HUGEL, Imael Angel & Ultra Naté",
       "weeks_on_chart": 6,
       "peak_rank": 14,
-      "latest_rank": 19,
+      "latest_rank": 21,
       "rank_history": [
-        27,
         26,
         21,
         22,
@@ -3873,7 +4066,8 @@
         24,
         20,
         20,
-        19
+        19,
+        21
       ],
       "appearances": [
         {
@@ -3916,44 +4110,93 @@
       "_synthetic": false
     },
     {
-      "song_id": "s14576",
-      "title": "12",
-      "artist": "Mauvais djo",
-      "weeks_on_chart": 3,
-      "peak_rank": 17,
-      "latest_rank": 20,
+      "song_id": "s15",
+      "title": "Loser",
+      "artist": "Tame Impala",
+      "weeks_on_chart": 6,
+      "peak_rank": 14,
+      "latest_rank": 22,
       "rank_history": [
-        31,
-        24,
-        null,
-        null,
-        50,
-        32,
+        20,
+        20,
         20,
         19,
-        19,
-        17,
-        19,
-        20
+        20,
+        21,
+        20,
+        22,
+        22,
+        25,
+        27,
+        22
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-15",
+          "rank": 14
+        },
+        {
+          "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 24
+          "chart_date": "2026-10-25",
+          "rank": 20
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 17
+          "chart_date": "2026-10-26",
+          "rank": 19
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 20
+          "chart_date": "2026-11-03",
+          "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s792",
+      "title": "Marianne",
+      "artist": "Fontaines D.C.",
+      "weeks_on_chart": 1,
+      "peak_rank": 22,
+      "latest_rank": 22,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 22
         }
       ],
       "_synthetic": false
@@ -3964,9 +4207,8 @@
       "artist": "ADÉLA",
       "weeks_on_chart": 6,
       "peak_rank": 11,
-      "latest_rank": 21,
+      "latest_rank": 23,
       "rank_history": [
-        13,
         11,
         13,
         18,
@@ -3977,7 +4219,8 @@
         17,
         19,
         21,
-        21
+        21,
+        23
       ],
       "appearances": [
         {
@@ -4020,12 +4263,73 @@
       "_synthetic": false
     },
     {
+      "song_id": "s1809",
+      "title": "Argent Sale - A COLORS SHOW (w/ COLORS )",
+      "artist": "La Rvfleuze",
+      "weeks_on_chart": 6,
+      "peak_rank": 11,
+      "latest_rank": 24,
+      "rank_history": [
+        null,
+        39,
+        39,
+        48,
+        48,
+        33,
+        31,
+        20,
+        18,
+        22,
+        30,
+        24
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s76",
       "title": "No Scrubs",
       "artist": "TLC",
       "weeks_on_chart": 2,
       "peak_rank": 22,
-      "latest_rank": 22,
+      "latest_rank": 25,
       "rank_history": [
         42,
         46,
@@ -4034,7 +4338,8 @@
         34,
         32,
         27,
-        22
+        22,
+        25
       ],
       "appearances": [
         {
@@ -4053,45 +4358,13 @@
       "_synthetic": false
     },
     {
-      "song_id": "s792",
-      "title": "Marianne",
-      "artist": "Fontaines D.C.",
-      "weeks_on_chart": 1,
-      "peak_rank": 22,
-      "latest_rank": 22,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 22
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s37",
       "title": "Animal",
       "artist": "KATSEYE",
       "weeks_on_chart": 6,
       "peak_rank": 21,
-      "latest_rank": 23,
+      "latest_rank": 26,
       "rank_history": [
-        36,
         25,
         31,
         27,
@@ -4102,7 +4375,8 @@
         28,
         29,
         31,
-        23
+        23,
+        26
       ],
       "appearances": [
         {
@@ -4150,9 +4424,8 @@
       "artist": "Issah",
       "weeks_on_chart": 6,
       "peak_rank": 3,
-      "latest_rank": 24,
+      "latest_rank": 27,
       "rank_history": [
-        17,
         17,
         19,
         19,
@@ -4163,7 +4436,8 @@
         29,
         31,
         24,
-        24
+        24,
+        27
       ],
       "appearances": [
         {
@@ -4201,171 +4475,6 @@
           "week": 45,
           "chart_date": "2026-11-02",
           "rank": 24
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s18",
-      "title": "Jamaican (Bam Bam)",
-      "artist": "HUGEL & SOLTO (FR)",
-      "weeks_on_chart": 6,
-      "peak_rank": 13,
-      "latest_rank": 25,
-      "rank_history": [
-        26,
-        29,
-        27,
-        24,
-        26,
-        26,
-        28,
-        28,
-        27,
-        26,
-        23,
-        25
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 25
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s14585",
-      "title": "Bodycount",
-      "artist": "Le Crime & TK",
-      "weeks_on_chart": 3,
-      "peak_rank": 23,
-      "latest_rank": 26,
-      "rank_history": [
-        32,
-        27,
-        26,
-        23,
-        24,
-        27,
-        26,
-        26,
-        25,
-        24,
-        28,
-        26
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 26
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s15",
-      "title": "Loser",
-      "artist": "Tame Impala",
-      "weeks_on_chart": 6,
-      "peak_rank": 14,
-      "latest_rank": 27,
-      "rank_history": [
-        23,
-        20,
-        20,
-        20,
-        19,
-        20,
-        21,
-        20,
-        22,
-        22,
-        25,
-        27
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-15",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 27
         }
       ],
       "_synthetic": false
@@ -4418,6 +4527,7 @@
         23,
         27,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -4437,62 +4547,44 @@
       "_synthetic": false
     },
     {
-      "song_id": "s530",
-      "title": "Mr. Know It All",
-      "artist": "Teddy Swims",
-      "weeks_on_chart": 6,
-      "peak_rank": 18,
+      "song_id": "s14585",
+      "title": "Bodycount",
+      "artist": "Le Crime & TK",
+      "weeks_on_chart": 3,
+      "peak_rank": 23,
       "latest_rank": 28,
       "rank_history": [
-        28,
-        30,
-        24,
-        26,
         27,
-        28,
-        30,
-        29,
-        31,
+        26,
+        23,
+        24,
+        27,
+        26,
+        26,
         25,
+        24,
+        28,
         26,
         28
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-06",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 23
-        },
-        {
-          "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-20",
+          "chart_date": "2026-10-25",
           "rank": 23
         },
         {
           "year": 2026,
           "week": 44,
           "chart_date": "2026-10-31",
-          "rank": 25
+          "rank": 24
         },
         {
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-02",
-          "rank": 28
+          "rank": 26
         }
       ],
       "_synthetic": false
@@ -4535,49 +4627,61 @@
       "_synthetic": false
     },
     {
-      "song_id": "s289",
-      "title": "Billie Jean",
-      "artist": "Michael Jackson",
-      "weeks_on_chart": 4,
-      "peak_rank": 29,
+      "song_id": "s322",
+      "title": "the cure",
+      "artist": "Olivia Rodrigo",
+      "weeks_on_chart": 6,
+      "peak_rank": 25,
       "latest_rank": 29,
       "rank_history": [
+        32,
+        34,
+        33,
+        33,
+        31,
+        32,
+        32,
+        32,
+        37,
         null,
         null,
-        null,
-        null,
-        38,
-        null,
-        null,
-        null,
-        null,
-        null,
-        43,
         29
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 25
+        },
+        {
+          "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 39
+          "chart_date": "2026-10-09",
+          "rank": 25
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 39
+          "chart_date": "2026-10-16",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 29
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 38
+          "chart_date": "2026-10-27",
+          "rank": 31
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 29
         }
       ],
@@ -4592,6 +4696,7 @@
       "latest_rank": 30,
       "rank_history": [
         30,
+        null,
         null
       ],
       "appearances": [
@@ -4605,123 +4710,111 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1809",
-      "title": "Argent Sale - A COLORS SHOW (w/ COLORS )",
-      "artist": "La Rvfleuze",
-      "weeks_on_chart": 6,
-      "peak_rank": 11,
+      "song_id": "s957",
+      "title": "UNETHICAL",
+      "artist": "Faouzia",
+      "weeks_on_chart": 4,
+      "peak_rank": 19,
       "latest_rank": 30,
       "rank_history": [
-        41,
-        null,
-        39,
-        39,
-        48,
-        48,
-        33,
-        31,
-        20,
-        18,
-        22,
+        34,
+        29,
+        28,
+        28,
+        21,
+        19,
+        24,
+        21,
+        23,
+        34,
+        38,
         30
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 11
-        },
-        {
-          "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 14
+          "chart_date": "2026-10-17",
+          "rank": 31
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 39
+          "chart_date": "2026-10-21",
+          "rank": 26
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 18
+          "chart_date": "2026-10-28",
+          "rank": 19
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 30
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s42",
-      "title": "STORM II",
-      "artist": "GENER8ION & Yung Lean",
+      "song_id": "s18",
+      "title": "Jamaican (Bam Bam)",
+      "artist": "HUGEL & SOLTO (FR)",
       "weeks_on_chart": 6,
       "peak_rank": 13,
       "latest_rank": 31,
       "rank_history": [
+        29,
+        27,
         24,
-        23,
-        25,
-        25,
-        25,
-        24,
-        23,
-        23,
         26,
-        33,
-        33,
+        26,
+        28,
+        28,
+        27,
+        26,
+        23,
+        25,
         31
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 15
+          "chart_date": "2026-10-01",
+          "rank": 14
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-06",
+          "chart_date": "2026-10-05",
           "rank": 13
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 19
+          "chart_date": "2026-10-12",
+          "rank": 18
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 21
+          "chart_date": "2026-10-19",
+          "rank": 23
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-29",
+          "chart_date": "2026-11-01",
           "rank": 23
         },
         {
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-02",
-          "rank": 31
+          "rank": 25
         }
       ],
       "_synthetic": false
@@ -4771,7 +4864,6 @@
       "peak_rank": 31,
       "latest_rank": 32,
       "rank_history": [
-        42,
         41,
         40,
         35,
@@ -4782,6 +4874,7 @@
         33,
         35,
         36,
+        32,
         32
       ],
       "appearances": [
@@ -4818,69 +4911,69 @@
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 32
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s1795",
-      "title": "Pocahontas",
-      "artist": "PLK",
+      "song_id": "s530",
+      "title": "Mr. Know It All",
+      "artist": "Teddy Swims",
       "weeks_on_chart": 6,
       "peak_rank": 18,
       "latest_rank": 33,
       "rank_history": [
         30,
-        35,
-        30,
-        21,
-        22,
-        29,
+        24,
+        26,
         27,
-        27,
-        30,
         28,
+        30,
         29,
+        31,
+        25,
+        26,
+        28,
         33
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
+          "chart_date": "2026-10-01",
           "rank": 18
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-07",
-          "rank": 21
+          "chart_date": "2026-10-06",
+          "rank": 19
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-15",
-          "rank": 29
+          "chart_date": "2026-10-17",
+          "rank": 23
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 21
+          "chart_date": "2026-10-20",
+          "rank": 23
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 22
+          "chart_date": "2026-10-31",
+          "rank": 25
         },
         {
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-02",
-          "rank": 33
+          "rank": 28
         }
       ],
       "_synthetic": false
@@ -4893,7 +4986,6 @@
       "peak_rank": 18,
       "latest_rank": 34,
       "rank_history": [
-        39,
         40,
         38,
         36,
@@ -4904,7 +4996,8 @@
         37,
         34,
         32,
-        34
+        34,
+        null
       ],
       "appearances": [
         {
@@ -4947,62 +5040,123 @@
       "_synthetic": false
     },
     {
-      "song_id": "s62",
-      "title": "Pilé",
-      "artist": "Mauvais djo",
+      "song_id": "s42",
+      "title": "STORM II",
+      "artist": "GENER8ION & Yung Lean",
       "weeks_on_chart": 6,
-      "peak_rank": 4,
+      "peak_rank": 13,
+      "latest_rank": 34,
+      "rank_history": [
+        23,
+        25,
+        25,
+        25,
+        24,
+        23,
+        23,
+        26,
+        33,
+        33,
+        31,
+        34
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-06",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-29",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 31
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1795",
+      "title": "Pocahontas",
+      "artist": "PLK",
+      "weeks_on_chart": 6,
+      "peak_rank": 18,
       "latest_rank": 35,
       "rank_history": [
-        21,
-        19,
-        18,
-        17,
-        18,
-        18,
-        15,
-        18,
-        18,
+        35,
         30,
-        38,
+        21,
+        22,
+        29,
+        27,
+        27,
+        30,
+        28,
+        29,
+        33,
         35
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 4
+          "chart_date": "2026-10-02",
+          "rank": 18
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 4
+          "chart_date": "2026-10-07",
+          "rank": 21
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 11
+          "chart_date": "2026-10-15",
+          "rank": 29
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 14
+          "chart_date": "2026-10-25",
+          "rank": 21
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 15
+          "chart_date": "2026-10-26",
+          "rank": 22
         },
         {
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-02",
-          "rank": 35
+          "rank": 33
         }
       ],
       "_synthetic": false
@@ -5015,8 +5169,8 @@
       "peak_rank": 12,
       "latest_rank": 36,
       "rank_history": [
-        null,
         36,
+        null,
         null,
         null,
         null,
@@ -5088,6 +5242,55 @@
       "_synthetic": false
     },
     {
+      "song_id": "s289",
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "weeks_on_chart": 4,
+      "peak_rank": 29,
+      "latest_rank": 36,
+      "rank_history": [
+        null,
+        null,
+        null,
+        38,
+        null,
+        null,
+        null,
+        null,
+        null,
+        43,
+        29,
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-05",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 29
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s94",
       "title": "Dai Dai",
       "artist": "Shakira & Burna Boy",
@@ -5095,7 +5298,6 @@
       "peak_rank": 21,
       "latest_rank": 36,
       "rank_history": [
-        37,
         38,
         36,
         34,
@@ -5106,7 +5308,8 @@
         42,
         41,
         37,
-        36
+        36,
+        null
       ],
       "appearances": [
         {
@@ -5149,117 +5352,56 @@
       "_synthetic": false
     },
     {
-      "song_id": "s165",
-      "title": "Beauty and a Beat (feat. Nicki Minaj)",
-      "artist": "Justin Bieber",
-      "weeks_on_chart": 6,
-      "peak_rank": 33,
+      "song_id": "s65",
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "weeks_on_chart": 5,
+      "peak_rank": 29,
       "latest_rank": 37,
       "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        45,
-        null,
-        null,
-        null,
-        null,
-        49,
-        39,
+        37,
+        35,
+        29,
+        29,
+        33,
+        31,
+        34,
+        36,
+        36,
+        35,
+        40,
         37
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-04",
+          "chart_date": "2026-10-01",
           "rank": 34
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 50
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-10-06",
           "rank": 37
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s322",
-      "title": "the cure",
-      "artist": "Olivia Rodrigo",
-      "weeks_on_chart": 5,
-      "peak_rank": 25,
-      "latest_rank": 37,
-      "rank_history": [
-        35,
-        32,
-        34,
-        33,
-        33,
-        31,
-        32,
-        32,
-        32,
-        37,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-09",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-16",
-          "rank": 30
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-20",
+          "chart_date": "2026-10-25",
           "rank": 29
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 31
+          "chart_date": "2026-10-26",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 37
         }
       ],
       "_synthetic": false
@@ -5273,6 +5415,7 @@
       "latest_rank": 37,
       "rank_history": [
         37,
+        null,
         null,
         null,
         null,
@@ -5298,10 +5441,10 @@
       "peak_rank": 6,
       "latest_rank": 38,
       "rank_history": [
-        25,
         22,
         23,
         38,
+        null,
         null,
         null,
         null,
@@ -5329,6 +5472,61 @@
           "week": 43,
           "chart_date": "2026-10-19",
           "rank": 16
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1780",
+      "title": "Jet Lag",
+      "artist": "Tiakola & Jorja Smith",
+      "weeks_on_chart": 5,
+      "peak_rank": 13,
+      "latest_rank": 38,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        42,
+        41,
+        38
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-06",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-15",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 38
         }
       ],
       "_synthetic": false
@@ -5371,55 +5569,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s957",
-      "title": "UNETHICAL",
-      "artist": "Faouzia",
-      "weeks_on_chart": 4,
-      "peak_rank": 19,
-      "latest_rank": 38,
-      "rank_history": [
-        34,
-        34,
-        29,
-        28,
-        28,
-        21,
-        19,
-        24,
-        21,
-        23,
-        34,
-        38
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 26
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 38
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s1865",
       "title": "Une seule vie",
       "artist": "Angèle",
@@ -5427,7 +5576,6 @@
       "peak_rank": 5,
       "latest_rank": 39,
       "rank_history": [
-        14,
         21,
         32,
         37,
@@ -5436,6 +5584,7 @@
         null,
         null,
         39,
+        null,
         null,
         null,
         null
@@ -5463,14 +5612,221 @@
       "_synthetic": false
     },
     {
+      "song_id": "s19310",
+      "title": "Je compte",
+      "artist": "Angèle",
+      "weeks_on_chart": 1,
+      "peak_rank": 39,
+      "latest_rank": 39,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 39
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s62",
+      "title": "Pilé",
+      "artist": "Mauvais djo",
+      "weeks_on_chart": 6,
+      "peak_rank": 4,
+      "latest_rank": 39,
+      "rank_history": [
+        19,
+        18,
+        17,
+        18,
+        18,
+        15,
+        18,
+        18,
+        30,
+        38,
+        35,
+        39
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-05",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-28",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 35
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s165",
+      "title": "Beauty and a Beat (feat. Nicki Minaj)",
+      "artist": "Justin Bieber",
+      "weeks_on_chart": 6,
+      "peak_rank": 33,
+      "latest_rank": 40,
+      "rank_history": [
+        null,
+        null,
+        null,
+        45,
+        null,
+        null,
+        null,
+        null,
+        49,
+        39,
+        37,
+        40
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-05",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 37
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1814",
+      "title": "LOVE YOU",
+      "artist": "Nono La Grinta",
+      "weeks_on_chart": 5,
+      "peak_rank": 33,
+      "latest_rank": 40,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        40,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-21",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 40
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s1914",
       "title": "Fille à Papa (w/ La Rvfleuze )",
       "artist": "Vacra",
       "weeks_on_chart": 6,
       "peak_rank": 34,
-      "latest_rank": 39,
+      "latest_rank": 41,
       "rank_history": [
-        43,
         43,
         41,
         40,
@@ -5481,7 +5837,8 @@
         38,
         38,
         40,
-        39
+        39,
+        41
       ],
       "appearances": [
         {
@@ -5524,202 +5881,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s19310",
-      "title": "Je compte",
-      "artist": "Angèle",
-      "weeks_on_chart": 1,
-      "peak_rank": 39,
-      "latest_rank": 39,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 39
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s1814",
-      "title": "LOVE YOU",
-      "artist": "Nono La Grinta",
-      "weeks_on_chart": 5,
-      "peak_rank": 33,
-      "latest_rank": 40,
-      "rank_history": [
-        48,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        40,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 47
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 40
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s65",
-      "title": "Choosin' Texas",
-      "artist": "Ella Langley",
-      "weeks_on_chart": 5,
-      "peak_rank": 29,
-      "latest_rank": 40,
-      "rank_history": [
-        49,
-        37,
-        35,
-        29,
-        29,
-        33,
-        31,
-        34,
-        36,
-        36,
-        35,
-        40
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 34
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-06",
-          "rank": 37
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 40
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s1780",
-      "title": "Jet Lag",
-      "artist": "Tiakola & Jorja Smith",
-      "weeks_on_chart": 5,
-      "peak_rank": 13,
-      "latest_rank": 41,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        42,
-        41
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-06",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-15",
-          "rank": 45
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 41
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s745",
       "title": "Can't Hold Us (w/ Macklemore , Ryan Lewis , Ray Dalton )",
       "artist": "Macklemore & Ryan Lewis",
@@ -5751,14 +5912,105 @@
       "_synthetic": false
     },
     {
+      "song_id": "s242",
+      "title": "Dai Dai (w/ Burna Boy )",
+      "artist": "Shakira",
+      "weeks_on_chart": 6,
+      "peak_rank": 35,
+      "latest_rank": 42,
+      "rank_history": [
+        45,
+        43,
+        41,
+        40,
+        39,
+        42,
+        46,
+        44,
+        46,
+        45,
+        43,
+        42
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 42
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1792",
+      "title": "melodrama",
+      "artist": "disiz & Theodora",
+      "weeks_on_chart": 1,
+      "peak_rank": 43,
+      "latest_rank": 43,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-15",
+          "rank": 43
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s2",
       "title": "BAD TIMES (Long Version)",
       "artist": "Imael Angel",
       "weeks_on_chart": 6,
       "peak_rank": 37,
-      "latest_rank": 42,
+      "latest_rank": 43,
       "rank_history": [
-        44,
         44,
         42,
         48,
@@ -5769,7 +6021,8 @@
         41,
         43,
         41,
-        42
+        42,
+        43
       ],
       "appearances": [
         {
@@ -5812,129 +6065,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1792",
-      "title": "melodrama",
-      "artist": "disiz & Theodora",
-      "weeks_on_chart": 1,
-      "peak_rank": 43,
-      "latest_rank": 43,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-15",
-          "rank": 43
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s242",
-      "title": "Dai Dai (w/ Burna Boy )",
-      "artist": "Shakira",
-      "weeks_on_chart": 6,
-      "peak_rank": 35,
-      "latest_rank": 43,
-      "rank_history": [
-        46,
-        45,
-        43,
-        41,
-        40,
-        39,
-        42,
-        46,
-        44,
-        46,
-        45,
-        43
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 43
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s780",
-      "title": "Lush Life",
-      "artist": "Zara Larsson",
-      "weeks_on_chart": 1,
-      "peak_rank": 43,
-      "latest_rank": 43,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 43
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s13955",
       "title": "Thriller",
       "artist": "Michael Jackson",
@@ -5942,7 +6072,8 @@
       "peak_rank": 44,
       "latest_rank": 44,
       "rank_history": [
-        44
+        44,
+        null
       ],
       "appearances": [
         {
@@ -5998,25 +6129,62 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1828",
-      "title": "BIR HAKEIM",
-      "artist": "Cherry Pie",
-      "weeks_on_chart": 1,
-      "peak_rank": 41,
+      "song_id": "s61",
+      "title": "Mi Chico (Jason Derulo x Melody Version)",
+      "artist": "DJ Goja, Jason Derulo & Melody",
+      "weeks_on_chart": 6,
+      "peak_rank": 40,
       "latest_rank": 44,
       "rank_history": [
-        41,
-        50,
+        46,
         44,
-        null,
-        null
+        45,
+        43,
+        41,
+        41,
+        42,
+        40,
+        42,
+        44,
+        45,
+        44
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 44
+        },
+        {
+          "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-29",
-          "rank": 41
+          "chart_date": "2026-10-30",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 44
         }
       ],
       "_synthetic": false
@@ -6031,11 +6199,11 @@
       "rank_history": [
         null,
         null,
-        null,
         47,
         null,
         null,
         45,
+        null,
         null,
         null,
         null,
@@ -6096,62 +6264,105 @@
       "_synthetic": false
     },
     {
-      "song_id": "s61",
-      "title": "Mi Chico (Jason Derulo x Melody Version)",
-      "artist": "DJ Goja, Jason Derulo & Melody",
-      "weeks_on_chart": 6,
-      "peak_rank": 40,
+      "song_id": "s888",
+      "title": "Movin' To The Sun (w/ Imael Angel , Ultra Naté )",
+      "artist": "HUGEL",
+      "weeks_on_chart": 3,
+      "peak_rank": 45,
       "latest_rank": 45,
       "rank_history": [
-        45,
-        46,
-        44,
-        45,
-        43,
-        41,
-        41,
-        42,
-        40,
-        42,
-        44,
+        null,
+        null,
+        null,
+        null,
+        null,
+        50,
+        null,
+        49,
+        null,
+        47,
+        49,
         45
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 43
+          "chart_date": "2026-10-02",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 45
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1781",
+      "title": "Sexy Nana",
+      "artist": "Aya Nakamura & La Rvfleuze",
+      "weeks_on_chart": 6,
+      "peak_rank": 40,
+      "latest_rank": 46,
+      "rank_history": [
+        47,
+        45,
+        44,
+        44,
+        43,
+        43,
+        44,
+        43,
+        45,
+        46,
+        48,
+        46
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 42
         },
         {
           "year": 2026,
           "week": 41,
           "chart_date": "2026-10-11",
-          "rank": 46
+          "rank": 44
         },
         {
           "year": 2026,
           "week": 42,
           "chart_date": "2026-10-17",
-          "rank": 43
+          "rank": 40
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-24",
+          "chart_date": "2026-10-25",
           "rank": 44
         },
         {
           "year": 2026,
           "week": 44,
           "chart_date": "2026-10-30",
-          "rank": 40
+          "rank": 43
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 45
+          "chart_date": "2026-11-03",
+          "rank": 46
         }
       ],
       "_synthetic": false
@@ -6166,7 +6377,6 @@
       "rank_history": [
         null,
         null,
-        null,
         32,
         30,
         35,
@@ -6175,7 +6385,8 @@
         35,
         null,
         49,
-        46
+        46,
+        null
       ],
       "appearances": [
         {
@@ -6213,7 +6424,6 @@
       "peak_rank": 46,
       "latest_rank": 47,
       "rank_history": [
-        null,
         48,
         47,
         46,
@@ -6224,7 +6434,8 @@
         46,
         48,
         50,
-        47
+        47,
+        null
       ],
       "appearances": [
         {
@@ -6292,6 +6503,37 @@
       "_synthetic": false
     },
     {
+      "song_id": "s1828",
+      "title": "BIR HAKEIM",
+      "artist": "Cherry Pie",
+      "weeks_on_chart": 2,
+      "peak_rank": 41,
+      "latest_rank": 47,
+      "rank_history": [
+        41,
+        50,
+        44,
+        null,
+        null,
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-29",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 47
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s19313",
       "title": "RANIA",
       "artist": "Niro",
@@ -6299,12 +6541,12 @@
       "peak_rank": 19,
       "latest_rank": 47,
       "rank_history": [
-        22,
         33,
         22,
         null,
         36,
         47,
+        null,
         null,
         null,
         null,
@@ -6347,6 +6589,7 @@
         47,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -6385,67 +6628,6 @@
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-04",
-          "rank": 48
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s1781",
-      "title": "Sexy Nana",
-      "artist": "Aya Nakamura & La Rvfleuze",
-      "weeks_on_chart": 6,
-      "peak_rank": 40,
-      "latest_rank": 48,
-      "rank_history": [
-        47,
-        47,
-        45,
-        44,
-        44,
-        43,
-        43,
-        44,
-        43,
-        45,
-        46,
-        48
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 44
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 40
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 44
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 43
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
           "rank": 48
         }
       ],
@@ -6517,11 +6699,10 @@
       "song_id": "s18507",
       "title": "Where Is Gone?",
       "artist": "Fontaines D.C. & ROSALÍA",
-      "weeks_on_chart": 3,
+      "weeks_on_chart": 4,
       "peak_rank": 22,
       "latest_rank": 48,
       "rank_history": [
-        29,
         28,
         33,
         43,
@@ -6532,7 +6713,8 @@
         45,
         47,
         48,
-        null
+        null,
+        48
       ],
       "appearances": [
         {
@@ -6552,6 +6734,12 @@
           "week": 44,
           "chart_date": "2026-10-29",
           "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 48
         }
       ],
       "_synthetic": false
@@ -6638,9 +6826,9 @@
       "peak_rank": 2,
       "latest_rank": 48,
       "rank_history": [
-        40,
         39,
         48,
+        null,
         null,
         null,
         null,
@@ -6788,9 +6976,9 @@
       "rank_history": [
         null,
         null,
-        null,
         42,
         49,
+        null,
         null,
         null,
         null,
@@ -6945,11 +7133,11 @@
       "_synthetic": false
     },
     {
-      "song_id": "s888",
-      "title": "Movin' To The Sun (w/ Imael Angel , Ultra Naté )",
-      "artist": "HUGEL",
-      "weeks_on_chart": 3,
-      "peak_rank": 46,
+      "song_id": "s780",
+      "title": "Lush Life",
+      "artist": "Zara Larsson",
+      "weeks_on_chart": 2,
+      "peak_rank": 43,
       "latest_rank": 49,
       "rank_history": [
         null,
@@ -6958,30 +7146,24 @@
         null,
         null,
         null,
-        50,
         null,
-        49,
         null,
-        47,
+        null,
+        null,
+        null,
         49
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 46
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 47
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 43
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
+          "chart_date": "2026-11-03",
           "rank": 49
         }
       ],
@@ -6995,7 +7177,6 @@
       "peak_rank": 12,
       "latest_rank": 50,
       "rank_history": [
-        33,
         31,
         28,
         31,
@@ -7006,7 +7187,8 @@
         null,
         39,
         null,
-        50
+        50,
+        null
       ],
       "appearances": [
         {
@@ -7173,10 +7355,10 @@
       "peak_rank": 4,
       "latest_rank": 50,
       "rank_history": [
-        38,
         42,
         37,
         50,
+        null,
         null,
         null,
         null,
@@ -7298,14 +7480,15 @@
       "song_id": "s1855",
       "title": "sous influence",
       "artist": "Eddy de Pretto",
-      "weeks_on_chart": 1,
+      "weeks_on_chart": 2,
       "peak_rank": 48,
       "latest_rank": 50,
       "rank_history": [
         48,
         50,
         null,
-        null
+        null,
+        50
       ],
       "appearances": [
         {
@@ -7313,6 +7496,12 @@
           "week": 44,
           "chart_date": "2026-10-30",
           "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 50
         }
       ],
       "_synthetic": false
@@ -7327,12 +7516,12 @@
       "rank_history": [
         50,
         50,
-        50,
         null,
         null,
         50,
         49,
         50,
+        null,
         null,
         null,
         null,
