@@ -5,7 +5,7 @@
   "manifest": {
     "_synthetic": false,
     "_label": "Live PT manifest from SQLite",
-    "generated_at": "2026-11-09T07:46:40+00:00",
+    "generated_at": "2026-11-10T08:21:29+00:00",
     "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
     "gate": "LIVE_SQLITE",
     "country": "PT",
@@ -49,13 +49,14 @@
       "2026-11-06",
       "2026-11-07",
       "2026-11-08",
-      "2026-11-09"
+      "2026-11-09",
+      "2026-11-10"
     ],
     "latest": {
       "year": 2026,
       "week": 46,
-      "chart_date": "2026-11-09",
-      "hero_song_id": "s26008"
+      "chart_date": "2026-11-10",
+      "hero_song_id": "s13215"
     },
     "blend_formula": {
       "name": "avg_normalized_ranks",
@@ -72,13 +73,13 @@
   },
   "latest_week": {
     "_synthetic": false,
-    "_label": "Live PT chart from SQLite (2026-11-09)",
+    "_label": "Live PT chart from SQLite (2026-11-10)",
     "country": "PT",
     "week": 46,
     "year": 2026,
     "week_label": "Week 46",
-    "chart_date": "2026-11-09",
-    "chart_date_display": "9.11.2026",
+    "chart_date": "2026-11-10",
+    "chart_date_display": "10.11.2026",
     "sources": [
       "apple",
       "shazam",
@@ -96,11 +97,11 @@
         "song_id": "s167",
         "title": "stupid song",
         "artist": "Olivia Rodrigo",
-        "blended_score": 0.383333,
+        "blended_score": 0.336667,
         "source_ranks": {
-          "apple": 36,
+          "apple": 35,
           "shazam": 9,
-          "kworb": 70
+          "kworb": 57
         },
         "movement": 0,
         "is_new": false,
@@ -108,7 +109,6 @@
         "weeks_on_chart": 7,
         "peak_rank": 1,
         "rank_history": [
-          2,
           3,
           4,
           4,
@@ -116,6 +116,7 @@
           3,
           4,
           2,
+          1,
           1,
           1,
           1,
@@ -128,66 +129,26 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": 27,
+        "apple_shazam_gap": 26,
         "_synthetic": false
       },
       {
         "rank": 2,
-        "song_id": "s14168",
-        "title": "Isaltino",
-        "artist": "Plutónio",
-        "blended_score": 0.396667,
-        "source_ranks": {
-          "apple": 1,
-          "shazam": 17,
-          "kworb": null
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 2,
-        "rank_history": [
-          14,
-          14,
-          13,
-          12,
-          12,
-          13,
-          13,
-          13,
-          10,
-          4,
-          3,
-          2
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 2.667,
-        "apple_shazam_gap": -16,
-        "_synthetic": false
-      },
-      {
-        "rank": 3,
         "song_id": "s639",
         "title": "Stop The Wedding!",
         "artist": "Ashe",
-        "blended_score": 0.406667,
+        "blended_score": 0.366667,
         "source_ranks": {
-          "apple": 34,
+          "apple": 29,
           "shazam": 28,
-          "kworb": 60
+          "kworb": 53
         },
-        "movement": -1,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 2,
         "rank_history": [
-          10,
           5,
           5,
           8,
@@ -198,6 +159,47 @@
           5,
           5,
           2,
+          3,
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 1.0,
+        "apple_shazam_gap": 1,
+        "_synthetic": false
+      },
+      {
+        "rank": 3,
+        "song_id": "s13215",
+        "title": "Shotta's.",
+        "artist": "Season 25",
+        "blended_score": 0.376667,
+        "source_ranks": {
+          "apple": 38,
+          "shazam": 5,
+          "kworb": 70
+        },
+        "movement": 16,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 3,
+        "rank_history": [
+          null,
+          24,
+          null,
+          33,
+          24,
+          null,
+          null,
+          null,
+          null,
+          null,
+          19,
           3
         ],
         "source_overlap": 3,
@@ -206,22 +208,101 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": 6,
+        "rise_velocity": null,
+        "apple_shazam_gap": 33,
         "_synthetic": false
       },
       {
         "rank": 4,
+        "song_id": "s14168",
+        "title": "Isaltino",
+        "artist": "Plutónio",
+        "blended_score": 0.396667,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 17,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 2,
+        "rank_history": [
+          14,
+          13,
+          12,
+          12,
+          13,
+          13,
+          13,
+          10,
+          4,
+          3,
+          2,
+          4
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -16,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
+        "song_id": "s9867",
+        "title": "PEGA OU LARGA",
+        "artist": "Chico da Tina",
+        "blended_score": 0.406667,
+        "source_ranks": {
+          "apple": 33,
+          "shazam": 52,
+          "kworb": 37
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 1,
+        "rank_history": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          3,
+          2,
+          5,
+          5,
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": -19,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
         "song_id": "s19278",
         "title": "Housewife",
         "artist": "Tate McRae",
-        "blended_score": 0.423333,
+        "blended_score": 0.416667,
         "source_ranks": {
           "apple": 25,
-          "shazam": 73,
+          "shazam": 71,
           "kworb": 29
         },
-        "movement": 0,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 5,
@@ -233,131 +314,12 @@
           1,
           1,
           1,
-          1,
           3,
           2,
           3,
           4,
-          4
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -48,
-        "_synthetic": false
-      },
-      {
-        "rank": 5,
-        "song_id": "s9867",
-        "title": "PEGA OU LARGA",
-        "artist": "Chico da Tina",
-        "blended_score": 0.426667,
-        "source_ranks": {
-          "apple": 32,
-          "shazam": 56,
-          "kworb": 40
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 1,
-        "rank_history": [
           4,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          1,
-          3,
-          2,
-          5,
-          5
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -24,
-        "_synthetic": false
-      },
-      {
-        "rank": 6,
-        "song_id": "s5",
-        "title": "BbY WOW",
-        "artist": "KAROL G, Judeline & rusowsky",
-        "blended_score": 0.43,
-        "source_ranks": {
-          "apple": 27,
-          "shazam": 1,
-          "kworb": null
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 6,
-        "rank_history": [
-          11,
-          11,
-          11,
-          10,
-          9,
-          10,
-          11,
-          11,
-          12,
-          8,
-          7,
           6
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": 26,
-        "_synthetic": false
-      },
-      {
-        "rank": 7,
-        "song_id": "s9883",
-        "title": "ON EST LÀ (w/ Wet Bed Gang )",
-        "artist": "Mizzy Miles",
-        "blended_score": 0.44,
-        "source_ranks": {
-          "apple": 41,
-          "shazam": 41,
-          "kworb": 50
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 4,
-        "rank_history": [
-          9,
-          10,
-          9,
-          9,
-          10,
-          5,
-          6,
-          6,
-          4,
-          7,
-          6,
-          7
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -366,67 +328,26 @@
           "kworb"
         ],
         "rise_velocity": -1.0,
-        "apple_shazam_gap": 0,
+        "apple_shazam_gap": -46,
         "_synthetic": false
       },
       {
-        "rank": 8,
-        "song_id": "s47",
-        "title": "Nicole Kidman",
-        "artist": "ADÉLA",
-        "blended_score": 0.46,
-        "source_ranks": {
-          "apple": 30,
-          "shazam": 50,
-          "kworb": 58
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 1,
-        "rank_history": [
-          3,
-          4,
-          3,
-          3,
-          3,
-          4,
-          3,
-          4,
-          6,
-          6,
-          8,
-          8
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -20,
-        "_synthetic": false
-      },
-      {
-        "rank": 9,
+        "rank": 7,
         "song_id": "s1",
         "title": "Great Expectation",
         "artist": "SIENNA SPIRO",
-        "blended_score": 0.463333,
+        "blended_score": 0.423333,
         "source_ranks": {
           "apple": 40,
           "shazam": 3,
-          "kworb": 96
+          "kworb": 84
         },
-        "movement": 1,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 5,
         "rank_history": [
-          5,
           6,
           10,
           14,
@@ -437,6 +358,86 @@
           8,
           11,
           10,
+          9,
+          7
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": 37,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
+        "song_id": "s5",
+        "title": "BbY WOW",
+        "artist": "KAROL G, Judeline & rusowsky",
+        "blended_score": 0.43,
+        "source_ranks": {
+          "apple": 27,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 6,
+        "rank_history": [
+          11,
+          11,
+          10,
+          9,
+          10,
+          11,
+          11,
+          12,
+          8,
+          7,
+          6,
+          8
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 26,
+        "_synthetic": false
+      },
+      {
+        "rank": 9,
+        "song_id": "s9883",
+        "title": "ON EST LÀ (w/ Wet Bed Gang )",
+        "artist": "Mizzy Miles",
+        "blended_score": 0.44,
+        "source_ranks": {
+          "apple": 42,
+          "shazam": 40,
+          "kworb": 50
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 4,
+        "rank_history": [
+          10,
+          9,
+          9,
+          10,
+          5,
+          6,
+          6,
+          4,
+          7,
+          6,
+          7,
           9
         ],
         "source_overlap": 3,
@@ -445,8 +446,8 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": 37,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 2,
         "_synthetic": false
       },
       {
@@ -460,13 +461,12 @@
           "shazam": 10,
           "kworb": null
         },
-        "movement": 1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 10,
         "rank_history": [
-          13,
           12,
           12,
           11,
@@ -477,6 +477,7 @@
           14,
           12,
           11,
+          10,
           10
         ],
         "source_overlap": 2,
@@ -484,68 +485,27 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": 1.333,
+        "rise_velocity": 0.667,
         "apple_shazam_gap": 18,
         "_synthetic": false
       },
       {
         "rank": 11,
-        "song_id": "s9869",
-        "title": "VÍCIOS",
-        "artist": "Chico da Tina",
-        "blended_score": 0.47,
-        "source_ranks": {
-          "apple": 71,
-          "shazam": 37,
-          "kworb": 33
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 1,
-        "rank_history": [
-          7,
-          8,
-          6,
-          6,
-          4,
-          7,
-          10,
-          9,
-          9,
-          13,
-          9,
-          11
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": 34,
-        "_synthetic": false
-      },
-      {
-        "rank": 12,
         "song_id": "s9866",
         "title": "C'est La Vie (w/ Plutonio )",
         "artist": "Richie Campbell",
         "blended_score": 0.473333,
         "source_ranks": {
-          "apple": 33,
-          "shazam": 81,
+          "apple": 34,
+          "shazam": 80,
           "kworb": 28
         },
-        "movement": 0,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 3,
         "rank_history": [
-          6,
           7,
           7,
           5,
@@ -556,6 +516,47 @@
           7,
           9,
           12,
+          12,
+          11
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -46,
+        "_synthetic": false
+      },
+      {
+        "rank": 12,
+        "song_id": "s9869",
+        "title": "VÍCIOS",
+        "artist": "Chico da Tina",
+        "blended_score": 0.483333,
+        "source_ranks": {
+          "apple": 67,
+          "shazam": 43,
+          "kworb": 35
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 1,
+        "rank_history": [
+          8,
+          6,
+          6,
+          4,
+          7,
+          10,
+          9,
+          9,
+          13,
+          9,
+          11,
           12
         ],
         "source_overlap": 3,
@@ -564,22 +565,134 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": -48,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 24,
         "_synthetic": false
       },
       {
         "rank": 13,
+        "song_id": "s47",
+        "title": "Nicole Kidman",
+        "artist": "ADÉLA",
+        "blended_score": 0.496667,
+        "source_ranks": {
+          "apple": 31,
+          "shazam": 60,
+          "kworb": 58
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 1,
+        "rank_history": [
+          4,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          6,
+          6,
+          8,
+          8,
+          13
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": -29,
+        "_synthetic": false
+      },
+      {
+        "rank": 14,
+        "song_id": "s26005",
+        "title": "CR7",
+        "artist": "Plutónio",
+        "blended_score": 0.5,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": 46,
+          "kworb": null
+        },
+        "movement": 6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 14,
+        "rank_history": [
+          33,
+          28,
+          22,
+          20,
+          14
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 4.667,
+        "apple_shazam_gap": -43,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
+        "song_id": "s9865",
+        "title": "25 DE ABRIL (w/ Plutonio )",
+        "artist": "LON3R JOHNY",
+        "blended_score": 0.503333,
+        "source_ranks": {
+          "apple": 36,
+          "shazam": 88,
+          "kworb": 27
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 3,
+        "rank_history": [
+          9,
+          8,
+          7,
+          6,
+          9,
+          9,
+          10,
+          11,
+          14,
+          17,
+          16,
+          15
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -52,
+        "_synthetic": false
+      },
+      {
+        "rank": 16,
         "song_id": "s24290",
         "title": "Graças a Deus",
         "artist": "Plutónio",
-        "blended_score": 0.486667,
+        "blended_score": 0.51,
         "source_ranks": {
-          "apple": 10,
-          "shazam": 35,
+          "apple": 11,
+          "shazam": 41,
           "kworb": null
         },
-        "movement": 0,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 3,
@@ -594,35 +707,35 @@
           13,
           10,
           13,
-          13
+          13,
+          16
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -25,
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": -30,
         "_synthetic": false
       },
       {
-        "rank": 14,
+        "rank": 17,
         "song_id": "s16",
         "title": "Movin' To The Sun",
         "artist": "HUGEL, Imael Angel & Ultra Naté",
-        "blended_score": 0.5,
+        "blended_score": 0.523333,
         "source_ranks": {
-          "apple": 47,
+          "apple": 54,
           "shazam": 2,
           "kworb": null
         },
-        "movement": 0,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 10,
         "rank_history": [
-          17,
           17,
           16,
           16,
@@ -633,19 +746,20 @@
           15,
           15,
           14,
-          14
+          14,
+          17
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 45,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 52,
         "_synthetic": false
       },
       {
-        "rank": 15,
+        "rank": 18,
         "song_id": "s1277",
         "title": "Bonito, Bonito",
         "artist": "Thiago Navarro Music",
@@ -655,14 +769,13 @@
           "shazam": 19,
           "kworb": null
         },
-        "movement": 1,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 7,
         "rank_history": [
           15,
-          15,
           14,
           13,
           14,
@@ -672,118 +785,6 @@
           16,
           16,
           16,
-          15
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 18,
-        "_synthetic": false
-      },
-      {
-        "rank": 16,
-        "song_id": "s9865",
-        "title": "25 DE ABRIL (w/ Plutonio )",
-        "artist": "LON3R JOHNY",
-        "blended_score": 0.523333,
-        "source_ranks": {
-          "apple": 35,
-          "shazam": 95,
-          "kworb": 27
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 3,
-        "rank_history": [
-          8,
-          9,
-          8,
-          7,
-          6,
-          9,
-          9,
-          10,
-          11,
-          14,
-          17,
-          16
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": -60,
-        "_synthetic": false
-      },
-      {
-        "rank": 17,
-        "song_id": "s25423",
-        "title": "Sicário",
-        "artist": "Plutónio",
-        "blended_score": 0.533333,
-        "source_ranks": {
-          "apple": 8,
-          "shazam": 51,
-          "kworb": null
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 17,
-        "rank_history": [
-          33,
-          31,
-          32,
-          null,
-          null,
-          20,
-          17
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": -43,
-        "_synthetic": false
-      },
-      {
-        "rank": 18,
-        "song_id": "s18",
-        "title": "Jamaican (Bam Bam)",
-        "artist": "HUGEL & SOLTO (FR)",
-        "blended_score": 0.536667,
-        "source_ranks": {
-          "apple": 55,
-          "shazam": 5,
-          "kworb": null
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 9,
-        "rank_history": [
-          16,
-          16,
-          15,
-          15,
-          13,
-          16,
-          17,
-          19,
-          17,
-          17,
           15,
           18
         ],
@@ -792,70 +793,66 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": 50,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 18,
         "_synthetic": false
       },
       {
         "rank": 19,
-        "song_id": "s13215",
-        "title": "Shotta's.",
-        "artist": "Season 25",
-        "blended_score": 0.546667,
-        "source_ranks": {
-          "apple": 43,
-          "shazam": 6,
-          "kworb": 115
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 4,
-        "peak_rank": 19,
-        "rank_history": [
-          null,
-          null,
-          24,
-          null,
-          33,
-          24,
-          null,
-          null,
-          null,
-          null,
-          null,
-          19
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": 37,
-        "_synthetic": false
-      },
-      {
-        "rank": 20,
-        "song_id": "s26005",
-        "title": "CR7",
+        "song_id": "s26008",
+        "title": "Água Fria",
         "artist": "Plutónio",
-        "blended_score": 0.556667,
+        "blended_score": 0.53,
         "source_ranks": {
-          "apple": 2,
-          "shazam": 64,
+          "apple": 4,
+          "shazam": 54,
           "kworb": null
         },
         "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
-        "peak_rank": 20,
+        "peak_rank": 19,
+        "rank_history": [
+          39,
+          35,
+          50,
+          21,
+          19
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 5.333,
+        "apple_shazam_gap": -50,
+        "_synthetic": false
+      },
+      {
+        "rank": 20,
+        "song_id": "s25423",
+        "title": "Sicário",
+        "artist": "Plutónio",
+        "blended_score": 0.553333,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 57,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 17,
         "rank_history": [
           33,
-          28,
-          22,
+          31,
+          32,
+          null,
+          null,
+          20,
+          17,
           20
         ],
         "source_overlap": 2,
@@ -863,69 +860,69 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": 4.333,
-        "apple_shazam_gap": -62,
+        "rise_velocity": null,
+        "apple_shazam_gap": -49,
         "_synthetic": false
       },
       {
         "rank": 21,
-        "song_id": "s26008",
-        "title": "Água Fria",
-        "artist": "Plutónio",
-        "blended_score": 0.59,
+        "song_id": "s9448",
+        "title": "Coming Up Roses",
+        "artist": "Harry Styles",
+        "blended_score": 0.556667,
         "source_ranks": {
-          "apple": 4,
-          "shazam": 72,
-          "kworb": null
+          "apple": 56,
+          "shazam": 13,
+          "kworb": 98
         },
-        "movement": 29,
+        "movement": 14,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 21,
+        "weeks_on_chart": 3,
+        "peak_rank": 18,
         "rank_history": [
-          39,
+          23,
+          27,
+          null,
+          21,
+          26,
+          24,
+          23,
+          23,
+          23,
+          24,
           35,
-          50,
           21
         ],
-        "source_overlap": 2,
+        "source_overlap": 3,
         "sources_present": [
           "apple",
-          "shazam"
+          "shazam",
+          "kworb"
         ],
-        "rise_velocity": 6.0,
-        "apple_shazam_gap": -68,
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": 43,
         "_synthetic": false
       },
       {
         "rank": 22,
-        "song_id": "s2370",
-        "title": "Mega Hair (Ao Vivo)",
-        "artist": "Netto Brito & Luan Pereira",
-        "blended_score": 0.593333,
+        "song_id": "s26315",
+        "title": "BDSM",
+        "artist": "Plutónio",
+        "blended_score": 0.566667,
         "source_ranks": {
-          "apple": 29,
-          "shazam": 48,
+          "apple": 14,
+          "shazam": 55,
           "kworb": null
         },
-        "movement": -4,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 17,
+        "weeks_on_chart": 2,
+        "peak_rank": 22,
         "rank_history": [
-          19,
-          18,
-          17,
-          17,
-          17,
-          17,
-          18,
-          18,
-          20,
-          18,
-          18,
+          23,
+          23,
           22
         ],
         "source_overlap": 2,
@@ -933,28 +930,38 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -19,
+        "rise_velocity": 0.5,
+        "apple_shazam_gap": -41,
         "_synthetic": false
       },
       {
         "rank": 23,
-        "song_id": "s26315",
-        "title": "BDSM",
-        "artist": "Plutónio",
-        "blended_score": 0.596667,
+        "song_id": "s18",
+        "title": "Jamaican (Bam Bam)",
+        "artist": "HUGEL & SOLTO (FR)",
+        "blended_score": 0.57,
         "source_ranks": {
-          "apple": 12,
-          "shazam": 66,
+          "apple": 64,
+          "shazam": 6,
           "kworb": null
         },
-        "movement": 0,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 23,
+        "weeks_on_chart": 7,
+        "peak_rank": 9,
         "rank_history": [
-          23,
+          16,
+          15,
+          15,
+          13,
+          16,
+          17,
+          19,
+          17,
+          17,
+          15,
+          18,
           23
         ],
         "source_overlap": 2,
@@ -962,67 +969,77 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -54,
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": 58,
         "_synthetic": false
       },
       {
         "rank": 24,
-        "song_id": "s26992",
-        "title": "MONTANHA RUSSA (w/ Sam The Kid , XEG , Regula , Valete )",
-        "artist": "MAIS PESADOS DA CAPITAL",
-        "blended_score": 0.596667,
-        "source_ranks": {
-          "apple": 50,
-          "shazam": 43,
-          "kworb": 86
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 24,
-        "rank_history": [
-          24
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": 7,
-        "_synthetic": false
-      },
-      {
-        "rank": 25,
         "song_id": "s93",
         "title": "Raindance",
         "artist": "Dave & Tems",
-        "blended_score": 0.606667,
+        "blended_score": 0.596667,
         "source_ranks": {
-          "apple": 48,
-          "shazam": 33,
+          "apple": 46,
+          "shazam": 32,
           "kworb": null
         },
-        "movement": -6,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 13,
         "rank_history": [
+          19,
+          19,
+          21,
+          19,
+          20,
+          21,
+          20,
+          21,
+          19,
+          19,
+          25,
+          24
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": 14,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
+        "song_id": "s2370",
+        "title": "Mega Hair (Ao Vivo)",
+        "artist": "Netto Brito & Luan Pereira",
+        "blended_score": 0.6,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": 49,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 17,
+        "rank_history": [
+          18,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18,
+          20,
+          18,
+          18,
           22,
-          19,
-          19,
-          21,
-          19,
-          20,
-          21,
-          20,
-          21,
-          19,
-          19,
           25
         ],
         "source_overlap": 2,
@@ -1030,68 +1047,27 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": 15,
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": -19,
         "_synthetic": false
       },
       {
         "rank": 26,
-        "song_id": "s9896",
-        "title": "Chuva De Amor",
-        "artist": "Calema",
-        "blended_score": 0.646667,
-        "source_ranks": {
-          "apple": 56,
-          "shazam": 67,
-          "kworb": 71
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 20,
-        "rank_history": [
-          null,
-          43,
-          34,
-          31,
-          null,
-          29,
-          20,
-          22,
-          24,
-          21,
-          25,
-          26
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -11,
-        "_synthetic": false
-      },
-      {
-        "rank": 27,
         "song_id": "s322",
         "title": "the cure",
         "artist": "Olivia Rodrigo",
-        "blended_score": 0.666667,
+        "blended_score": 0.623333,
         "source_ranks": {
-          "apple": 31,
+          "apple": 32,
           "shazam": null,
-          "kworb": 68
+          "kworb": 54
         },
-        "movement": 2,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 16,
         "rank_history": [
-          23,
           21,
           21,
           25,
@@ -1102,49 +1078,12 @@
           22,
           25,
           29,
-          27
+          27,
+          26
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 28,
-        "song_id": "s14916",
-        "title": "Isaltino",
-        "artist": "Plutonio",
-        "blended_score": 0.676667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 1
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 27,
-        "rank_history": [
-          30,
-          32,
-          30,
-          30,
-          35,
-          30,
-          28,
-          29,
-          27,
-          37,
-          30,
-          28
-        ],
-        "source_overlap": 1,
-        "sources_present": [
           "kworb"
         ],
         "rise_velocity": -0.333,
@@ -1152,23 +1091,22 @@
         "_synthetic": false
       },
       {
-        "rank": 29,
+        "rank": 27,
         "song_id": "s161",
         "title": "Ain't In LA",
         "artist": "ADÉLA",
-        "blended_score": 0.676667,
+        "blended_score": 0.626667,
         "source_ranks": {
           "apple": 39,
-          "shazam": 88,
-          "kworb": 76
+          "shazam": 84,
+          "kworb": 65
         },
-        "movement": -3,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 5,
         "rank_history": [
-          12,
           13,
           18,
           18,
@@ -1179,7 +1117,8 @@
           18,
           20,
           26,
-          29
+          29,
+          27
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -1187,22 +1126,52 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -3.667,
-        "apple_shazam_gap": -49,
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": -45,
         "_synthetic": false
       },
       {
-        "rank": 30,
+        "rank": 28,
+        "song_id": "s26992",
+        "title": "MONTANHA RUSSA (w/ Sam The Kid , XEG , Regula , Valete )",
+        "artist": "MAIS PESADOS DA CAPITAL",
+        "blended_score": 0.646667,
+        "source_ranks": {
+          "apple": 41,
+          "shazam": 36,
+          "kworb": 117
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 24,
+        "rank_history": [
+          24,
+          28
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -4.0,
+        "apple_shazam_gap": 5,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
         "song_id": "s26607",
         "title": "CR7",
         "artist": "Plutonio",
-        "blended_score": 0.68,
+        "blended_score": 0.676667,
         "source_ranks": {
           "apple": null,
           "shazam": null,
-          "kworb": 2
+          "kworb": 1
         },
-        "movement": -3,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -1210,18 +1179,96 @@
         "rank_history": [
           24,
           27,
+          30,
+          29
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 30,
+        "song_id": "s14916",
+        "title": "Isaltino",
+        "artist": "Plutonio",
+        "blended_score": 0.68,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 2
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 27,
+        "rank_history": [
+          32,
+          30,
+          30,
+          35,
+          30,
+          28,
+          29,
+          27,
+          37,
+          30,
+          28,
           30
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -3.0,
+        "rise_velocity": 2.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 31,
+        "song_id": "s29",
+        "title": "Self Aware",
+        "artist": "Temper City",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 15,
+          "kworb": 89
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 7,
+        "peak_rank": 14,
+        "rank_history": [
+          20,
+          20,
+          22,
+          25,
+          22,
+          23,
+          24,
+          19,
+          26,
+          48,
+          null,
+          31
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 32,
         "song_id": "s24783",
         "title": "Graças a Deus",
         "artist": "Plutonio",
@@ -1231,7 +1278,7 @@
           "shazam": null,
           "kworb": 3
         },
-        "movement": -3,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 3,
@@ -1245,18 +1292,19 @@
           29,
           27,
           28,
-          31
+          31,
+          32
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -0.667,
+        "rise_velocity": -1.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 32,
+        "rank": 33,
         "song_id": "s103",
         "title": "Rise Slow",
         "artist": "Kimo Sounds",
@@ -1266,13 +1314,12 @@
           "shazam": 4,
           "kworb": null
         },
-        "movement": -11,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 18,
         "rank_history": [
-          33,
           31,
           29,
           23,
@@ -1283,18 +1330,19 @@
           31,
           22,
           21,
-          32
+          32,
+          33
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": -0.333,
+        "rise_velocity": -3.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 33,
+        "rank": 34,
         "song_id": "s25736",
         "title": "Sicário",
         "artist": "Plutonio",
@@ -1315,7 +1363,8 @@
           32,
           33,
           32,
-          33
+          33,
+          34
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1326,9 +1375,9 @@
         "_synthetic": false
       },
       {
-        "rank": 34,
-        "song_id": "s26609",
-        "title": "Veni, Vidi, Vici",
+        "rank": 35,
+        "song_id": "s26608",
+        "title": "Eu Próprio Contra Mim",
         "artist": "Plutonio",
         "blended_score": 0.69,
         "source_ranks": {
@@ -1336,62 +1385,23 @@
           "shazam": null,
           "kworb": 5
         },
-        "movement": 0,
+        "movement": 5,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
-        "peak_rank": 32,
+        "peak_rank": 30,
         "rank_history": [
-          32,
-          34,
-          34
+          30,
+          36,
+          40,
+          35
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": -1.667,
         "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 35,
-        "song_id": "s9448",
-        "title": "Coming Up Roses",
-        "artist": "Harry Styles",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": 53,
-          "shazam": 13,
-          "kworb": 142
-        },
-        "movement": -11,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 18,
-        "rank_history": [
-          18,
-          23,
-          27,
-          null,
-          21,
-          26,
-          24,
-          23,
-          23,
-          23,
-          24,
-          35
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -4.0,
-        "apple_shazam_gap": 40,
         "_synthetic": false
       },
       {
@@ -1405,7 +1415,7 @@
           "shazam": null,
           "kworb": null
         },
-        "movement": 1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -1414,6 +1424,7 @@
           38,
           38,
           37,
+          36,
           36
         ],
         "source_overlap": 1,
@@ -1426,8 +1437,8 @@
       },
       {
         "rank": 37,
-        "song_id": "s26613",
-        "title": "Água Fria",
+        "song_id": "s26609",
+        "title": "Veni, Vidi, Vici",
         "artist": "Plutonio",
         "blended_score": 0.693333,
         "source_ranks": {
@@ -1435,21 +1446,22 @@
           "shazam": null,
           "kworb": 6
         },
-        "movement": 1,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
-        "peak_rank": 37,
+        "peak_rank": 32,
         "rank_history": [
-          46,
-          38,
+          32,
+          34,
+          34,
           37
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 4.5,
+        "rise_velocity": -1.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1464,13 +1476,12 @@
           "shazam": 7,
           "kworb": null
         },
-        "movement": 3,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 30,
         "rank_history": [
-          40,
           41,
           41,
           44,
@@ -1481,13 +1492,14 @@
           40,
           39,
           41,
+          38,
           38
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 0.667,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1511,20 +1523,21 @@
           45,
           40,
           39,
+          39,
           39
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": 2.0,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 40,
-        "song_id": "s26608",
-        "title": "Eu Próprio Contra Mim",
+        "song_id": "s26613",
+        "title": "Água Fria",
         "artist": "Plutonio",
         "blended_score": 0.696667,
         "source_ranks": {
@@ -1532,21 +1545,22 @@
           "shazam": null,
           "kworb": 7
         },
-        "movement": -4,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
-        "peak_rank": 30,
+        "peak_rank": 37,
         "rank_history": [
-          30,
-          36,
+          46,
+          38,
+          37,
           40
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -5.0,
+        "rise_velocity": 2.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1561,19 +1575,20 @@
           "shazam": 8,
           "kworb": null
         },
-        "movement": null,
-        "is_new": true,
+        "movement": 0,
+        "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 41,
         "rank_history": [
+          41,
           41
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": null,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1588,7 +1603,7 @@
           "shazam": null,
           "kworb": 8
         },
-        "movement": -2,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -1596,13 +1611,14 @@
         "rank_history": [
           47,
           40,
+          42,
           42
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 2.5,
+        "rise_velocity": 1.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1617,7 +1633,7 @@
           "shazam": null,
           "kworb": null
         },
-        "movement": -8,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -1626,20 +1642,53 @@
           36,
           34,
           35,
+          43,
           43
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": -2.333,
+        "rise_velocity": -3.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 44,
-        "song_id": "s26612",
-        "title": "Cavalo De Troia",
+        "song_id": "s26004",
+        "title": "Veni, Vidi, Vici",
+        "artist": "Plutónio",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": 108,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 2,
+        "peak_rank": 29,
+        "rank_history": [
+          35,
+          29,
+          31,
+          null,
+          44
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -5.0,
+        "apple_shazam_gap": -106,
+        "_synthetic": false
+      },
+      {
+        "rank": 45,
+        "song_id": "s26611",
+        "title": "Sexto Sentido",
         "artist": "Plutonio",
         "blended_score": 0.703333,
         "source_ranks": {
@@ -1651,24 +1700,56 @@
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
-        "peak_rank": 43,
+        "peak_rank": 41,
         "rank_history": [
-          43,
-          44,
-          44
+          41,
+          null,
+          45,
+          45
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -0.5,
+        "rise_velocity": -1.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 45,
-        "song_id": "s26611",
-        "title": "Sexto Sentido",
+        "rank": 46,
+        "song_id": "s26007",
+        "title": "Cavalo De Troia",
+        "artist": "Plutónio",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": 10,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 42,
+        "rank_history": [
+          42,
+          45,
+          46,
+          48,
+          46
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 47,
+        "song_id": "s26610",
+        "title": "Páginas",
         "artist": "Plutonio",
         "blended_score": 0.706667,
         "source_ranks": {
@@ -1680,61 +1761,23 @@
         "is_new": false,
         "is_reentry": true,
         "weeks_on_chart": 2,
-        "peak_rank": 41,
+        "peak_rank": 36,
         "rank_history": [
-          41,
+          36,
+          42,
           null,
-          45
+          47
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -2.0,
+        "rise_velocity": -3.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 46,
-        "song_id": "s52",
-        "title": "Just Give Me a Reason (w/ Nate Ruess )",
-        "artist": "P!nk",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 39,
-          "kworb": 73
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 4,
-        "peak_rank": 25,
-        "rank_history": [
-          27,
-          25,
-          26,
-          26,
-          31,
-          28,
-          27,
-          30,
-          49,
-          null,
-          null,
-          46
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 47,
+        "rank": 48,
         "song_id": "s2369",
         "title": "Modern Love",
         "artist": "David Bowie",
@@ -1744,49 +1787,20 @@
           "shazam": 11,
           "kworb": null
         },
-        "movement": null,
-        "is_new": true,
+        "movement": -1,
+        "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 47,
         "rank_history": [
-          47
+          47,
+          48
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 48,
-        "song_id": "s26007",
-        "title": "Cavalo De Troia",
-        "artist": "Plutónio",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": 11,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 42,
-        "rank_history": [
-          42,
-          45,
-          46,
-          48
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": -2.0,
+        "rise_velocity": -1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1801,7 +1815,7 @@
           "shazam": null,
           "kworb": 11
         },
-        "movement": -2,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -1809,6 +1823,7 @@
         "rank_history": [
           49,
           47,
+          49,
           49
         ],
         "source_overlap": 1,
@@ -1821,167 +1836,150 @@
       },
       {
         "rank": 50,
-        "song_id": "s26326",
-        "title": "O Amor a Portugal (Cera una volta il West)",
-        "artist": "Ennio Morricone & Dulce Pontes",
+        "song_id": "s26313",
+        "title": "Vida Loka",
+        "artist": "Plutónio",
         "blended_score": 0.713333,
         "source_ranks": {
-          "apple": null,
-          "shazam": 12,
+          "apple": 12,
+          "shazam": null,
           "kworb": null
         },
-        "movement": -7,
-        "is_new": false,
+        "movement": null,
+        "is_new": true,
         "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 43,
+        "weeks_on_chart": 1,
+        "peak_rank": 50,
         "rank_history": [
-          43,
           50
         ],
         "source_overlap": 1,
         "sources_present": [
-          "shazam"
+          "apple"
         ],
-        "rise_velocity": -7.0,
+        "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
       }
     ]
   },
   "hero": {
-    "rank": 21,
-    "song_id": "s26008",
-    "title": "Água Fria",
-    "artist": "Plutónio",
-    "blended_score": 0.59,
+    "rank": 3,
+    "song_id": "s13215",
+    "title": "Shotta's.",
+    "artist": "Season 25",
+    "blended_score": 0.376667,
     "source_ranks": {
-      "apple": 4,
-      "shazam": 72,
-      "kworb": null
+      "apple": 38,
+      "shazam": 5,
+      "kworb": 70
     },
-    "movement": 29,
+    "movement": 16,
     "is_new": false,
     "is_reentry": false,
-    "weeks_on_chart": 2,
-    "peak_rank": 21,
+    "weeks_on_chart": 4,
+    "peak_rank": 3,
     "rank_history": [
-      39,
-      35,
-      50,
-      21
+      null,
+      24,
+      null,
+      33,
+      24,
+      null,
+      null,
+      null,
+      null,
+      null,
+      19,
+      3
     ],
-    "source_overlap": 2,
+    "source_overlap": 3,
     "sources_present": [
       "apple",
-      "shazam"
+      "shazam",
+      "kworb"
     ],
-    "rise_velocity": 6.0,
-    "apple_shazam_gap": -68,
+    "rise_velocity": null,
+    "apple_shazam_gap": 33,
     "_synthetic": false
   },
   "sections": {
     "newcomers": [
       {
-        "rank": 19,
-        "song_id": "s13215",
-        "title": "Shotta's.",
-        "artist": "Season 25",
-        "blended_score": 0.546667,
+        "rank": 31,
+        "song_id": "s29",
+        "title": "Self Aware",
+        "artist": "Temper City",
+        "blended_score": 0.683333,
         "source_ranks": {
-          "apple": 43,
-          "shazam": 6,
-          "kworb": 115
+          "apple": null,
+          "shazam": 15,
+          "kworb": 89
         },
         "movement": null,
         "is_new": false,
         "is_reentry": true,
-        "weeks_on_chart": 4,
-        "peak_rank": 19,
+        "weeks_on_chart": 7,
+        "peak_rank": 14,
         "rank_history": [
-          null,
-          null,
+          20,
+          20,
+          22,
+          25,
+          22,
+          23,
           24,
+          19,
+          26,
+          48,
           null,
-          33,
-          24,
-          null,
-          null,
-          null,
-          null,
-          null,
-          19
+          31
         ],
-        "source_overlap": 3,
+        "source_overlap": 2,
         "sources_present": [
-          "apple",
           "shazam",
           "kworb"
         ],
-        "rise_velocity": null,
-        "apple_shazam_gap": 37,
-        "_synthetic": false
-      },
-      {
-        "rank": 24,
-        "song_id": "s26992",
-        "title": "MONTANHA RUSSA (w/ Sam The Kid , XEG , Regula , Valete )",
-        "artist": "MAIS PESADOS DA CAPITAL",
-        "blended_score": 0.596667,
-        "source_ranks": {
-          "apple": 50,
-          "shazam": 43,
-          "kworb": 86
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 24,
-        "rank_history": [
-          24
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": 7,
-        "_synthetic": false
-      },
-      {
-        "rank": 41,
-        "song_id": "s2325",
-        "title": "Tempo Perdido",
-        "artist": "Legião Urbana",
-        "blended_score": 0.7,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 8,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 41,
-        "rank_history": [
-          41
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": null,
+        "rise_velocity": -1.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 45,
-        "song_id": "s26611",
-        "title": "Sexto Sentido",
+        "rank": 44,
+        "song_id": "s26004",
+        "title": "Veni, Vidi, Vici",
+        "artist": "Plutónio",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": 108,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 2,
+        "peak_rank": 29,
+        "rank_history": [
+          35,
+          29,
+          31,
+          null,
+          44
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -5.0,
+        "apple_shazam_gap": -106,
+        "_synthetic": false
+      },
+      {
+        "rank": 47,
+        "song_id": "s26610",
+        "title": "Páginas",
         "artist": "Plutonio",
         "blended_score": 0.706667,
         "source_ranks": {
@@ -1993,81 +1991,43 @@
         "is_new": false,
         "is_reentry": true,
         "weeks_on_chart": 2,
-        "peak_rank": 41,
+        "peak_rank": 36,
         "rank_history": [
-          41,
+          36,
+          42,
           null,
-          45
+          47
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -2.0,
+        "rise_velocity": -3.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 46,
-        "song_id": "s52",
-        "title": "Just Give Me a Reason (w/ Nate Ruess )",
-        "artist": "P!nk",
-        "blended_score": 0.71,
+        "rank": 50,
+        "song_id": "s26313",
+        "title": "Vida Loka",
+        "artist": "Plutónio",
+        "blended_score": 0.713333,
         "source_ranks": {
-          "apple": null,
-          "shazam": 39,
-          "kworb": 73
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 4,
-        "peak_rank": 25,
-        "rank_history": [
-          27,
-          25,
-          26,
-          26,
-          31,
-          28,
-          27,
-          30,
-          49,
-          null,
-          null,
-          46
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 47,
-        "song_id": "s2369",
-        "title": "Modern Love",
-        "artist": "David Bowie",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 11,
+          "apple": 12,
+          "shazam": null,
           "kworb": null
         },
         "movement": null,
         "is_new": true,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 47,
+        "peak_rank": 50,
         "rank_history": [
-          47
+          50
         ],
         "source_overlap": 1,
         "sources_present": [
-          "shazam"
+          "apple"
         ],
         "rise_velocity": null,
         "apple_shazam_gap": null,
@@ -2076,72 +2036,34 @@
     ],
     "droppers": [
       {
-        "rank": 32,
-        "song_id": "s103",
-        "title": "Rise Slow",
-        "artist": "Kimo Sounds",
-        "blended_score": 0.686667,
+        "rank": 13,
+        "song_id": "s47",
+        "title": "Nicole Kidman",
+        "artist": "ADÉLA",
+        "blended_score": 0.496667,
         "source_ranks": {
-          "apple": null,
-          "shazam": 4,
-          "kworb": null
+          "apple": 31,
+          "shazam": 60,
+          "kworb": 58
         },
-        "movement": -11,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
-        "peak_rank": 18,
+        "peak_rank": 1,
         "rank_history": [
-          33,
-          31,
-          29,
-          23,
-          24,
-          27,
-          32,
-          33,
-          31,
-          22,
-          21,
-          32
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 35,
-        "song_id": "s9448",
-        "title": "Coming Up Roses",
-        "artist": "Harry Styles",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": 53,
-          "shazam": 13,
-          "kworb": 142
-        },
-        "movement": -11,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 18,
-        "rank_history": [
-          18,
-          23,
-          27,
-          null,
-          21,
-          26,
-          24,
-          23,
-          23,
-          23,
-          24,
-          35
+          4,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          6,
+          6,
+          8,
+          8,
+          13
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2149,193 +2071,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -4.0,
-        "apple_shazam_gap": 40,
-        "_synthetic": false
-      },
-      {
-        "rank": 43,
-        "song_id": "s26003",
-        "title": "Páginas",
-        "artist": "Plutónio",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": 9,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": -8,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 34,
-        "rank_history": [
-          36,
-          34,
-          35,
-          43
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
         "rise_velocity": -2.333,
-        "apple_shazam_gap": null,
+        "apple_shazam_gap": -29,
         "_synthetic": false
       },
       {
-        "rank": 50,
-        "song_id": "s26326",
-        "title": "O Amor a Portugal (Cera una volta il West)",
-        "artist": "Ennio Morricone & Dulce Pontes",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 12,
-          "kworb": null
-        },
-        "movement": -7,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 43,
-        "rank_history": [
-          43,
-          50
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": -7.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 25,
-        "song_id": "s93",
-        "title": "Raindance",
-        "artist": "Dave & Tems",
-        "blended_score": 0.606667,
-        "source_ranks": {
-          "apple": 48,
-          "shazam": 33,
-          "kworb": null
-        },
-        "movement": -6,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 13,
-        "rank_history": [
-          22,
-          19,
-          19,
-          21,
-          19,
-          20,
-          21,
-          20,
-          21,
-          19,
-          19,
-          25
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": 15,
-        "_synthetic": false
-      },
-      {
-        "rank": 22,
-        "song_id": "s2370",
-        "title": "Mega Hair (Ao Vivo)",
-        "artist": "Netto Brito & Luan Pereira",
-        "blended_score": 0.593333,
-        "source_ranks": {
-          "apple": 29,
-          "shazam": 48,
-          "kworb": null
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 17,
-        "rank_history": [
-          19,
-          18,
-          17,
-          17,
-          17,
-          17,
-          18,
-          18,
-          20,
-          18,
-          18,
-          22
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -19,
-        "_synthetic": false
-      },
-      {
-        "rank": 40,
-        "song_id": "s26608",
-        "title": "Eu Próprio Contra Mim",
-        "artist": "Plutonio",
-        "blended_score": 0.696667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 7
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 30,
-        "rank_history": [
-          30,
-          36,
-          40
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -5.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 18,
+        "rank": 23,
         "song_id": "s18",
         "title": "Jamaican (Bam Bam)",
         "artist": "HUGEL & SOLTO (FR)",
-        "blended_score": 0.536667,
+        "blended_score": 0.57,
         "source_ranks": {
-          "apple": 55,
-          "shazam": 5,
+          "apple": 64,
+          "shazam": 6,
           "kworb": null
         },
-        "movement": -3,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 9,
         "rank_history": [
-          16,
           16,
           15,
           15,
@@ -2346,6 +2102,153 @@
           17,
           17,
           15,
+          18,
+          23
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": 58,
+        "_synthetic": false
+      },
+      {
+        "rank": 28,
+        "song_id": "s26992",
+        "title": "MONTANHA RUSSA (w/ Sam The Kid , XEG , Regula , Valete )",
+        "artist": "MAIS PESADOS DA CAPITAL",
+        "blended_score": 0.646667,
+        "source_ranks": {
+          "apple": 41,
+          "shazam": 36,
+          "kworb": 117
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 24,
+        "rank_history": [
+          24,
+          28
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -4.0,
+        "apple_shazam_gap": 5,
+        "_synthetic": false
+      },
+      {
+        "rank": 16,
+        "song_id": "s24290",
+        "title": "Graças a Deus",
+        "artist": "Plutónio",
+        "blended_score": 0.51,
+        "source_ranks": {
+          "apple": 11,
+          "shazam": 41,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 10,
+        "rank_history": [
+          32,
+          29,
+          34,
+          19,
+          19,
+          16,
+          13,
+          10,
+          13,
+          13,
+          16
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": -30,
+        "_synthetic": false
+      },
+      {
+        "rank": 17,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "blended_score": 0.523333,
+        "source_ranks": {
+          "apple": 54,
+          "shazam": 2,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 10,
+        "rank_history": [
+          17,
+          16,
+          16,
+          15,
+          15,
+          15,
+          17,
+          15,
+          15,
+          14,
+          14,
+          17
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 52,
+        "_synthetic": false
+      },
+      {
+        "rank": 18,
+        "song_id": "s1277",
+        "title": "Bonito, Bonito",
+        "artist": "Thiago Navarro Music",
+        "blended_score": 0.523333,
+        "source_ranks": {
+          "apple": 37,
+          "shazam": 19,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 7,
+        "rank_history": [
+          15,
+          14,
+          13,
+          14,
+          14,
+          14,
+          14,
+          16,
+          16,
+          16,
+          15,
           18
         ],
         "source_overlap": 2,
@@ -2353,8 +2256,82 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": 50,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 18,
+        "_synthetic": false
+      },
+      {
+        "rank": 20,
+        "song_id": "s25423",
+        "title": "Sicário",
+        "artist": "Plutónio",
+        "blended_score": 0.553333,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 57,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 17,
+        "rank_history": [
+          33,
+          31,
+          32,
+          null,
+          null,
+          20,
+          17,
+          20
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -49,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
+        "song_id": "s2370",
+        "title": "Mega Hair (Ao Vivo)",
+        "artist": "Netto Brito & Luan Pereira",
+        "blended_score": 0.6,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": 49,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 17,
+        "rank_history": [
+          18,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18,
+          20,
+          18,
+          18,
+          22,
+          25
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": -19,
         "_synthetic": false
       }
     ],
@@ -2364,11 +2341,11 @@
         "song_id": "s167",
         "title": "stupid song",
         "artist": "Olivia Rodrigo",
-        "blended_score": 0.383333,
+        "blended_score": 0.336667,
         "source_ranks": {
-          "apple": 36,
+          "apple": 35,
           "shazam": 9,
-          "kworb": 70
+          "kworb": 57
         },
         "movement": 0,
         "is_new": false,
@@ -2376,7 +2353,6 @@
         "weeks_on_chart": 7,
         "peak_rank": 1,
         "rank_history": [
-          2,
           3,
           4,
           4,
@@ -2384,6 +2360,7 @@
           3,
           4,
           2,
+          1,
           1,
           1,
           1,
@@ -2396,11 +2373,11 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": 27,
+        "apple_shazam_gap": 26,
         "_synthetic": false
       },
       {
-        "rank": 2,
+        "rank": 4,
         "song_id": "s14168",
         "title": "Isaltino",
         "artist": "Plutónio",
@@ -2410,13 +2387,12 @@
           "shazam": 17,
           "kworb": null
         },
-        "movement": 1,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 2,
         "rank_history": [
-          14,
           14,
           13,
           12,
@@ -2427,14 +2403,15 @@
           10,
           4,
           3,
-          2
+          2,
+          4
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 2.667,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": -16,
         "_synthetic": false
       },
@@ -2443,11 +2420,11 @@
         "song_id": "s9867",
         "title": "PEGA OU LARGA",
         "artist": "Chico da Tina",
-        "blended_score": 0.426667,
+        "blended_score": 0.406667,
         "source_ranks": {
-          "apple": 32,
-          "shazam": 56,
-          "kworb": 40
+          "apple": 33,
+          "shazam": 52,
+          "kworb": 37
         },
         "movement": 0,
         "is_new": false,
@@ -2455,7 +2432,6 @@
         "weeks_on_chart": 7,
         "peak_rank": 1,
         "rank_history": [
-          4,
           2,
           2,
           2,
@@ -2466,6 +2442,7 @@
           3,
           2,
           5,
+          5,
           5
         ],
         "source_overlap": 3,
@@ -2474,147 +2451,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -24,
-        "_synthetic": false
-      },
-      {
-        "rank": 6,
-        "song_id": "s5",
-        "title": "BbY WOW",
-        "artist": "KAROL G, Judeline & rusowsky",
-        "blended_score": 0.43,
-        "source_ranks": {
-          "apple": 27,
-          "shazam": 1,
-          "kworb": null
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 6,
-        "rank_history": [
-          11,
-          11,
-          11,
-          10,
-          9,
-          10,
-          11,
-          11,
-          12,
-          8,
-          7,
-          6
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": 26,
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": -19,
         "_synthetic": false
       },
       {
         "rank": 7,
-        "song_id": "s9883",
-        "title": "ON EST LÀ (w/ Wet Bed Gang )",
-        "artist": "Mizzy Miles",
-        "blended_score": 0.44,
-        "source_ranks": {
-          "apple": 41,
-          "shazam": 41,
-          "kworb": 50
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 4,
-        "rank_history": [
-          9,
-          10,
-          9,
-          9,
-          10,
-          5,
-          6,
-          6,
-          4,
-          7,
-          6,
-          7
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": 0,
-        "_synthetic": false
-      },
-      {
-        "rank": 8,
-        "song_id": "s47",
-        "title": "Nicole Kidman",
-        "artist": "ADÉLA",
-        "blended_score": 0.46,
-        "source_ranks": {
-          "apple": 30,
-          "shazam": 50,
-          "kworb": 58
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 1,
-        "rank_history": [
-          3,
-          4,
-          3,
-          3,
-          3,
-          4,
-          3,
-          4,
-          6,
-          6,
-          8,
-          8
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -20,
-        "_synthetic": false
-      },
-      {
-        "rank": 9,
         "song_id": "s1",
         "title": "Great Expectation",
         "artist": "SIENNA SPIRO",
-        "blended_score": 0.463333,
+        "blended_score": 0.423333,
         "source_ranks": {
           "apple": 40,
           "shazam": 3,
-          "kworb": 96
+          "kworb": 84
         },
-        "movement": 1,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 5,
         "rank_history": [
-          5,
           6,
           10,
           14,
@@ -2625,6 +2482,86 @@
           8,
           11,
           10,
+          9,
+          7
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": 37,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
+        "song_id": "s5",
+        "title": "BbY WOW",
+        "artist": "KAROL G, Judeline & rusowsky",
+        "blended_score": 0.43,
+        "source_ranks": {
+          "apple": 27,
+          "shazam": 1,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 6,
+        "rank_history": [
+          11,
+          11,
+          10,
+          9,
+          10,
+          11,
+          11,
+          12,
+          8,
+          7,
+          6,
+          8
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 26,
+        "_synthetic": false
+      },
+      {
+        "rank": 9,
+        "song_id": "s9883",
+        "title": "ON EST LÀ (w/ Wet Bed Gang )",
+        "artist": "Mizzy Miles",
+        "blended_score": 0.44,
+        "source_ranks": {
+          "apple": 42,
+          "shazam": 40,
+          "kworb": 50
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 4,
+        "rank_history": [
+          10,
+          9,
+          9,
+          10,
+          5,
+          6,
+          6,
+          4,
+          7,
+          6,
+          7,
           9
         ],
         "source_overlap": 3,
@@ -2633,28 +2570,67 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": 37,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": 2,
         "_synthetic": false
       },
       {
         "rank": 11,
+        "song_id": "s9866",
+        "title": "C'est La Vie (w/ Plutonio )",
+        "artist": "Richie Campbell",
+        "blended_score": 0.473333,
+        "source_ranks": {
+          "apple": 34,
+          "shazam": 80,
+          "kworb": 28
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 3,
+        "rank_history": [
+          7,
+          7,
+          5,
+          5,
+          6,
+          7,
+          7,
+          7,
+          9,
+          12,
+          12,
+          11
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -46,
+        "_synthetic": false
+      },
+      {
+        "rank": 12,
         "song_id": "s9869",
         "title": "VÍCIOS",
         "artist": "Chico da Tina",
-        "blended_score": 0.47,
+        "blended_score": 0.483333,
         "source_ranks": {
-          "apple": 71,
-          "shazam": 37,
-          "kworb": 33
+          "apple": 67,
+          "shazam": 43,
+          "kworb": 35
         },
-        "movement": -2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 1,
         "rank_history": [
-          7,
           8,
           6,
           6,
@@ -2665,7 +2641,8 @@
           9,
           13,
           9,
-          11
+          11,
+          12
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2673,21 +2650,21 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": 34,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 24,
         "_synthetic": false
       }
     ],
     "dominant_artists": [
       {
-        "artist": "Plutonio",
-        "song_count": 11,
-        "best_rank": 28
+        "artist": "Plutónio",
+        "song_count": 12,
+        "best_rank": 4
       },
       {
-        "artist": "Plutónio",
-        "song_count": 10,
-        "best_rank": 2
+        "artist": "Plutonio",
+        "song_count": 11,
+        "best_rank": 29
       },
       {
         "artist": "Olivia Rodrigo",
@@ -2702,12 +2679,12 @@
       {
         "artist": "ADÉLA",
         "song_count": 2,
-        "best_rank": 8
+        "best_rank": 13
       },
       {
         "artist": "Ashe",
         "song_count": 1,
-        "best_rank": 3
+        "best_rank": 2
       }
     ]
   },
@@ -2720,7 +2697,6 @@
       "peak_rank": 1,
       "latest_rank": 1,
       "rank_history": [
-        2,
         3,
         4,
         4,
@@ -2728,6 +2704,7 @@
         3,
         4,
         2,
+        1,
         1,
         1,
         1,
@@ -2773,8 +2750,106 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 1
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s639",
+      "title": "Stop The Wedding!",
+      "artist": "Ashe",
+      "weeks_on_chart": 4,
+      "peak_rank": 2,
+      "latest_rank": 2,
+      "rank_history": [
+        5,
+        5,
+        8,
+        8,
+        8,
+        5,
+        5,
+        5,
+        5,
+        2,
+        3,
+        2
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 2
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s13215",
+      "title": "Shotta's.",
+      "artist": "Season 25",
+      "weeks_on_chart": 4,
+      "peak_rank": 3,
+      "latest_rank": 3,
+      "rank_history": [
+        null,
+        24,
+        null,
+        33,
+        24,
+        null,
+        null,
+        null,
+        null,
+        null,
+        19,
+        3
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 3
         }
       ],
       "_synthetic": false
@@ -2785,9 +2860,8 @@
       "artist": "Plutónio",
       "weeks_on_chart": 7,
       "peak_rank": 2,
-      "latest_rank": 2,
+      "latest_rank": 4,
       "rank_history": [
-        14,
         14,
         13,
         12,
@@ -2798,7 +2872,8 @@
         10,
         4,
         3,
-        2
+        2,
+        4
       ],
       "appearances": [
         {
@@ -2847,110 +2922,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s639",
-      "title": "Stop The Wedding!",
-      "artist": "Ashe",
-      "weeks_on_chart": 4,
-      "peak_rank": 2,
-      "latest_rank": 3,
-      "rank_history": [
-        10,
-        5,
-        5,
-        8,
-        8,
-        8,
-        5,
-        5,
-        5,
-        5,
-        2,
-        3
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 30
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 3
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s19278",
-      "title": "Housewife",
-      "artist": "Tate McRae",
-      "weeks_on_chart": 5,
-      "peak_rank": 1,
-      "latest_rank": 4,
-      "rank_history": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        3,
-        2,
-        3,
-        4,
-        4
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-04",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 4
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s9867",
       "title": "PEGA OU LARGA",
       "artist": "Chico da Tina",
@@ -2958,7 +2929,6 @@
       "peak_rank": 1,
       "latest_rank": 5,
       "rank_history": [
-        4,
         2,
         2,
         2,
@@ -2968,6 +2938,7 @@
         1,
         3,
         2,
+        5,
         5,
         5
       ],
@@ -3011,8 +2982,130 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 5
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s19278",
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "weeks_on_chart": 5,
+      "peak_rank": 1,
+      "latest_rank": 6,
+      "rank_history": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        2,
+        3,
+        4,
+        4,
+        6
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-04",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 4
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1",
+      "title": "Great Expectation",
+      "artist": "SIENNA SPIRO",
+      "weeks_on_chart": 7,
+      "peak_rank": 5,
+      "latest_rank": 7,
+      "rank_history": [
+        6,
+        10,
+        14,
+        18,
+        11,
+        8,
+        8,
+        8,
+        11,
+        10,
+        9,
+        7
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-09",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-14",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-29",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-06",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 7
         }
       ],
       "_synthetic": false
@@ -3023,9 +3116,8 @@
       "artist": "KAROL G, Judeline & rusowsky",
       "weeks_on_chart": 7,
       "peak_rank": 6,
-      "latest_rank": 6,
+      "latest_rank": 8,
       "rank_history": [
-        11,
         11,
         11,
         10,
@@ -3036,7 +3128,8 @@
         12,
         8,
         7,
-        6
+        6,
+        8
       ],
       "appearances": [
         {
@@ -3090,9 +3183,8 @@
       "artist": "Mizzy Miles",
       "weeks_on_chart": 7,
       "peak_rank": 4,
-      "latest_rank": 7,
+      "latest_rank": 9,
       "rank_history": [
-        9,
         10,
         9,
         9,
@@ -3103,7 +3195,8 @@
         4,
         7,
         6,
-        7
+        7,
+        9
       ],
       "appearances": [
         {
@@ -3152,140 +3245,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s47",
-      "title": "Nicole Kidman",
-      "artist": "ADÉLA",
-      "weeks_on_chart": 7,
-      "peak_rank": 1,
-      "latest_rank": 8,
-      "rank_history": [
-        3,
-        4,
-        3,
-        3,
-        3,
-        4,
-        3,
-        4,
-        6,
-        6,
-        8,
-        8
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-04",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 8
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s1",
-      "title": "Great Expectation",
-      "artist": "SIENNA SPIRO",
-      "weeks_on_chart": 7,
-      "peak_rank": 5,
-      "latest_rank": 9,
-      "rank_history": [
-        5,
-        6,
-        10,
-        14,
-        18,
-        11,
-        8,
-        8,
-        8,
-        11,
-        10,
-        9
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 7
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-09",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-14",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-29",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-06",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 9
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s17126",
       "title": "Pós (Ao Vivo)",
       "artist": "Felipe e Rodrigo",
@@ -3293,7 +3252,6 @@
       "peak_rank": 10,
       "latest_rank": 10,
       "rank_history": [
-        13,
         12,
         12,
         11,
@@ -3304,6 +3262,7 @@
         14,
         12,
         11,
+        10,
         10
       ],
       "appearances": [
@@ -3328,8 +3287,75 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 10
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s9866",
+      "title": "C'est La Vie (w/ Plutonio )",
+      "artist": "Richie Campbell",
+      "weeks_on_chart": 7,
+      "peak_rank": 3,
+      "latest_rank": 11,
+      "rank_history": [
+        7,
+        7,
+        5,
+        5,
+        6,
+        7,
+        7,
+        7,
+        9,
+        12,
+        12,
+        11
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-06",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 11
         }
       ],
       "_synthetic": false
@@ -3340,9 +3366,8 @@
       "artist": "Chico da Tina",
       "weeks_on_chart": 7,
       "peak_rank": 1,
-      "latest_rank": 11,
+      "latest_rank": 12,
       "rank_history": [
-        7,
         8,
         6,
         6,
@@ -3353,7 +3378,8 @@
         9,
         13,
         9,
-        11
+        11,
+        12
       ],
       "appearances": [
         {
@@ -3402,68 +3428,200 @@
       "_synthetic": false
     },
     {
-      "song_id": "s9866",
-      "title": "C'est La Vie (w/ Plutonio )",
-      "artist": "Richie Campbell",
+      "song_id": "s47",
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
       "weeks_on_chart": 7,
-      "peak_rank": 3,
-      "latest_rank": 12,
+      "peak_rank": 1,
+      "latest_rank": 13,
       "rank_history": [
+        4,
+        3,
+        3,
+        3,
+        4,
+        3,
+        4,
         6,
-        7,
-        7,
-        5,
-        5,
         6,
-        7,
-        7,
-        7,
-        9,
-        12,
-        12
+        8,
+        8,
+        13
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-04",
-          "rank": 4
+          "rank": 6
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-06",
+          "chart_date": "2026-10-11",
           "rank": 3
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 5
+          "chart_date": "2026-10-17",
+          "rank": 3
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 5
+          "chart_date": "2026-10-24",
+          "rank": 1
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 5
+          "chart_date": "2026-10-28",
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 5
+          "chart_date": "2026-11-04",
+          "rank": 3
         },
         {
           "year": 2026,
           "week": 46,
           "chart_date": "2026-11-09",
-          "rank": 12
+          "rank": 8
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s26005",
+      "title": "CR7",
+      "artist": "Plutónio",
+      "weeks_on_chart": 2,
+      "peak_rank": 14,
+      "latest_rank": 14,
+      "rank_history": [
+        33,
+        28,
+        22,
+        20,
+        14
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s9865",
+      "title": "25 DE ABRIL (w/ Plutonio )",
+      "artist": "LON3R JOHNY",
+      "weeks_on_chart": 7,
+      "peak_rank": 3,
+      "latest_rank": 15,
+      "rank_history": [
+        9,
+        8,
+        7,
+        6,
+        9,
+        9,
+        10,
+        11,
+        14,
+        17,
+        16,
+        15
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-28",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s13955",
+      "title": "Thriller",
+      "artist": "Michael Jackson",
+      "weeks_on_chart": 2,
+      "peak_rank": 16,
+      "latest_rank": 16,
+      "rank_history": [
+        20,
+        16,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 16
         }
       ],
       "_synthetic": false
@@ -3474,7 +3632,7 @@
       "artist": "Plutónio",
       "weeks_on_chart": 3,
       "peak_rank": 10,
-      "latest_rank": 13,
+      "latest_rank": 16,
       "rank_history": [
         32,
         29,
@@ -3485,7 +3643,8 @@
         13,
         10,
         13,
-        13
+        13,
+        16
       ],
       "appearances": [
         {
@@ -3515,9 +3674,8 @@
       "artist": "HUGEL, Imael Angel & Ultra Naté",
       "weeks_on_chart": 7,
       "peak_rank": 10,
-      "latest_rank": 14,
+      "latest_rank": 17,
       "rank_history": [
-        17,
         17,
         16,
         16,
@@ -3528,7 +3686,8 @@
         15,
         15,
         14,
-        14
+        14,
+        17
       ],
       "appearances": [
         {
@@ -3582,9 +3741,8 @@
       "artist": "Thiago Navarro Music",
       "weeks_on_chart": 7,
       "peak_rank": 7,
-      "latest_rank": 15,
+      "latest_rank": 18,
       "rank_history": [
-        15,
         15,
         14,
         13,
@@ -3595,7 +3753,8 @@
         16,
         16,
         16,
-        15
+        15,
+        18
       ],
       "appearances": [
         {
@@ -3644,15 +3803,45 @@
       "_synthetic": false
     },
     {
-      "song_id": "s13955",
-      "title": "Thriller",
-      "artist": "Michael Jackson",
+      "song_id": "s26008",
+      "title": "Água Fria",
+      "artist": "Plutónio",
       "weeks_on_chart": 2,
-      "peak_rank": 16,
-      "latest_rank": 16,
+      "peak_rank": 19,
+      "latest_rank": 19,
+      "rank_history": [
+        39,
+        35,
+        50,
+        21,
+        19
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 19
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s20461",
+      "title": "Ghostbusters",
+      "artist": "Ray Parker Jr.",
+      "weeks_on_chart": 1,
+      "peak_rank": 20,
+      "latest_rank": 20,
       "rank_history": [
         20,
-        16,
+        null,
         null,
         null,
         null,
@@ -3664,82 +3853,9 @@
       "appearances": [
         {
           "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
+          "week": 45,
+          "chart_date": "2026-11-02",
           "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 16
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s9865",
-      "title": "25 DE ABRIL (w/ Plutonio )",
-      "artist": "LON3R JOHNY",
-      "weeks_on_chart": 7,
-      "peak_rank": 3,
-      "latest_rank": 16,
-      "rank_history": [
-        8,
-        9,
-        8,
-        7,
-        6,
-        9,
-        9,
-        10,
-        11,
-        14,
-        17,
-        16
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 16
         }
       ],
       "_synthetic": false
@@ -3750,7 +3866,7 @@
       "artist": "Plutónio",
       "weeks_on_chart": 2,
       "peak_rank": 17,
-      "latest_rank": 17,
+      "latest_rank": 20,
       "rank_history": [
         33,
         31,
@@ -3758,7 +3874,8 @@
         null,
         null,
         20,
-        17
+        17,
+        20
       ],
       "appearances": [
         {
@@ -3777,14 +3894,84 @@
       "_synthetic": false
     },
     {
+      "song_id": "s9448",
+      "title": "Coming Up Roses",
+      "artist": "Harry Styles",
+      "weeks_on_chart": 3,
+      "peak_rank": 18,
+      "latest_rank": 21,
+      "rank_history": [
+        23,
+        27,
+        null,
+        21,
+        26,
+        24,
+        23,
+        23,
+        23,
+        24,
+        35,
+        21
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-29",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 21
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s26315",
+      "title": "BDSM",
+      "artist": "Plutónio",
+      "weeks_on_chart": 2,
+      "peak_rank": 22,
+      "latest_rank": 22,
+      "rank_history": [
+        23,
+        23,
+        22
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s18",
       "title": "Jamaican (Bam Bam)",
       "artist": "HUGEL & SOLTO (FR)",
       "weeks_on_chart": 7,
       "peak_rank": 9,
-      "latest_rank": 18,
+      "latest_rank": 23,
       "rank_history": [
-        16,
         16,
         15,
         15,
@@ -3795,7 +3982,8 @@
         17,
         17,
         15,
-        18
+        18,
+        23
       ],
       "appearances": [
         {
@@ -3844,250 +4032,13 @@
       "_synthetic": false
     },
     {
-      "song_id": "s13215",
-      "title": "Shotta's.",
-      "artist": "Season 25",
-      "weeks_on_chart": 4,
-      "peak_rank": 19,
-      "latest_rank": 19,
-      "rank_history": [
-        null,
-        null,
-        24,
-        null,
-        33,
-        24,
-        null,
-        null,
-        null,
-        null,
-        null,
-        19
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 26
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-03",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 19
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s20461",
-      "title": "Ghostbusters",
-      "artist": "Ray Parker Jr.",
-      "weeks_on_chart": 1,
-      "peak_rank": 20,
-      "latest_rank": 20,
-      "rank_history": [
-        20,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 20
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s26005",
-      "title": "CR7",
-      "artist": "Plutónio",
-      "weeks_on_chart": 2,
-      "peak_rank": 20,
-      "latest_rank": 20,
-      "rank_history": [
-        33,
-        28,
-        22,
-        20
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 20
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s26008",
-      "title": "Água Fria",
-      "artist": "Plutónio",
-      "weeks_on_chart": 2,
-      "peak_rank": 21,
-      "latest_rank": 21,
-      "rank_history": [
-        39,
-        35,
-        50,
-        21
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 21
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s2370",
-      "title": "Mega Hair (Ao Vivo)",
-      "artist": "Netto Brito & Luan Pereira",
-      "weeks_on_chart": 5,
-      "peak_rank": 17,
-      "latest_rank": 22,
-      "rank_history": [
-        19,
-        18,
-        17,
-        17,
-        17,
-        17,
-        18,
-        18,
-        20,
-        18,
-        18,
-        22
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 45
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-03",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 22
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s26315",
-      "title": "BDSM",
-      "artist": "Plutónio",
-      "weeks_on_chart": 2,
-      "peak_rank": 23,
-      "latest_rank": 23,
-      "rank_history": [
-        23,
-        23
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 23
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s26992",
-      "title": "MONTANHA RUSSA (w/ Sam The Kid , XEG , Regula , Valete )",
-      "artist": "MAIS PESADOS DA CAPITAL",
-      "weeks_on_chart": 1,
-      "peak_rank": 24,
-      "latest_rank": 24,
-      "rank_history": [
-        24
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 24
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s93",
       "title": "Raindance",
       "artist": "Dave & Tems",
       "weeks_on_chart": 7,
       "peak_rank": 13,
-      "latest_rank": 25,
+      "latest_rank": 24,
       "rank_history": [
-        22,
         19,
         19,
         21,
@@ -4098,7 +4049,8 @@
         21,
         19,
         19,
-        25
+        25,
+        24
       ],
       "appearances": [
         {
@@ -4140,8 +4092,63 @@
         {
           "year": 2026,
           "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2370",
+      "title": "Mega Hair (Ao Vivo)",
+      "artist": "Netto Brito & Luan Pereira",
+      "weeks_on_chart": 5,
+      "peak_rank": 17,
+      "latest_rank": 25,
+      "rank_history": [
+        18,
+        17,
+        17,
+        17,
+        17,
+        18,
+        18,
+        20,
+        18,
+        18,
+        22,
+        25
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 46,
           "chart_date": "2026-11-09",
-          "rank": 25
+          "rank": 22
         }
       ],
       "_synthetic": false
@@ -4154,7 +4161,6 @@
       "peak_rank": 17,
       "latest_rank": 25,
       "rank_history": [
-        28,
         26,
         25,
         27,
@@ -4163,6 +4169,7 @@
         26,
         26,
         25,
+        null,
         null,
         null,
         null
@@ -4223,6 +4230,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -4242,6 +4250,73 @@
       "_synthetic": false
     },
     {
+      "song_id": "s322",
+      "title": "the cure",
+      "artist": "Olivia Rodrigo",
+      "weeks_on_chart": 7,
+      "peak_rank": 16,
+      "latest_rank": 26,
+      "rank_history": [
+        21,
+        21,
+        25,
+        28,
+        21,
+        22,
+        21,
+        22,
+        25,
+        29,
+        27,
+        26
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-05",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 26
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s9870",
       "title": "SOU GRANDE NO AMOR",
       "artist": "Chico da Tina",
@@ -4249,7 +4324,6 @@
       "peak_rank": 13,
       "latest_rank": 26,
       "rank_history": [
-        null,
         36,
         null,
         19,
@@ -4258,6 +4332,7 @@
         null,
         25,
         26,
+        null,
         null,
         null,
         null
@@ -4310,7 +4385,6 @@
       "peak_rank": 20,
       "latest_rank": 26,
       "rank_history": [
-        null,
         43,
         34,
         31,
@@ -4321,7 +4395,8 @@
         24,
         21,
         25,
-        26
+        26,
+        null
       ],
       "appearances": [
         {
@@ -4370,23 +4445,23 @@
       "_synthetic": false
     },
     {
-      "song_id": "s322",
-      "title": "the cure",
-      "artist": "Olivia Rodrigo",
+      "song_id": "s161",
+      "title": "Ain't In LA",
+      "artist": "ADÉLA",
       "weeks_on_chart": 7,
-      "peak_rank": 16,
+      "peak_rank": 5,
       "latest_rank": 27,
       "rank_history": [
+        13,
+        18,
+        18,
         23,
-        21,
-        21,
-        25,
-        28,
-        21,
-        22,
-        21,
-        22,
-        25,
+        18,
+        16,
+        15,
+        18,
+        20,
+        26,
         29,
         27
       ],
@@ -4394,43 +4469,43 @@
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 16
+          "chart_date": "2026-10-04",
+          "rank": 20
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 16
+          "chart_date": "2026-10-11",
+          "rank": 15
         },
         {
           "year": 2026,
           "week": 42,
           "chart_date": "2026-10-17",
-          "rank": 16
+          "rank": 8
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 17
+          "chart_date": "2026-10-21",
+          "rank": 5
         },
         {
           "year": 2026,
           "week": 44,
           "chart_date": "2026-10-27",
-          "rank": 18
+          "rank": 9
         },
         {
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-05",
-          "rank": 21
+          "rank": 15
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 27
         }
       ],
@@ -4444,7 +4519,6 @@
       "peak_rank": 18,
       "latest_rank": 27,
       "rank_history": [
-        25,
         24,
         23,
         24,
@@ -4452,6 +4526,7 @@
         25,
         25,
         27,
+        null,
         null,
         null,
         null,
@@ -4498,73 +4573,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s14916",
-      "title": "Isaltino",
-      "artist": "Plutonio",
-      "weeks_on_chart": 7,
-      "peak_rank": 27,
-      "latest_rank": 28,
-      "rank_history": [
-        30,
-        32,
-        30,
-        30,
-        35,
-        30,
-        28,
-        29,
-        27,
-        37,
-        30,
-        28
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 30
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 30
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-06",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 28
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s16292",
       "title": "Discoteca (w/ Zigarro )",
       "artist": "Basílio Teles",
@@ -4572,7 +4580,6 @@
       "peak_rank": 18,
       "latest_rank": 28,
       "rank_history": [
-        20,
         22,
         22,
         34,
@@ -4581,6 +4588,7 @@
         null,
         null,
         28,
+        null,
         null,
         null,
         null
@@ -4639,68 +4647,118 @@
       "_synthetic": false
     },
     {
-      "song_id": "s161",
-      "title": "Ain't In LA",
-      "artist": "ADÉLA",
-      "weeks_on_chart": 7,
-      "peak_rank": 5,
+      "song_id": "s26992",
+      "title": "MONTANHA RUSSA (w/ Sam The Kid , XEG , Regula , Valete )",
+      "artist": "MAIS PESADOS DA CAPITAL",
+      "weeks_on_chart": 1,
+      "peak_rank": 24,
+      "latest_rank": 28,
+      "rank_history": [
+        24,
+        28
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s26607",
+      "title": "CR7",
+      "artist": "Plutonio",
+      "weeks_on_chart": 2,
+      "peak_rank": 24,
       "latest_rank": 29,
       "rank_history": [
-        12,
-        13,
-        18,
-        18,
-        23,
-        18,
-        16,
-        15,
-        18,
-        20,
-        26,
+        24,
+        27,
+        30,
         29
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 29
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s14916",
+      "title": "Isaltino",
+      "artist": "Plutonio",
+      "weeks_on_chart": 7,
+      "peak_rank": 27,
+      "latest_rank": 30,
+      "rank_history": [
+        32,
+        30,
+        30,
+        35,
+        30,
+        28,
+        29,
+        27,
+        37,
+        30,
+        28,
+        30
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-04",
-          "rank": 20
+          "rank": 32
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 15
+          "chart_date": "2026-10-05",
+          "rank": 30
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 8
+          "chart_date": "2026-10-18",
+          "rank": 31
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 5
+          "chart_date": "2026-10-20",
+          "rank": 28
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 9
+          "chart_date": "2026-11-01",
+          "rank": 30
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 15
+          "chart_date": "2026-11-06",
+          "rank": 27
         },
         {
           "year": 2026,
           "week": 46,
           "chart_date": "2026-11-09",
-          "rank": 29
+          "rank": 28
         }
       ],
       "_synthetic": false
@@ -4713,8 +4771,8 @@
       "peak_rank": 19,
       "latest_rank": 30,
       "rank_history": [
-        null,
         30,
+        null,
         null,
         null,
         null,
@@ -4743,159 +4801,68 @@
       "_synthetic": false
     },
     {
-      "song_id": "s26607",
-      "title": "CR7",
-      "artist": "Plutonio",
-      "weeks_on_chart": 2,
-      "peak_rank": 24,
-      "latest_rank": 30,
-      "rank_history": [
-        24,
-        27,
-        30
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 30
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s24783",
-      "title": "Graças a Deus",
-      "artist": "Plutonio",
-      "weeks_on_chart": 3,
-      "peak_rank": 27,
+      "song_id": "s29",
+      "title": "Self Aware",
+      "artist": "Temper City",
+      "weeks_on_chart": 7,
+      "peak_rank": 14,
       "latest_rank": 31,
       "rank_history": [
-        32,
-        36,
-        31,
-        30,
-        31,
-        29,
-        27,
-        28,
+        20,
+        20,
+        22,
+        25,
+        22,
+        23,
+        24,
+        19,
+        26,
+        48,
+        null,
         31
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 31
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s26004",
-      "title": "Veni, Vidi, Vici",
-      "artist": "Plutónio",
-      "weeks_on_chart": 1,
-      "peak_rank": 29,
-      "latest_rank": 31,
-      "rank_history": [
-        35,
-        29,
-        31,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 29
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s103",
-      "title": "Rise Slow",
-      "artist": "Kimo Sounds",
-      "weeks_on_chart": 7,
-      "peak_rank": 18,
-      "latest_rank": 32,
-      "rank_history": [
-        33,
-        31,
-        29,
-        23,
-        24,
-        27,
-        32,
-        33,
-        31,
-        22,
-        21,
-        32
-      ],
-      "appearances": [
-        {
-          "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 22
+          "chart_date": "2026-10-03",
+          "rank": 14
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 19
+          "chart_date": "2026-10-09",
+          "rank": 15
         },
         {
           "year": 2026,
           "week": 42,
           "chart_date": "2026-10-14",
-          "rank": 18
+          "rank": 15
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 24
+          "chart_date": "2026-10-22",
+          "rank": 17
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 23
+          "chart_date": "2026-10-31",
+          "rank": 20
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 21
+          "chart_date": "2026-11-06",
+          "rank": 19
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 32
+          "chart_date": "2026-11-10",
+          "rank": 31
         }
       ],
       "_synthetic": false
@@ -4912,8 +4879,8 @@
         null,
         null,
         null,
-        null,
         32,
+        null,
         null,
         null,
         null,
@@ -4987,32 +4954,109 @@
       "_synthetic": false
     },
     {
-      "song_id": "s25736",
-      "title": "Sicário",
+      "song_id": "s24783",
+      "title": "Graças a Deus",
       "artist": "Plutonio",
-      "weeks_on_chart": 2,
-      "peak_rank": 32,
+      "weeks_on_chart": 3,
+      "peak_rank": 27,
+      "latest_rank": 32,
+      "rank_history": [
+        32,
+        36,
+        31,
+        30,
+        31,
+        29,
+        27,
+        28,
+        31,
+        32
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 31
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s103",
+      "title": "Rise Slow",
+      "artist": "Kimo Sounds",
+      "weeks_on_chart": 7,
+      "peak_rank": 18,
       "latest_rank": 33,
       "rank_history": [
-        33,
-        35,
+        31,
+        29,
+        23,
+        24,
+        27,
         32,
         33,
+        31,
+        22,
+        21,
         32,
         33
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-14",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 23
+        },
+        {
+          "year": 2026,
           "week": 45,
           "chart_date": "2026-11-08",
-          "rank": 32
+          "rank": 21
         },
         {
           "year": 2026,
           "week": 46,
           "chart_date": "2026-11-09",
-          "rank": 33
+          "rank": 32
         }
       ],
       "_synthetic": false
@@ -5029,6 +5073,7 @@
         30,
         31,
         33,
+        null,
         null
       ],
       "appearances": [
@@ -5098,7 +5143,6 @@
       "peak_rank": 31,
       "latest_rank": 34,
       "rank_history": [
-        32,
         33,
         31,
         35,
@@ -5107,6 +5151,7 @@
         35,
         36,
         34,
+        null,
         null,
         null,
         null
@@ -5141,7 +5186,6 @@
       "peak_rank": 20,
       "latest_rank": 34,
       "rank_history": [
-        26,
         27,
         28,
         37,
@@ -5149,6 +5193,7 @@
         36,
         34,
         34,
+        null,
         null,
         null,
         null,
@@ -5189,71 +5234,61 @@
       "_synthetic": false
     },
     {
-      "song_id": "s26609",
-      "title": "Veni, Vidi, Vici",
+      "song_id": "s25736",
+      "title": "Sicário",
       "artist": "Plutonio",
       "weeks_on_chart": 2,
       "peak_rank": 32,
       "latest_rank": 34,
       "rank_history": [
+        33,
+        35,
         32,
-        34,
+        33,
+        32,
+        33,
         34
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-07",
+          "chart_date": "2026-11-08",
           "rank": 32
         },
         {
           "year": 2026,
           "week": 46,
           "chart_date": "2026-11-09",
-          "rank": 34
+          "rank": 33
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s9448",
-      "title": "Coming Up Roses",
-      "artist": "Harry Styles",
-      "weeks_on_chart": 3,
-      "peak_rank": 18,
+      "song_id": "s26608",
+      "title": "Eu Próprio Contra Mim",
+      "artist": "Plutonio",
+      "weeks_on_chart": 2,
+      "peak_rank": 30,
       "latest_rank": 35,
       "rank_history": [
-        18,
-        23,
-        27,
-        null,
-        21,
-        26,
-        24,
-        23,
-        23,
-        23,
-        24,
+        30,
+        36,
+        40,
         35
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-29",
-          "rank": 18
-        },
-        {
-          "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 21
+          "chart_date": "2026-11-07",
+          "rank": 30
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 35
         }
       ],
@@ -5270,6 +5305,7 @@
         38,
         38,
         37,
+        36,
         36
       ],
       "appearances": [
@@ -5282,7 +5318,7 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 36
         }
       ],
@@ -5320,29 +5356,30 @@
       "_synthetic": false
     },
     {
-      "song_id": "s26613",
-      "title": "Água Fria",
+      "song_id": "s26609",
+      "title": "Veni, Vidi, Vici",
       "artist": "Plutonio",
       "weeks_on_chart": 2,
-      "peak_rank": 37,
+      "peak_rank": 32,
       "latest_rank": 37,
       "rank_history": [
-        46,
-        38,
+        32,
+        34,
+        34,
         37
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 38
+          "chart_date": "2026-11-07",
+          "rank": 32
         },
         {
           "year": 2026,
           "week": 46,
           "chart_date": "2026-11-09",
-          "rank": 37
+          "rank": 34
         }
       ],
       "_synthetic": false
@@ -5389,6 +5426,7 @@
         29,
         28,
         37,
+        null,
         null,
         null,
         null
@@ -5448,12 +5486,12 @@
       "peak_rank": 18,
       "latest_rank": 37,
       "rank_history": [
-        38,
         42,
         48,
         28,
         30,
         37,
+        null,
         null,
         null,
         null,
@@ -5700,7 +5738,6 @@
       "peak_rank": 30,
       "latest_rank": 38,
       "rank_history": [
-        40,
         41,
         41,
         44,
@@ -5711,6 +5748,7 @@
         40,
         39,
         41,
+        38,
         38
       ],
       "appearances": [
@@ -5753,7 +5791,7 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 38
         }
       ],
@@ -5866,9 +5904,9 @@
       "peak_rank": 14,
       "latest_rank": 39,
       "rank_history": [
-        24,
         29,
         39,
+        null,
         null,
         null,
         null,
@@ -5916,6 +5954,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -5939,6 +5978,7 @@
         45,
         40,
         39,
+        39,
         39
       ],
       "appearances": [
@@ -5951,7 +5991,7 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 39
         }
       ],
@@ -5989,29 +6029,30 @@
       "_synthetic": false
     },
     {
-      "song_id": "s26608",
-      "title": "Eu Próprio Contra Mim",
+      "song_id": "s26613",
+      "title": "Água Fria",
       "artist": "Plutonio",
       "weeks_on_chart": 2,
-      "peak_rank": 30,
+      "peak_rank": 37,
       "latest_rank": 40,
       "rank_history": [
-        30,
-        36,
+        46,
+        38,
+        37,
         40
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 30
+          "chart_date": "2026-11-08",
+          "rank": 38
         },
         {
           "year": 2026,
           "week": 46,
           "chart_date": "2026-11-09",
-          "rank": 40
+          "rank": 37
         }
       ],
       "_synthetic": false
@@ -6024,8 +6065,8 @@
       "peak_rank": 28,
       "latest_rank": 40,
       "rank_history": [
-        29,
         40,
+        null,
         null,
         null,
         null,
@@ -6055,13 +6096,14 @@
       "peak_rank": 41,
       "latest_rank": 41,
       "rank_history": [
+        41,
         41
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 41
         }
       ],
@@ -6106,7 +6148,6 @@
       "peak_rank": 36,
       "latest_rank": 41,
       "rank_history": [
-        41,
         46,
         43,
         50,
@@ -6114,6 +6155,7 @@
         44,
         38,
         41,
+        null,
         null,
         null,
         null,
@@ -6167,7 +6209,6 @@
       "peak_rank": 33,
       "latest_rank": 41,
       "rank_history": [
-        42,
         38,
         40,
         45,
@@ -6176,6 +6217,7 @@
         39,
         37,
         41,
+        null,
         null,
         null,
         null
@@ -6229,8 +6271,8 @@
       "latest_rank": 42,
       "rank_history": [
         null,
-        null,
         42,
+        null,
         null,
         null,
         null,
@@ -6284,10 +6326,10 @@
       "latest_rank": 42,
       "rank_history": [
         null,
-        null,
         36,
         43,
         42,
+        null,
         null,
         null,
         null,
@@ -6326,13 +6368,14 @@
     },
     {
       "song_id": "s25780",
-      "title": "BAD TIMES (Long Version)",
+      "title": "BAD TIMES",
       "artist": "Imael Angel & Cali Bee",
       "weeks_on_chart": 1,
       "peak_rank": 42,
       "latest_rank": 42,
       "rank_history": [
         42,
+        null,
         null,
         null,
         null,
@@ -6349,28 +6392,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s26610",
-      "title": "Páginas",
-      "artist": "Plutonio",
-      "weeks_on_chart": 1,
-      "peak_rank": 36,
-      "latest_rank": 42,
-      "rank_history": [
-        36,
-        42,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 36
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s26614",
       "title": "Bicarbonato",
       "artist": "Plutonio",
@@ -6380,6 +6401,7 @@
       "rank_history": [
         47,
         40,
+        42,
         42
       ],
       "appearances": [
@@ -6392,7 +6414,7 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 42
         }
       ],
@@ -6505,7 +6527,6 @@
       "peak_rank": 33,
       "latest_rank": 43,
       "rank_history": [
-        37,
         35,
         33,
         38,
@@ -6514,6 +6535,7 @@
         41,
         39,
         43,
+        null,
         null,
         null,
         null
@@ -6551,6 +6573,7 @@
         36,
         34,
         35,
+        43,
         43
       ],
       "appearances": [
@@ -6563,7 +6586,7 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 43
         }
       ],
@@ -6607,6 +6630,36 @@
       "_synthetic": false
     },
     {
+      "song_id": "s26004",
+      "title": "Veni, Vidi, Vici",
+      "artist": "Plutónio",
+      "weeks_on_chart": 2,
+      "peak_rank": 29,
+      "latest_rank": 44,
+      "rank_history": [
+        35,
+        29,
+        31,
+        null,
+        44
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 44
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s26612",
       "title": "Cavalo De Troia",
       "artist": "Plutonio",
@@ -6616,7 +6669,8 @@
       "rank_history": [
         43,
         44,
-        44
+        44,
+        null
       ],
       "appearances": [
         {
@@ -6642,8 +6696,8 @@
       "peak_rank": 29,
       "latest_rank": 44,
       "rank_history": [
-        34,
         44,
+        null,
         null,
         null,
         null,
@@ -6679,7 +6733,6 @@
       "peak_rank": 35,
       "latest_rank": 44,
       "rank_history": [
-        null,
         48,
         49,
         40,
@@ -6687,6 +6740,7 @@
         45,
         44,
         44,
+        null,
         null,
         null,
         null,
@@ -6777,7 +6831,6 @@
       "peak_rank": 38,
       "latest_rank": 45,
       "rank_history": [
-        48,
         null,
         null,
         48,
@@ -6788,6 +6841,7 @@
         46,
         44,
         45,
+        null,
         null
       ],
       "appearances": [
@@ -6808,7 +6862,7 @@
     },
     {
       "song_id": "s23562",
-      "title": "Vai Matar Papai",
+      "title": "Vai Matar Papai (feat. Igor Ferrari)",
       "artist": "Diovane severo",
       "weeks_on_chart": 2,
       "peak_rank": 42,
@@ -6820,6 +6874,7 @@
         47,
         46,
         45,
+        null,
         null,
         null,
         null,
@@ -6849,11 +6904,11 @@
       "peak_rank": 33,
       "latest_rank": 45,
       "rank_history": [
-        46,
         null,
         null,
         null,
         45,
+        null,
         null,
         null,
         null,
@@ -6912,6 +6967,7 @@
       "rank_history": [
         41,
         null,
+        45,
         45
       ],
       "appearances": [
@@ -6924,7 +6980,7 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 45
         }
       ],
@@ -6938,13 +6994,13 @@
       "peak_rank": 21,
       "latest_rank": 45,
       "rank_history": [
-        31,
         28,
         44,
         33,
         32,
         null,
         45,
+        null,
         null,
         null,
         null,
@@ -6999,7 +7055,7 @@
       "peak_rank": 45,
       "latest_rank": 45,
       "rank_history": [
-        45,
+        null,
         null,
         null,
         null,
@@ -7060,6 +7116,36 @@
       "_synthetic": false
     },
     {
+      "song_id": "s26007",
+      "title": "Cavalo De Troia",
+      "artist": "Plutónio",
+      "weeks_on_chart": 2,
+      "peak_rank": 42,
+      "latest_rank": 46,
+      "rank_history": [
+        42,
+        45,
+        46,
+        48,
+        46
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-06",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 46
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s52",
       "title": "Just Give Me a Reason (w/ Nate Ruess )",
       "artist": "P!nk",
@@ -7067,7 +7153,6 @@
       "peak_rank": 25,
       "latest_rank": 46,
       "rank_history": [
-        27,
         25,
         26,
         26,
@@ -7078,7 +7163,8 @@
         49,
         null,
         null,
-        46
+        46,
+        null
       ],
       "appearances": [
         {
@@ -7186,6 +7272,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -7247,9 +7334,9 @@
         null,
         null,
         null,
-        null,
         38,
         47,
+        null,
         null,
         null,
         null,
@@ -7291,26 +7378,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s2369",
-      "title": "Modern Love",
-      "artist": "David Bowie",
-      "weeks_on_chart": 1,
-      "peak_rank": 47,
-      "latest_rank": 47,
-      "rank_history": [
-        47
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 47
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s2421",
       "title": "Ta Pedindo Toma (w/ MC Murilo MT , Mc DR , DJ JHOW BEATS , MC RN do Capão , Mc Pelourinho )",
       "artist": "MC Leozinho ZS",
@@ -7318,7 +7385,6 @@
       "peak_rank": 31,
       "latest_rank": 47,
       "rank_history": [
-        35,
         34,
         35,
         36,
@@ -7327,6 +7393,7 @@
         36,
         40,
         47,
+        null,
         null,
         null,
         null
@@ -7388,6 +7455,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -7395,6 +7463,35 @@
           "year": 2026,
           "week": 44,
           "chart_date": "2026-10-31",
+          "rank": 47
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s26610",
+      "title": "Páginas",
+      "artist": "Plutonio",
+      "weeks_on_chart": 2,
+      "peak_rank": 36,
+      "latest_rank": 47,
+      "rank_history": [
+        36,
+        42,
+        null,
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
           "rank": 47
         }
       ],
@@ -7543,6 +7640,27 @@
       "_synthetic": false
     },
     {
+      "song_id": "s2369",
+      "title": "Modern Love",
+      "artist": "David Bowie",
+      "weeks_on_chart": 1,
+      "peak_rank": 47,
+      "latest_rank": 48,
+      "rank_history": [
+        47,
+        48
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 47
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s2425",
       "title": "Pau Pra Toda Obra (w/ MC Ryan SP , Mc Lele JP , Mc IG )",
       "artist": "Mc Jacaré",
@@ -7582,6 +7700,7 @@
       "latest_rank": 48,
       "rank_history": [
         48,
+        null,
         null,
         null,
         null,
@@ -7631,35 +7750,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s26007",
-      "title": "Cavalo De Troia",
-      "artist": "Plutónio",
-      "weeks_on_chart": 2,
-      "peak_rank": 42,
-      "latest_rank": 48,
-      "rank_history": [
-        42,
-        45,
-        46,
-        48
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-06",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 48
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s26010",
       "title": "Dominicana",
       "artist": "Plutónio",
@@ -7669,6 +7759,7 @@
       "rank_history": [
         48,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -7677,67 +7768,6 @@
           "week": 45,
           "chart_date": "2026-11-07",
           "rank": 48
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s29",
-      "title": "Self Aware",
-      "artist": "Temper City",
-      "weeks_on_chart": 6,
-      "peak_rank": 14,
-      "latest_rank": 48,
-      "rank_history": [
-        21,
-        20,
-        20,
-        22,
-        25,
-        22,
-        23,
-        24,
-        19,
-        26,
-        48,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-09",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-14",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-22",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-06",
-          "rank": 19
         }
       ],
       "_synthetic": false
@@ -7781,7 +7811,6 @@
       "peak_rank": 34,
       "latest_rank": 48,
       "rank_history": [
-        36,
         39,
         37,
         41,
@@ -7790,6 +7819,7 @@
         43,
         43,
         48,
+        null,
         null,
         null,
         null
@@ -7916,7 +7946,7 @@
       "peak_rank": 36,
       "latest_rank": 49,
       "rank_history": [
-        49,
+        null,
         null,
         null,
         null,
@@ -8010,6 +8040,7 @@
       "rank_history": [
         49,
         47,
+        49,
         49
       ],
       "appearances": [
@@ -8022,7 +8053,7 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
+          "chart_date": "2026-11-10",
           "rank": 49
         }
       ],
@@ -8084,8 +8115,8 @@
         null,
         null,
         null,
-        null,
         49,
+        null,
         null,
         null,
         null,
@@ -8135,13 +8166,13 @@
       "latest_rank": 49,
       "rank_history": [
         47,
-        47,
         null,
         null,
         null,
         null,
         50,
         49,
+        null,
         null,
         null,
         null,
@@ -8195,7 +8226,6 @@
       "peak_rank": 32,
       "latest_rank": 49,
       "rank_history": [
-        39,
         37,
         38,
         39,
@@ -8206,6 +8236,7 @@
         44,
         42,
         49,
+        null,
         null
       ],
       "appearances": [
@@ -8392,8 +8423,8 @@
       "peak_rank": 20,
       "latest_rank": 50,
       "rank_history": [
-        null,
         50,
+        null,
         null,
         null,
         null,
@@ -8447,7 +8478,6 @@
       "peak_rank": 39,
       "latest_rank": 50,
       "rank_history": [
-        43,
         45,
         45,
         49,
@@ -8456,6 +8486,7 @@
         48,
         48,
         50,
+        null,
         null,
         null,
         null
@@ -8502,12 +8533,12 @@
       "peak_rank": 33,
       "latest_rank": 50,
       "rank_history": [
-        44,
         49,
         50,
         null,
         null,
         50,
+        null,
         null,
         null,
         null,
@@ -8556,6 +8587,26 @@
       "_synthetic": false
     },
     {
+      "song_id": "s26313",
+      "title": "Vida Loka",
+      "artist": "Plutónio",
+      "weeks_on_chart": 1,
+      "peak_rank": 50,
+      "latest_rank": 50,
+      "rank_history": [
+        50
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 50
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s26326",
       "title": "O Amor a Portugal (Cera una volta il West)",
       "artist": "Ennio Morricone & Dulce Pontes",
@@ -8564,7 +8615,8 @@
       "latest_rank": 50,
       "rank_history": [
         43,
-        50
+        50,
+        null
       ],
       "appearances": [
         {
@@ -8591,6 +8643,7 @@
       "latest_rank": 50,
       "rank_history": [
         50,
+        null,
         null,
         null
       ],
@@ -8680,7 +8733,7 @@
       "peak_rank": 50,
       "latest_rank": 50,
       "rank_history": [
-        50,
+        null,
         null,
         null,
         null,
