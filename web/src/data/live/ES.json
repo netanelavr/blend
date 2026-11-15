@@ -5,7 +5,7 @@
   "manifest": {
     "_synthetic": false,
     "_label": "Live ES manifest from SQLite",
-    "generated_at": "2026-11-14T07:33:31+00:00",
+    "generated_at": "2026-11-15T07:43:53+00:00",
     "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
     "gate": "LIVE_SQLITE",
     "country": "ES",
@@ -54,13 +54,14 @@
       "2026-11-11",
       "2026-11-12",
       "2026-11-13",
-      "2026-11-14"
+      "2026-11-14",
+      "2026-11-15"
     ],
     "latest": {
       "year": 2026,
       "week": 46,
-      "chart_date": "2026-11-14",
-      "hero_song_id": "s1353"
+      "chart_date": "2026-11-15",
+      "hero_song_id": "s1186"
     },
     "blend_formula": {
       "name": "avg_normalized_ranks",
@@ -77,13 +78,13 @@
   },
   "latest_week": {
     "_synthetic": false,
-    "_label": "Live ES chart from SQLite (2026-11-14)",
+    "_label": "Live ES chart from SQLite (2026-11-15)",
     "country": "ES",
     "week": 46,
     "year": 2026,
     "week_label": "Week 46",
-    "chart_date": "2026-11-14",
-    "chart_date_display": "14.11.2026",
+    "chart_date": "2026-11-15",
+    "chart_date_display": "15.11.2026",
     "sources": [
       "apple",
       "shazam",
@@ -101,10 +102,10 @@
         "song_id": "s17246",
         "title": "RETRICA",
         "artist": "Lucho RK",
-        "blended_score": 0.03,
+        "blended_score": 0.033333,
         "source_ranks": {
           "apple": 2,
-          "shazam": 6,
+          "shazam": 7,
           "kworb": 1
         },
         "movement": 0,
@@ -133,67 +134,26 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": -4,
+        "apple_shazam_gap": -5,
         "_synthetic": false
       },
       {
         "rank": 2,
-        "song_id": "s17247",
-        "title": "CONTIGO",
+        "song_id": "s17250",
+        "title": "RIGHT NOW",
         "artist": "Lucho RK",
-        "blended_score": 0.13,
+        "blended_score": 0.14,
         "source_ranks": {
-          "apple": 3,
-          "shazam": 32,
+          "apple": 4,
+          "shazam": 34,
           "kworb": 4
         },
-        "movement": 0,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 2,
         "rank_history": [
-          3,
-          3,
-          3,
-          3,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -29,
-        "_synthetic": false
-      },
-      {
-        "rank": 3,
-        "song_id": "s17250",
-        "title": "RIGHT NOW",
-        "artist": "Lucho RK",
-        "blended_score": 0.143333,
-        "source_ranks": {
-          "apple": 4,
-          "shazam": 34,
-          "kworb": 5
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 3,
-        "rank_history": [
-          11,
           29,
           15,
           8,
@@ -204,7 +164,8 @@
           5,
           4,
           3,
-          3
+          3,
+          2
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -217,23 +178,22 @@
         "_synthetic": false
       },
       {
-        "rank": 4,
+        "rank": 3,
         "song_id": "s21879",
         "title": "Te Imagino",
         "artist": "Myke Towers",
-        "blended_score": 0.143333,
+        "blended_score": 0.14,
         "source_ranks": {
           "apple": 8,
           "shazam": 20,
-          "kworb": 15
+          "kworb": 14
         },
-        "movement": 0,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
-        "peak_rank": 4,
+        "peak_rank": 3,
         "rank_history": [
-          15,
           7,
           6,
           6,
@@ -244,7 +204,8 @@
           6,
           5,
           4,
-          4
+          4,
+          3
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -257,15 +218,55 @@
         "_synthetic": false
       },
       {
+        "rank": 4,
+        "song_id": "s17247",
+        "title": "CONTIGO",
+        "artist": "Lucho RK",
+        "blended_score": 0.143333,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": 33,
+          "kworb": 7
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 2,
+        "rank_history": [
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          4
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -30,
+        "_synthetic": false
+      },
+      {
         "rank": 5,
         "song_id": "s17248",
         "title": "La Falda",
         "artist": "Judeline",
-        "blended_score": 0.146667,
+        "blended_score": 0.16,
         "source_ranks": {
           "apple": 17,
           "shazam": 8,
-          "kworb": 19
+          "kworb": 23
         },
         "movement": 0,
         "is_new": false,
@@ -276,13 +277,13 @@
           2,
           2,
           2,
-          2,
           3,
           4,
           4,
           4,
           4,
           3,
+          5,
           5,
           5
         ],
@@ -292,7 +293,7 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.333,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": 9,
         "_synthetic": false
       },
@@ -301,11 +302,11 @@
         "song_id": "s4762",
         "title": "AIRE",
         "artist": "Lucho RK",
-        "blended_score": 0.18,
+        "blended_score": 0.19,
         "source_ranks": {
           "apple": 9,
-          "shazam": 35,
-          "kworb": 10
+          "shazam": 37,
+          "kworb": 11
         },
         "movement": 0,
         "is_new": false,
@@ -317,11 +318,11 @@
           4,
           4,
           4,
-          4,
           3,
           3,
           3,
           3,
+          6,
           6,
           6,
           6
@@ -332,8 +333,8 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": -26,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -28,
         "_synthetic": false
       },
       {
@@ -341,11 +342,11 @@
         "song_id": "s17245",
         "title": "SUMISA",
         "artist": "Lucho RK",
-        "blended_score": 0.236667,
+        "blended_score": 0.22,
         "source_ranks": {
-          "apple": 6,
-          "shazam": 58,
-          "kworb": 7
+          "apple": 7,
+          "shazam": 51,
+          "kworb": 8
         },
         "movement": 0,
         "is_new": false,
@@ -358,7 +359,7 @@
           5,
           5,
           5,
-          5,
+          7,
           7,
           7,
           7,
@@ -373,7 +374,7 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": -52,
+        "apple_shazam_gap": -44,
         "_synthetic": false
       },
       {
@@ -394,10 +395,10 @@
         "peak_rank": 3,
         "rank_history": [
           6,
-          6,
           7,
           7,
           7,
+          8,
           8,
           8,
           8,
@@ -420,9 +421,9 @@
         "song_id": "s26530",
         "title": "SHARINGAN",
         "artist": "La Pantera",
-        "blended_score": 0.416667,
+        "blended_score": 0.426667,
         "source_ranks": {
-          "apple": 12,
+          "apple": 15,
           "shazam": null,
           "kworb": 12
         },
@@ -433,6 +434,7 @@
         "peak_rank": 9,
         "rank_history": [
           32,
+          9,
           9,
           9,
           9,
@@ -455,10 +457,10 @@
         "song_id": "s21464",
         "title": "Happy Monday (W Sound 10)",
         "artist": "W Sound, Hades66 & Ovy On the Drums",
-        "blended_score": 0.423333,
+        "blended_score": 0.433333,
         "source_ranks": {
-          "apple": 13,
-          "shazam": 13,
+          "apple": 14,
+          "shazam": 15,
           "kworb": null
         },
         "movement": 0,
@@ -467,7 +469,6 @@
         "weeks_on_chart": 3,
         "peak_rank": 7,
         "rank_history": [
-          7,
           8,
           8,
           9,
@@ -475,6 +476,7 @@
           15,
           11,
           11,
+          10,
           10,
           10,
           10,
@@ -486,66 +488,26 @@
           "shazam"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": 0,
+        "apple_shazam_gap": -1,
         "_synthetic": false
       },
       {
         "rank": 11,
-        "song_id": "s1276",
-        "title": "AGUA",
-        "artist": "Maluma & Shakira",
-        "blended_score": 0.463333,
-        "source_ranks": {
-          "apple": 24,
-          "shazam": 14,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 5,
-        "rank_history": [
-          12,
-          10,
-          11,
-          12,
-          11,
-          16,
-          13,
-          14,
-          14,
-          13,
-          11,
-          11
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": 10,
-        "_synthetic": false
-      },
-      {
-        "rank": 12,
         "song_id": "s1344",
         "title": "Dardos",
         "artist": "Romeo Santos & Prince Royce",
-        "blended_score": 0.463333,
+        "blended_score": 0.45,
         "source_ranks": {
-          "apple": 26,
-          "shazam": 12,
+          "apple": 24,
+          "shazam": 10,
           "kworb": null
         },
-        "movement": 0,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
-        "peak_rank": 12,
+        "peak_rank": 11,
         "rank_history": [
-          16,
           14,
           14,
           14,
@@ -556,35 +518,35 @@
           17,
           14,
           12,
-          12
+          12,
+          11
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 1.667,
+        "rise_velocity": 1.0,
         "apple_shazam_gap": 14,
         "_synthetic": false
       },
       {
-        "rank": 13,
+        "rank": 12,
         "song_id": "s1277",
         "title": "Bonito, Bonito",
         "artist": "Thiago Navarro Music",
-        "blended_score": 0.466667,
+        "blended_score": 0.453333,
         "source_ranks": {
-          "apple": 30,
-          "shazam": 9,
+          "apple": 23,
+          "shazam": 12,
           "kworb": null
         },
-        "movement": 3,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 8,
         "rank_history": [
-          9,
           13,
           13,
           15,
@@ -595,6 +557,46 @@
           23,
           17,
           16,
+          13,
+          12
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 1.667,
+        "apple_shazam_gap": 11,
+        "_synthetic": false
+      },
+      {
+        "rank": 13,
+        "song_id": "s1276",
+        "title": "AGUA",
+        "artist": "Maluma & Shakira",
+        "blended_score": 0.456667,
+        "source_ranks": {
+          "apple": 22,
+          "shazam": 14,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 5,
+        "rank_history": [
+          10,
+          11,
+          12,
+          11,
+          16,
+          13,
+          14,
+          14,
+          13,
+          11,
+          11,
           13
         ],
         "source_overlap": 2,
@@ -602,19 +604,58 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": 3.333,
-        "apple_shazam_gap": 21,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 8,
         "_synthetic": false
       },
       {
         "rank": 14,
+        "song_id": "s1194",
+        "title": "SUPERESTRELLA",
+        "artist": "Aitana",
+        "blended_score": 0.47,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": null,
+          "kworb": 28
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 7,
+        "peak_rank": 2,
+        "rank_history": [
+          22,
+          20,
+          25,
+          25,
+          33,
+          34,
+          37,
+          null,
+          null,
+          null,
+          null,
+          14
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
         "song_id": "s4758",
         "title": "pa ti toa <3",
         "artist": "Ana Mena & Lola Indigo",
-        "blended_score": 0.466667,
+        "blended_score": 0.48,
         "source_ranks": {
           "apple": 21,
-          "shazam": 18,
+          "shazam": 22,
           "kworb": null
         },
         "movement": -1,
@@ -623,7 +664,6 @@
         "weeks_on_chart": 7,
         "peak_rank": 8,
         "rank_history": [
-          10,
           11,
           12,
           13,
@@ -634,7 +674,8 @@
           15,
           16,
           13,
-          14
+          14,
+          15
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -642,18 +683,18 @@
           "shazam"
         ],
         "rise_velocity": 0.333,
-        "apple_shazam_gap": 3,
+        "apple_shazam_gap": -1,
         "_synthetic": false
       },
       {
-        "rank": 15,
+        "rank": 16,
         "song_id": "s1225",
         "title": "LA GRACIOSA",
         "artist": "Quevedo & Elvis Crespo",
-        "blended_score": 0.48,
+        "blended_score": 0.5,
         "source_ranks": {
-          "apple": 7,
-          "shazam": 36,
+          "apple": 5,
+          "shazam": 44,
           "kworb": null
         },
         "movement": -1,
@@ -662,7 +703,6 @@
         "weeks_on_chart": 7,
         "peak_rank": 7,
         "rank_history": [
-          8,
           9,
           9,
           10,
@@ -673,29 +713,108 @@
           12,
           12,
           14,
-          15
+          15,
+          16
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": -29,
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -39,
         "_synthetic": false
       },
       {
-        "rank": 16,
+        "rank": 17,
+        "song_id": "s25517",
+        "title": "Peli De Terror",
+        "artist": "Køddy G, THE FAVORITES & Fharid On The Beat",
+        "blended_score": 0.546667,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": 35,
+          "kworb": null
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 17,
+        "rank_history": [
+          20,
+          22,
+          21,
+          17,
+          26,
+          25,
+          26,
+          25,
+          27,
+          23,
+          19,
+          17
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 3.333,
+        "apple_shazam_gap": -7,
+        "_synthetic": false
+      },
+      {
+        "rank": 18,
+        "song_id": "s1185",
+        "title": "Las mas bonitas son p#tas",
+        "artist": "Anuel AA",
+        "blended_score": 0.566667,
+        "source_ranks": {
+          "apple": 43,
+          "shazam": null,
+          "kworb": 26
+        },
+        "movement": 5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 17,
+        "rank_history": [
+          19,
+          19,
+          20,
+          19,
+          32,
+          30,
+          33,
+          35,
+          32,
+          29,
+          23,
+          18
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 4.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 19,
         "song_id": "s26537",
         "title": "COLORÉAME",
         "artist": "La Pantera",
-        "blended_score": 0.51,
+        "blended_score": 0.566667,
         "source_ranks": {
-          "apple": 22,
+          "apple": 29,
           "shazam": null,
-          "kworb": 30
+          "kworb": 40
         },
-        "movement": -1,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -707,29 +826,69 @@
           11,
           11,
           15,
-          16
+          16,
+          19
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.667,
+        "rise_velocity": -2.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 17,
+        "rank": 20,
+        "song_id": "s4792",
+        "title": "CONEXIÓN PSÍQUICA",
+        "artist": "Aitana",
+        "blended_score": 0.573333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 6,
+          "kworb": 65
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 20,
+        "rank_history": [
+          26,
+          25,
+          23,
+          20,
+          28,
+          24,
+          24,
+          31,
+          25,
+          27,
+          21,
+          20
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 1.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 21,
         "song_id": "s26531",
         "title": "RUN AWAY",
         "artist": "La Pantera",
-        "blended_score": 0.516667,
+        "blended_score": 0.576667,
         "source_ranks": {
-          "apple": 25,
+          "apple": 33,
           "shazam": null,
-          "kworb": 29
+          "kworb": 39
         },
-        "movement": 0,
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -742,7 +901,125 @@
           13,
           15,
           17,
-          17
+          17,
+          21
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 22,
+        "song_id": "s1186",
+        "title": "KOKO",
+        "artist": "Omar Courtz",
+        "blended_score": 0.586667,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": null,
+          "kworb": 56
+        },
+        "movement": 6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 11,
+        "rank_history": [
+          17,
+          21,
+          18,
+          21,
+          31,
+          31,
+          30,
+          29,
+          28,
+          26,
+          28,
+          22
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 2.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 23,
+        "song_id": "s1203",
+        "title": "VAMO A VEL",
+        "artist": "ROA & Anuel AA",
+        "blended_score": 0.586667,
+        "source_ranks": {
+          "apple": 34,
+          "shazam": 41,
+          "kworb": null
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 14,
+        "rank_history": [
+          16,
+          17,
+          17,
+          18,
+          27,
+          28,
+          29,
+          28,
+          31,
+          30,
+          24,
+          23
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 2.667,
+        "apple_shazam_gap": -7,
+        "_synthetic": false
+      },
+      {
+        "rank": 24,
+        "song_id": "s13874",
+        "title": "TOO",
+        "artist": "La Pantera",
+        "blended_score": 0.596667,
+        "source_ranks": {
+          "apple": 36,
+          "shazam": null,
+          "kworb": 42
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 11,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          19,
+          20,
+          19,
+          21,
+          20,
+          19,
+          22,
+          24
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -754,95 +1031,56 @@
         "_synthetic": false
       },
       {
-        "rank": 18,
-        "song_id": "s19278",
-        "title": "Housewife",
-        "artist": "Tate McRae",
-        "blended_score": 0.526667,
+        "rank": 25,
+        "song_id": "s17257",
+        "title": "SINTIGO",
+        "artist": "Lucho RK",
+        "blended_score": 0.613333,
         "source_ranks": {
-          "apple": 28,
-          "shazam": 26,
-          "kworb": 104
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 5,
-        "rank_history": [
-          14,
-          12,
-          10,
-          11,
-          15,
-          30,
-          33,
-          32,
-          22,
-          18,
-          18,
-          18
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 1.333,
-        "apple_shazam_gap": 2,
-        "_synthetic": false
-      },
-      {
-        "rank": 19,
-        "song_id": "s25517",
-        "title": "Peli De Terror",
-        "artist": "Køddy G, THE FAVORITES & Fharid On The Beat",
-        "blended_score": 0.536667,
-        "source_ranks": {
-          "apple": 27,
-          "shazam": 33,
-          "kworb": null
+          "apple": 35,
+          "shazam": null,
+          "kworb": 48
         },
         "movement": 4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 17,
+        "weeks_on_chart": 6,
+        "peak_rank": 10,
         "rank_history": [
-          20,
+          15,
+          16,
+          19,
           22,
-          21,
-          17,
-          26,
-          25,
-          26,
-          25,
-          27,
-          23,
-          19
+          36,
+          35,
+          34,
+          36,
+          29,
+          32,
+          29,
+          25
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
-          "shazam"
+          "kworb"
         ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": -6,
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 20,
+        "rank": 26,
         "song_id": "s26533",
         "title": "NO se XQ",
         "artist": "La Pantera",
-        "blended_score": 0.573333,
+        "blended_score": 0.62,
         "source_ranks": {
-          "apple": 32,
+          "apple": 44,
           "shazam": null,
-          "kworb": 39
+          "kworb": 41
         },
-        "movement": 0,
+        "movement": -6,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -855,185 +1093,109 @@
           16,
           19,
           20,
-          20
+          20,
+          26
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.333,
+        "rise_velocity": -2.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 21,
-        "song_id": "s4792",
-        "title": "CONEXIÓN PSÍQUICA",
-        "artist": "Aitana",
-        "blended_score": 0.576667,
+        "rank": 27,
+        "song_id": "s19278",
+        "title": "Housewife",
+        "artist": "Tate McRae",
+        "blended_score": 0.64,
         "source_ranks": {
-          "apple": null,
-          "shazam": 7,
-          "kworb": 65
+          "apple": 30,
+          "shazam": 24,
+          "kworb": 138
         },
-        "movement": 6,
+        "movement": -9,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 20,
+        "weeks_on_chart": 4,
+        "peak_rank": 5,
         "rank_history": [
-          25,
-          26,
-          25,
-          23,
-          20,
-          28,
-          24,
-          24,
-          31,
-          25,
-          27,
-          21
+          12,
+          10,
+          11,
+          15,
+          30,
+          33,
+          32,
+          22,
+          18,
+          18,
+          18,
+          27
         ],
-        "source_overlap": 2,
+        "source_overlap": 3,
         "sources_present": [
+          "apple",
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 3.333,
-        "apple_shazam_gap": null,
+        "rise_velocity": -3.0,
+        "apple_shazam_gap": 6,
         "_synthetic": false
       },
       {
-        "rank": 22,
-        "song_id": "s13874",
-        "title": "TOO",
-        "artist": "La Pantera",
-        "blended_score": 0.576667,
+        "rank": 28,
+        "song_id": "s21878",
+        "title": "DOGGY",
+        "artist": "La Pantera & Quevedo",
+        "blended_score": 0.64,
         "source_ranks": {
-          "apple": 34,
-          "shazam": null,
-          "kworb": 38
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 11,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          19,
-          20,
-          19,
-          21,
-          20,
-          19,
-          22
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 23,
-        "song_id": "s1185",
-        "title": "Las mas bonitas son p#tas",
-        "artist": "Anuel AA",
-        "blended_score": 0.58,
-        "source_ranks": {
-          "apple": 46,
-          "shazam": null,
-          "kworb": 27
-        },
-        "movement": 6,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 17,
-        "rank_history": [
-          20,
-          19,
-          19,
-          20,
-          19,
-          32,
-          30,
-          33,
-          35,
-          32,
-          29,
-          23
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 4.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 24,
-        "song_id": "s1203",
-        "title": "VAMO A VEL",
-        "artist": "ROA & Anuel AA",
-        "blended_score": 0.58,
-        "source_ranks": {
-          "apple": 35,
-          "shazam": 38,
+          "apple": 6,
+          "shazam": 85,
           "kworb": null
         },
-        "movement": 6,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 14,
+        "weeks_on_chart": 4,
+        "peak_rank": 23,
         "rank_history": [
-          21,
-          16,
-          17,
-          17,
-          18,
-          27,
-          28,
+          23,
+          26,
           29,
-          28,
+          39,
+          37,
+          32,
           31,
-          30,
-          24
+          32,
+          24,
+          28,
+          26,
+          28
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 1.333,
-        "apple_shazam_gap": -3,
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -79,
         "_synthetic": false
       },
       {
-        "rank": 25,
+        "rank": 29,
         "song_id": "s13883",
         "title": "Lágrimas De Alegría",
         "artist": "Clarent",
-        "blended_score": 0.583333,
+        "blended_score": 0.643333,
         "source_ranks": {
-          "apple": 83,
-          "shazam": 40,
-          "kworb": 52
+          "apple": 91,
+          "shazam": 43,
+          "kworb": 59
         },
-        "movement": 6,
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -1048,7 +1210,8 @@
           34,
           36,
           31,
-          25
+          25,
+          29
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -1056,61 +1219,61 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 3.0,
-        "apple_shazam_gap": 43,
+        "rise_velocity": 2.333,
+        "apple_shazam_gap": 48,
         "_synthetic": false
       },
       {
-        "rank": 26,
-        "song_id": "s21878",
-        "title": "DOGGY",
-        "artist": "La Pantera & Quevedo",
-        "blended_score": 0.59,
+        "rank": 30,
+        "song_id": "s160",
+        "title": "So Easy (To Fall In Love)",
+        "artist": "Olivia Dean",
+        "blended_score": 0.646667,
         "source_ranks": {
-          "apple": 5,
-          "shazam": 71,
+          "apple": 88,
+          "shazam": 5,
           "kworb": null
         },
-        "movement": 2,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 23,
+        "weeks_on_chart": 5,
+        "peak_rank": 25,
         "rank_history": [
-          26,
-          23,
-          26,
-          29,
-          39,
+          45,
+          38,
           37,
-          32,
-          31,
-          32,
-          24,
-          28,
-          26
+          37,
+          43,
+          45,
+          47,
+          30,
+          26,
+          25,
+          33,
+          30
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": -66,
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": 83,
         "_synthetic": false
       },
       {
-        "rank": 27,
+        "rank": 31,
         "song_id": "s26535",
         "title": "SHIPEO",
         "artist": "La Pantera",
-        "blended_score": 0.596667,
+        "blended_score": 0.67,
         "source_ranks": {
-          "apple": 36,
+          "apple": 47,
           "shazam": null,
-          "kworb": 42
+          "kworb": 53
         },
-        "movement": -6,
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -1122,107 +1285,30 @@
           20,
           21,
           21,
-          27
+          27,
+          31
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -2.333,
+        "rise_velocity": -3.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 28,
-        "song_id": "s1186",
-        "title": "KOKO",
-        "artist": "Omar Courtz",
-        "blended_score": 0.6,
-        "source_ranks": {
-          "apple": 20,
-          "shazam": null,
-          "kworb": 59
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 11,
-        "rank_history": [
-          19,
-          17,
-          21,
-          18,
-          21,
-          31,
-          31,
-          30,
-          29,
-          28,
-          26,
-          28
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 29,
-        "song_id": "s17257",
-        "title": "SINTIGO",
-        "artist": "Lucho RK",
-        "blended_score": 0.606667,
-        "source_ranks": {
-          "apple": 33,
-          "shazam": null,
-          "kworb": 48
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 10,
-        "rank_history": [
-          23,
-          15,
-          16,
-          19,
-          22,
-          36,
-          35,
-          34,
-          36,
-          29,
-          32,
-          29
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 2.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 30,
+        "rank": 32,
         "song_id": "s26534",
         "title": "VUELVE PLEASE",
         "artist": "La Pantera",
-        "blended_score": 0.633333,
+        "blended_score": 0.676667,
         "source_ranks": {
-          "apple": 45,
+          "apple": 52,
           "shazam": null,
-          "kworb": 44
+          "kworb": 50
         },
-        "movement": -6,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -1235,79 +1321,7 @@
           19,
           23,
           24,
-          30
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -3.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 31,
-        "song_id": "s26538",
-        "title": "SÉ DE TI",
-        "artist": "La Pantera",
-        "blended_score": 0.636667,
-        "source_ranks": {
-          "apple": 47,
-          "shazam": null,
-          "kworb": 43
-        },
-        "movement": -9,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 18,
-        "rank_history": [
-          23,
-          23,
-          22,
-          18,
-          22,
-          22,
-          31
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -4.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 32,
-        "song_id": "s17249",
-        "title": "TOCO TOCA",
-        "artist": "Lucho RK",
-        "blended_score": 0.64,
-        "source_ranks": {
-          "apple": 31,
-          "shazam": null,
-          "kworb": 60
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 8,
-        "rank_history": [
-          24,
-          18,
-          18,
-          22,
-          24,
-          35,
-          40,
-          36,
-          37,
-          33,
-          33,
+          30,
           32
         ],
         "source_overlap": 2,
@@ -1315,51 +1329,12 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": 1.667,
+        "rise_velocity": -3.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 33,
-        "song_id": "s160",
-        "title": "So Easy (To Fall In Love)",
-        "artist": "Olivia Dean",
-        "blended_score": 0.663333,
-        "source_ranks": {
-          "apple": 93,
-          "shazam": 5,
-          "kworb": null
-        },
-        "movement": -8,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 25,
-        "rank_history": [
-          48,
-          45,
-          38,
-          37,
-          37,
-          43,
-          45,
-          47,
-          30,
-          26,
-          25,
-          33
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": 88,
-        "_synthetic": false
-      },
-      {
-        "rank": 34,
         "song_id": "s16",
         "title": "Movin' To The Sun",
         "artist": "HUGEL, Imael Angel & Ultra Naté",
@@ -1369,13 +1344,12 @@
           "shazam": 2,
           "kworb": null
         },
-        "movement": 2,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 24,
         "rank_history": [
-          31,
           31,
           29,
           31,
@@ -1386,7 +1360,8 @@
           40,
           39,
           36,
-          34
+          34,
+          33
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1397,138 +1372,22 @@
         "_synthetic": false
       },
       {
-        "rank": 35,
-        "song_id": "s4777",
-        "title": "EL BACHATÓN DE LA L",
-        "artist": "Lola Indigo & Lucho RK",
-        "blended_score": 0.68,
-        "source_ranks": {
-          "apple": 78,
-          "shazam": 25,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 23,
-        "rank_history": [
-          null,
-          27,
-          27,
-          24,
-          23,
-          29,
-          29,
-          28,
-          33,
-          35,
-          35,
-          35
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": 53,
-        "_synthetic": false
-      },
-      {
-        "rank": 36,
-        "song_id": "s22358",
-        "title": "DOGGY (w/ Quevedo )",
-        "artist": "La Pantera",
+        "rank": 34,
+        "song_id": "s14547",
+        "title": "Jukiar (w/ Quevedo )",
+        "artist": "Clarent",
         "blended_score": 0.68,
         "source_ranks": {
           "apple": null,
           "shazam": null,
           "kworb": 2
         },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 30,
-        "rank_history": [
-          36,
-          32,
-          30,
-          36,
-          36,
-          38,
-          36,
-          40,
-          39,
-          37,
-          37,
-          36
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 37,
-        "song_id": "s18",
-        "title": "Jamaican (Bam Bam)",
-        "artist": "HUGEL & SOLTO (FR)",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 3,
-          "kworb": null
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 20,
-        "rank_history": [
-          35,
-          33,
-          31,
-          33,
-          33,
-          41,
-          43,
-          45,
-          42,
-          40,
-          38,
-          37
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 1.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 38,
-        "song_id": "s14547",
-        "title": "Jukiar (w/ Quevedo )",
-        "artist": "Clarent",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 3
-        },
-        "movement": 2,
+        "movement": 4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 32,
         "rank_history": [
-          39,
           37,
           36,
           39,
@@ -1539,45 +1398,46 @@
           45,
           43,
           40,
-          38
+          38,
+          34
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 2.333,
+        "rise_velocity": 3.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 39,
-        "song_id": "s530",
-        "title": "Mr. Know It All",
-        "artist": "Teddy Swims",
-        "blended_score": 0.686667,
+        "rank": 35,
+        "song_id": "s18",
+        "title": "Jamaican (Bam Bam)",
+        "artist": "HUGEL & SOLTO (FR)",
+        "blended_score": 0.683333,
         "source_ranks": {
           "apple": null,
-          "shazam": 4,
+          "shazam": 3,
           "kworb": null
         },
-        "movement": 0,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
-        "peak_rank": 35,
+        "peak_rank": 20,
         "rank_history": [
-          44,
+          33,
+          31,
+          33,
+          33,
+          41,
+          43,
+          45,
           42,
           40,
-          35,
-          35,
-          44,
-          47,
-          49,
-          44,
-          42,
-          39,
-          39
+          38,
+          37,
+          35
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1588,23 +1448,60 @@
         "_synthetic": false
       },
       {
-        "rank": 40,
+        "rank": 36,
+        "song_id": "s632",
+        "title": "BbY WOW (w/ Judeline , rusowsky )",
+        "artist": "KAROL G",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 3
+        },
+        "movement": 5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 31,
+        "rank_history": [
+          34,
+          34,
+          34,
+          34,
+          45,
+          39,
+          44,
+          43,
+          41,
+          42,
+          41,
+          36
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 1.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
         "song_id": "s1353",
         "title": "CARITA FELIZ",
         "artist": "Myke Towers",
-        "blended_score": 0.686667,
+        "blended_score": 0.683333,
         "source_ranks": {
           "apple": null,
-          "shazam": 54,
-          "kworb": 51
+          "shazam": 55,
+          "kworb": 49
         },
-        "movement": 9,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 20,
         "rank_history": [
-          27,
           24,
           24,
           28,
@@ -1615,52 +1512,169 @@
           50,
           null,
           49,
-          40
+          40,
+          37
         ],
         "source_overlap": 2,
         "sources_present": [
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 3.333,
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
+        "song_id": "s4777",
+        "title": "EL BACHATÓN DE LA L",
+        "artist": "Lola Indigo & Lucho RK",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 78,
+          "shazam": 26,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 23,
+        "rank_history": [
+          27,
+          27,
+          24,
+          23,
+          29,
+          29,
+          28,
+          33,
+          35,
+          35,
+          35,
+          38
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": 52,
+        "_synthetic": false
+      },
+      {
+        "rank": 39,
+        "song_id": "s17249",
+        "title": "TOCO TOCA",
+        "artist": "Lucho RK",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 31,
+          "shazam": null,
+          "kworb": 73
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 8,
+        "rank_history": [
+          18,
+          18,
+          22,
+          24,
+          35,
+          40,
+          36,
+          37,
+          33,
+          33,
+          32,
+          39
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 40,
+        "song_id": "s530",
+        "title": "Mr. Know It All",
+        "artist": "Teddy Swims",
+        "blended_score": 0.686667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 4,
+          "kworb": null
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 35,
+        "rank_history": [
+          42,
+          40,
+          35,
+          35,
+          44,
+          47,
+          49,
+          44,
+          42,
+          39,
+          39,
+          40
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 41,
-        "song_id": "s632",
-        "title": "BbY WOW (w/ Judeline , rusowsky )",
-        "artist": "KAROL G",
-        "blended_score": 0.693333,
+        "song_id": "s22358",
+        "title": "DOGGY (w/ Quevedo )",
+        "artist": "La Pantera",
+        "blended_score": 0.69,
         "source_ranks": {
           "apple": null,
           "shazam": null,
-          "kworb": 6
+          "kworb": 5
         },
-        "movement": 1,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 31,
+        "weeks_on_chart": 4,
+        "peak_rank": 30,
         "rank_history": [
           32,
-          34,
-          34,
-          34,
-          34,
-          45,
+          30,
+          36,
+          36,
+          38,
+          36,
+          40,
           39,
-          44,
-          43,
-          41,
-          42,
+          37,
+          37,
+          36,
           41
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 0.667,
+        "rise_velocity": -1.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1669,19 +1683,18 @@
         "song_id": "s1382",
         "title": "LA GRACIOSA (w/ Elvis Crespo )",
         "artist": "Quevedo",
-        "blended_score": 0.7,
+        "blended_score": 0.693333,
         "source_ranks": {
           "apple": null,
           "shazam": null,
-          "kworb": 8
+          "kworb": 6
         },
-        "movement": 1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 33,
         "rank_history": [
-          34,
           36,
           37,
           40,
@@ -1692,21 +1705,51 @@
           47,
           45,
           43,
+          42,
           42
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 1.667,
+        "rise_velocity": 1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 43,
-        "song_id": "s17729",
-        "title": "SORDO DE UN PIE - interludio",
-        "artist": "Lucho RK",
+        "song_id": "s171",
+        "title": "Starburster",
+        "artist": "Fontaines D.C.",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 9,
+          "kworb": null
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 43,
+        "rank_history": [
+          47,
+          45,
+          43
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 2.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 44,
+        "song_id": "s583",
+        "title": "Peli De Terror (w/ THE FAVORITES )",
+        "artist": "Køddy G",
         "blended_score": 0.703333,
         "source_ranks": {
           "apple": null,
@@ -1716,435 +1759,42 @@
         "movement": 2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 39,
+        "weeks_on_chart": 6,
+        "peak_rank": 5,
         "rank_history": [
-          43,
-          40,
-          39,
-          43,
-          42,
-          null,
           50,
+          50,
+          49,
+          47,
           null,
           49,
-          46,
-          45,
-          43
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 44,
-        "song_id": "s65",
-        "title": "Choosin' Texas",
-        "artist": "Ella Langley",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 10,
-          "kworb": null
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 30,
-        "rank_history": [
-          42,
-          35,
-          33,
-          32,
-          30,
-          39,
-          42,
-          43,
-          46,
-          44,
+          null,
+          null,
+          47,
+          48,
           46,
           44
         ],
         "source_overlap": 1,
         "sources_present": [
-          "shazam"
+          "kworb"
         ],
-        "rise_velocity": 0.667,
+        "rise_velocity": 1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 45,
-        "song_id": "s171",
-        "title": "Starburster",
-        "artist": "Fontaines D.C.",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 11,
-          "kworb": null
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 45,
-        "rank_history": [
-          47,
-          45
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 46,
-        "song_id": "s583",
-        "title": "Peli De Terror (w/ THE FAVORITES )",
-        "artist": "Køddy G",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 11
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 5,
-        "rank_history": [
-          13,
-          50,
-          50,
-          49,
-          47,
-          null,
-          49,
-          null,
-          null,
-          47,
-          48,
-          46
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 47,
-        "song_id": "s13687",
-        "title": "Jukiar",
-        "artist": "Clarent & Quevedo",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": 11,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 6,
-        "rank_history": [
-          41,
-          44,
-          44,
-          46,
-          null,
-          null,
-          null,
-          null,
-          48,
-          48,
-          50,
-          47
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 48,
-        "song_id": "s26179",
-        "title": "CONQUISTADOR (w/ Sech )",
-        "artist": "Gonzy",
-        "blended_score": 0.716667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 13
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 48,
-        "rank_history": [
-          48
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 49,
-        "song_id": "s1362",
-        "title": "De Lejitos - Remix (w/ Omar Courtz )",
-        "artist": "Jay Wheeler",
-        "blended_score": 0.72,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 14
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 7,
-        "peak_rank": 35,
-        "rank_history": [
-          40,
-          43,
-          41,
-          45,
-          45,
-          null,
-          null,
-          null,
-          null,
-          50,
-          null,
-          49
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 50,
-        "song_id": "s484",
-        "title": "Yonaguni",
-        "artist": "Bad Bunny",
-        "blended_score": 0.723333,
-        "source_ranks": {
-          "apple": 15,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 5,
-        "peak_rank": 42,
-        "rank_history": [
-          49,
-          null,
-          null,
-          48,
-          null,
-          null,
-          null,
-          null,
-          null,
-          49,
-          null,
-          50
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      }
-    ]
-  },
-  "hero": {
-    "rank": 40,
-    "song_id": "s1353",
-    "title": "CARITA FELIZ",
-    "artist": "Myke Towers",
-    "blended_score": 0.686667,
-    "source_ranks": {
-      "apple": null,
-      "shazam": 54,
-      "kworb": 51
-    },
-    "movement": 9,
-    "is_new": false,
-    "is_reentry": false,
-    "weeks_on_chart": 7,
-    "peak_rank": 20,
-    "rank_history": [
-      27,
-      24,
-      24,
-      28,
-      26,
-      40,
-      null,
-      null,
-      50,
-      null,
-      49,
-      40
-    ],
-    "source_overlap": 2,
-    "sources_present": [
-      "shazam",
-      "kworb"
-    ],
-    "rise_velocity": 3.333,
-    "apple_shazam_gap": null,
-    "_synthetic": false
-  },
-  "sections": {
-    "newcomers": [
-      {
-        "rank": 48,
-        "song_id": "s26179",
-        "title": "CONQUISTADOR (w/ Sech )",
-        "artist": "Gonzy",
-        "blended_score": 0.716667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 13
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 48,
-        "rank_history": [
-          48
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 49,
-        "song_id": "s1362",
-        "title": "De Lejitos - Remix (w/ Omar Courtz )",
-        "artist": "Jay Wheeler",
-        "blended_score": 0.72,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 14
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 7,
-        "peak_rank": 35,
-        "rank_history": [
-          40,
-          43,
-          41,
-          45,
-          45,
-          null,
-          null,
-          null,
-          null,
-          50,
-          null,
-          49
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 50,
-        "song_id": "s484",
-        "title": "Yonaguni",
-        "artist": "Bad Bunny",
-        "blended_score": 0.723333,
-        "source_ranks": {
-          "apple": 15,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 5,
-        "peak_rank": 42,
-        "rank_history": [
-          49,
-          null,
-          null,
-          48,
-          null,
-          null,
-          null,
-          null,
-          null,
-          49,
-          null,
-          50
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      }
-    ],
-    "droppers": [
-      {
-        "rank": 31,
         "song_id": "s26538",
         "title": "SÉ DE TI",
         "artist": "La Pantera",
-        "blended_score": 0.636667,
+        "blended_score": 0.703333,
         "source_ranks": {
-          "apple": 47,
+          "apple": 56,
           "shazam": null,
-          "kworb": 43
+          "kworb": 54
         },
-        "movement": -9,
+        "movement": -14,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -2156,80 +1806,466 @@
           18,
           22,
           22,
-          31
+          31,
+          45
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -4.333,
+        "rise_velocity": -7.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 33,
-        "song_id": "s160",
-        "title": "So Easy (To Fall In Love)",
-        "artist": "Olivia Dean",
-        "blended_score": 0.663333,
+        "rank": 46,
+        "song_id": "s120",
+        "title": "La Perla",
+        "artist": "ROSALÍA & Yahritza Y Su Esencia",
+        "blended_score": 0.706667,
         "source_ranks": {
-          "apple": 93,
-          "shazam": 5,
+          "apple": 25,
+          "shazam": 86,
           "kworb": null
         },
-        "movement": -8,
-        "is_new": false,
+        "movement": null,
+        "is_new": true,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 25,
+        "weeks_on_chart": 1,
+        "peak_rank": 46,
         "rank_history": [
-          48,
-          45,
-          38,
-          37,
-          37,
-          43,
-          45,
-          47,
-          30,
-          26,
-          25,
-          33
+          46
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": 88,
+        "rise_velocity": null,
+        "apple_shazam_gap": -61,
+        "_synthetic": false
+      },
+      {
+        "rank": 47,
+        "song_id": "s17729",
+        "title": "SORDO DE UN PIE - interludio",
+        "artist": "Lucho RK",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 10
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 39,
+        "rank_history": [
+          40,
+          39,
+          43,
+          42,
+          null,
+          50,
+          null,
+          49,
+          46,
+          45,
+          43,
+          47
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s65",
+        "title": "Choosin' Texas",
+        "artist": "Ella Langley",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 11,
+          "kworb": null
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 30,
+        "rank_history": [
+          35,
+          33,
+          32,
+          30,
+          39,
+          42,
+          43,
+          46,
+          44,
+          46,
+          44,
+          48
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s13687",
+        "title": "Jukiar",
+        "artist": "Clarent & Quevedo",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": 11,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 6,
+        "rank_history": [
+          44,
+          44,
+          46,
+          null,
+          null,
+          null,
+          null,
+          48,
+          48,
+          50,
+          47,
+          49
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s100",
+        "title": "Love Me Not",
+        "artist": "Ravyn Lenae",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 13,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 50,
+        "rank_history": [
+          50
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      }
+    ]
+  },
+  "hero": {
+    "rank": 22,
+    "song_id": "s1186",
+    "title": "KOKO",
+    "artist": "Omar Courtz",
+    "blended_score": 0.586667,
+    "source_ranks": {
+      "apple": 19,
+      "shazam": null,
+      "kworb": 56
+    },
+    "movement": 6,
+    "is_new": false,
+    "is_reentry": false,
+    "weeks_on_chart": 7,
+    "peak_rank": 11,
+    "rank_history": [
+      17,
+      21,
+      18,
+      21,
+      31,
+      31,
+      30,
+      29,
+      28,
+      26,
+      28,
+      22
+    ],
+    "source_overlap": 2,
+    "sources_present": [
+      "apple",
+      "kworb"
+    ],
+    "rise_velocity": 2.0,
+    "apple_shazam_gap": null,
+    "_synthetic": false
+  },
+  "sections": {
+    "newcomers": [
+      {
+        "rank": 14,
+        "song_id": "s1194",
+        "title": "SUPERESTRELLA",
+        "artist": "Aitana",
+        "blended_score": 0.47,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": null,
+          "kworb": 28
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 7,
+        "peak_rank": 2,
+        "rank_history": [
+          22,
+          20,
+          25,
+          25,
+          33,
+          34,
+          37,
+          null,
+          null,
+          null,
+          null,
+          14
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 46,
+        "song_id": "s120",
+        "title": "La Perla",
+        "artist": "ROSALÍA & Yahritza Y Su Esencia",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": 86,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 46,
+        "rank_history": [
+          46
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -61,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s100",
+        "title": "Love Me Not",
+        "artist": "Ravyn Lenae",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 13,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 50,
+        "rank_history": [
+          50
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      }
+    ],
+    "droppers": [
+      {
+        "rank": 45,
+        "song_id": "s26538",
+        "title": "SÉ DE TI",
+        "artist": "La Pantera",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": 56,
+          "shazam": null,
+          "kworb": 54
+        },
+        "movement": -14,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 18,
+        "rank_history": [
+          23,
+          23,
+          22,
+          18,
+          22,
+          22,
+          31,
+          45
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -7.667,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 27,
-        "song_id": "s26535",
-        "title": "SHIPEO",
-        "artist": "La Pantera",
-        "blended_score": 0.596667,
+        "song_id": "s19278",
+        "title": "Housewife",
+        "artist": "Tate McRae",
+        "blended_score": 0.64,
         "source_ranks": {
-          "apple": 36,
+          "apple": 30,
+          "shazam": 24,
+          "kworb": 138
+        },
+        "movement": -9,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 5,
+        "rank_history": [
+          12,
+          10,
+          11,
+          15,
+          30,
+          33,
+          32,
+          22,
+          18,
+          18,
+          18,
+          27
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -3.0,
+        "apple_shazam_gap": 6,
+        "_synthetic": false
+      },
+      {
+        "rank": 39,
+        "song_id": "s17249",
+        "title": "TOCO TOCA",
+        "artist": "Lucho RK",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 31,
           "shazam": null,
-          "kworb": 42
+          "kworb": 73
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 8,
+        "rank_history": [
+          18,
+          18,
+          22,
+          24,
+          35,
+          40,
+          36,
+          37,
+          33,
+          33,
+          32,
+          39
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -2.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 26,
+        "song_id": "s26533",
+        "title": "NO se XQ",
+        "artist": "La Pantera",
+        "blended_score": 0.62,
+        "source_ranks": {
+          "apple": 44,
+          "shazam": null,
+          "kworb": 41
         },
         "movement": -6,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
-        "peak_rank": 14,
+        "peak_rank": 11,
         "rank_history": [
-          14,
-          21,
-          18,
+          49,
+          11,
+          16,
+          16,
+          16,
+          19,
           20,
-          21,
-          21,
-          27
+          20,
+          26
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -2241,194 +2277,151 @@
         "_synthetic": false
       },
       {
-        "rank": 30,
-        "song_id": "s26534",
-        "title": "VUELVE PLEASE",
+        "rank": 41,
+        "song_id": "s22358",
+        "title": "DOGGY (w/ Quevedo )",
         "artist": "La Pantera",
-        "blended_score": 0.633333,
+        "blended_score": 0.69,
         "source_ranks": {
-          "apple": 45,
+          "apple": null,
           "shazam": null,
-          "kworb": 44
+          "kworb": 5
         },
-        "movement": -6,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 13,
+        "weeks_on_chart": 4,
+        "peak_rank": 30,
         "rank_history": [
-          50,
-          13,
-          19,
-          17,
-          19,
-          23,
-          24,
-          30
+          32,
+          30,
+          36,
+          36,
+          38,
+          36,
+          40,
+          39,
+          37,
+          37,
+          36,
+          41
         ],
-        "source_overlap": 2,
+        "source_overlap": 1,
         "sources_present": [
-          "apple",
           "kworb"
         ],
-        "rise_velocity": -3.667,
+        "rise_velocity": -1.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 22,
-        "song_id": "s13874",
-        "title": "TOO",
+        "rank": 21,
+        "song_id": "s26531",
+        "title": "RUN AWAY",
         "artist": "La Pantera",
         "blended_score": 0.576667,
         "source_ranks": {
-          "apple": 34,
+          "apple": 33,
           "shazam": null,
-          "kworb": 38
+          "kworb": 39
         },
-        "movement": -3,
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 11,
+        "weeks_on_chart": 2,
+        "peak_rank": 10,
         "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          19,
-          20,
-          19,
-          21,
-          20,
-          19,
-          22
+          40,
+          10,
+          12,
+          12,
+          13,
+          15,
+          17,
+          17,
+          21
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -0.333,
+        "rise_velocity": -2.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 28,
-        "song_id": "s1186",
-        "title": "KOKO",
-        "artist": "Omar Courtz",
-        "blended_score": 0.6,
+        "rank": 29,
+        "song_id": "s13883",
+        "title": "Lágrimas De Alegría",
+        "artist": "Clarent",
+        "blended_score": 0.643333,
         "source_ranks": {
-          "apple": 20,
-          "shazam": null,
+          "apple": 91,
+          "shazam": 43,
           "kworb": 59
         },
-        "movement": -2,
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 11,
+        "weeks_on_chart": 2,
+        "peak_rank": 25,
         "rank_history": [
-          19,
-          17,
+          32,
+          41,
+          null,
+          null,
+          null,
+          35,
+          34,
+          36,
+          31,
+          25,
+          29
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 2.333,
+        "apple_shazam_gap": 48,
+        "_synthetic": false
+      },
+      {
+        "rank": 31,
+        "song_id": "s26535",
+        "title": "SHIPEO",
+        "artist": "La Pantera",
+        "blended_score": 0.67,
+        "source_ranks": {
+          "apple": 47,
+          "shazam": null,
+          "kworb": 53
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 14,
+        "rank_history": [
+          14,
           21,
           18,
+          20,
           21,
-          31,
-          31,
-          30,
-          29,
-          28,
-          26,
-          28
+          21,
+          27,
+          31
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": 0.333,
+        "rise_velocity": -3.333,
         "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 14,
-        "song_id": "s4758",
-        "title": "pa ti toa <3",
-        "artist": "Ana Mena & Lola Indigo",
-        "blended_score": 0.466667,
-        "source_ranks": {
-          "apple": 21,
-          "shazam": 18,
-          "kworb": null
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 8,
-        "rank_history": [
-          10,
-          11,
-          12,
-          13,
-          12,
-          17,
-          14,
-          15,
-          15,
-          16,
-          13,
-          14
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 3,
-        "_synthetic": false
-      },
-      {
-        "rank": 15,
-        "song_id": "s1225",
-        "title": "LA GRACIOSA",
-        "artist": "Quevedo & Elvis Crespo",
-        "blended_score": 0.48,
-        "source_ranks": {
-          "apple": 7,
-          "shazam": 36,
-          "kworb": null
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 7,
-        "rank_history": [
-          8,
-          9,
-          9,
-          10,
-          9,
-          12,
-          10,
-          13,
-          12,
-          12,
-          14,
-          15
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": -29,
         "_synthetic": false
       }
     ],
@@ -2438,11 +2431,11 @@
         "song_id": "s4762",
         "title": "AIRE",
         "artist": "Lucho RK",
-        "blended_score": 0.18,
+        "blended_score": 0.19,
         "source_ranks": {
           "apple": 9,
-          "shazam": 35,
-          "kworb": 10
+          "shazam": 37,
+          "kworb": 11
         },
         "movement": 0,
         "is_new": false,
@@ -2454,11 +2447,11 @@
           4,
           4,
           4,
-          4,
           3,
           3,
           3,
           3,
+          6,
           6,
           6,
           6
@@ -2469,8 +2462,8 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": -26,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -28,
         "_synthetic": false
       },
       {
@@ -2491,10 +2484,10 @@
         "peak_rank": 3,
         "rank_history": [
           6,
-          6,
           7,
           7,
           7,
+          8,
           8,
           8,
           8,
@@ -2514,61 +2507,21 @@
       },
       {
         "rank": 11,
-        "song_id": "s1276",
-        "title": "AGUA",
-        "artist": "Maluma & Shakira",
-        "blended_score": 0.463333,
-        "source_ranks": {
-          "apple": 24,
-          "shazam": 14,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 5,
-        "rank_history": [
-          12,
-          10,
-          11,
-          12,
-          11,
-          16,
-          13,
-          14,
-          14,
-          13,
-          11,
-          11
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": 10,
-        "_synthetic": false
-      },
-      {
-        "rank": 12,
         "song_id": "s1344",
         "title": "Dardos",
         "artist": "Romeo Santos & Prince Royce",
-        "blended_score": 0.463333,
+        "blended_score": 0.45,
         "source_ranks": {
-          "apple": 26,
-          "shazam": 12,
+          "apple": 24,
+          "shazam": 10,
           "kworb": null
         },
-        "movement": 0,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
-        "peak_rank": 12,
+        "peak_rank": 11,
         "rank_history": [
-          16,
           14,
           14,
           14,
@@ -2579,35 +2532,35 @@
           17,
           14,
           12,
-          12
+          12,
+          11
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 1.667,
+        "rise_velocity": 1.0,
         "apple_shazam_gap": 14,
         "_synthetic": false
       },
       {
-        "rank": 13,
+        "rank": 12,
         "song_id": "s1277",
         "title": "Bonito, Bonito",
         "artist": "Thiago Navarro Music",
-        "blended_score": 0.466667,
+        "blended_score": 0.453333,
         "source_ranks": {
-          "apple": 30,
-          "shazam": 9,
+          "apple": 23,
+          "shazam": 12,
           "kworb": null
         },
-        "movement": 3,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 8,
         "rank_history": [
-          9,
           13,
           13,
           15,
@@ -2618,6 +2571,46 @@
           23,
           17,
           16,
+          13,
+          12
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 1.667,
+        "apple_shazam_gap": 11,
+        "_synthetic": false
+      },
+      {
+        "rank": 13,
+        "song_id": "s1276",
+        "title": "AGUA",
+        "artist": "Maluma & Shakira",
+        "blended_score": 0.456667,
+        "source_ranks": {
+          "apple": 22,
+          "shazam": 14,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 5,
+        "rank_history": [
+          10,
+          11,
+          12,
+          11,
+          16,
+          13,
+          14,
+          14,
+          13,
+          11,
+          11,
           13
         ],
         "source_overlap": 2,
@@ -2625,19 +2618,58 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": 3.333,
-        "apple_shazam_gap": 21,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 8,
         "_synthetic": false
       },
       {
         "rank": 14,
+        "song_id": "s1194",
+        "title": "SUPERESTRELLA",
+        "artist": "Aitana",
+        "blended_score": 0.47,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": null,
+          "kworb": 28
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 7,
+        "peak_rank": 2,
+        "rank_history": [
+          22,
+          20,
+          25,
+          25,
+          33,
+          34,
+          37,
+          null,
+          null,
+          null,
+          null,
+          14
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
         "song_id": "s4758",
         "title": "pa ti toa <3",
         "artist": "Ana Mena & Lola Indigo",
-        "blended_score": 0.466667,
+        "blended_score": 0.48,
         "source_ranks": {
           "apple": 21,
-          "shazam": 18,
+          "shazam": 22,
           "kworb": null
         },
         "movement": -1,
@@ -2646,7 +2678,6 @@
         "weeks_on_chart": 7,
         "peak_rank": 8,
         "rank_history": [
-          10,
           11,
           12,
           13,
@@ -2657,7 +2688,8 @@
           15,
           16,
           13,
-          14
+          14,
+          15
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -2665,18 +2697,18 @@
           "shazam"
         ],
         "rise_velocity": 0.333,
-        "apple_shazam_gap": 3,
+        "apple_shazam_gap": -1,
         "_synthetic": false
       },
       {
-        "rank": 15,
+        "rank": 16,
         "song_id": "s1225",
         "title": "LA GRACIOSA",
         "artist": "Quevedo & Elvis Crespo",
-        "blended_score": 0.48,
+        "blended_score": 0.5,
         "source_ranks": {
-          "apple": 7,
-          "shazam": 36,
+          "apple": 5,
+          "shazam": 44,
           "kworb": null
         },
         "movement": -1,
@@ -2685,7 +2717,6 @@
         "weeks_on_chart": 7,
         "peak_rank": 7,
         "rank_history": [
-          8,
           9,
           9,
           10,
@@ -2696,54 +2727,16 @@
           12,
           12,
           14,
-          15
+          15,
+          16
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": -29,
-        "_synthetic": false
-      },
-      {
-        "rank": 21,
-        "song_id": "s4792",
-        "title": "CONEXIÓN PSÍQUICA",
-        "artist": "Aitana",
-        "blended_score": 0.576667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 7,
-          "kworb": 65
-        },
-        "movement": 6,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 20,
-        "rank_history": [
-          25,
-          26,
-          25,
-          23,
-          20,
-          28,
-          24,
-          24,
-          31,
-          25,
-          27,
-          21
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 3.333,
-        "apple_shazam_gap": null,
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -39,
         "_synthetic": false
       }
     ],
@@ -2761,22 +2754,22 @@
       {
         "artist": "Myke Towers",
         "song_count": 2,
-        "best_rank": 4
+        "best_rank": 3
+      },
+      {
+        "artist": "Aitana",
+        "song_count": 2,
+        "best_rank": 14
       },
       {
         "artist": "Clarent",
         "song_count": 2,
-        "best_rank": 25
+        "best_rank": 29
       },
       {
         "artist": "Judeline",
         "song_count": 1,
         "best_rank": 5
-      },
-      {
-        "artist": "KAROL G, Judeline & rusowsky",
-        "song_count": 1,
-        "best_rank": 8
       }
     ]
   },
@@ -2836,8 +2829,118 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
+          "chart_date": "2026-11-15",
           "rank": 1
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s17250",
+      "title": "RIGHT NOW",
+      "artist": "Lucho RK",
+      "weeks_on_chart": 6,
+      "peak_rank": 2,
+      "latest_rank": 2,
+      "rank_history": [
+        29,
+        15,
+        8,
+        8,
+        6,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        2
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-21",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 2
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s21879",
+      "title": "Te Imagino",
+      "artist": "Myke Towers",
+      "weeks_on_chart": 4,
+      "peak_rank": 3,
+      "latest_rank": 3,
+      "rank_history": [
+        7,
+        6,
+        6,
+        6,
+        7,
+        6,
+        6,
+        6,
+        5,
+        4,
+        4,
+        3
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 3
         }
       ],
       "_synthetic": false
@@ -2848,12 +2951,11 @@
       "artist": "Lucho RK",
       "weeks_on_chart": 6,
       "peak_rank": 2,
-      "latest_rank": 2,
+      "latest_rank": 4,
       "rank_history": [
         3,
         3,
         3,
-        3,
         2,
         2,
         2,
@@ -2861,7 +2963,8 @@
         2,
         2,
         2,
-        2
+        2,
+        4
       ],
       "appearances": [
         {
@@ -2904,116 +3007,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s17250",
-      "title": "RIGHT NOW",
-      "artist": "Lucho RK",
-      "weeks_on_chart": 6,
-      "peak_rank": 3,
-      "latest_rank": 3,
-      "rank_history": [
-        11,
-        29,
-        15,
-        8,
-        8,
-        6,
-        5,
-        5,
-        5,
-        4,
-        3,
-        3
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 3
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s21879",
-      "title": "Te Imagino",
-      "artist": "Myke Towers",
-      "weeks_on_chart": 4,
-      "peak_rank": 4,
-      "latest_rank": 4,
-      "rank_history": [
-        15,
-        7,
-        6,
-        6,
-        6,
-        7,
-        6,
-        6,
-        6,
-        5,
-        4,
-        4
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 4
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s17248",
       "title": "La Falda",
       "artist": "Judeline",
@@ -3024,13 +3017,13 @@
         2,
         2,
         2,
-        2,
         3,
         4,
         4,
         4,
         4,
         3,
+        5,
         5,
         5
       ],
@@ -3086,11 +3079,11 @@
         4,
         4,
         4,
-        4,
         3,
         3,
         3,
         3,
+        6,
         6,
         6,
         6
@@ -3154,7 +3147,7 @@
         5,
         5,
         5,
-        5,
+        7,
         7,
         7,
         7,
@@ -3196,7 +3189,7 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
+          "chart_date": "2026-11-15",
           "rank": 7
         }
       ],
@@ -3211,10 +3204,10 @@
       "latest_rank": 8,
       "rank_history": [
         6,
-        6,
         7,
         7,
         7,
+        8,
         8,
         8,
         8,
@@ -3263,7 +3256,7 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
+          "chart_date": "2026-11-15",
           "rank": 8
         }
       ],
@@ -3284,6 +3277,7 @@
         9,
         9,
         9,
+        9,
         9
       ],
       "appearances": [
@@ -3296,7 +3290,7 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
+          "chart_date": "2026-11-15",
           "rank": 9
         }
       ],
@@ -3310,7 +3304,6 @@
       "peak_rank": 7,
       "latest_rank": 10,
       "rank_history": [
-        7,
         8,
         8,
         9,
@@ -3318,6 +3311,7 @@
         15,
         11,
         11,
+        10,
         10,
         10,
         10,
@@ -3339,8 +3333,142 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
+          "chart_date": "2026-11-15",
           "rank": 10
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1344",
+      "title": "Dardos",
+      "artist": "Romeo Santos & Prince Royce",
+      "weeks_on_chart": 7,
+      "peak_rank": 11,
+      "latest_rank": 11,
+      "rank_history": [
+        14,
+        14,
+        14,
+        13,
+        21,
+        18,
+        20,
+        17,
+        14,
+        12,
+        12,
+        11
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-21",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 11
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1277",
+      "title": "Bonito, Bonito",
+      "artist": "Thiago Navarro Music",
+      "weeks_on_chart": 7,
+      "peak_rank": 8,
+      "latest_rank": 12,
+      "rank_history": [
+        13,
+        13,
+        15,
+        14,
+        20,
+        17,
+        21,
+        23,
+        17,
+        16,
+        13,
+        12
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-09",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 12
         }
       ],
       "_synthetic": false
@@ -3351,9 +3479,8 @@
       "artist": "Maluma & Shakira",
       "weeks_on_chart": 7,
       "peak_rank": 5,
-      "latest_rank": 11,
+      "latest_rank": 13,
       "rank_history": [
-        12,
         10,
         11,
         12,
@@ -3364,7 +3491,8 @@
         14,
         13,
         11,
-        11
+        11,
+        13
       ],
       "appearances": [
         {
@@ -3413,135 +3541,68 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1344",
-      "title": "Dardos",
-      "artist": "Romeo Santos & Prince Royce",
+      "song_id": "s1194",
+      "title": "SUPERESTRELLA",
+      "artist": "Aitana",
       "weeks_on_chart": 7,
-      "peak_rank": 12,
-      "latest_rank": 12,
+      "peak_rank": 2,
+      "latest_rank": 14,
       "rank_history": [
-        16,
-        14,
-        14,
-        14,
-        13,
-        21,
-        18,
+        22,
         20,
-        17,
-        14,
-        12,
-        12
+        25,
+        25,
+        33,
+        34,
+        37,
+        null,
+        null,
+        null,
+        null,
+        14
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 12
+          "chart_date": "2026-10-03",
+          "rank": 4
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 13
+          "chart_date": "2026-10-11",
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 12
+          "chart_date": "2026-10-14",
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 15
+          "chart_date": "2026-10-19",
+          "rank": 6
         },
         {
           "year": 2026,
           "week": 44,
           "chart_date": "2026-10-26",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
           "rank": 12
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s1277",
-      "title": "Bonito, Bonito",
-      "artist": "Thiago Navarro Music",
-      "weeks_on_chart": 7,
-      "peak_rank": 8,
-      "latest_rank": 13,
-      "rank_history": [
-        9,
-        13,
-        13,
-        15,
-        14,
-        20,
-        17,
-        21,
-        23,
-        17,
-        16,
-        13
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-09",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 8
         },
         {
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-03",
-          "rank": 9
+          "rank": 17
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 13
+          "chart_date": "2026-11-15",
+          "rank": 14
         }
       ],
       "_synthetic": false
@@ -3552,9 +3613,8 @@
       "artist": "Ana Mena & Lola Indigo",
       "weeks_on_chart": 7,
       "peak_rank": 8,
-      "latest_rank": 14,
+      "latest_rank": 15,
       "rank_history": [
-        10,
         11,
         12,
         13,
@@ -3565,7 +3625,8 @@
         15,
         16,
         13,
-        14
+        14,
+        15
       ],
       "appearances": [
         {
@@ -3619,9 +3680,8 @@
       "artist": "Quevedo & Elvis Crespo",
       "weeks_on_chart": 7,
       "peak_rank": 7,
-      "latest_rank": 15,
+      "latest_rank": 16,
       "rank_history": [
-        8,
         9,
         9,
         10,
@@ -3632,7 +3692,8 @@
         12,
         12,
         14,
-        15
+        15,
+        16
       ],
       "appearances": [
         {
@@ -3681,126 +3742,12 @@
       "_synthetic": false
     },
     {
-      "song_id": "s26537",
-      "title": "COLORÉAME",
-      "artist": "La Pantera",
-      "weeks_on_chart": 2,
-      "peak_rank": 10,
-      "latest_rank": 16,
-      "rank_history": [
-        18,
-        15,
-        10,
-        11,
-        11,
-        15,
-        16
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-10",
-          "rank": 10
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s26531",
-      "title": "RUN AWAY",
-      "artist": "La Pantera",
-      "weeks_on_chart": 2,
-      "peak_rank": 10,
-      "latest_rank": 17,
-      "rank_history": [
-        40,
-        10,
-        12,
-        12,
-        13,
-        15,
-        17,
-        17
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-10",
-          "rank": 12
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s19278",
-      "title": "Housewife",
-      "artist": "Tate McRae",
-      "weeks_on_chart": 4,
-      "peak_rank": 5,
-      "latest_rank": 18,
-      "rank_history": [
-        14,
-        12,
-        10,
-        11,
-        15,
-        30,
-        33,
-        32,
-        22,
-        18,
-        18,
-        18
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 18
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s25517",
       "title": "Peli De Terror",
       "artist": "Køddy G, THE FAVORITES & Fharid On The Beat",
       "weeks_on_chart": 2,
       "peak_rank": 17,
-      "latest_rank": 19,
+      "latest_rank": 17,
       "rank_history": [
         20,
         22,
@@ -3812,7 +3759,8 @@
         25,
         27,
         23,
-        19
+        19,
+        17
       ],
       "appearances": [
         {
@@ -3824,194 +3772,8 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 19
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s26533",
-      "title": "NO se XQ",
-      "artist": "La Pantera",
-      "weeks_on_chart": 2,
-      "peak_rank": 11,
-      "latest_rank": 20,
-      "rank_history": [
-        49,
-        11,
-        16,
-        16,
-        16,
-        19,
-        20,
-        20
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-11",
-          "rank": 16
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s4792",
-      "title": "CONEXIÓN PSÍQUICA",
-      "artist": "Aitana",
-      "weeks_on_chart": 7,
-      "peak_rank": 20,
-      "latest_rank": 21,
-      "rank_history": [
-        25,
-        26,
-        25,
-        23,
-        20,
-        28,
-        24,
-        24,
-        31,
-        25,
-        27,
-        21
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 34
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 21
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s13874",
-      "title": "TOO",
-      "artist": "La Pantera",
-      "weeks_on_chart": 5,
-      "peak_rank": 11,
-      "latest_rank": 22,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        19,
-        20,
-        19,
-        21,
-        20,
-        19,
-        22
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-07",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 38
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-13",
-          "rank": 19
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s13875",
-      "title": "Gra Gra Boom II",
-      "artist": "Clarent",
-      "weeks_on_chart": 1,
-      "peak_rank": 22,
-      "latest_rank": 22,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 22
+          "chart_date": "2026-11-15",
+          "rank": 17
         }
       ],
       "_synthetic": false
@@ -4022,9 +3784,8 @@
       "artist": "Anuel AA",
       "weeks_on_chart": 7,
       "peak_rank": 17,
-      "latest_rank": 23,
+      "latest_rank": 18,
       "rank_history": [
-        20,
         19,
         19,
         20,
@@ -4035,7 +3796,8 @@
         35,
         32,
         29,
-        23
+        23,
+        18
       ],
       "appearances": [
         {
@@ -4077,8 +3839,240 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
+          "chart_date": "2026-11-15",
+          "rank": 18
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s26537",
+      "title": "COLORÉAME",
+      "artist": "La Pantera",
+      "weeks_on_chart": 2,
+      "peak_rank": 10,
+      "latest_rank": 19,
+      "rank_history": [
+        18,
+        15,
+        10,
+        11,
+        11,
+        15,
+        16,
+        19
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 10
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s4792",
+      "title": "CONEXIÓN PSÍQUICA",
+      "artist": "Aitana",
+      "weeks_on_chart": 7,
+      "peak_rank": 20,
+      "latest_rank": 20,
+      "rank_history": [
+        26,
+        25,
+        23,
+        20,
+        28,
+        24,
+        24,
+        31,
+        25,
+        27,
+        21,
+        20
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
           "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 20
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s26531",
+      "title": "RUN AWAY",
+      "artist": "La Pantera",
+      "weeks_on_chart": 2,
+      "peak_rank": 10,
+      "latest_rank": 21,
+      "rank_history": [
+        40,
+        10,
+        12,
+        12,
+        13,
+        15,
+        17,
+        17,
+        21
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 12
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1186",
+      "title": "KOKO",
+      "artist": "Omar Courtz",
+      "weeks_on_chart": 7,
+      "peak_rank": 11,
+      "latest_rank": 22,
+      "rank_history": [
+        17,
+        21,
+        18,
+        21,
+        31,
+        31,
+        30,
+        29,
+        28,
+        26,
+        28,
+        22
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-04",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s13875",
+      "title": "Gra Gra Boom II",
+      "artist": "Clarent",
+      "weeks_on_chart": 1,
+      "peak_rank": 22,
+      "latest_rank": 22,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 22
         }
       ],
       "_synthetic": false
@@ -4089,9 +4083,8 @@
       "artist": "ROA & Anuel AA",
       "weeks_on_chart": 7,
       "peak_rank": 14,
-      "latest_rank": 24,
+      "latest_rank": 23,
       "rank_history": [
-        21,
         16,
         17,
         17,
@@ -4102,7 +4095,8 @@
         28,
         31,
         30,
-        24
+        24,
+        23
       ],
       "appearances": [
         {
@@ -4144,8 +4138,8 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 24
+          "chart_date": "2026-11-15",
+          "rank": 23
         }
       ],
       "_synthetic": false
@@ -4237,6 +4231,61 @@
       "_synthetic": false
     },
     {
+      "song_id": "s13874",
+      "title": "TOO",
+      "artist": "La Pantera",
+      "weeks_on_chart": 5,
+      "peak_rank": 11,
+      "latest_rank": 24,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        19,
+        20,
+        19,
+        21,
+        20,
+        19,
+        22,
+        24
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-07",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-13",
+          "rank": 19
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s25869",
       "title": "Milko Freestyle",
       "artist": "C. Tangana & Agorazein",
@@ -4250,6 +4299,7 @@
         22,
         23,
         24,
+        null,
         null,
         null,
         null
@@ -4271,85 +4321,96 @@
       "_synthetic": false
     },
     {
-      "song_id": "s13883",
-      "title": "Lágrimas De Alegría",
-      "artist": "Clarent",
-      "weeks_on_chart": 2,
-      "peak_rank": 25,
+      "song_id": "s17257",
+      "title": "SINTIGO",
+      "artist": "Lucho RK",
+      "weeks_on_chart": 6,
+      "peak_rank": 10,
       "latest_rank": 25,
       "rank_history": [
-        32,
-        41,
-        null,
-        null,
-        null,
+        15,
+        16,
+        19,
+        22,
+        36,
         35,
         34,
         36,
-        31,
+        29,
+        32,
+        29,
         25
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-22",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-28",
+          "rank": 16
+        },
+        {
+          "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 32
+          "chart_date": "2026-11-04",
+          "rank": 15
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
+          "chart_date": "2026-11-15",
           "rank": 25
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s21878",
-      "title": "DOGGY",
-      "artist": "La Pantera & Quevedo",
-      "weeks_on_chart": 4,
-      "peak_rank": 23,
+      "song_id": "s26533",
+      "title": "NO se XQ",
+      "artist": "La Pantera",
+      "weeks_on_chart": 2,
+      "peak_rank": 11,
       "latest_rank": 26,
       "rank_history": [
-        26,
-        23,
-        26,
-        29,
-        39,
-        37,
-        32,
-        31,
-        32,
-        24,
-        28,
+        49,
+        11,
+        16,
+        16,
+        16,
+        19,
+        20,
+        20,
         26
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 24
-        },
-        {
-          "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-04",
-          "rank": 23
+          "chart_date": "2026-11-08",
+          "rank": 11
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-12",
-          "rank": 24
+          "chart_date": "2026-11-11",
+          "rank": 16
         }
       ],
       "_synthetic": false
@@ -4362,11 +4423,11 @@
       "peak_rank": 12,
       "latest_rank": 27,
       "rank_history": [
-        30,
         25,
         28,
         27,
         27,
+        null,
         null,
         null,
         null,
@@ -4447,32 +4508,49 @@
       "_synthetic": false
     },
     {
-      "song_id": "s26535",
-      "title": "SHIPEO",
-      "artist": "La Pantera",
-      "weeks_on_chart": 2,
-      "peak_rank": 14,
+      "song_id": "s19278",
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "weeks_on_chart": 4,
+      "peak_rank": 5,
       "latest_rank": 27,
       "rank_history": [
-        14,
-        21,
+        12,
+        10,
+        11,
+        15,
+        30,
+        33,
+        32,
+        22,
         18,
-        20,
-        21,
-        21,
+        18,
+        18,
         27
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 5
+        },
+        {
+          "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 14
+          "chart_date": "2026-11-05",
+          "rank": 10
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-10",
+          "chart_date": "2026-11-14",
           "rank": 18
         }
       ],
@@ -4510,73 +4588,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1186",
-      "title": "KOKO",
-      "artist": "Omar Courtz",
-      "weeks_on_chart": 7,
-      "peak_rank": 11,
-      "latest_rank": 28,
-      "rank_history": [
-        19,
-        17,
-        21,
-        18,
-        21,
-        31,
-        31,
-        30,
-        29,
-        28,
-        26,
-        28
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-04",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-13",
-          "rank": 26
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s13686",
       "title": "Get Back",
       "artist": "Clarent",
@@ -4608,6 +4619,91 @@
       "_synthetic": false
     },
     {
+      "song_id": "s21878",
+      "title": "DOGGY",
+      "artist": "La Pantera & Quevedo",
+      "weeks_on_chart": 4,
+      "peak_rank": 23,
+      "latest_rank": 28,
+      "rank_history": [
+        23,
+        26,
+        29,
+        39,
+        37,
+        32,
+        31,
+        32,
+        24,
+        28,
+        26,
+        28
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-04",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-12",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s13883",
+      "title": "Lágrimas De Alegría",
+      "artist": "Clarent",
+      "weeks_on_chart": 2,
+      "peak_rank": 25,
+      "latest_rank": 29,
+      "rank_history": [
+        32,
+        41,
+        null,
+        null,
+        null,
+        35,
+        34,
+        36,
+        31,
+        25,
+        29
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-05",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-14",
+          "rank": 25
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s13955",
       "title": "Thriller",
       "artist": "Michael Jackson",
@@ -4633,67 +4729,6 @@
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-02",
-          "rank": 29
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s17257",
-      "title": "SINTIGO",
-      "artist": "Lucho RK",
-      "weeks_on_chart": 6,
-      "peak_rank": 10,
-      "latest_rank": 29,
-      "rank_history": [
-        23,
-        15,
-        16,
-        19,
-        22,
-        36,
-        35,
-        34,
-        36,
-        29,
-        32,
-        29
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-22",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-04",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
           "rank": 29
         }
       ],
@@ -4737,6 +4772,61 @@
       "_synthetic": false
     },
     {
+      "song_id": "s160",
+      "title": "So Easy (To Fall In Love)",
+      "artist": "Olivia Dean",
+      "weeks_on_chart": 5,
+      "peak_rank": 25,
+      "latest_rank": 30,
+      "rank_history": [
+        45,
+        38,
+        37,
+        37,
+        43,
+        45,
+        47,
+        30,
+        26,
+        25,
+        33,
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-09",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-13",
+          "rank": 25
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s25035",
       "title": "2.0 #2",
       "artist": "l0rna",
@@ -4744,8 +4834,8 @@
       "peak_rank": 28,
       "latest_rank": 30,
       "rank_history": [
-        28,
         30,
+        null,
         null,
         null,
         null,
@@ -4768,52 +4858,20 @@
       "_synthetic": false
     },
     {
-      "song_id": "s26534",
-      "title": "VUELVE PLEASE",
+      "song_id": "s26535",
+      "title": "SHIPEO",
       "artist": "La Pantera",
       "weeks_on_chart": 2,
-      "peak_rank": 13,
-      "latest_rank": 30,
-      "rank_history": [
-        50,
-        13,
-        19,
-        17,
-        19,
-        23,
-        24,
-        30
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-10",
-          "rank": 17
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s26538",
-      "title": "SÉ DE TI",
-      "artist": "La Pantera",
-      "weeks_on_chart": 2,
-      "peak_rank": 18,
+      "peak_rank": 14,
       "latest_rank": 31,
       "rank_history": [
-        23,
-        23,
-        22,
+        14,
+        21,
         18,
-        22,
-        22,
+        20,
+        21,
+        21,
+        27,
         31
       ],
       "appearances": [
@@ -4821,12 +4879,12 @@
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-08",
-          "rank": 23
+          "rank": 14
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-11",
+          "chart_date": "2026-11-10",
           "rank": 18
         }
       ],
@@ -4870,62 +4928,35 @@
       "_synthetic": false
     },
     {
-      "song_id": "s17249",
-      "title": "TOCO TOCA",
-      "artist": "Lucho RK",
-      "weeks_on_chart": 6,
-      "peak_rank": 8,
+      "song_id": "s26534",
+      "title": "VUELVE PLEASE",
+      "artist": "La Pantera",
+      "weeks_on_chart": 2,
+      "peak_rank": 13,
       "latest_rank": 32,
       "rank_history": [
+        50,
+        13,
+        19,
+        17,
+        19,
+        23,
         24,
-        18,
-        18,
-        22,
-        24,
-        35,
-        40,
-        36,
-        37,
-        33,
-        33,
+        30,
         32
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-22",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 14
-        },
-        {
-          "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 18
+          "chart_date": "2026-11-08",
+          "rank": 13
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 32
+          "chart_date": "2026-11-10",
+          "rank": 17
         }
       ],
       "_synthetic": false
@@ -4980,24 +5011,24 @@
       "_synthetic": false
     },
     {
-      "song_id": "s160",
-      "title": "So Easy (To Fall In Love)",
-      "artist": "Olivia Dean",
-      "weeks_on_chart": 5,
-      "peak_rank": 25,
+      "song_id": "s16",
+      "title": "Movin' To The Sun",
+      "artist": "HUGEL, Imael Angel & Ultra Naté",
+      "weeks_on_chart": 7,
+      "peak_rank": 24,
       "latest_rank": 33,
       "rank_history": [
-        48,
-        45,
+        31,
+        29,
+        31,
+        28,
+        34,
+        37,
         38,
-        37,
-        37,
-        43,
-        45,
-        47,
-        30,
-        26,
-        25,
+        40,
+        39,
+        36,
+        34,
         33
       ],
       "appearances": [
@@ -5005,31 +5036,43 @@
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-03",
-          "rank": 46
+          "rank": 24
         },
         {
           "year": 2026,
           "week": 41,
           "chart_date": "2026-10-09",
-          "rank": 45
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 31
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 50
+          "chart_date": "2026-10-31",
+          "rank": 29
         },
         {
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-07",
-          "rank": 37
+          "rank": 28
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-13",
-          "rank": 25
+          "chart_date": "2026-11-15",
+          "rank": 33
         }
       ],
       "_synthetic": false
@@ -5072,67 +5115,67 @@
       "_synthetic": false
     },
     {
-      "song_id": "s16",
-      "title": "Movin' To The Sun",
-      "artist": "HUGEL, Imael Angel & Ultra Naté",
+      "song_id": "s14547",
+      "title": "Jukiar (w/ Quevedo )",
+      "artist": "Clarent",
       "weeks_on_chart": 7,
-      "peak_rank": 24,
+      "peak_rank": 32,
       "latest_rank": 34,
       "rank_history": [
-        31,
-        31,
-        29,
-        31,
-        28,
-        34,
         37,
-        38,
-        40,
-        39,
         36,
+        39,
+        38,
+        49,
+        46,
+        48,
+        45,
+        43,
+        40,
+        38,
         34
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 24
+          "chart_date": "2026-10-04",
+          "rank": 38
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-09",
-          "rank": 28
+          "chart_date": "2026-10-07",
+          "rank": 32
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 33
+          "chart_date": "2026-10-15",
+          "rank": 40
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 31
+          "chart_date": "2026-10-25",
+          "rank": 37
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 29
+          "chart_date": "2026-11-01",
+          "rank": 35
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 28
+          "chart_date": "2026-11-05",
+          "rank": 36
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
+          "chart_date": "2026-11-15",
           "rank": 34
         }
       ],
@@ -5189,6 +5232,7 @@
         26,
         30,
         34,
+        null,
         null
       ],
       "appearances": [
@@ -5368,284 +5412,13 @@
       "_synthetic": false
     },
     {
-      "song_id": "s4777",
-      "title": "EL BACHATÓN DE LA L",
-      "artist": "Lola Indigo & Lucho RK",
-      "weeks_on_chart": 6,
-      "peak_rank": 23,
-      "latest_rank": 35,
-      "rank_history": [
-        null,
-        27,
-        27,
-        24,
-        23,
-        29,
-        29,
-        28,
-        33,
-        35,
-        35,
-        35
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 48
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 34
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-10",
-          "rank": 28
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s1193",
-      "title": "De Lejitos (Remix)",
-      "artist": "Jay Wheeler & Omar Courtz",
-      "weeks_on_chart": 1,
-      "peak_rank": 30,
-      "latest_rank": 36,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 30
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s22358",
-      "title": "DOGGY (w/ Quevedo )",
-      "artist": "La Pantera",
-      "weeks_on_chart": 4,
-      "peak_rank": 30,
-      "latest_rank": 36,
-      "rank_history": [
-        36,
-        32,
-        30,
-        36,
-        36,
-        38,
-        36,
-        40,
-        39,
-        37,
-        37,
-        36
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 30
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 30
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 36
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s4761",
-      "title": "NO ME GUILLO v2",
-      "artist": "Anmi, La Pantera & Kabasaki",
-      "weeks_on_chart": 1,
-      "peak_rank": 31,
-      "latest_rank": 36,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 31
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s1194",
-      "title": "SUPERESTRELLA",
-      "artist": "Aitana",
-      "weeks_on_chart": 7,
-      "peak_rank": 2,
-      "latest_rank": 37,
-      "rank_history": [
-        17,
-        22,
-        20,
-        25,
-        25,
-        33,
-        34,
-        37,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-14",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-03",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 34
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s13683",
-      "title": "Baller Intro",
-      "artist": "Clarent",
-      "weeks_on_chart": 1,
-      "peak_rank": 37,
-      "latest_rank": 37,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 37
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s18",
       "title": "Jamaican (Bam Bam)",
       "artist": "HUGEL & SOLTO (FR)",
       "weeks_on_chart": 7,
       "peak_rank": 20,
-      "latest_rank": 37,
+      "latest_rank": 35,
       "rank_history": [
-        35,
         33,
         31,
         33,
@@ -5656,7 +5429,8 @@
         42,
         40,
         38,
-        37
+        37,
+        35
       ],
       "appearances": [
         {
@@ -5698,75 +5472,235 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
+          "chart_date": "2026-11-15",
+          "rank": 35
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1193",
+      "title": "De Lejitos (Remix)",
+      "artist": "Jay Wheeler & Omar Courtz",
+      "weeks_on_chart": 1,
+      "peak_rank": 30,
+      "latest_rank": 36,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 30
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s4761",
+      "title": "NO ME GUILLO v2",
+      "artist": "Anmi, La Pantera & Kabasaki",
+      "weeks_on_chart": 1,
+      "peak_rank": 31,
+      "latest_rank": 36,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 31
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s632",
+      "title": "BbY WOW (w/ Judeline , rusowsky )",
+      "artist": "KAROL G",
+      "weeks_on_chart": 7,
+      "peak_rank": 31,
+      "latest_rank": 36,
+      "rank_history": [
+        34,
+        34,
+        34,
+        34,
+        45,
+        39,
+        44,
+        43,
+        41,
+        42,
+        41,
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-13",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 36
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1353",
+      "title": "CARITA FELIZ",
+      "artist": "Myke Towers",
+      "weeks_on_chart": 7,
+      "peak_rank": 20,
+      "latest_rank": 37,
+      "rank_history": [
+        24,
+        24,
+        28,
+        26,
+        40,
+        null,
+        null,
+        50,
+        null,
+        49,
+        40,
+        37
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-02",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-08",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-16",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-22",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-28",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-05",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
           "rank": 37
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s14547",
-      "title": "Jukiar (w/ Quevedo )",
+      "song_id": "s13683",
+      "title": "Baller Intro",
       "artist": "Clarent",
-      "weeks_on_chart": 7,
-      "peak_rank": 32,
-      "latest_rank": 38,
+      "weeks_on_chart": 1,
+      "peak_rank": 37,
+      "latest_rank": 37,
       "rank_history": [
-        39,
-        37,
-        36,
-        39,
-        38,
-        49,
-        46,
-        48,
-        45,
-        43,
-        40,
-        38
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
           "chart_date": "2026-10-04",
-          "rank": 38
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-07",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-15",
-          "rank": 40
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
           "rank": 37
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 38
         }
       ],
       "_synthetic": false
@@ -5787,6 +5721,7 @@
         null,
         41,
         38,
+        null,
         null,
         null
       ],
@@ -5819,6 +5754,7 @@
         38,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -5839,10 +5775,10 @@
       "peak_rank": 17,
       "latest_rank": 38,
       "rank_history": [
-        22,
         28,
         35,
         38,
+        null,
         null,
         null,
         null,
@@ -5888,6 +5824,128 @@
           "week": 45,
           "chart_date": "2026-11-03",
           "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s4777",
+      "title": "EL BACHATÓN DE LA L",
+      "artist": "Lola Indigo & Lucho RK",
+      "weeks_on_chart": 6,
+      "peak_rank": 23,
+      "latest_rank": 38,
+      "rank_history": [
+        27,
+        27,
+        24,
+        23,
+        29,
+        29,
+        28,
+        33,
+        35,
+        35,
+        35,
+        38
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 28
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s17249",
+      "title": "TOCO TOCA",
+      "artist": "Lucho RK",
+      "weeks_on_chart": 6,
+      "peak_rank": 8,
+      "latest_rank": 39,
+      "rank_history": [
+        18,
+        18,
+        22,
+        24,
+        35,
+        40,
+        36,
+        37,
+        33,
+        33,
+        32,
+        39
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-22",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-28",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-05",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-14",
+          "rank": 32
         }
       ],
       "_synthetic": false
@@ -5992,7 +6050,6 @@
       "peak_rank": 18,
       "latest_rank": 39,
       "rank_history": [
-        29,
         null,
         null,
         null,
@@ -6000,6 +6057,7 @@
         null,
         null,
         39,
+        null,
         null,
         null,
         null,
@@ -6051,9 +6109,8 @@
       "artist": "Teddy Swims",
       "weeks_on_chart": 7,
       "peak_rank": 35,
-      "latest_rank": 39,
+      "latest_rank": 40,
       "rank_history": [
-        44,
         42,
         40,
         35,
@@ -6064,7 +6121,8 @@
         44,
         42,
         39,
-        39
+        39,
+        40
       ],
       "appearances": [
         {
@@ -6113,73 +6171,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1353",
-      "title": "CARITA FELIZ",
-      "artist": "Myke Towers",
-      "weeks_on_chart": 7,
-      "peak_rank": 20,
-      "latest_rank": 40,
-      "rank_history": [
-        27,
-        24,
-        24,
-        28,
-        26,
-        40,
-        null,
-        null,
-        50,
-        null,
-        49,
-        40
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-02",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-08",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-16",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-22",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 40
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s2",
       "title": "Bad Times",
       "artist": "Imael Angel",
@@ -6188,13 +6179,13 @@
       "latest_rank": 41,
       "rank_history": [
         38,
-        38,
         49,
         44,
         44,
         46,
         38,
         41,
+        null,
         null,
         null,
         null,
@@ -6247,6 +6238,55 @@
       "_synthetic": false
     },
     {
+      "song_id": "s22358",
+      "title": "DOGGY (w/ Quevedo )",
+      "artist": "La Pantera",
+      "weeks_on_chart": 4,
+      "peak_rank": 30,
+      "latest_rank": 41,
+      "rank_history": [
+        32,
+        30,
+        36,
+        36,
+        38,
+        36,
+        40,
+        39,
+        37,
+        37,
+        36,
+        41
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-05",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-14",
+          "rank": 36
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s26536",
       "title": "PREGUNTAS",
       "artist": "La Pantera",
@@ -6260,6 +6300,7 @@
         27,
         34,
         41,
+        null,
         null
       ],
       "appearances": [
@@ -6279,73 +6320,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s632",
-      "title": "BbY WOW (w/ Judeline , rusowsky )",
-      "artist": "KAROL G",
-      "weeks_on_chart": 7,
-      "peak_rank": 31,
-      "latest_rank": 41,
-      "rank_history": [
-        32,
-        34,
-        34,
-        34,
-        34,
-        45,
-        39,
-        44,
-        43,
-        41,
-        42,
-        41
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-13",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-03",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 39
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s1382",
       "title": "LA GRACIOSA (w/ Elvis Crespo )",
       "artist": "Quevedo",
@@ -6353,7 +6327,6 @@
       "peak_rank": 33,
       "latest_rank": 42,
       "rank_history": [
-        34,
         36,
         37,
         40,
@@ -6364,6 +6337,7 @@
         47,
         45,
         43,
+        42,
         42
       ],
       "appearances": [
@@ -6406,7 +6380,7 @@
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
+          "chart_date": "2026-11-15",
           "rank": 42
         }
       ],
@@ -6465,6 +6439,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -6485,9 +6460,9 @@
       "peak_rank": 39,
       "latest_rank": 43,
       "rank_history": [
-        45,
         46,
         43,
+        null,
         null,
         null,
         null,
@@ -6570,55 +6545,22 @@
       "_synthetic": false
     },
     {
-      "song_id": "s17729",
-      "title": "SORDO DE UN PIE - interludio",
-      "artist": "Lucho RK",
-      "weeks_on_chart": 5,
-      "peak_rank": 39,
+      "song_id": "s171",
+      "title": "Starburster",
+      "artist": "Fontaines D.C.",
+      "weeks_on_chart": 1,
+      "peak_rank": 43,
       "latest_rank": 43,
       "rank_history": [
-        43,
-        40,
-        39,
-        43,
-        42,
-        null,
-        50,
-        null,
-        49,
-        46,
+        47,
         45,
         43
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-15",
-          "rank": 49
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 40
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 39
-        },
-        {
-          "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
+          "chart_date": "2026-11-15",
           "rank": 43
         }
       ],
@@ -6633,6 +6575,7 @@
       "latest_rank": 43,
       "rank_history": [
         43,
+        null,
         null,
         null,
         null,
@@ -6691,6 +6634,7 @@
       "latest_rank": 44,
       "rank_history": [
         44,
+        null,
         null
       ],
       "appearances": [
@@ -6704,44 +6648,62 @@
       "_synthetic": false
     },
     {
-      "song_id": "s65",
-      "title": "Choosin' Texas",
-      "artist": "Ella Langley",
-      "weeks_on_chart": 3,
-      "peak_rank": 30,
+      "song_id": "s583",
+      "title": "Peli De Terror (w/ THE FAVORITES )",
+      "artist": "Køddy G",
+      "weeks_on_chart": 6,
+      "peak_rank": 5,
       "latest_rank": 44,
       "rank_history": [
-        42,
-        35,
-        33,
-        32,
-        30,
-        39,
-        42,
-        43,
-        46,
-        44,
+        50,
+        50,
+        49,
+        47,
+        null,
+        49,
+        null,
+        null,
+        47,
+        48,
         46,
         44
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-22",
+          "rank": 6
+        },
+        {
+          "year": 2026,
           "week": 44,
           "chart_date": "2026-11-01",
-          "rank": 41
+          "rank": 6
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 30
+          "chart_date": "2026-11-02",
+          "rank": 5
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 42
+          "chart_date": "2026-11-15",
+          "rank": 44
         }
       ],
       "_synthetic": false
@@ -6773,27 +6735,6 @@
           "week": 40,
           "chart_date": "2026-10-01",
           "rank": 41
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s171",
-      "title": "Starburster",
-      "artist": "Fontaines D.C.",
-      "weeks_on_chart": 1,
-      "peak_rank": 45,
-      "latest_rank": 45,
-      "rank_history": [
-        47,
-        45
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 45
         }
       ],
       "_synthetic": false
@@ -6831,6 +6772,39 @@
           "week": 44,
           "chart_date": "2026-10-27",
           "rank": 32
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s26538",
+      "title": "SÉ DE TI",
+      "artist": "La Pantera",
+      "weeks_on_chart": 2,
+      "peak_rank": 18,
+      "latest_rank": 45,
+      "rank_history": [
+        23,
+        23,
+        22,
+        18,
+        22,
+        22,
+        31,
+        45
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-11",
+          "rank": 18
         }
       ],
       "_synthetic": false
@@ -6874,6 +6848,26 @@
           "week": 42,
           "chart_date": "2026-10-13",
           "rank": 45
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s120",
+      "title": "La Perla",
+      "artist": "ROSALÍA & Yahritza Y Su Esencia",
+      "weeks_on_chart": 1,
+      "peak_rank": 46,
+      "latest_rank": 46,
+      "rank_history": [
+        46
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 46
         }
       ],
       "_synthetic": false
@@ -6960,11 +6954,11 @@
       "peak_rank": 17,
       "latest_rank": 46,
       "rank_history": [
-        46,
         39,
         42,
         42,
         46,
+        null,
         null,
         null,
         null,
@@ -7045,67 +7039,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s583",
-      "title": "Peli De Terror (w/ THE FAVORITES )",
-      "artist": "Køddy G",
-      "weeks_on_chart": 6,
-      "peak_rank": 5,
-      "latest_rank": 46,
-      "rank_history": [
-        13,
-        50,
-        50,
-        49,
-        47,
-        null,
-        49,
-        null,
-        null,
-        47,
-        48,
-        46
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 7
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-22",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 46
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s1219",
       "title": "Si Antes Te Hubiera Conocido",
       "artist": "KAROL G",
@@ -7144,9 +7077,9 @@
       "peak_rank": 41,
       "latest_rank": 47,
       "rank_history": [
-        50,
         48,
         47,
+        null,
         null,
         null,
         null,
@@ -7186,73 +7119,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s13687",
-      "title": "Jukiar",
-      "artist": "Clarent & Quevedo",
-      "weeks_on_chart": 7,
-      "peak_rank": 6,
-      "latest_rank": 47,
-      "rank_history": [
-        41,
-        44,
-        44,
-        46,
-        null,
-        null,
-        null,
-        null,
-        48,
-        48,
-        50,
-        47
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 7
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 38
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 40
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 47
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s13885",
       "title": "Olivos",
       "artist": "Arde Bogotá",
@@ -7285,6 +7151,61 @@
           "week": 43,
           "chart_date": "2026-10-21",
           "rank": 32
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s17729",
+      "title": "SORDO DE UN PIE - interludio",
+      "artist": "Lucho RK",
+      "weeks_on_chart": 5,
+      "peak_rank": 39,
+      "latest_rank": 47,
+      "rank_history": [
+        40,
+        39,
+        43,
+        42,
+        null,
+        50,
+        null,
+        49,
+        46,
+        45,
+        43,
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-15",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-28",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-05",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-14",
+          "rank": 43
         }
       ],
       "_synthetic": false
@@ -7328,12 +7249,12 @@
       "peak_rank": 10,
       "latest_rank": 47,
       "rank_history": [
-        18,
         21,
         23,
         26,
         29,
         47,
+        null,
         null,
         null,
         null,
@@ -7426,8 +7347,8 @@
       "peak_rank": 22,
       "latest_rank": 47,
       "rank_history": [
-        33,
         47,
+        null,
         null,
         null,
         null,
@@ -7591,11 +7512,11 @@
       "peak_rank": 32,
       "latest_rank": 48,
       "rank_history": [
-        37,
         41,
         45,
         47,
         48,
+        null,
         null,
         null,
         null,
@@ -7671,7 +7592,8 @@
       "peak_rank": 48,
       "latest_rank": 48,
       "rank_history": [
-        48
+        48,
+        null
       ],
       "appearances": [
         {
@@ -7692,6 +7614,7 @@
       "latest_rank": 48,
       "rank_history": [
         48,
+        null,
         null,
         null,
         null,
@@ -7833,6 +7756,49 @@
       "_synthetic": false
     },
     {
+      "song_id": "s65",
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "weeks_on_chart": 3,
+      "peak_rank": 30,
+      "latest_rank": 48,
+      "rank_history": [
+        35,
+        33,
+        32,
+        30,
+        39,
+        42,
+        43,
+        46,
+        44,
+        46,
+        44,
+        48
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 42
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s1213",
       "title": "AL GOLPITO",
       "artist": "Quevedo & Nueva Línea",
@@ -7883,7 +7849,6 @@
       "peak_rank": 35,
       "latest_rank": 49,
       "rank_history": [
-        40,
         43,
         41,
         45,
@@ -7894,7 +7859,8 @@
         null,
         50,
         null,
-        49
+        49,
+        null
       ],
       "appearances": [
         {
@@ -7938,6 +7904,73 @@
           "week": 46,
           "chart_date": "2026-11-14",
           "rank": 49
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s13687",
+      "title": "Jukiar",
+      "artist": "Clarent & Quevedo",
+      "weeks_on_chart": 7,
+      "peak_rank": 6,
+      "latest_rank": 49,
+      "rank_history": [
+        44,
+        44,
+        46,
+        null,
+        null,
+        null,
+        null,
+        48,
+        48,
+        50,
+        47,
+        49
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-14",
+          "rank": 47
         }
       ],
       "_synthetic": false
@@ -8251,6 +8284,26 @@
       "_synthetic": false
     },
     {
+      "song_id": "s100",
+      "title": "Love Me Not",
+      "artist": "Ravyn Lenae",
+      "weeks_on_chart": 1,
+      "peak_rank": 50,
+      "latest_rank": 50,
+      "rank_history": [
+        50
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 50
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s103",
       "title": "Rise Slow",
       "artist": "Kimo Sounds",
@@ -8295,10 +8348,10 @@
       "peak_rank": 23,
       "latest_rank": 50,
       "rank_history": [
-        47,
         49,
         48,
         50,
+        null,
         null,
         null,
         null,
@@ -8349,9 +8402,9 @@
         null,
         null,
         null,
-        null,
         48,
         50,
+        null,
         null,
         null,
         null,
@@ -8461,7 +8514,6 @@
       "peak_rank": 42,
       "latest_rank": 50,
       "rank_history": [
-        49,
         null,
         null,
         48,
@@ -8472,7 +8524,8 @@
         null,
         49,
         null,
-        50
+        50,
+        null
       ],
       "appearances": [
         {
