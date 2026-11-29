@@ -12,7 +12,7 @@ Nightly archive of what people actually listen to — blended into one Top-50 st
 
 ## What it is
 
-Blend merges three public charts into a single weekly ranking, with movement, peaks, weeks-on-chart, and source overlap. Live from nightly sync for **57 territories** that pass Apple + Shazam + Spotify/kworb verification (see `LIVE_COUNTRIES`). Dual cron (01:00 + 03:15 UTC) because GitHub schedule is best-effort; catch-up is idempotent.
+Blend merges three public charts into a single weekly ranking, with movement, peaks, weeks-on-chart, and source overlap. Live from nightly sync for **57 territories** that pass Apple + Shazam + Spotify/kworb verification (see `LIVE_COUNTRIES`). Dual cron (01:00 + 03:15 UTC) because the GitHub schedule is best-effort; catch-up is idempotent.
 
 | Source | Role |
 |---|---|
