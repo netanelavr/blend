@@ -131,7 +131,6 @@ jobs:
           name: charts-sync-${{ github.run_id }}
           path: |
             data/charts.sqlite
-            archives
             web/src/data/live
           if-no-files-found: warn
           retention-days: 1

@@ -69,6 +69,13 @@ def build_parser() -> argparse.ArgumentParser:
     return p
 
 
+def sync_exit_code(fail_countries: list[str], max_failures: int, critical: set[str]) -> int:
+    """Fail only when a critical country fails or more than max_failures countries fail."""
+    if any(cc in critical for cc in fail_countries) or len(fail_countries) > max_failures:
+        return 1
+    return 0
+
+
 def _apply_common_db(settings: Settings, args: argparse.Namespace) -> Settings:
     from dataclasses import replace
     from pathlib import Path
@@ -119,8 +126,9 @@ def main(argv: list[str] | None = None) -> int:
                 countries = (settings.country.upper(),)
 
         all_summaries: list[dict] = []
-        exit_code = 0
         country_gap = float(os.getenv("IMC_COUNTRY_GAP", "2.0"))
+        max_failures = int(os.getenv("IMC_MAX_COUNTRY_FAILURES", "3"))
+        critical = set(normalize_countries(os.getenv("IMC_CRITICAL_COUNTRIES") or "IL"))
         total = len(countries)
         ok_countries: list[str] = []
         fail_countries: list[str] = []
@@ -143,7 +151,6 @@ def main(argv: list[str] | None = None) -> int:
             all_summaries.extend(summaries)
             failed = any(s.get("status") == "error" for s in summaries)
             if failed:
-                exit_code = 1
                 fail_countries.append(cc)
                 print(f"done {cc} fail", flush=True)
             else:
@@ -158,6 +165,14 @@ def main(argv: list[str] | None = None) -> int:
         )
         if fail_countries:
             print(f"failed: {','.join(fail_countries)}", flush=True)
+        exit_code = sync_exit_code(fail_countries, max_failures, critical)
+        if fail_countries and exit_code == 0:
+            logging.warning(
+                "isolated country failures tolerated (max %d, critical %s): %s",
+                max_failures,
+                ",".join(sorted(critical)),
+                ",".join(fail_countries),
+            )
         print(
             json.dumps(
                 {"countries": list(countries), "summaries": all_summaries},
