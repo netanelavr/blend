@@ -5,7 +5,7 @@
   "manifest": {
     "_synthetic": false,
     "_label": "Live GR manifest from SQLite",
-    "generated_at": "2026-12-05T09:00:59+00:00",
+    "generated_at": "2026-12-06T08:45:11+00:00",
     "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
     "gate": "LIVE_SQLITE",
     "country": "GR",
@@ -74,13 +74,14 @@
       "2026-12-01",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ],
     "latest": {
       "year": 2026,
       "week": 49,
-      "chart_date": "2026-12-05",
-      "hero_song_id": "s28477"
+      "chart_date": "2026-12-06",
+      "hero_song_id": "s35558"
     },
     "blend_formula": {
       "name": "avg_normalized_ranks",
@@ -97,13 +98,13 @@
   },
   "latest_week": {
     "_synthetic": false,
-    "_label": "Live GR chart from SQLite (2026-12-05)",
+    "_label": "Live GR chart from SQLite (2026-12-06)",
     "country": "GR",
     "week": 49,
     "year": 2026,
     "week_label": "Week 49",
-    "chart_date": "2026-12-05",
-    "chart_date_display": "5.12.2026",
+    "chart_date": "2026-12-06",
+    "chart_date_display": "6.12.2026",
     "sources": [
       "apple",
       "shazam",
@@ -118,45 +119,6 @@
     "chart": [
       {
         "rank": 1,
-        "song_id": "s21520",
-        "title": "Baba Yaga",
-        "artist": "Light",
-        "blended_score": 0.386667,
-        "source_ranks": {
-          "apple": 12,
-          "shazam": null,
-          "kworb": 3
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 1,
-        "rank_history": [
-          7,
-          7,
-          9,
-          15,
-          2,
-          2,
-          19,
-          2,
-          2,
-          2,
-          1,
-          1
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 2,
         "song_id": "s30242",
         "title": "Flower In A Hurricane",
         "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
@@ -166,7 +128,7 @@
           "shazam": 2,
           "kworb": null
         },
-        "movement": 0,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -177,7 +139,8 @@
           null,
           null,
           2,
-          2
+          2,
+          1
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -189,23 +152,129 @@
         "_synthetic": false
       },
       {
+        "rank": 2,
+        "song_id": "s21520",
+        "title": "Baba Yaga",
+        "artist": "Light",
+        "blended_score": 0.41,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": null,
+          "kworb": 10
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 1,
+        "rank_history": [
+          7,
+          9,
+          15,
+          2,
+          2,
+          19,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
         "rank": 3,
+        "song_id": "s35558",
+        "title": "MASSARI",
+        "artist": "TOQUEL, FLY LO & Beyond",
+        "blended_score": 0.456667,
+        "source_ranks": {
+          "apple": 1,
+          "shazam": 35,
+          "kworb": null
+        },
+        "movement": 41,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 3,
+        "rank_history": [
+          44,
+          3
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 41.0,
+        "apple_shazam_gap": -34,
+        "_synthetic": false
+      },
+      {
+        "rank": 4,
+        "song_id": "s2127",
+        "title": "Ores Mikres",
+        "artist": "Giorgos Mazonakis",
+        "blended_score": 0.456667,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": null,
+          "kworb": 23
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 10,
+        "peak_rank": 1,
+        "rank_history": [
+          5,
+          31,
+          14,
+          11,
+          7,
+          7,
+          4,
+          6,
+          8,
+          9,
+          null,
+          4
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
         "song_id": "s5328",
         "title": "ORES",
         "artist": "Saske",
-        "blended_score": 0.453333,
+        "blended_score": 0.48,
         "source_ranks": {
-          "apple": 22,
+          "apple": 24,
           "shazam": null,
-          "kworb": 13
+          "kworb": 19
         },
-        "movement": 1,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 10,
         "peak_rank": 3,
         "rank_history": [
-          4,
           4,
           4,
           4,
@@ -216,81 +285,47 @@
           3,
           3,
           4,
-          3
+          3,
+          5
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": 0.0,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 4,
+        "rank": 6,
         "song_id": "s21245",
         "title": "Last Christmas (Single Version)",
         "artist": "Wham!",
-        "blended_score": 0.506667,
+        "blended_score": 0.48,
         "source_ranks": {
-          "apple": 46,
-          "shazam": 57,
-          "kworb": 49
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 4,
-        "rank_history": [
-          30,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          7,
-          4,
-          6,
-          7,
-          4
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -11,
-        "_synthetic": false
-      },
-      {
-        "rank": 5,
-        "song_id": "s33178",
-        "title": "Connect (w/ Light , Ivan Greko )",
-        "artist": "Bres",
-        "blended_score": 0.516667,
-        "source_ranks": {
-          "apple": 15,
-          "shazam": 133,
-          "kworb": 7
+          "apple": 33,
+          "shazam": 59,
+          "kworb": 52
         },
         "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
-        "peak_rank": 3,
+        "peak_rank": 4,
         "rank_history": [
-          22,
-          11,
-          17,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
           7,
           4,
-          3,
-          5
+          6,
+          7,
+          4,
+          6
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -298,28 +333,95 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": -118,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -26,
         "_synthetic": false
       },
       {
-        "rank": 6,
+        "rank": 7,
+        "song_id": "s5422",
+        "title": "Pagkosmia Mera Tou Psefti",
+        "artist": "Katerina Lioliou",
+        "blended_score": 0.62,
+        "source_ranks": {
+          "apple": 70,
+          "shazam": 45,
+          "kworb": 71
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 10,
+        "peak_rank": 3,
+        "rank_history": [
+          8,
+          6,
+          6,
+          6,
+          6,
+          9,
+          9,
+          9,
+          7,
+          6,
+          8,
+          7
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 25,
+        "_synthetic": false
+      },
+      {
+        "rank": 8,
+        "song_id": "s35567",
+        "title": "Isos",
+        "artist": "Petros Iakovidis",
+        "blended_score": 0.646667,
+        "source_ranks": {
+          "apple": 39,
+          "shazam": null,
+          "kworb": 54
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 8,
+        "rank_history": [
+          8
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 9,
         "song_id": "s28478",
         "title": "BLACKOUT",
         "artist": "LEX & Sin Laurent",
-        "blended_score": 0.533333,
+        "blended_score": 0.65,
         "source_ranks": {
           "apple": 10,
-          "shazam": 49,
+          "shazam": 84,
           "kworb": null
         },
-        "movement": -1,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 3,
         "rank_history": [
-          6,
           6,
           5,
           5,
@@ -330,29 +432,30 @@
           5,
           5,
           5,
-          6
+          6,
+          9
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -39,
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -74,
         "_synthetic": false
       },
       {
-        "rank": 7,
+        "rank": 10,
         "song_id": "s28477",
         "title": "DRAKOS",
         "artist": "LEX & Dof Twogee",
-        "blended_score": 0.62,
+        "blended_score": 0.673333,
         "source_ranks": {
           "apple": 11,
-          "shazam": 74,
+          "shazam": 90,
           "kworb": null
         },
-        "movement": 4,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
@@ -361,7 +464,6 @@
           2,
           2,
           2,
-          2,
           3,
           5,
           null,
@@ -369,59 +471,20 @@
           11,
           10,
           11,
-          7
+          7,
+          10
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 1.333,
-        "apple_shazam_gap": -63,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -79,
         "_synthetic": false
       },
       {
-        "rank": 8,
-        "song_id": "s5422",
-        "title": "Pagkosmia Mera Tou Psefti",
-        "artist": "Katerina Lioliou",
-        "blended_score": 0.67,
-        "source_ranks": {
-          "apple": 82,
-          "shazam": 39,
-          "kworb": 80
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 10,
-        "peak_rank": 3,
-        "rank_history": [
-          8,
-          8,
-          6,
-          6,
-          6,
-          6,
-          9,
-          9,
-          9,
-          7,
-          6,
-          8
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 43,
-        "_synthetic": false
-      },
-      {
-        "rank": 9,
+        "rank": 11,
         "song_id": "s9323",
         "title": "Feel",
         "artist": "Robbie Williams",
@@ -431,7 +494,7 @@
           "shazam": 1,
           "kworb": null
         },
-        "movement": 4,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -442,18 +505,19 @@
           19,
           15,
           13,
-          9
+          9,
+          11
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 3.333,
+        "rise_velocity": 1.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 10,
+        "rank": 12,
         "song_id": "s35579",
         "title": "MASSARI (w/ FLY LO , Beyond )",
         "artist": "TOQUEL",
@@ -463,105 +527,159 @@
           "shazam": null,
           "kworb": 1
         },
-        "movement": null,
-        "is_new": true,
+        "movement": -2,
+        "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 10,
         "rank_history": [
-          10
+          10,
+          12
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": null,
+        "rise_velocity": -2.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 11,
-        "song_id": "s28735",
-        "title": "DRAKOS (w/ Dof Twogee )",
-        "artist": "LEX",
+        "rank": 13,
+        "song_id": "s35580",
+        "title": "AI (w/ FLY LO , Beyond )",
+        "artist": "TOQUEL",
         "blended_score": 0.68,
         "source_ranks": {
           "apple": null,
           "shazam": null,
           "kworb": 2
         },
-        "movement": 3,
+        "movement": 8,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 11,
+        "weeks_on_chart": 1,
+        "peak_rank": 13,
         "rank_history": [
-          17,
-          16,
-          15,
           21,
-          15,
-          12,
-          13,
-          13,
-          15,
-          16,
-          14,
-          11
+          13
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 1.333,
+        "rise_velocity": 8.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 12,
-        "song_id": "s35559",
-        "title": "AI",
-        "artist": "TOQUEL, FLY LO & Beyond",
-        "blended_score": 0.68,
-        "source_ranks": {
-          "apple": 2,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 12,
-        "rank_history": [
-          12
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 13,
-        "song_id": "s70",
-        "title": "Take Me There",
-        "artist": "DA TI",
+        "rank": 14,
+        "song_id": "s30095",
+        "title": "Не виновен",
+        "artist": "Icegergert & A-THIS 52",
         "blended_score": 0.683333,
         "source_ranks": {
           "apple": null,
           "shazam": 3,
           "kworb": null
         },
-        "movement": 3,
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 14,
+        "rank_history": [
+          49,
+          42,
+          35,
+          29,
+          28,
+          18,
+          19,
+          16,
+          14
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
+        "song_id": "s35562",
+        "title": "MASHALLAH",
+        "artist": "TOQUEL, FLY LO & Beyond",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 3,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": 5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 15,
+        "rank_history": [
+          20,
+          15
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": 5.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 16,
+        "song_id": "s35584",
+        "title": "MASHALLAH (w/ FLY LO , Beyond )",
+        "artist": "TOQUEL",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 3
+        },
+        "movement": 34,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 16,
+        "rank_history": [
+          50,
+          16
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 34.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 17,
+        "song_id": "s70",
+        "title": "Take Me There",
+        "artist": "DA TI",
+        "blended_score": 0.686667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 4,
+          "kworb": null
+        },
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 10,
         "peak_rank": 6,
         "rank_history": [
-          18,
           17,
           18,
           22,
@@ -572,119 +690,21 @@
           20,
           17,
           16,
-          13
+          13,
+          17
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 2.333,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 14,
+        "rank": 18,
         "song_id": "s35560",
         "title": "PARALLILOI DROMOI",
-        "artist": "TOQUEL, FLY LO & Beyond",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": 3,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 14,
-        "rank_history": [
-          14
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 15,
-        "song_id": "s28734",
-        "title": "BLACKOUT (w/ Sin Laurent )",
-        "artist": "LEX",
-        "blended_score": 0.686667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 4
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 14,
-        "rank_history": [
-          21,
-          18,
-          17,
-          17,
-          18,
-          15,
-          14,
-          16,
-          18,
-          14,
-          15,
-          15
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 16,
-        "song_id": "s30095",
-        "title": "Не виновен",
-        "artist": "Icegergert & A-THIS 52",
-        "blended_score": 0.686667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 4,
-          "kworb": null
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 16,
-        "rank_history": [
-          49,
-          42,
-          35,
-          29,
-          28,
-          18,
-          19,
-          16
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 4.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 17,
-        "song_id": "s35561",
-        "title": "SIDERA",
         "artist": "TOQUEL, FLY LO & Beyond",
         "blended_score": 0.686667,
         "source_ranks": {
@@ -692,24 +712,53 @@
           "shazam": null,
           "kworb": null
         },
-        "movement": null,
-        "is_new": true,
+        "movement": -4,
+        "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 17,
+        "peak_rank": 14,
         "rank_history": [
-          17
+          14,
+          18
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": null,
+        "rise_velocity": -4.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 18,
+        "rank": 19,
+        "song_id": "s35581",
+        "title": "PARALLILOI DROMOI (w/ FLY LO , Beyond )",
+        "artist": "TOQUEL",
+        "blended_score": 0.686667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 4
+        },
+        "movement": 19,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 19,
+        "rank_history": [
+          38,
+          19
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 19.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 20,
         "song_id": "s15",
         "title": "Loser",
         "artist": "Tame Impala",
@@ -719,13 +768,12 @@
           "shazam": 5,
           "kworb": null
         },
-        "movement": -1,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 17,
         "rank_history": [
-          48,
           43,
           null,
           null,
@@ -736,77 +784,12 @@
           21,
           null,
           17,
-          18
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 19,
-        "song_id": "s47",
-        "title": "Nicole Kidman",
-        "artist": "ADÉLA",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": 83,
-          "shazam": 23,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 10,
-        "peak_rank": 1,
-        "rank_history": [
-          26,
-          null,
-          13,
-          11,
-          14,
-          36,
-          null,
-          null,
-          null,
-          null,
-          null,
-          19
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": 60,
-        "_synthetic": false
-      },
-      {
-        "rank": 20,
-        "song_id": "s35562",
-        "title": "MASHALLAH",
-        "artist": "TOQUEL, FLY LO & Beyond",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": 5,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 20,
-        "rank_history": [
+          18,
           20
         ],
         "source_overlap": 1,
         "sources_present": [
-          "apple"
+          "shazam"
         ],
         "rise_velocity": null,
         "apple_shazam_gap": null,
@@ -814,8 +797,36 @@
       },
       {
         "rank": 21,
-        "song_id": "s35580",
-        "title": "AI (w/ FLY LO , Beyond )",
+        "song_id": "s35561",
+        "title": "SIDERA",
+        "artist": "TOQUEL, FLY LO & Beyond",
+        "blended_score": 0.69,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 17,
+        "rank_history": [
+          17,
+          21
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -4.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 22,
+        "song_id": "s35582",
+        "title": "SIDERA (w/ FLY LO , Beyond )",
         "artist": "TOQUEL",
         "blended_score": 0.69,
         "source_ranks": {
@@ -823,24 +834,25 @@
           "shazam": null,
           "kworb": 5
         },
-        "movement": null,
-        "is_new": true,
+        "movement": 18,
+        "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 21,
+        "peak_rank": 22,
         "rank_history": [
-          21
+          40,
+          22
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": null,
+        "rise_velocity": 18.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 22,
+        "rank": 23,
         "song_id": "s5",
         "title": "BbY WOW",
         "artist": "KAROL G, Judeline & rusowsky",
@@ -850,13 +862,12 @@
           "shazam": 6,
           "kworb": null
         },
-        "movement": -10,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 10,
         "peak_rank": 8,
         "rank_history": [
-          15,
           19,
           20,
           18,
@@ -867,95 +878,19 @@
           25,
           20,
           12,
-          22
+          22,
+          23
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 23,
-        "song_id": "s5366",
-        "title": "VACE ZELA",
-        "artist": "TOQUEL",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": 80,
-          "shazam": null,
-          "kworb": 27
-        },
-        "movement": -15,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 9,
-        "peak_rank": 8,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          22,
-          12,
-          8,
-          23
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
+        "rise_velocity": -1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 24,
-        "song_id": "s5503",
-        "title": "POIOS NA SOU TO PEI (w/ LILA , Beyond )",
-        "artist": "TOQUEL",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 6
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 24,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          45,
-          25,
-          24
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 25,
         "song_id": "s35563",
         "title": "TOUCHDOWN",
         "artist": "TOQUEL, FLY LO & Beyond",
@@ -965,57 +900,86 @@
           "shazam": null,
           "kworb": null
         },
-        "movement": null,
-        "is_new": true,
+        "movement": 1,
+        "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 25,
+        "peak_rank": 24,
         "rank_history": [
-          25
+          25,
+          24
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": null,
+        "rise_velocity": 1.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
+        "song_id": "s35583",
+        "title": "TOUCHDOWN (w/ FLY LO , Beyond )",
+        "artist": "TOQUEL",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 6
+        },
+        "movement": 22,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 25,
+        "rank_history": [
+          47,
+          25
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 22.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 26,
-        "song_id": "s16",
-        "title": "Movin' To The Sun",
-        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "song_id": "s5428",
+        "title": "SIMADI",
+        "artist": "Michalis Karagkounis & Sin Laurent",
         "blended_score": 0.696667,
         "source_ranks": {
           "apple": null,
           "shazam": 7,
           "kworb": null
         },
-        "movement": 1,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 10,
-        "peak_rank": 17,
+        "weeks_on_chart": 7,
+        "peak_rank": 24,
         "rank_history": [
-          24,
-          21,
-          23,
-          26,
-          26,
-          25,
-          24,
-          31,
-          31,
+          28,
+          28,
+          29,
+          29,
           30,
+          33,
+          34,
+          37,
           27,
+          24,
+          28,
           26
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 1.667,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1030,95 +994,85 @@
           "shazam": null,
           "kworb": null
         },
-        "movement": null,
-        "is_new": true,
+        "movement": 0,
+        "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 27,
         "rank_history": [
+          27,
           27
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": null,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 28,
-        "song_id": "s5428",
-        "title": "SIMADI",
-        "artist": "Michalis Karagkounis & Sin Laurent",
+        "song_id": "s35585",
+        "title": "XANA (w/ FLY LO , Beyond )",
+        "artist": "TOQUEL",
+        "blended_score": 0.696667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 7
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 28,
+        "rank_history": [
+          28
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
         "blended_score": 0.7,
         "source_ranks": {
           "apple": null,
           "shazam": 8,
           "kworb": null
         },
-        "movement": -4,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 24,
+        "weeks_on_chart": 10,
+        "peak_rank": 17,
         "rank_history": [
-          31,
-          28,
-          28,
-          29,
-          29,
-          30,
-          33,
-          34,
-          37,
-          27,
+          21,
+          23,
+          26,
+          26,
+          25,
           24,
-          28
+          31,
+          31,
+          30,
+          27,
+          26,
+          29
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 3.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 29,
-        "song_id": "s5497",
-        "title": "KAMIA (w/ Beyond )",
-        "artist": "TOQUEL",
-        "blended_score": 0.7,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 8
-        },
-        "movement": -11,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 9,
-        "peak_rank": 18,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          42,
-          43,
-          null,
-          47,
-          49,
-          33,
-          18,
-          29
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 6.667,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1133,57 +1087,47 @@
           "shazam": null,
           "kworb": null
         },
-        "movement": null,
-        "is_new": true,
+        "movement": 0,
+        "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 30,
         "rank_history": [
+          30,
           30
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": null,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 31,
-        "song_id": "s5494",
-        "title": "Baila (w/ Arab )",
-        "artist": "Light",
-        "blended_score": 0.703333,
+        "song_id": "s35586",
+        "title": "GIA MAS (w/ FLY LO , Beyond )",
+        "artist": "TOQUEL",
+        "blended_score": 0.7,
         "source_ranks": {
           "apple": null,
           "shazam": null,
-          "kworb": 9
+          "kworb": 8
         },
-        "movement": -3,
-        "is_new": false,
+        "movement": null,
+        "is_new": true,
         "is_reentry": false,
-        "weeks_on_chart": 10,
-        "peak_rank": 25,
+        "weeks_on_chart": 1,
+        "peak_rank": 31,
         "rank_history": [
-          null,
-          44,
-          null,
-          46,
-          38,
-          40,
-          40,
-          40,
-          44,
-          null,
-          28,
           31
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 4.333,
+        "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1198,13 +1142,12 @@
           "shazam": 9,
           "kworb": null
         },
-        "movement": -2,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 3,
         "peak_rank": 23,
         "rank_history": [
-          41,
           38,
           37,
           35,
@@ -1215,13 +1158,14 @@
           35,
           23,
           30,
+          32,
           32
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 1.0,
+        "rise_velocity": -3.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1236,24 +1180,52 @@
           "shazam": null,
           "kworb": null
         },
-        "movement": null,
-        "is_new": true,
+        "movement": 0,
+        "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
         "peak_rank": 33,
         "rank_history": [
+          33,
           33
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": null,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 34,
+        "song_id": "s35587",
+        "title": "KAKO DUO (w/ Light )",
+        "artist": "Ivan Greko",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 9
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 34,
+        "rank_history": [
+          34
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 35,
         "song_id": "s530",
         "title": "Mr. Know It All",
         "artist": "Teddy Swims",
@@ -1269,7 +1241,6 @@
         "weeks_on_chart": 10,
         "peak_rank": 33,
         "rank_history": [
-          null,
           45,
           48,
           47,
@@ -1280,83 +1251,8 @@
           46,
           39,
           33,
-          34
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 4.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 35,
-        "song_id": "s5496",
-        "title": "GEITONIA KAI TILEFONO (w/ Bloody Hawk , Beyond )",
-        "artist": "TOQUEL",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 10
-        },
-        "movement": -14,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 9,
-        "peak_rank": 21,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          47,
-          null,
-          35,
-          29,
-          28,
-          21,
+          34,
           35
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 36,
-        "song_id": "s18",
-        "title": "Jamaican (Bam Bam)",
-        "artist": "HUGEL & SOLTO (FR)",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 11,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 10,
-        "peak_rank": 28,
-        "rank_history": [
-          null,
-          47,
-          42,
-          39,
-          39,
-          35,
-          37,
-          39,
-          40,
-          42,
-          36,
-          36
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1367,62 +1263,72 @@
         "_synthetic": false
       },
       {
-        "rank": 37,
-        "song_id": "s23608",
-        "title": "Xano Esena",
-        "artist": "Despina Vandi",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": 28,
-          "shazam": null,
-          "kworb": 84
-        },
-        "movement": -27,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 1,
-        "rank_history": [
-          13,
-          13,
-          11,
-          10,
-          12,
-          10,
-          null,
-          14,
-          32,
-          11,
-          10,
-          37
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 38,
-        "song_id": "s35581",
-        "title": "PARALLILOI DROMOI (w/ FLY LO , Beyond )",
-        "artist": "TOQUEL",
+        "rank": 36,
+        "song_id": "s28735",
+        "title": "DRAKOS (w/ Dof Twogee )",
+        "artist": "LEX",
         "blended_score": 0.71,
         "source_ranks": {
           "apple": null,
           "shazam": null,
           "kworb": 11
         },
-        "movement": null,
-        "is_new": true,
+        "movement": -25,
+        "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 38,
+        "weeks_on_chart": 4,
+        "peak_rank": 11,
         "rank_history": [
-          38
+          16,
+          15,
+          21,
+          15,
+          12,
+          13,
+          13,
+          15,
+          16,
+          14,
+          11,
+          36
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -6.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s5388",
+        "title": "Idi Amin",
+        "artist": "Light",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 12
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 8,
+        "peak_rank": 17,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          37
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1433,23 +1339,22 @@
         "_synthetic": false
       },
       {
-        "rank": 39,
+        "rank": 38,
         "song_id": "s171",
         "title": "Starburster",
         "artist": "Fontaines D.C.",
-        "blended_score": 0.713333,
+        "blended_score": 0.716667,
         "source_ranks": {
           "apple": null,
-          "shazam": 12,
+          "shazam": 13,
           "kworb": null
         },
-        "movement": 2,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 9,
         "peak_rank": 27,
         "rank_history": [
-          33,
           33,
           35,
           33,
@@ -1460,91 +1365,143 @@
           43,
           36,
           41,
-          39
+          39,
+          38
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 1.333,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
+        "rank": 39,
+        "song_id": "s24915",
+        "title": "All I Want for Christmas Is You",
+        "artist": "Mariah Carey",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": 130,
+          "kworb": 55
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 2,
+        "peak_rank": 6,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          6,
+          14,
+          34,
+          43,
+          null,
+          39
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": -100,
+        "_synthetic": false
+      },
+      {
         "rank": 40,
-        "song_id": "s35582",
-        "title": "SIDERA (w/ FLY LO , Beyond )",
-        "artist": "TOQUEL",
-        "blended_score": 0.713333,
+        "song_id": "s28734",
+        "title": "BLACKOUT (w/ Sin Laurent )",
+        "artist": "LEX",
+        "blended_score": 0.716667,
         "source_ranks": {
           "apple": null,
           "shazam": null,
-          "kworb": 12
+          "kworb": 13
         },
-        "movement": null,
-        "is_new": true,
+        "movement": -25,
+        "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 40,
+        "weeks_on_chart": 4,
+        "peak_rank": 14,
         "rank_history": [
+          18,
+          17,
+          17,
+          18,
+          15,
+          14,
+          16,
+          18,
+          14,
+          15,
+          15,
           40
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": null,
+        "rise_velocity": -8.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 41,
-        "song_id": "s31143",
-        "title": "ZORO (w/ Bobby Shmurda )",
-        "artist": "Light",
+        "song_id": "s5419",
+        "title": "Jananto",
+        "artist": "Zeina",
         "blended_score": 0.72,
         "source_ranks": {
           "apple": null,
-          "shazam": null,
-          "kworb": 14
+          "shazam": 14,
+          "kworb": null
         },
-        "movement": -9,
+        "movement": 4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 17,
+        "weeks_on_chart": 10,
+        "peak_rank": 33,
         "rank_history": [
-          23,
-          20,
-          19,
-          25,
-          21,
-          17,
-          22,
-          23,
-          24,
-          19,
-          32,
+          null,
+          null,
+          49,
+          50,
+          null,
+          null,
+          null,
+          null,
+          50,
+          null,
+          45,
           41
         ],
         "source_overlap": 1,
         "sources_present": [
-          "kworb"
+          "shazam"
         ],
-        "rise_velocity": -5.667,
+        "rise_velocity": 3.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 42,
-        "song_id": "s5514",
-        "title": "A$$AP (w/ ObieDaz )",
-        "artist": "TOQUEL",
-        "blended_score": 0.723333,
+        "song_id": "s5527",
+        "title": "AGAINST ALL (w/ SKEZ , HermesHermes , LOSHA )",
+        "artist": "Trannos",
+        "blended_score": 0.72,
         "source_ranks": {
           "apple": null,
           "shazam": null,
-          "kworb": 15
+          "kworb": 14
         },
         "movement": null,
         "is_new": true,
@@ -1564,6 +1521,33 @@
       },
       {
         "rank": 43,
+        "song_id": "s5506",
+        "title": "Adam & Eve (w/ Noizy )",
+        "artist": "Light",
+        "blended_score": 0.723333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 15
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 43,
+        "rank_history": [
+          43
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 44,
         "song_id": "s32230",
         "title": "Burn This Shit Down (from GTAVI: The Album)",
         "artist": "Travis Scott",
@@ -1573,7 +1557,7 @@
           "shazam": 15,
           "kworb": null
         },
-        "movement": -3,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -1586,7 +1570,8 @@
           null,
           null,
           40,
-          43
+          43,
+          44
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1597,73 +1582,83 @@
         "_synthetic": false
       },
       {
-        "rank": 44,
-        "song_id": "s35558",
-        "title": "MASSARI",
-        "artist": "TOQUEL, FLY LO & Beyond",
-        "blended_score": 0.723333,
-        "source_ranks": {
-          "apple": 1,
-          "shazam": 115,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 44,
-        "rank_history": [
-          44
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": -114,
-        "_synthetic": false
-      },
-      {
         "rank": 45,
-        "song_id": "s5419",
-        "title": "Jananto",
-        "artist": "Zeina",
+        "song_id": "s18",
+        "title": "Jamaican (Bam Bam)",
+        "artist": "HUGEL & SOLTO (FR)",
         "blended_score": 0.726667,
         "source_ranks": {
           "apple": null,
           "shazam": 16,
           "kworb": null
         },
-        "movement": null,
+        "movement": -9,
         "is_new": false,
-        "is_reentry": true,
+        "is_reentry": false,
         "weeks_on_chart": 10,
-        "peak_rank": 33,
+        "peak_rank": 28,
         "rank_history": [
-          null,
-          null,
-          null,
-          49,
-          50,
-          null,
-          null,
-          null,
-          null,
-          50,
-          null,
+          47,
+          42,
+          39,
+          39,
+          35,
+          37,
+          39,
+          40,
+          42,
+          36,
+          36,
           45
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": null,
+        "rise_velocity": -1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 46,
+        "song_id": "s5495",
+        "title": "Metallo (w/ Dof Twogee )",
+        "artist": "Sadam",
+        "blended_score": 0.726667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 16
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 10,
+        "peak_rank": 32,
+        "rank_history": [
+          null,
+          46,
+          48,
+          48,
+          45,
+          48,
+          50,
+          null,
+          43,
+          42,
+          null,
+          46
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 47,
         "song_id": "s28475",
         "title": "GENESIS",
         "artist": "LEX & Dof Twogee",
@@ -1673,13 +1668,12 @@
           "shazam": null,
           "kworb": null
         },
-        "movement": -24,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 15,
         "rank_history": [
-          22,
           22,
           21,
           24,
@@ -1690,45 +1684,57 @@
           23,
           21,
           22,
-          46
+          46,
+          47
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": -7.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 47,
-        "song_id": "s35583",
-        "title": "TOUCHDOWN (w/ FLY LO , Beyond )",
-        "artist": "TOQUEL",
-        "blended_score": 0.726667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 16
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 47,
-        "rank_history": [
-          47
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
+        "rise_velocity": -8.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 48,
+        "song_id": "s5352",
+        "title": "3:15",
+        "artist": "TOQUEL",
+        "blended_score": 0.73,
+        "source_ranks": {
+          "apple": 17,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 36,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          44,
+          null,
+          null,
+          48
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
         "song_id": "s22740",
         "title": "Que Sera Sera",
         "artist": "Pixies",
@@ -1738,7 +1744,7 @@
           "shazam": 17,
           "kworb": null
         },
-        "movement": -2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
@@ -1746,242 +1752,96 @@
         "rank_history": [
           47,
           46,
-          48
+          48,
+          49
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": -0.5,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 49,
-        "song_id": "s28476",
-        "title": "KITRINA FOTA",
-        "artist": "LEX & Dof Twogee",
-        "blended_score": 0.73,
-        "source_ranks": {
-          "apple": 17,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": -23,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 17,
-        "rank_history": [
-          34,
-          29,
-          29,
-          null,
-          null,
-          null,
-          null,
-          26,
-          27,
-          24,
-          26,
-          49
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": -7.333,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 50,
-        "song_id": "s35584",
-        "title": "MASHALLAH (w/ FLY LO , Beyond )",
-        "artist": "TOQUEL",
+        "song_id": "s33178",
+        "title": "Connect (w/ Light , Ivan Greko )",
+        "artist": "Bres",
         "blended_score": 0.73,
         "source_ranks": {
-          "apple": null,
-          "shazam": null,
+          "apple": 15,
+          "shazam": 187,
           "kworb": 17
         },
-        "movement": null,
-        "is_new": true,
+        "movement": -45,
+        "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 50,
+        "weeks_on_chart": 2,
+        "peak_rank": 3,
         "rank_history": [
+          22,
+          11,
+          17,
+          7,
+          4,
+          3,
+          5,
           50
         ],
-        "source_overlap": 1,
+        "source_overlap": 3,
         "sources_present": [
+          "apple",
+          "shazam",
           "kworb"
         ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
+        "rise_velocity": -15.333,
+        "apple_shazam_gap": -172,
         "_synthetic": false
       }
     ]
   },
   "hero": {
-    "rank": 7,
-    "song_id": "s28477",
-    "title": "DRAKOS",
-    "artist": "LEX & Dof Twogee",
-    "blended_score": 0.62,
+    "rank": 3,
+    "song_id": "s35558",
+    "title": "MASSARI",
+    "artist": "TOQUEL, FLY LO & Beyond",
+    "blended_score": 0.456667,
     "source_ranks": {
-      "apple": 11,
-      "shazam": 74,
+      "apple": 1,
+      "shazam": 35,
       "kworb": null
     },
-    "movement": 4,
+    "movement": 41,
     "is_new": false,
     "is_reentry": false,
-    "weeks_on_chart": 4,
-    "peak_rank": 1,
+    "weeks_on_chart": 1,
+    "peak_rank": 3,
     "rank_history": [
-      2,
-      2,
-      2,
-      2,
-      3,
-      5,
-      null,
-      10,
-      11,
-      10,
-      11,
-      7
+      44,
+      3
     ],
     "source_overlap": 2,
     "sources_present": [
       "apple",
       "shazam"
     ],
-    "rise_velocity": 1.333,
-    "apple_shazam_gap": -63,
+    "rise_velocity": 41.0,
+    "apple_shazam_gap": -34,
     "_synthetic": false
   },
   "sections": {
     "newcomers": [
       {
-        "rank": 10,
-        "song_id": "s35579",
-        "title": "MASSARI (w/ FLY LO , Beyond )",
-        "artist": "TOQUEL",
-        "blended_score": 0.676667,
+        "rank": 4,
+        "song_id": "s2127",
+        "title": "Ores Mikres",
+        "artist": "Giorgos Mazonakis",
+        "blended_score": 0.456667,
         "source_ranks": {
-          "apple": null,
+          "apple": 13,
           "shazam": null,
-          "kworb": 1
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 10,
-        "rank_history": [
-          10
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 12,
-        "song_id": "s35559",
-        "title": "AI",
-        "artist": "TOQUEL, FLY LO & Beyond",
-        "blended_score": 0.68,
-        "source_ranks": {
-          "apple": 2,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 12,
-        "rank_history": [
-          12
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 14,
-        "song_id": "s35560",
-        "title": "PARALLILOI DROMOI",
-        "artist": "TOQUEL, FLY LO & Beyond",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": 3,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 14,
-        "rank_history": [
-          14
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 17,
-        "song_id": "s35561",
-        "title": "SIDERA",
-        "artist": "TOQUEL, FLY LO & Beyond",
-        "blended_score": 0.686667,
-        "source_ranks": {
-          "apple": 4,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 17,
-        "rank_history": [
-          17
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 19,
-        "song_id": "s47",
-        "title": "Nicole Kidman",
-        "artist": "ADÉLA",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": 83,
-          "shazam": 23,
-          "kworb": null
+          "kworb": 23
         },
         "movement": null,
         "is_new": false,
@@ -1989,73 +1849,74 @@
         "weeks_on_chart": 10,
         "peak_rank": 1,
         "rank_history": [
-          26,
-          null,
-          13,
-          11,
+          5,
+          31,
           14,
-          36,
+          11,
+          7,
+          7,
+          4,
+          6,
+          8,
+          9,
           null,
-          null,
-          null,
-          null,
-          null,
-          19
+          4
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
-          "shazam"
+          "kworb"
         ],
-        "rise_velocity": null,
-        "apple_shazam_gap": 60,
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 20,
-        "song_id": "s35562",
-        "title": "MASHALLAH",
-        "artist": "TOQUEL, FLY LO & Beyond",
-        "blended_score": 0.69,
+        "rank": 8,
+        "song_id": "s35567",
+        "title": "Isos",
+        "artist": "Petros Iakovidis",
+        "blended_score": 0.646667,
         "source_ranks": {
-          "apple": 5,
+          "apple": 39,
           "shazam": null,
-          "kworb": null
+          "kworb": 54
         },
         "movement": null,
         "is_new": true,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 20,
+        "peak_rank": 8,
         "rank_history": [
-          20
+          8
         ],
-        "source_overlap": 1,
+        "source_overlap": 2,
         "sources_present": [
-          "apple"
+          "apple",
+          "kworb"
         ],
         "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 21,
-        "song_id": "s35580",
-        "title": "AI (w/ FLY LO , Beyond )",
+        "rank": 28,
+        "song_id": "s35585",
+        "title": "XANA (w/ FLY LO , Beyond )",
         "artist": "TOQUEL",
-        "blended_score": 0.69,
+        "blended_score": 0.696667,
         "source_ranks": {
           "apple": null,
           "shazam": null,
-          "kworb": 5
+          "kworb": 7
         },
         "movement": null,
         "is_new": true,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 21,
+        "peak_rank": 28,
         "rank_history": [
-          21
+          28
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -2066,27 +1927,159 @@
         "_synthetic": false
       },
       {
-        "rank": 25,
-        "song_id": "s35563",
-        "title": "TOUCHDOWN",
-        "artist": "TOQUEL, FLY LO & Beyond",
-        "blended_score": 0.693333,
+        "rank": 31,
+        "song_id": "s35586",
+        "title": "GIA MAS (w/ FLY LO , Beyond )",
+        "artist": "TOQUEL",
+        "blended_score": 0.7,
         "source_ranks": {
-          "apple": 6,
+          "apple": null,
           "shazam": null,
-          "kworb": null
+          "kworb": 8
         },
         "movement": null,
         "is_new": true,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 25,
+        "peak_rank": 31,
         "rank_history": [
-          25
+          31
         ],
         "source_overlap": 1,
         "sources_present": [
-          "apple"
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 34,
+        "song_id": "s35587",
+        "title": "KAKO DUO (w/ Light )",
+        "artist": "Ivan Greko",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 9
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 34,
+        "rank_history": [
+          34
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s5388",
+        "title": "Idi Amin",
+        "artist": "Light",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 12
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 8,
+        "peak_rank": 17,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          37
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 39,
+        "song_id": "s24915",
+        "title": "All I Want for Christmas Is You",
+        "artist": "Mariah Carey",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": 130,
+          "kworb": 55
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 2,
+        "peak_rank": 6,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          6,
+          14,
+          34,
+          43,
+          null,
+          39
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.667,
+        "apple_shazam_gap": -100,
+        "_synthetic": false
+      },
+      {
+        "rank": 42,
+        "song_id": "s5527",
+        "title": "AGAINST ALL (w/ SKEZ , HermesHermes , LOSHA )",
+        "artist": "Trannos",
+        "blended_score": 0.72,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 14
+        },
+        "movement": null,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 42,
+        "rank_history": [
+          42
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
         ],
         "rise_velocity": null,
         "apple_shazam_gap": null,
@@ -2095,331 +2088,346 @@
     ],
     "droppers": [
       {
-        "rank": 37,
-        "song_id": "s23608",
-        "title": "Xano Esena",
-        "artist": "Despina Vandi",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": 28,
-          "shazam": null,
-          "kworb": 84
-        },
-        "movement": -27,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 1,
-        "rank_history": [
-          13,
-          13,
-          11,
-          10,
-          12,
-          10,
-          null,
-          14,
-          32,
-          11,
-          10,
-          37
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 46,
-        "song_id": "s28475",
-        "title": "GENESIS",
-        "artist": "LEX & Dof Twogee",
-        "blended_score": 0.726667,
-        "source_ranks": {
-          "apple": 16,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": -24,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 15,
-        "rank_history": [
-          22,
-          22,
-          21,
-          24,
-          24,
-          20,
-          null,
-          22,
-          23,
-          21,
-          22,
-          46
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": -7.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 49,
-        "song_id": "s28476",
-        "title": "KITRINA FOTA",
-        "artist": "LEX & Dof Twogee",
+        "rank": 50,
+        "song_id": "s33178",
+        "title": "Connect (w/ Light , Ivan Greko )",
+        "artist": "Bres",
         "blended_score": 0.73,
         "source_ranks": {
-          "apple": 17,
-          "shazam": null,
-          "kworb": null
+          "apple": 15,
+          "shazam": 187,
+          "kworb": 17
         },
-        "movement": -23,
+        "movement": -45,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 3,
+        "rank_history": [
+          22,
+          11,
+          17,
+          7,
+          4,
+          3,
+          5,
+          50
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -15.333,
+        "apple_shazam_gap": -172,
+        "_synthetic": false
+      },
+      {
+        "rank": 36,
+        "song_id": "s28735",
+        "title": "DRAKOS (w/ Dof Twogee )",
+        "artist": "LEX",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 11
+        },
+        "movement": -25,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
-        "peak_rank": 17,
+        "peak_rank": 11,
         "rank_history": [
-          34,
-          29,
-          29,
-          null,
-          null,
-          null,
-          null,
-          26,
-          27,
-          24,
-          26,
-          49
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": -7.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 23,
-        "song_id": "s5366",
-        "title": "VACE ZELA",
-        "artist": "TOQUEL",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": 80,
-          "shazam": null,
-          "kworb": 27
-        },
-        "movement": -15,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 9,
-        "peak_rank": 8,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          22,
-          12,
-          8,
-          23
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 35,
-        "song_id": "s5496",
-        "title": "GEITONIA KAI TILEFONO (w/ Bloody Hawk , Beyond )",
-        "artist": "TOQUEL",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 10
-        },
-        "movement": -14,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 9,
-        "peak_rank": 21,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          47,
-          null,
-          35,
-          29,
-          28,
+          16,
+          15,
           21,
-          35
+          15,
+          12,
+          13,
+          13,
+          15,
+          16,
+          14,
+          11,
+          36
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -2.0,
+        "rise_velocity": -6.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 29,
-        "song_id": "s5497",
-        "title": "KAMIA (w/ Beyond )",
-        "artist": "TOQUEL",
-        "blended_score": 0.7,
+        "rank": 40,
+        "song_id": "s28734",
+        "title": "BLACKOUT (w/ Sin Laurent )",
+        "artist": "LEX",
+        "blended_score": 0.716667,
         "source_ranks": {
           "apple": null,
           "shazam": null,
-          "kworb": 8
+          "kworb": 13
         },
-        "movement": -11,
+        "movement": -25,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 9,
-        "peak_rank": 18,
+        "weeks_on_chart": 4,
+        "peak_rank": 14,
         "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          42,
-          43,
-          null,
-          47,
-          49,
-          33,
           18,
-          29
+          17,
+          17,
+          18,
+          15,
+          14,
+          16,
+          18,
+          14,
+          15,
+          15,
+          40
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 6.667,
+        "rise_velocity": -8.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 22,
-        "song_id": "s5",
-        "title": "BbY WOW",
-        "artist": "KAROL G, Judeline & rusowsky",
-        "blended_score": 0.693333,
+        "rank": 45,
+        "song_id": "s18",
+        "title": "Jamaican (Bam Bam)",
+        "artist": "HUGEL & SOLTO (FR)",
+        "blended_score": 0.726667,
         "source_ranks": {
           "apple": null,
-          "shazam": 6,
+          "shazam": 16,
           "kworb": null
         },
-        "movement": -10,
+        "movement": -9,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 10,
-        "peak_rank": 8,
+        "peak_rank": 28,
         "rank_history": [
-          15,
-          19,
-          20,
-          18,
-          22,
-          18,
-          21,
-          24,
-          25,
-          20,
-          12,
-          22
+          47,
+          42,
+          39,
+          39,
+          35,
+          37,
+          39,
+          40,
+          42,
+          36,
+          36,
+          45
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 1.0,
+        "rise_velocity": -1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 41,
-        "song_id": "s31143",
-        "title": "ZORO (w/ Bobby Shmurda )",
-        "artist": "Light",
-        "blended_score": 0.72,
+        "rank": 17,
+        "song_id": "s70",
+        "title": "Take Me There",
+        "artist": "DA TI",
+        "blended_score": 0.686667,
         "source_ranks": {
           "apple": null,
-          "shazam": null,
-          "kworb": 14
+          "shazam": 4,
+          "kworb": null
         },
-        "movement": -9,
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 17,
+        "weeks_on_chart": 10,
+        "peak_rank": 6,
         "rank_history": [
-          23,
-          20,
-          19,
-          25,
-          21,
           17,
+          18,
           22,
-          23,
-          24,
           19,
-          32,
-          41
+          16,
+          6,
+          18,
+          20,
+          17,
+          16,
+          13,
+          17
         ],
         "source_overlap": 1,
         "sources_present": [
-          "kworb"
+          "shazam"
         ],
-        "rise_velocity": -5.667,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 18,
+        "song_id": "s35560",
+        "title": "PARALLILOI DROMOI",
+        "artist": "TOQUEL, FLY LO & Beyond",
+        "blended_score": 0.686667,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 14,
+        "rank_history": [
+          14,
+          18
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -4.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 21,
+        "song_id": "s35561",
+        "title": "SIDERA",
+        "artist": "TOQUEL, FLY LO & Beyond",
+        "blended_score": 0.69,
+        "source_ranks": {
+          "apple": 5,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 17,
+        "rank_history": [
+          17,
+          21
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -4.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 9,
+        "song_id": "s28478",
+        "title": "BLACKOUT",
+        "artist": "LEX & Sin Laurent",
+        "blended_score": 0.65,
+        "source_ranks": {
+          "apple": 10,
+          "shazam": 84,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 3,
+        "rank_history": [
+          6,
+          5,
+          5,
+          7,
+          8,
+          null,
+          5,
+          5,
+          5,
+          5,
+          6,
+          9
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -74,
         "_synthetic": false
       }
     ],
     "long_runners": [
       {
-        "rank": 3,
+        "rank": 4,
+        "song_id": "s2127",
+        "title": "Ores Mikres",
+        "artist": "Giorgos Mazonakis",
+        "blended_score": 0.456667,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": null,
+          "kworb": 23
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 10,
+        "peak_rank": 1,
+        "rank_history": [
+          5,
+          31,
+          14,
+          11,
+          7,
+          7,
+          4,
+          6,
+          8,
+          9,
+          null,
+          4
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 5,
         "song_id": "s5328",
         "title": "ORES",
         "artist": "Saske",
-        "blended_score": 0.453333,
+        "blended_score": 0.48,
         "source_ranks": {
-          "apple": 22,
+          "apple": 24,
           "shazam": null,
-          "kworb": 13
+          "kworb": 19
         },
-        "movement": 1,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 10,
         "peak_rank": 3,
         "rank_history": [
-          4,
           4,
           4,
           4,
@@ -2430,35 +2438,35 @@
           3,
           3,
           4,
-          3
+          3,
+          5
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": 0.0,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 8,
+        "rank": 7,
         "song_id": "s5422",
         "title": "Pagkosmia Mera Tou Psefti",
         "artist": "Katerina Lioliou",
-        "blended_score": 0.67,
+        "blended_score": 0.62,
         "source_ranks": {
-          "apple": 82,
-          "shazam": 39,
-          "kworb": 80
+          "apple": 70,
+          "shazam": 45,
+          "kworb": 71
         },
-        "movement": -2,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 10,
         "peak_rank": 3,
         "rank_history": [
-          8,
           8,
           6,
           6,
@@ -2469,7 +2477,8 @@
           9,
           7,
           6,
-          8
+          8,
+          7
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2477,28 +2486,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 43,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 25,
         "_synthetic": false
       },
       {
-        "rank": 13,
+        "rank": 17,
         "song_id": "s70",
         "title": "Take Me There",
         "artist": "DA TI",
-        "blended_score": 0.683333,
+        "blended_score": 0.686667,
         "source_ranks": {
           "apple": null,
-          "shazam": 3,
+          "shazam": 4,
           "kworb": null
         },
-        "movement": 3,
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 10,
         "peak_rank": 6,
         "rank_history": [
-          18,
           17,
           18,
           22,
@@ -2509,57 +2517,19 @@
           20,
           17,
           16,
-          13
+          13,
+          17
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 2.333,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 19,
-        "song_id": "s47",
-        "title": "Nicole Kidman",
-        "artist": "ADÉLA",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": 83,
-          "shazam": 23,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 10,
-        "peak_rank": 1,
-        "rank_history": [
-          26,
-          null,
-          13,
-          11,
-          14,
-          36,
-          null,
-          null,
-          null,
-          null,
-          null,
-          19
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": 60,
-        "_synthetic": false
-      },
-      {
-        "rank": 22,
+        "rank": 23,
         "song_id": "s5",
         "title": "BbY WOW",
         "artist": "KAROL G, Judeline & rusowsky",
@@ -2569,13 +2539,12 @@
           "shazam": 6,
           "kworb": null
         },
-        "movement": -10,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 10,
         "peak_rank": 8,
         "rank_history": [
-          15,
           19,
           20,
           18,
@@ -2586,34 +2555,34 @@
           25,
           20,
           12,
-          22
+          22,
+          23
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 1.0,
+        "rise_velocity": -1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 26,
+        "rank": 29,
         "song_id": "s16",
         "title": "Movin' To The Sun",
         "artist": "HUGEL, Imael Angel & Ultra Naté",
-        "blended_score": 0.696667,
+        "blended_score": 0.7,
         "source_ranks": {
           "apple": null,
-          "shazam": 7,
+          "shazam": 8,
           "kworb": null
         },
-        "movement": 1,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 10,
         "peak_rank": 17,
         "rank_history": [
-          24,
           21,
           23,
           26,
@@ -2624,56 +2593,19 @@
           31,
           30,
           27,
-          26
+          26,
+          29
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 1.667,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 31,
-        "song_id": "s5494",
-        "title": "Baila (w/ Arab )",
-        "artist": "Light",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 9
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 10,
-        "peak_rank": 25,
-        "rank_history": [
-          null,
-          44,
-          null,
-          46,
-          38,
-          40,
-          40,
-          40,
-          44,
-          null,
-          28,
-          31
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 4.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 34,
+        "rank": 35,
         "song_id": "s530",
         "title": "Mr. Know It All",
         "artist": "Teddy Swims",
@@ -2689,7 +2621,6 @@
         "weeks_on_chart": 10,
         "peak_rank": 33,
         "rank_history": [
-          null,
           45,
           48,
           47,
@@ -2700,13 +2631,52 @@
           46,
           39,
           33,
-          34
+          34,
+          35
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 4.0,
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 41,
+        "song_id": "s5419",
+        "title": "Jananto",
+        "artist": "Zeina",
+        "blended_score": 0.72,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 14,
+          "kworb": null
+        },
+        "movement": 4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 10,
+        "peak_rank": 33,
+        "rank_history": [
+          null,
+          null,
+          49,
+          50,
+          null,
+          null,
+          null,
+          null,
+          50,
+          null,
+          45,
+          41
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": 3.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       }
@@ -2714,33 +2684,33 @@
     "dominant_artists": [
       {
         "artist": "TOQUEL",
-        "song_count": 11,
-        "best_rank": 10
+        "song_count": 9,
+        "best_rank": 12
       },
       {
         "artist": "TOQUEL, FLY LO & Beyond",
-        "song_count": 8,
-        "best_rank": 12
+        "song_count": 7,
+        "best_rank": 3
       },
       {
         "artist": "Light",
         "song_count": 3,
-        "best_rank": 1
+        "best_rank": 2
       },
       {
         "artist": "LEX & Dof Twogee",
-        "song_count": 3,
-        "best_rank": 7
+        "song_count": 2,
+        "best_rank": 10
       },
       {
         "artist": "LEX",
         "song_count": 2,
-        "best_rank": 11
+        "best_rank": 36
       },
       {
         "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
         "song_count": 1,
-        "best_rank": 2
+        "best_rank": 1
       }
     ]
   },
@@ -2758,11 +2728,11 @@
         1,
         1,
         1,
-        1,
         null,
         1,
         1,
         1,
+        null,
         null,
         null
       ],
@@ -2795,14 +2765,45 @@
       "_synthetic": false
     },
     {
+      "song_id": "s30242",
+      "title": "Flower In A Hurricane",
+      "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+      "weeks_on_chart": 2,
+      "peak_rank": 1,
+      "latest_rank": 1,
+      "rank_history": [
+        1,
+        null,
+        null,
+        null,
+        2,
+        2,
+        1
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 1
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s21520",
       "title": "Baba Yaga",
       "artist": "Light",
       "weeks_on_chart": 7,
       "peak_rank": 1,
-      "latest_rank": 1,
+      "latest_rank": 2,
       "rank_history": [
-        7,
         7,
         9,
         15,
@@ -2813,7 +2814,8 @@
         2,
         2,
         1,
-        1
+        1,
+        2
       ],
       "appearances": [
         {
@@ -2862,37 +2864,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s30242",
-      "title": "Flower In A Hurricane",
-      "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-      "weeks_on_chart": 2,
-      "peak_rank": 1,
-      "latest_rank": 2,
-      "rank_history": [
-        1,
-        null,
-        null,
-        null,
-        2,
-        2
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 2
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s17300",
       "title": "Τα παιδιά της γειτονιάς σου",
       "artist": "NIKOS PETIKAS",
@@ -2905,8 +2876,8 @@
         null,
         null,
         null,
-        null,
         3,
+        null,
         null,
         null,
         null,
@@ -2960,14 +2931,198 @@
       "_synthetic": false
     },
     {
+      "song_id": "s35558",
+      "title": "MASSARI",
+      "artist": "TOQUEL, FLY LO & Beyond",
+      "weeks_on_chart": 1,
+      "peak_rank": 3,
+      "latest_rank": 3,
+      "rank_history": [
+        44,
+        3
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 3
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2127",
+      "title": "Ores Mikres",
+      "artist": "Giorgos Mazonakis",
+      "weeks_on_chart": 10,
+      "peak_rank": 1,
+      "latest_rank": 4,
+      "rank_history": [
+        5,
+        31,
+        14,
+        11,
+        7,
+        7,
+        4,
+        6,
+        8,
+        9,
+        null,
+        4
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-12",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-18",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-24",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 4
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1086",
+      "title": "Papaoutai (Afro Soul)",
+      "artist": "mikeeysmind, Chill77 & Unjaps",
+      "weeks_on_chart": 9,
+      "peak_rank": 5,
+      "latest_rank": 5,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-11",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-16",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 5
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s5328",
       "title": "ORES",
       "artist": "Saske",
       "weeks_on_chart": 10,
       "peak_rank": 3,
-      "latest_rank": 3,
+      "latest_rank": 5,
       "rank_history": [
-        4,
         4,
         4,
         4,
@@ -2978,7 +3133,8 @@
         3,
         3,
         4,
-        3
+        3,
+        5
       ],
       "appearances": [
         {
@@ -3050,9 +3206,8 @@
       "artist": "Wham!",
       "weeks_on_chart": 2,
       "peak_rank": 4,
-      "latest_rank": 4,
+      "latest_rank": 6,
       "rank_history": [
-        30,
         null,
         null,
         null,
@@ -3063,7 +3218,8 @@
         4,
         6,
         7,
-        4
+        4,
+        6
       ],
       "appearances": [
         {
@@ -3082,266 +3238,13 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1086",
-      "title": "Papaoutai (Afro Soul)",
-      "artist": "mikeeysmind, Chill77 & Unjaps",
-      "weeks_on_chart": 9,
-      "peak_rank": 5,
-      "latest_rank": 5,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        5,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 47
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 48
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-11",
-          "rank": 46
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-16",
-          "rank": 49
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 5
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s33178",
-      "title": "Connect (w/ Light , Ivan Greko )",
-      "artist": "Bres",
-      "weeks_on_chart": 2,
-      "peak_rank": 3,
-      "latest_rank": 5,
-      "rank_history": [
-        22,
-        11,
-        17,
-        7,
-        4,
-        3,
-        5
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 3
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s28478",
-      "title": "BLACKOUT",
-      "artist": "LEX & Sin Laurent",
-      "weeks_on_chart": 4,
-      "peak_rank": 3,
-      "latest_rank": 6,
-      "rank_history": [
-        6,
-        6,
-        5,
-        5,
-        7,
-        8,
-        null,
-        5,
-        5,
-        5,
-        5,
-        6
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-21",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-26",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 5
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s28477",
-      "title": "DRAKOS",
-      "artist": "LEX & Dof Twogee",
-      "weeks_on_chart": 4,
-      "peak_rank": 1,
-      "latest_rank": 7,
-      "rank_history": [
-        2,
-        2,
-        2,
-        2,
-        3,
-        5,
-        null,
-        10,
-        11,
-        10,
-        11,
-        7
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-21",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-26",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 7
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s18795",
-      "title": "El Día que me Muera",
-      "artist": "Frecuencia de fé 777",
-      "weeks_on_chart": 3,
-      "peak_rank": 8,
-      "latest_rank": 8,
-      "rank_history": [
-        44,
-        null,
-        null,
-        null,
-        null,
-        null,
-        8,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-16",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 8
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s5422",
       "title": "Pagkosmia Mera Tou Psefti",
       "artist": "Katerina Lioliou",
       "weeks_on_chart": 10,
       "peak_rank": 3,
-      "latest_rank": 8,
+      "latest_rank": 7,
       "rank_history": [
-        8,
         8,
         6,
         6,
@@ -3352,7 +3255,8 @@
         9,
         7,
         6,
-        8
+        8,
+        7
       ],
       "appearances": [
         {
@@ -3419,117 +3323,162 @@
       "_synthetic": false
     },
     {
-      "song_id": "s2127",
-      "title": "Ores Mikres",
-      "artist": "Giorgos Mazonakis",
-      "weeks_on_chart": 10,
-      "peak_rank": 1,
-      "latest_rank": 9,
+      "song_id": "s18795",
+      "title": "El Día que me Muera",
+      "artist": "Frecuencia de fé 777",
+      "weeks_on_chart": 3,
+      "peak_rank": 8,
+      "latest_rank": 8,
       "rank_history": [
-        5,
-        5,
-        31,
-        14,
-        11,
-        7,
-        7,
-        4,
-        6,
+        null,
+        null,
+        null,
+        null,
+        null,
         8,
-        9,
+        null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 5
-        },
-        {
-          "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-12",
-          "rank": 7
+          "chart_date": "2026-11-15",
+          "rank": 23
         },
         {
           "year": 2026,
           "week": 47,
-          "chart_date": "2026-11-18",
-          "rank": 3
+          "chart_date": "2026-11-16",
+          "rank": 28
         },
         {
           "year": 2026,
           "week": 48,
-          "chart_date": "2026-11-24",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 4
+          "chart_date": "2026-11-29",
+          "rank": 8
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s9323",
-      "title": "Feel",
-      "artist": "Robbie Williams",
-      "weeks_on_chart": 2,
-      "peak_rank": 4,
+      "song_id": "s35567",
+      "title": "Isos",
+      "artist": "Petros Iakovidis",
+      "weeks_on_chart": 1,
+      "peak_rank": 8,
+      "latest_rank": 8,
+      "rank_history": [
+        8
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 8
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s28478",
+      "title": "BLACKOUT",
+      "artist": "LEX & Sin Laurent",
+      "weeks_on_chart": 4,
+      "peak_rank": 3,
       "latest_rank": 9,
       "rank_history": [
-        4,
-        21,
-        19,
-        15,
-        13,
+        6,
+        5,
+        5,
+        7,
+        8,
+        null,
+        5,
+        5,
+        5,
+        5,
+        6,
         9
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-21",
+          "rank": 3
+        },
+        {
+          "year": 2026,
           "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 4
+          "chart_date": "2026-11-26",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 5
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s28477",
+      "title": "DRAKOS",
+      "artist": "LEX & Dof Twogee",
+      "weeks_on_chart": 4,
+      "peak_rank": 1,
+      "latest_rank": 10,
+      "rank_history": [
+        2,
+        2,
+        2,
+        3,
+        5,
+        null,
+        10,
+        11,
+        10,
+        11,
+        7,
+        10
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-21",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-26",
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 49,
           "chart_date": "2026-12-05",
-          "rank": 9
+          "rank": 7
         }
       ],
       "_synthetic": false
@@ -3547,6 +3496,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -3554,26 +3504,6 @@
           "year": 2026,
           "week": 48,
           "chart_date": "2026-11-29",
-          "rank": 10
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s35579",
-      "title": "MASSARI (w/ FLY LO , Beyond )",
-      "artist": "TOQUEL",
-      "weeks_on_chart": 1,
-      "peak_rank": 10,
-      "latest_rank": 10,
-      "rank_history": [
-        10
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
           "rank": 10
         }
       ],
@@ -3588,11 +3518,11 @@
       "latest_rank": 11,
       "rank_history": [
         14,
-        14,
         8,
         7,
         10,
         11,
+        null,
         null,
         null,
         null,
@@ -3641,50 +3571,33 @@
       "_synthetic": false
     },
     {
-      "song_id": "s28735",
-      "title": "DRAKOS (w/ Dof Twogee )",
-      "artist": "LEX",
-      "weeks_on_chart": 4,
-      "peak_rank": 11,
+      "song_id": "s9323",
+      "title": "Feel",
+      "artist": "Robbie Williams",
+      "weeks_on_chart": 2,
+      "peak_rank": 4,
       "latest_rank": 11,
       "rank_history": [
-        17,
-        16,
-        15,
+        4,
         21,
+        19,
         15,
-        12,
         13,
-        13,
-        15,
-        16,
-        14,
+        9,
         11
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-16",
-          "rank": 15
-        },
-        {
-          "year": 2026,
           "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 12
+          "chart_date": "2026-11-29",
+          "rank": 4
         },
         {
           "year": 2026,
           "week": 49,
           "chart_date": "2026-12-05",
-          "rank": 11
+          "rank": 9
         }
       ],
       "_synthetic": false
@@ -3751,6 +3664,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -3771,7 +3685,8 @@
       "peak_rank": 12,
       "latest_rank": 12,
       "rank_history": [
-        12
+        12,
+        null
       ],
       "appearances": [
         {
@@ -3779,6 +3694,27 @@
           "week": 49,
           "chart_date": "2026-12-05",
           "rank": 12
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s35579",
+      "title": "MASSARI (w/ FLY LO , Beyond )",
+      "artist": "TOQUEL",
+      "weeks_on_chart": 1,
+      "peak_rank": 10,
+      "latest_rank": 12,
+      "rank_history": [
+        10,
+        12
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 10
         }
       ],
       "_synthetic": false
@@ -3794,6 +3730,7 @@
         13,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -3807,14 +3744,310 @@
       "_synthetic": false
     },
     {
+      "song_id": "s35580",
+      "title": "AI (w/ FLY LO , Beyond )",
+      "artist": "TOQUEL",
+      "weeks_on_chart": 1,
+      "peak_rank": 13,
+      "latest_rank": 13,
+      "rank_history": [
+        21,
+        13
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 13
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s30095",
+      "title": "Не виновен",
+      "artist": "Icegergert & A-THIS 52",
+      "weeks_on_chart": 2,
+      "peak_rank": 14,
+      "latest_rank": 14,
+      "rank_history": [
+        49,
+        42,
+        35,
+        29,
+        28,
+        18,
+        19,
+        16,
+        14
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s29154",
+      "title": "Exo Vrei Ton Eauto Mou",
+      "artist": "Stathis Xenos",
+      "weeks_on_chart": 1,
+      "peak_rank": 14,
+      "latest_rank": 15,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-18",
+          "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s33679",
+      "title": "Panta Kalokairi",
+      "artist": "Vegas",
+      "weeks_on_chart": 1,
+      "peak_rank": 15,
+      "latest_rank": 15,
+      "rank_history": [
+        15,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s35562",
+      "title": "MASHALLAH",
+      "artist": "TOQUEL, FLY LO & Beyond",
+      "weeks_on_chart": 1,
+      "peak_rank": 15,
+      "latest_rank": 15,
+      "rank_history": [
+        20,
+        15
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s33680",
+      "title": "Ikariotiko",
+      "artist": "Giannis Parios",
+      "weeks_on_chart": 1,
+      "peak_rank": 16,
+      "latest_rank": 16,
+      "rank_history": [
+        16,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 16
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s35584",
+      "title": "MASHALLAH (w/ FLY LO , Beyond )",
+      "artist": "TOQUEL",
+      "weeks_on_chart": 1,
+      "peak_rank": 16,
+      "latest_rank": 16,
+      "rank_history": [
+        50,
+        16
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 16
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s20974",
+      "title": "GEITONIA",
+      "artist": "TOQUEL",
+      "weeks_on_chart": 2,
+      "peak_rank": 15,
+      "latest_rank": 17,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s25780",
+      "title": "BAD TIMES (Long Version)",
+      "artist": "Imael Angel & Cali Bee",
+      "weeks_on_chart": 4,
+      "peak_rank": 2,
+      "latest_rank": 17,
+      "rank_history": [
+        null,
+        16,
+        20,
+        17,
+        14,
+        2,
+        15,
+        17,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-05",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-12",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-11-30",
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s337",
+      "title": "Sweater Weather",
+      "artist": "The Neighbourhood",
+      "weeks_on_chart": 1,
+      "peak_rank": 17,
+      "latest_rank": 17,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 17
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s70",
       "title": "Take Me There",
       "artist": "DA TI",
       "weeks_on_chart": 10,
       "peak_rank": 6,
-      "latest_rank": 13,
+      "latest_rank": 17,
       "rank_history": [
-        18,
         17,
         18,
         22,
@@ -3825,7 +4058,8 @@
         20,
         17,
         16,
-        13
+        13,
+        17
       ],
       "appearances": [
         {
@@ -3897,377 +4131,38 @@
       "artist": "TOQUEL, FLY LO & Beyond",
       "weeks_on_chart": 1,
       "peak_rank": 14,
-      "latest_rank": 14,
-      "rank_history": [
-        14
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 14
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s28734",
-      "title": "BLACKOUT (w/ Sin Laurent )",
-      "artist": "LEX",
-      "weeks_on_chart": 4,
-      "peak_rank": 14,
-      "latest_rank": 15,
-      "rank_history": [
-        21,
-        18,
-        17,
-        17,
-        18,
-        15,
-        14,
-        16,
-        18,
-        14,
-        15,
-        15
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-18",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-03",
-          "rank": 14
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s29154",
-      "title": "Exo Vrei Ton Eauto Mou",
-      "artist": "Stathis Xenos",
-      "weeks_on_chart": 1,
-      "peak_rank": 14,
-      "latest_rank": 15,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-18",
-          "rank": 14
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s33679",
-      "title": "Panta Kalokairi",
-      "artist": "Vegas",
-      "weeks_on_chart": 1,
-      "peak_rank": 15,
-      "latest_rank": 15,
-      "rank_history": [
-        15,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 15
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s30095",
-      "title": "Не виновен",
-      "artist": "Icegergert & A-THIS 52",
-      "weeks_on_chart": 2,
-      "peak_rank": 16,
-      "latest_rank": 16,
-      "rank_history": [
-        49,
-        42,
-        35,
-        29,
-        28,
-        18,
-        19,
-        16
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 16
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s33680",
-      "title": "Ikariotiko",
-      "artist": "Giannis Parios",
-      "weeks_on_chart": 1,
-      "peak_rank": 16,
-      "latest_rank": 16,
-      "rank_history": [
-        16,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 16
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s20974",
-      "title": "GEITONIA",
-      "artist": "TOQUEL",
-      "weeks_on_chart": 2,
-      "peak_rank": 15,
-      "latest_rank": 17,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-03",
-          "rank": 15
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s25780",
-      "title": "BAD TIMES",
-      "artist": "Imael Angel & Cali Bee",
-      "weeks_on_chart": 4,
-      "peak_rank": 2,
-      "latest_rank": 17,
-      "rank_history": [
-        null,
-        null,
-        16,
-        20,
-        17,
-        14,
-        2,
-        15,
-        17,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-12",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 15
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s337",
-      "title": "Sweater Weather",
-      "artist": "The Neighbourhood",
-      "weeks_on_chart": 1,
-      "peak_rank": 17,
-      "latest_rank": 17,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 17
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s35561",
-      "title": "SIDERA",
-      "artist": "TOQUEL, FLY LO & Beyond",
-      "weeks_on_chart": 1,
-      "peak_rank": 17,
-      "latest_rank": 17,
-      "rank_history": [
-        17
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 17
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s15",
-      "title": "Loser",
-      "artist": "Tame Impala",
-      "weeks_on_chart": 6,
-      "peak_rank": 17,
       "latest_rank": 18,
       "rank_history": [
-        48,
-        43,
-        null,
-        null,
-        null,
-        null,
-        18,
-        20,
-        21,
-        null,
-        17,
+        14,
         18
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 34
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-16",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 18
-        },
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s35581",
+      "title": "PARALLILOI DROMOI (w/ FLY LO , Beyond )",
+      "artist": "TOQUEL",
+      "weeks_on_chart": 1,
+      "peak_rank": 19,
+      "latest_rank": 19,
+      "rank_history": [
+        38,
+        19
+      ],
+      "appearances": [
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 17
+          "chart_date": "2026-12-06",
+          "rank": 19
         }
       ],
       "_synthetic": false
@@ -4280,7 +4175,6 @@
       "peak_rank": 1,
       "latest_rank": 19,
       "rank_history": [
-        26,
         null,
         13,
         11,
@@ -4291,7 +4185,8 @@
         null,
         null,
         null,
-        19
+        19,
+        null
       ],
       "appearances": [
         {
@@ -4358,6 +4253,67 @@
       "_synthetic": false
     },
     {
+      "song_id": "s15",
+      "title": "Loser",
+      "artist": "Tame Impala",
+      "weeks_on_chart": 6,
+      "peak_rank": 17,
+      "latest_rank": 20,
+      "rank_history": [
+        43,
+        null,
+        null,
+        null,
+        null,
+        18,
+        20,
+        21,
+        null,
+        17,
+        18,
+        20
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-16",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 17
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s30839",
       "title": "Ola Afta Pou Fovamai",
       "artist": "Άλκηστις Πρωτοψάλτη",
@@ -4368,7 +4324,6 @@
         3,
         3,
         3,
-        3,
         4,
         4,
         null,
@@ -4376,6 +4331,7 @@
         8,
         9,
         20,
+        null,
         null
       ],
       "appearances": [
@@ -4413,6 +4369,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -4420,26 +4377,6 @@
           "year": 2026,
           "week": 48,
           "chart_date": "2026-11-29",
-          "rank": 20
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s35562",
-      "title": "MASHALLAH",
-      "artist": "TOQUEL, FLY LO & Beyond",
-      "weeks_on_chart": 1,
-      "peak_rank": 20,
-      "latest_rank": 20,
-      "rank_history": [
-        20
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
           "rank": 20
         }
       ],
@@ -4606,6 +4543,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -4619,13 +4557,14 @@
       "_synthetic": false
     },
     {
-      "song_id": "s35580",
-      "title": "AI (w/ FLY LO , Beyond )",
-      "artist": "TOQUEL",
+      "song_id": "s35561",
+      "title": "SIDERA",
+      "artist": "TOQUEL, FLY LO & Beyond",
       "weeks_on_chart": 1,
-      "peak_rank": 21,
+      "peak_rank": 17,
       "latest_rank": 21,
       "rank_history": [
+        17,
         21
       ],
       "appearances": [
@@ -4633,7 +4572,7 @@
           "year": 2026,
           "week": 49,
           "chart_date": "2026-12-05",
-          "rank": 21
+          "rank": 17
         }
       ],
       "_synthetic": false
@@ -4779,86 +4718,22 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5",
-      "title": "BbY WOW",
-      "artist": "KAROL G, Judeline & rusowsky",
-      "weeks_on_chart": 10,
-      "peak_rank": 8,
+      "song_id": "s35582",
+      "title": "SIDERA (w/ FLY LO , Beyond )",
+      "artist": "TOQUEL",
+      "weeks_on_chart": 1,
+      "peak_rank": 22,
       "latest_rank": 22,
       "rank_history": [
-        15,
-        19,
-        20,
-        18,
-        22,
-        18,
-        21,
-        24,
-        25,
-        20,
-        12,
+        40,
         22
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 50
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-19",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-23",
-          "rank": 15
-        },
-        {
-          "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 12
+          "chart_date": "2026-12-06",
+          "rank": 22
         }
       ],
       "_synthetic": false
@@ -4944,6 +4819,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -4952,6 +4828,91 @@
           "week": 48,
           "chart_date": "2026-11-29",
           "rank": 23
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5",
+      "title": "BbY WOW",
+      "artist": "KAROL G, Judeline & rusowsky",
+      "weeks_on_chart": 10,
+      "peak_rank": 8,
+      "latest_rank": 23,
+      "rank_history": [
+        19,
+        20,
+        18,
+        22,
+        18,
+        21,
+        24,
+        25,
+        20,
+        12,
+        22,
+        23
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-19",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-23",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 12
         }
       ],
       "_synthetic": false
@@ -5014,7 +4975,6 @@
       "latest_rank": 23,
       "rank_history": [
         9,
-        9,
         10,
         8,
         9,
@@ -5024,6 +4984,7 @@
         12,
         13,
         23,
+        null,
         null
       ],
       "appearances": [
@@ -5087,11 +5048,11 @@
         null,
         null,
         null,
-        null,
         22,
         12,
         8,
-        23
+        23,
+        null
       ],
       "appearances": [
         {
@@ -5147,6 +5108,27 @@
           "week": 49,
           "chart_date": "2026-12-04",
           "rank": 8
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s35563",
+      "title": "TOUCHDOWN",
+      "artist": "TOQUEL, FLY LO & Beyond",
+      "weeks_on_chart": 1,
+      "peak_rank": 24,
+      "latest_rank": 24,
+      "rank_history": [
+        25,
+        24
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 24
         }
       ],
       "_synthetic": false
@@ -5228,10 +5210,10 @@
         null,
         null,
         null,
-        null,
         45,
         25,
-        24
+        24,
+        null
       ],
       "appearances": [
         {
@@ -5293,106 +5275,22 @@
       "_synthetic": false
     },
     {
-      "song_id": "s35563",
-      "title": "TOUCHDOWN",
-      "artist": "TOQUEL, FLY LO & Beyond",
+      "song_id": "s35583",
+      "title": "TOUCHDOWN (w/ FLY LO , Beyond )",
+      "artist": "TOQUEL",
       "weeks_on_chart": 1,
       "peak_rank": 25,
       "latest_rank": 25,
       "rank_history": [
+        47,
         25
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-05",
+          "chart_date": "2026-12-06",
           "rank": 25
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s16",
-      "title": "Movin' To The Sun",
-      "artist": "HUGEL, Imael Angel & Ultra Naté",
-      "weeks_on_chart": 10,
-      "peak_rank": 17,
-      "latest_rank": 26,
-      "rank_history": [
-        24,
-        21,
-        23,
-        26,
-        26,
-        25,
-        24,
-        31,
-        31,
-        30,
-        27,
-        26
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 26
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 26
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-16",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-24",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 26
         }
       ],
       "_synthetic": false
@@ -5406,6 +5304,7 @@
       "latest_rank": 26,
       "rank_history": [
         26,
+        null,
         null,
         null,
         null,
@@ -5454,6 +5353,73 @@
       "_synthetic": false
     },
     {
+      "song_id": "s5428",
+      "title": "SIMADI",
+      "artist": "Michalis Karagkounis & Sin Laurent",
+      "weeks_on_chart": 7,
+      "peak_rank": 24,
+      "latest_rank": 26,
+      "rank_history": [
+        28,
+        28,
+        29,
+        29,
+        30,
+        33,
+        34,
+        37,
+        27,
+        24,
+        28,
+        26
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-11",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-22",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-25",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s30805",
       "title": "Bad Time",
       "artist": "Paramveer Singh katoch",
@@ -5461,8 +5427,8 @@
       "peak_rank": 27,
       "latest_rank": 27,
       "rank_history": [
-        38,
         27,
+        null,
         null,
         null,
         null,
@@ -5492,13 +5458,14 @@
       "peak_rank": 27,
       "latest_rank": 27,
       "rank_history": [
+        27,
         27
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-05",
+          "chart_date": "2026-12-06",
           "rank": 27
         }
       ],
@@ -5572,68 +5539,106 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5428",
-      "title": "SIMADI",
-      "artist": "Michalis Karagkounis & Sin Laurent",
-      "weeks_on_chart": 7,
-      "peak_rank": 24,
+      "song_id": "s35585",
+      "title": "XANA (w/ FLY LO , Beyond )",
+      "artist": "TOQUEL",
+      "weeks_on_chart": 1,
+      "peak_rank": 28,
       "latest_rank": 28,
       "rank_history": [
-        31,
-        28,
-        28,
-        29,
-        29,
-        30,
-        33,
-        34,
-        37,
-        27,
-        24,
         28
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 28
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s16",
+      "title": "Movin' To The Sun",
+      "artist": "HUGEL, Imael Angel & Ultra Naté",
+      "weeks_on_chart": 10,
+      "peak_rank": 17,
+      "latest_rank": 29,
+      "rank_history": [
+        21,
+        23,
+        26,
+        26,
+        25,
+        24,
+        31,
+        31,
+        30,
+        27,
+        26,
+        29
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 27
+        },
+        {
+          "year": 2026,
           "week": 41,
           "chart_date": "2026-10-11",
-          "rank": 46
+          "rank": 26
         },
         {
           "year": 2026,
           "week": 42,
           "chart_date": "2026-10-18",
-          "rank": 41
+          "rank": 29
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 42
+          "chart_date": "2026-10-20",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 28
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-11",
-          "rank": 42
+          "chart_date": "2026-11-15",
+          "rank": 17
         },
         {
           "year": 2026,
           "week": 47,
-          "chart_date": "2026-11-22",
-          "rank": 28
+          "chart_date": "2026-11-16",
+          "rank": 19
         },
         {
           "year": 2026,
           "week": 48,
-          "chart_date": "2026-11-25",
-          "rank": 28
+          "chart_date": "2026-11-24",
+          "rank": 21
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 24
+          "chart_date": "2026-12-05",
+          "rank": 26
         }
       ],
       "_synthetic": false
@@ -5646,7 +5651,6 @@
       "peak_rank": 25,
       "latest_rank": 29,
       "rank_history": [
-        28,
         25,
         26,
         27,
@@ -5657,6 +5661,7 @@
         26,
         29,
         29,
+        null,
         null
       ],
       "appearances": [
@@ -5700,6 +5705,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -5723,7 +5729,6 @@
         null,
         null,
         null,
-        null,
         42,
         43,
         null,
@@ -5731,7 +5736,8 @@
         49,
         33,
         18,
-        29
+        29,
+        null
       ],
       "appearances": [
         {
@@ -5836,13 +5842,14 @@
       "peak_rank": 30,
       "latest_rank": 30,
       "rank_history": [
+        30,
         30
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-05",
+          "chart_date": "2026-12-06",
           "rank": 30
         }
       ],
@@ -5923,7 +5930,6 @@
       "peak_rank": 24,
       "latest_rank": 31,
       "rank_history": [
-        40,
         37,
         36,
         32,
@@ -5934,6 +5940,7 @@
         39,
         35,
         31,
+        null,
         null
       ],
       "appearances": [
@@ -5959,6 +5966,26 @@
       "_synthetic": false
     },
     {
+      "song_id": "s35586",
+      "title": "GIA MAS (w/ FLY LO , Beyond )",
+      "artist": "TOQUEL",
+      "weeks_on_chart": 1,
+      "peak_rank": 31,
+      "latest_rank": 31,
+      "rank_history": [
+        31
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 31
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s5333",
       "title": "Na Pernas",
       "artist": "Giorgos Mazonakis",
@@ -5966,8 +5993,8 @@
       "peak_rank": 5,
       "latest_rank": 31,
       "rank_history": [
-        27,
         31,
+        null,
         null,
         null,
         null,
@@ -6045,7 +6072,6 @@
       "peak_rank": 25,
       "latest_rank": 31,
       "rank_history": [
-        null,
         44,
         null,
         46,
@@ -6056,7 +6082,8 @@
         44,
         null,
         28,
-        31
+        31,
+        null
       ],
       "appearances": [
         {
@@ -6167,7 +6194,6 @@
       "peak_rank": 23,
       "latest_rank": 32,
       "rank_history": [
-        41,
         38,
         37,
         35,
@@ -6178,6 +6204,7 @@
         35,
         23,
         30,
+        32,
         32
       ],
       "appearances": [
@@ -6248,8 +6275,8 @@
       "latest_rank": 32,
       "rank_history": [
         null,
-        null,
         32,
+        null,
         null,
         null,
         null,
@@ -6291,6 +6318,7 @@
       "latest_rank": 32,
       "rank_history": [
         32,
+        null,
         null,
         null,
         null,
@@ -6352,99 +6380,35 @@
       "peak_rank": 33,
       "latest_rank": 33,
       "rank_history": [
+        33,
         33
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-05",
+          "chart_date": "2026-12-06",
           "rank": 33
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s530",
-      "title": "Mr. Know It All",
-      "artist": "Teddy Swims",
-      "weeks_on_chart": 10,
-      "peak_rank": 33,
+      "song_id": "s35587",
+      "title": "KAKO DUO (w/ Light )",
+      "artist": "Ivan Greko",
+      "weeks_on_chart": 1,
+      "peak_rank": 34,
       "latest_rank": 34,
       "rank_history": [
-        null,
-        45,
-        48,
-        47,
-        47,
-        44,
-        39,
-        43,
-        46,
-        39,
-        33,
         34
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 43
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 40
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 43
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 50
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-29",
-          "rank": 48
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 46
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-12",
-          "rank": 40
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-22",
-          "rank": 49
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 39
-        },
-        {
-          "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 33
+          "chart_date": "2026-12-06",
+          "rank": 34
         }
       ],
       "_synthetic": false
@@ -6457,7 +6421,6 @@
       "peak_rank": 3,
       "latest_rank": 34,
       "rank_history": [
-        19,
         15,
         25,
         19,
@@ -6468,6 +6431,7 @@
         null,
         null,
         34,
+        null,
         null
       ],
       "appearances": [
@@ -6592,7 +6556,6 @@
       "latest_rank": 35,
       "rank_history": [
         32,
-        32,
         33,
         34,
         30,
@@ -6602,6 +6565,7 @@
         33,
         31,
         35,
+        null,
         null
       ],
       "appearances": [
@@ -6628,6 +6592,91 @@
           "week": 49,
           "chart_date": "2026-12-03",
           "rank": 31
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s530",
+      "title": "Mr. Know It All",
+      "artist": "Teddy Swims",
+      "weeks_on_chart": 10,
+      "peak_rank": 33,
+      "latest_rank": 35,
+      "rank_history": [
+        45,
+        48,
+        47,
+        47,
+        44,
+        39,
+        43,
+        46,
+        39,
+        33,
+        34,
+        35
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-05",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-29",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-12",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-22",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 33
         }
       ],
       "_synthetic": false
@@ -6724,14 +6773,14 @@
         null,
         null,
         null,
-        null,
         47,
         null,
         35,
         29,
         28,
         21,
-        35
+        35,
+        null
       ],
       "appearances": [
         {
@@ -6792,91 +6841,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s18",
-      "title": "Jamaican (Bam Bam)",
-      "artist": "HUGEL & SOLTO (FR)",
-      "weeks_on_chart": 10,
-      "peak_rank": 28,
-      "latest_rank": 36,
-      "rank_history": [
-        null,
-        47,
-        42,
-        39,
-        39,
-        35,
-        37,
-        39,
-        40,
-        42,
-        36,
-        36
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 30
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-14",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-11",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-19",
-          "rank": 45
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 36
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s25888",
       "title": "Medallion (w/ Lived )",
       "artist": "Roi 6/12",
@@ -6914,6 +6878,55 @@
       "_synthetic": false
     },
     {
+      "song_id": "s28735",
+      "title": "DRAKOS (w/ Dof Twogee )",
+      "artist": "LEX",
+      "weeks_on_chart": 4,
+      "peak_rank": 11,
+      "latest_rank": 36,
+      "rank_history": [
+        16,
+        15,
+        21,
+        15,
+        12,
+        13,
+        13,
+        15,
+        16,
+        14,
+        11,
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-16",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-28",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 11
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s33718",
       "title": "Kompina (w/ Lami )",
       "artist": "Arab",
@@ -6922,6 +6935,7 @@
       "latest_rank": 36,
       "rank_history": [
         36,
+        null,
         null,
         null,
         null,
@@ -7070,7 +7084,6 @@
       "latest_rank": 37,
       "rank_history": [
         13,
-        13,
         11,
         10,
         12,
@@ -7080,7 +7093,8 @@
         32,
         11,
         10,
-        37
+        37,
+        null
       ],
       "appearances": [
         {
@@ -7130,7 +7144,6 @@
       "peak_rank": 16,
       "latest_rank": 37,
       "rank_history": [
-        25,
         23,
         27,
         23,
@@ -7141,6 +7154,7 @@
         34,
         22,
         37,
+        null,
         null
       ],
       "appearances": [
@@ -7264,132 +7278,74 @@
       "_synthetic": false
     },
     {
-      "song_id": "s28481",
-      "title": "NERAIDA",
-      "artist": "LEX & Dof Twogee",
-      "weeks_on_chart": 4,
-      "peak_rank": 30,
-      "latest_rank": 38,
+      "song_id": "s5388",
+      "title": "Idi Amin",
+      "artist": "Light",
+      "weeks_on_chart": 8,
+      "peak_rank": 17,
+      "latest_rank": 37,
       "rank_history": [
-        36,
-        34,
-        38,
-        36,
-        33,
-        39,
         null,
-        41,
-        36,
-        37,
-        38,
-        null
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        37
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 30
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 29
         },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-16",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-27",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-01",
-          "rank": 36
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s33719",
-      "title": "POW (w/ Lil Koni , RACK )",
-      "artist": "Valeron",
-      "weeks_on_chart": 1,
-      "peak_rank": 38,
-      "latest_rank": 38,
-      "rank_history": [
-        38,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 38
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s35581",
-      "title": "PARALLILOI DROMOI (w/ FLY LO , Beyond )",
-      "artist": "TOQUEL",
-      "weeks_on_chart": 1,
-      "peak_rank": 38,
-      "latest_rank": 38,
-      "rank_history": [
-        38
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 38
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s1081",
-      "title": "La Tormenta de Arena",
-      "artist": "Dorian",
-      "weeks_on_chart": 2,
-      "peak_rank": 37,
-      "latest_rank": 39,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 37
+          "chart_date": "2026-10-10",
+          "rank": 20
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 39
+          "chart_date": "2026-10-16",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-12",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 37
         }
       ],
       "_synthetic": false
@@ -7400,9 +7356,8 @@
       "artist": "Fontaines D.C.",
       "weeks_on_chart": 9,
       "peak_rank": 27,
-      "latest_rank": 39,
+      "latest_rank": 38,
       "rank_history": [
-        33,
         33,
         35,
         33,
@@ -7413,7 +7368,8 @@
         43,
         36,
         41,
-        39
+        39,
+        38
       ],
       "appearances": [
         {
@@ -7469,6 +7425,118 @@
           "week": 49,
           "chart_date": "2026-12-03",
           "rank": 36
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s28481",
+      "title": "NERAIDA",
+      "artist": "LEX & Dof Twogee",
+      "weeks_on_chart": 4,
+      "peak_rank": 30,
+      "latest_rank": 38,
+      "rank_history": [
+        34,
+        38,
+        36,
+        33,
+        39,
+        null,
+        41,
+        36,
+        37,
+        38,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-14",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-16",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-27",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-01",
+          "rank": 36
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s33719",
+      "title": "POW (w/ Lil Koni , RACK )",
+      "artist": "Valeron",
+      "weeks_on_chart": 1,
+      "peak_rank": 38,
+      "latest_rank": 38,
+      "rank_history": [
+        38,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 38
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1081",
+      "title": "La Tormenta de Arena",
+      "artist": "Dorian",
+      "weeks_on_chart": 2,
+      "peak_rank": 37,
+      "latest_rank": 39,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 39
         }
       ],
       "_synthetic": false
@@ -7566,6 +7634,43 @@
       "_synthetic": false
     },
     {
+      "song_id": "s24915",
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "weeks_on_chart": 2,
+      "peak_rank": 6,
+      "latest_rank": 39,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        6,
+        14,
+        34,
+        43,
+        null,
+        39
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-23",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-11-30",
+          "rank": 6
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s28733",
       "title": "KITRINA FOTA (w/ Dof Twogee )",
       "artist": "LEX",
@@ -7573,7 +7678,6 @@
       "peak_rank": 18,
       "latest_rank": 39,
       "rank_history": [
-        29,
         30,
         22,
         28,
@@ -7584,6 +7688,7 @@
         38,
         25,
         39,
+        null,
         null
       ],
       "appearances": [
@@ -7812,21 +7917,50 @@
       "_synthetic": false
     },
     {
-      "song_id": "s35582",
-      "title": "SIDERA (w/ FLY LO , Beyond )",
-      "artist": "TOQUEL",
-      "weeks_on_chart": 1,
-      "peak_rank": 40,
+      "song_id": "s28734",
+      "title": "BLACKOUT (w/ Sin Laurent )",
+      "artist": "LEX",
+      "weeks_on_chart": 4,
+      "peak_rank": 14,
       "latest_rank": 40,
       "rank_history": [
+        18,
+        17,
+        17,
+        18,
+        15,
+        14,
+        16,
+        18,
+        14,
+        15,
+        15,
         40
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-18",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 14
+        },
+        {
+          "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 40
+          "chart_date": "2026-12-03",
+          "rank": 14
         }
       ],
       "_synthetic": false
@@ -7888,7 +8022,6 @@
       "peak_rank": 17,
       "latest_rank": 41,
       "rank_history": [
-        23,
         20,
         19,
         25,
@@ -7899,7 +8032,8 @@
         24,
         19,
         32,
-        41
+        41,
+        null
       ],
       "appearances": [
         {
@@ -7936,6 +8070,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -7943,6 +8078,91 @@
           "year": 2026,
           "week": 48,
           "chart_date": "2026-11-29",
+          "rank": 41
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5419",
+      "title": "Jananto",
+      "artist": "Zeina",
+      "weeks_on_chart": 10,
+      "peak_rank": 33,
+      "latest_rank": 41,
+      "rank_history": [
+        null,
+        null,
+        49,
+        50,
+        null,
+        null,
+        null,
+        null,
+        50,
+        null,
+        45,
+        41
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-06",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-11",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-18",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-26",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
           "rank": 41
         }
       ],
@@ -8033,6 +8253,7 @@
         17,
         30,
         42,
+        null,
         null,
         null,
         null
@@ -8152,91 +8373,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5495",
-      "title": "Metallo (w/ Dof Twogee )",
-      "artist": "Sadam",
-      "weeks_on_chart": 10,
-      "peak_rank": 32,
-      "latest_rank": 42,
-      "rank_history": [
-        null,
-        null,
-        46,
-        48,
-        48,
-        45,
-        48,
-        50,
-        null,
-        43,
-        42,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-07",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-14",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 44
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-04",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-13",
-          "rank": 38
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-18",
-          "rank": 44
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 45
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 42
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s5514",
       "title": "A$$AP (w/ ObieDaz )",
       "artist": "TOQUEL",
@@ -8244,7 +8380,8 @@
       "peak_rank": 42,
       "latest_rank": 42,
       "rank_history": [
-        42
+        42,
+        null
       ],
       "appearances": [
         {
@@ -8257,38 +8394,21 @@
       "_synthetic": false
     },
     {
-      "song_id": "s24915",
-      "title": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey",
-      "weeks_on_chart": 2,
-      "peak_rank": 6,
-      "latest_rank": 43,
+      "song_id": "s5527",
+      "title": "AGAINST ALL (w/ SKEZ , HermesHermes , LOSHA )",
+      "artist": "Trannos",
+      "weeks_on_chart": 1,
+      "peak_rank": 42,
+      "latest_rank": 42,
       "rank_history": [
-        20,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        6,
-        14,
-        34,
-        43,
-        null
+        42
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-23",
-          "rank": 20
-        },
-        {
-          "year": 2026,
           "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 6
+          "chart_date": "2026-12-06",
+          "rank": 42
         }
       ],
       "_synthetic": false
@@ -8331,39 +8451,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s32230",
-      "title": "Burn This Shit Down (from GTAVI: The Album)",
-      "artist": "Travis Scott",
-      "weeks_on_chart": 2,
-      "peak_rank": 8,
-      "latest_rank": 43,
-      "rank_history": [
-        8,
-        13,
-        null,
-        null,
-        null,
-        null,
-        40,
-        43
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-27",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 40
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s33685",
       "title": "Kapetanissa (Live)",
       "artist": "Giorgos Stratakis & Nikos Stratakis",
@@ -8372,6 +8459,7 @@
       "latest_rank": 43,
       "rank_history": [
         43,
+        null,
         null,
         null,
         null,
@@ -8421,6 +8509,26 @@
           "week": 41,
           "chart_date": "2026-10-05",
           "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5506",
+      "title": "Adam & Eve (w/ Noizy )",
+      "artist": "Light",
+      "weeks_on_chart": 1,
+      "peak_rank": 43,
+      "latest_rank": 43,
+      "rank_history": [
+        43
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 43
         }
       ],
       "_synthetic": false
@@ -8565,6 +8673,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -8585,7 +8694,6 @@
       "peak_rank": 20,
       "latest_rank": 44,
       "rank_history": [
-        35,
         26,
         30,
         30,
@@ -8596,6 +8704,7 @@
         48,
         38,
         44,
+        null,
         null
       ],
       "appearances": [
@@ -8627,76 +8736,120 @@
       "_synthetic": false
     },
     {
-      "song_id": "s35558",
-      "title": "MASSARI",
-      "artist": "TOQUEL, FLY LO & Beyond",
-      "weeks_on_chart": 1,
-      "peak_rank": 44,
+      "song_id": "s32230",
+      "title": "Burn This Shit Down (from GTAVI: The Album)",
+      "artist": "Travis Scott",
+      "weeks_on_chart": 2,
+      "peak_rank": 8,
       "latest_rank": 44,
       "rank_history": [
+        8,
+        13,
+        null,
+        null,
+        null,
+        null,
+        40,
+        43,
         44
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-27",
+          "rank": 8
+        },
+        {
+          "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 44
+          "chart_date": "2026-12-04",
+          "rank": 40
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s5352",
-      "title": "3:15",
-      "artist": "TOQUEL",
-      "weeks_on_chart": 5,
-      "peak_rank": 36,
-      "latest_rank": 44,
+      "song_id": "s18",
+      "title": "Jamaican (Bam Bam)",
+      "artist": "HUGEL & SOLTO (FR)",
+      "weeks_on_chart": 10,
+      "peak_rank": 28,
+      "latest_rank": 45,
       "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        44,
-        null,
-        null
+        47,
+        42,
+        39,
+        39,
+        35,
+        37,
+        39,
+        40,
+        42,
+        36,
+        36,
+        45
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 30
+        },
+        {
+          "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-15",
-          "rank": 48
+          "chart_date": "2026-10-14",
+          "rank": 31
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 36
+          "chart_date": "2026-10-20",
+          "rank": 32
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 46
+          "chart_date": "2026-10-30",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 33
         },
         {
           "year": 2026,
           "week": 46,
           "chart_date": "2026-11-11",
-          "rank": 41
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-19",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-28",
+          "rank": 35
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-03",
-          "rank": 44
+          "chart_date": "2026-12-05",
+          "rank": 36
         }
       ],
       "_synthetic": false
@@ -8850,11 +9003,11 @@
       "peak_rank": 38,
       "latest_rank": 45,
       "rank_history": [
-        46,
         42,
         43,
         41,
         45,
+        null,
         null,
         null,
         null,
@@ -8966,158 +9119,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s5388",
-      "title": "Idi Amin",
-      "artist": "Light",
-      "weeks_on_chart": 7,
-      "peak_rank": 17,
-      "latest_rank": 45,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-16",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-12",
-          "rank": 43
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s5419",
-      "title": "Jananto",
-      "artist": "Zeina",
-      "weeks_on_chart": 10,
-      "peak_rank": 33,
-      "latest_rank": 45,
-      "rank_history": [
-        null,
-        null,
-        null,
-        49,
-        50,
-        null,
-        null,
-        null,
-        null,
-        50,
-        null,
-        45
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 34
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-06",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 34
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 40
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-11",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-18",
-          "rank": 48
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-26",
-          "rank": 49
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 45
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s5515",
       "title": "Xeno Nisi (w/ Saske , Oge )",
       "artist": "JOJO",
@@ -9125,7 +9126,6 @@
       "peak_rank": 38,
       "latest_rank": 45,
       "rank_history": [
-        47,
         50,
         null,
         42,
@@ -9136,6 +9136,7 @@
         null,
         40,
         45,
+        null,
         null
       ],
       "appearances": [
@@ -9360,8 +9361,8 @@
         null,
         null,
         null,
-        null,
         46,
+        null,
         null,
         null
       ],
@@ -9443,55 +9444,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s28475",
-      "title": "GENESIS",
-      "artist": "LEX & Dof Twogee",
-      "weeks_on_chart": 4,
-      "peak_rank": 15,
-      "latest_rank": 46,
-      "rank_history": [
-        22,
-        22,
-        21,
-        24,
-        24,
-        20,
-        null,
-        22,
-        23,
-        21,
-        22,
-        46
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-18",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-03",
-          "rank": 21
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s28738",
       "title": "NERAIDA (w/ Dof Twogee )",
       "artist": "LEX",
@@ -9499,13 +9451,13 @@
       "peak_rank": 32,
       "latest_rank": 46,
       "rank_history": [
-        39,
         36,
         39,
         37,
         36,
         34,
         46,
+        null,
         null,
         null,
         null,
@@ -9542,11 +9494,11 @@
       "peak_rank": 35,
       "latest_rank": 46,
       "rank_history": [
-        43,
         40,
         41,
         38,
         46,
+        null,
         null,
         null,
         null,
@@ -9635,6 +9587,91 @@
           "week": 41,
           "chart_date": "2026-10-09",
           "rank": 46
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5495",
+      "title": "Metallo (w/ Dof Twogee )",
+      "artist": "Sadam",
+      "weeks_on_chart": 10,
+      "peak_rank": 32,
+      "latest_rank": 46,
+      "rank_history": [
+        null,
+        46,
+        48,
+        48,
+        45,
+        48,
+        50,
+        null,
+        43,
+        42,
+        null,
+        46
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-07",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-14",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-04",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-13",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-18",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-28",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 42
         }
       ],
       "_synthetic": false
@@ -9739,7 +9776,6 @@
       "peak_rank": 10,
       "latest_rank": 47,
       "rank_history": [
-        11,
         10,
         12,
         13,
@@ -9750,6 +9786,7 @@
         30,
         null,
         47,
+        null,
         null
       ],
       "appearances": [
@@ -9787,6 +9824,55 @@
       "_synthetic": false
     },
     {
+      "song_id": "s28475",
+      "title": "GENESIS",
+      "artist": "LEX & Dof Twogee",
+      "weeks_on_chart": 4,
+      "peak_rank": 15,
+      "latest_rank": 47,
+      "rank_history": [
+        22,
+        21,
+        24,
+        24,
+        20,
+        null,
+        22,
+        23,
+        21,
+        22,
+        46,
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-18",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-28",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-03",
+          "rank": 21
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s33686",
       "title": "Touch and Go (Remastered)",
       "artist": "The Cars",
@@ -9795,6 +9881,7 @@
       "latest_rank": 47,
       "rank_history": [
         47,
+        null,
         null,
         null,
         null,
@@ -9849,26 +9936,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s35583",
-      "title": "TOUCHDOWN (w/ FLY LO , Beyond )",
-      "artist": "TOQUEL",
-      "weeks_on_chart": 1,
-      "peak_rank": 47,
-      "latest_rank": 47,
-      "rank_history": [
-        47
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 47
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s5330",
       "title": "Aniko Se Mena",
       "artist": "Giorgos Mazonakis",
@@ -9876,7 +9943,6 @@
       "peak_rank": 5,
       "latest_rank": 47,
       "rank_history": [
-        16,
         24,
         24,
         16,
@@ -9885,6 +9951,7 @@
         44,
         19,
         47,
+        null,
         null,
         null,
         null
@@ -10249,28 +10316,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s22740",
-      "title": "Que Sera Sera",
-      "artist": "Pixies",
-      "weeks_on_chart": 1,
-      "peak_rank": 46,
-      "latest_rank": 48,
-      "rank_history": [
-        47,
-        46,
-        48
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 46
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s23607",
       "title": "Mple Orizodas",
       "artist": "Kostas Triantafillidis, Christos Stylianou & Lina Dimopoulou",
@@ -10284,6 +10329,7 @@
         45,
         41,
         48,
+        null,
         null
       ],
       "appearances": [
@@ -10350,6 +10396,7 @@
         12,
         10,
         48,
+        null,
         null,
         null
       ],
@@ -10494,6 +10541,61 @@
           "week": 46,
           "chart_date": "2026-11-12",
           "rank": 48
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s5352",
+      "title": "3:15",
+      "artist": "TOQUEL",
+      "weeks_on_chart": 5,
+      "peak_rank": 36,
+      "latest_rank": 48,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        44,
+        null,
+        null,
+        48
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-15",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-11",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-03",
+          "rank": 44
         }
       ],
       "_synthetic": false
@@ -10701,6 +10803,29 @@
       "_synthetic": false
     },
     {
+      "song_id": "s22740",
+      "title": "Que Sera Sera",
+      "artist": "Pixies",
+      "weeks_on_chart": 1,
+      "peak_rank": 46,
+      "latest_rank": 49,
+      "rank_history": [
+        47,
+        46,
+        48,
+        49
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 46
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s28476",
       "title": "KITRINA FOTA",
       "artist": "LEX & Dof Twogee",
@@ -10708,7 +10833,6 @@
       "peak_rank": 17,
       "latest_rank": 49,
       "rank_history": [
-        34,
         29,
         29,
         null,
@@ -10719,7 +10843,8 @@
         27,
         24,
         26,
-        49
+        49,
+        null
       ],
       "appearances": [
         {
@@ -10757,7 +10882,6 @@
       "peak_rank": 36,
       "latest_rank": 49,
       "rank_history": [
-        45,
         41,
         44,
         43,
@@ -10767,6 +10891,7 @@
         48,
         41,
         49,
+        null,
         null,
         null
       ],
@@ -10806,12 +10931,12 @@
       "peak_rank": 38,
       "latest_rank": 49,
       "rank_history": [
-        49,
         46,
         47,
         45,
         44,
         49,
+        null,
         null,
         null,
         null,
@@ -10849,7 +10974,6 @@
       "peak_rank": 27,
       "latest_rank": 49,
       "rank_history": [
-        37,
         35,
         34,
         31,
@@ -10860,6 +10984,7 @@
         null,
         32,
         49,
+        null,
         null
       ],
       "appearances": [
@@ -10903,6 +11028,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -10923,8 +11049,8 @@
       "peak_rank": 5,
       "latest_rank": 49,
       "rank_history": [
-        null,
         49,
+        null,
         null,
         null,
         null,
@@ -11168,12 +11294,12 @@
       "peak_rank": 6,
       "latest_rank": 50,
       "rank_history": [
-        10,
         11,
         7,
         9,
         13,
         50,
+        null,
         null,
         null,
         null,
@@ -11426,7 +11552,6 @@
       "peak_rank": 33,
       "latest_rank": 50,
       "rank_history": [
-        42,
         39,
         40,
         40,
@@ -11435,6 +11560,7 @@
         null,
         null,
         50,
+        null,
         null,
         null,
         null
@@ -11475,10 +11601,10 @@
       "peak_rank": 41,
       "latest_rank": 50,
       "rank_history": [
-        50,
         48,
         45,
         50,
+        null,
         null,
         null,
         null,
@@ -11548,21 +11674,34 @@
       "_synthetic": false
     },
     {
-      "song_id": "s35584",
-      "title": "MASHALLAH (w/ FLY LO , Beyond )",
-      "artist": "TOQUEL",
-      "weeks_on_chart": 1,
-      "peak_rank": 50,
+      "song_id": "s33178",
+      "title": "Connect (w/ Light , Ivan Greko )",
+      "artist": "Bres",
+      "weeks_on_chart": 2,
+      "peak_rank": 3,
       "latest_rank": 50,
       "rank_history": [
+        22,
+        11,
+        17,
+        7,
+        4,
+        3,
+        5,
         50
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 11
+        },
+        {
+          "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 50
+          "chart_date": "2026-12-04",
+          "rank": 3
         }
       ],
       "_synthetic": false
@@ -11576,7 +11715,6 @@
       "latest_rank": 50,
       "rank_history": [
         12,
-        12,
         14,
         12,
         20,
@@ -11586,6 +11724,7 @@
         16,
         26,
         50,
+        null,
         null
       ],
       "appearances": [
@@ -11661,8 +11800,8 @@
       "latest_rank": 50,
       "rank_history": [
         null,
-        null,
         50,
+        null,
         null,
         null,
         null,
