@@ -69,3 +69,5 @@ Site ships `robots.txt` + `sitemap.xml` and indexable meta/OG. Manual: verify th
 ## License
 
 MIT
+
+Chart data is © its respective sources (Apple Music RSS, Shazam, kworb/Spotify). The MIT license covers the code only.
