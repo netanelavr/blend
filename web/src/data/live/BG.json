@@ -5,7 +5,7 @@
   "manifest": {
     "_synthetic": false,
     "_label": "Live BG manifest from SQLite",
-    "generated_at": "2026-12-07T09:38:39+00:00",
+    "generated_at": "2026-12-08T11:44:25+00:00",
     "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
     "gate": "LIVE_SQLITE",
     "country": "BG",
@@ -76,13 +76,14 @@
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
     "latest": {
       "year": 2026,
       "week": 50,
-      "chart_date": "2026-12-07",
-      "hero_song_id": "s24915"
+      "chart_date": "2026-12-08",
+      "hero_song_id": "s1976"
     },
     "blend_formula": {
       "name": "avg_normalized_ranks",
@@ -99,13 +100,13 @@
   },
   "latest_week": {
     "_synthetic": false,
-    "_label": "Live BG chart from SQLite (2026-12-07)",
+    "_label": "Live BG chart from SQLite (2026-12-08)",
     "country": "BG",
     "week": 50,
     "year": 2026,
     "week_label": "Week 50",
-    "chart_date": "2026-12-07",
-    "chart_date_display": "7.12.2026",
+    "chart_date": "2026-12-08",
+    "chart_date_display": "8.12.2026",
     "sources": [
       "apple",
       "shazam",
@@ -125,9 +126,9 @@
         "artist": "VAYA",
         "blended_score": 0.113333,
         "source_ranks": {
-          "apple": 9,
+          "apple": 10,
           "shazam": 20,
-          "kworb": 5
+          "kworb": 4
         },
         "movement": 0,
         "is_new": false,
@@ -155,7 +156,7 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": -11,
+        "apple_shazam_gap": -10,
         "_synthetic": false
       },
       {
@@ -163,11 +164,11 @@
         "song_id": "s13215",
         "title": "Shotta's.",
         "artist": "Season 25",
-        "blended_score": 0.206667,
+        "blended_score": 0.176667,
         "source_ranks": {
-          "apple": 27,
-          "shazam": 15,
-          "kworb": 20
+          "apple": 23,
+          "shazam": 13,
+          "kworb": 17
         },
         "movement": 0,
         "is_new": false,
@@ -176,12 +177,12 @@
         "peak_rank": 2,
         "rank_history": [
           2,
-          2,
           3,
           3,
           5,
           5,
           4,
+          2,
           2,
           2,
           2,
@@ -195,27 +196,57 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": 12,
+        "apple_shazam_gap": 10,
         "_synthetic": false
       },
       {
         "rank": 3,
+        "song_id": "s35403",
+        "title": "Лакома",
+        "artist": "Mirela",
+        "blended_score": 0.31,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 29,
+          "kworb": 56
+        },
+        "movement": 5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 3,
+        "rank_history": [
+          15,
+          8,
+          3
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 6.0,
+        "apple_shazam_gap": -21,
+        "_synthetic": false
+      },
+      {
+        "rank": 4,
         "song_id": "s29030",
         "title": "Кафе",
         "artist": "Preslava",
-        "blended_score": 0.343333,
+        "blended_score": 0.33,
         "source_ranks": {
-          "apple": 16,
-          "shazam": 51,
-          "kworb": 36
+          "apple": 15,
+          "shazam": 49,
+          "kworb": 35
         },
-        "movement": 2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 3,
         "rank_history": [
-          4,
           5,
           4,
           4,
@@ -226,7 +257,8 @@
           5,
           5,
           5,
-          3
+          3,
+          4
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -234,12 +266,12 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": -35,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": -34,
         "_synthetic": false
       },
       {
-        "rank": 4,
+        "rank": 5,
         "song_id": "s30095",
         "title": "Не виновен",
         "artist": "Icegergert & A-THIS 52",
@@ -255,7 +287,6 @@
         "weeks_on_chart": 3,
         "peak_rank": 3,
         "rank_history": [
-          18,
           12,
           9,
           8,
@@ -266,19 +297,20 @@
           4,
           4,
           3,
-          4
+          4,
+          5
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.0,
+        "rise_velocity": -0.333,
         "apple_shazam_gap": 2,
         "_synthetic": false
       },
       {
-        "rank": 5,
+        "rank": 6,
         "song_id": "s13772",
         "title": "Bonbonche",
         "artist": "Ayshenur & Monkey",
@@ -288,13 +320,12 @@
           "shazam": 12,
           "kworb": null
         },
-        "movement": 1,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 8,
         "peak_rank": 4,
         "rank_history": [
-          7,
           7,
           7,
           6,
@@ -305,29 +336,30 @@
           6,
           6,
           6,
-          5
+          5,
+          6
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.333,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": -7,
         "_synthetic": false
       },
       {
-        "rank": 6,
+        "rank": 7,
         "song_id": "s30242",
         "title": "Flower In A Hurricane",
         "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
         "blended_score": 0.406667,
         "source_ranks": {
-          "apple": 18,
-          "shazam": 3,
+          "apple": 17,
+          "shazam": 4,
           "kworb": null
         },
-        "movement": 1,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -336,85 +368,47 @@
           7,
           7,
           7,
-          6
+          6,
+          7
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 15,
-        "_synthetic": false
-      },
-      {
-        "rank": 7,
-        "song_id": "s24928",
-        "title": "Мацурана",
-        "artist": "Selina",
-        "blended_score": 0.416667,
-        "source_ranks": {
-          "apple": 6,
-          "shazam": 108,
-          "kworb": 11
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 2,
-        "rank_history": [
-          3,
-          3,
-          2,
-          2,
-          2,
-          2,
-          2,
-          3,
-          3,
-          3,
-          4,
-          7
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": -102,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 13,
         "_synthetic": false
       },
       {
         "rank": 8,
-        "song_id": "s35403",
-        "title": "Лакома",
-        "artist": "Mirela",
-        "blended_score": 0.416667,
+        "song_id": "s35064",
+        "title": "Резил",
+        "artist": "Selina & Gabriella",
+        "blended_score": 0.423333,
         "source_ranks": {
-          "apple": 12,
-          "shazam": 28,
-          "kworb": 85
+          "apple": 1,
+          "shazam": 25,
+          "kworb": null
         },
-        "movement": 7,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
         "peak_rank": 8,
         "rank_history": [
-          15,
+          12,
+          12,
+          10,
           8
         ],
-        "source_overlap": 3,
+        "source_overlap": 2,
         "sources_present": [
           "apple",
-          "shazam",
-          "kworb"
+          "shazam"
         ],
-        "rise_velocity": 7.0,
-        "apple_shazam_gap": -16,
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": -24,
         "_synthetic": false
       },
       {
@@ -422,19 +416,18 @@
         "song_id": "s23551",
         "title": "OTKRADNI ME",
         "artist": "KSIOR & SISS",
-        "blended_score": 0.423333,
+        "blended_score": 0.426667,
         "source_ranks": {
-          "apple": 8,
+          "apple": 9,
           "shazam": 18,
           "kworb": null
         },
-        "movement": -1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 5,
         "rank_history": [
-          39,
           null,
           20,
           16,
@@ -445,6 +438,7 @@
           9,
           8,
           8,
+          9,
           9
         ],
         "source_overlap": 2,
@@ -452,38 +446,48 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -10,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": -9,
         "_synthetic": false
       },
       {
         "rank": 10,
-        "song_id": "s35064",
-        "title": "Резил",
-        "artist": "Selina & Gabriella",
-        "blended_score": 0.45,
+        "song_id": "s24928",
+        "title": "Мацурана",
+        "artist": "Selina",
+        "blended_score": 0.46,
         "source_ranks": {
-          "apple": 1,
-          "shazam": 33,
-          "kworb": null
+          "apple": 6,
+          "shazam": 119,
+          "kworb": 13
         },
-        "movement": 2,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 10,
+        "weeks_on_chart": 6,
+        "peak_rank": 2,
         "rank_history": [
-          12,
-          12,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          7,
           10
         ],
-        "source_overlap": 2,
+        "source_overlap": 3,
         "sources_present": [
           "apple",
-          "shazam"
+          "shazam",
+          "kworb"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": -32,
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": -113,
         "_synthetic": false
       },
       {
@@ -491,19 +495,18 @@
         "song_id": "s13159",
         "title": "Voayor",
         "artist": "Diona & Silver",
-        "blended_score": 0.476667,
+        "blended_score": 0.473333,
         "source_ranks": {
           "apple": 7,
-          "shazam": 35,
+          "shazam": 34,
           "kworb": null
         },
-        "movement": -1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 11,
         "peak_rank": 5,
         "rank_history": [
-          11,
           9,
           12,
           10,
@@ -514,6 +517,7 @@
           10,
           9,
           10,
+          11,
           11
         ],
         "source_overlap": 2,
@@ -521,40 +525,47 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -28,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -27,
         "_synthetic": false
       },
       {
         "rank": 12,
-        "song_id": "s34468",
-        "title": "ЗВЪНЯ",
-        "artist": "KSIOR & SISS",
-        "blended_score": 0.483333,
+        "song_id": "s1964",
+        "title": "Кеш, кеш",
+        "artist": "Selina",
+        "blended_score": 0.49,
         "source_ranks": {
-          "apple": 4,
-          "shazam": 40,
-          "kworb": null
+          "apple": 19,
+          "shazam": null,
+          "kworb": 27
         },
-        "movement": -1,
+        "movement": 4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 10,
+        "weeks_on_chart": 11,
+        "peak_rank": 6,
         "rank_history": [
-          24,
+          21,
+          18,
           19,
-          10,
+          18,
+          24,
+          27,
+          14,
+          13,
           11,
+          14,
+          16,
           12
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
-          "shazam"
+          "kworb"
         ],
-        "rise_velocity": 2.333,
-        "apple_shazam_gap": -36,
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
@@ -562,9 +573,9 @@
         "song_id": "s10",
         "title": "Beni Al (Ta Ki Seni Görene Kadar) [Afro House Remix]",
         "artist": "Ankara Echoes",
-        "blended_score": 0.526667,
+        "blended_score": 0.516667,
         "source_ranks": {
-          "apple": 50,
+          "apple": 47,
           "shazam": 7,
           "kworb": null
         },
@@ -574,7 +585,6 @@
         "weeks_on_chart": 11,
         "peak_rank": 2,
         "rank_history": [
-          12,
           15,
           13,
           15,
@@ -585,6 +595,7 @@
           12,
           14,
           13,
+          13,
           13
         ],
         "source_overlap": 2,
@@ -592,34 +603,111 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": 43,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 40,
         "_synthetic": false
       },
       {
         "rank": 14,
-        "song_id": "s21245",
-        "title": "Last Christmas (Single Version)",
-        "artist": "Wham!",
-        "blended_score": 0.533333,
+        "song_id": "s34468",
+        "title": "ЗВЪНЯ",
+        "artist": "KSIOR & SISS",
+        "blended_score": 0.536667,
         "source_ranks": {
-          "apple": 66,
-          "shazam": 77,
-          "kworb": 17
+          "apple": 4,
+          "shazam": 56,
+          "kworb": null
         },
-        "movement": null,
+        "movement": -2,
         "is_new": false,
-        "is_reentry": true,
+        "is_reentry": false,
         "weeks_on_chart": 2,
+        "peak_rank": 10,
+        "rank_history": [
+          24,
+          19,
+          10,
+          11,
+          12,
+          14
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": -52,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
+        "song_id": "s22895",
+        "title": "BEGESTAN",
+        "artist": "Bandata Na Ruba & MOMO RECORDS",
+        "blended_score": 0.57,
+        "source_ranks": {
+          "apple": 16,
+          "shazam": 54,
+          "kworb": null
+        },
+        "movement": 12,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
         "peak_rank": 11,
         "rank_history": [
+          23,
+          25,
+          28,
+          24,
+          25,
+          29,
+          34,
+          33,
+          48,
+          34,
+          27,
+          15
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 11.0,
+        "apple_shazam_gap": -38,
+        "_synthetic": false
+      },
+      {
+        "rank": 16,
+        "song_id": "s19278",
+        "title": "Housewife",
+        "artist": "Tate McRae",
+        "blended_score": 0.58,
+        "source_ranks": {
+          "apple": 39,
+          "shazam": 48,
+          "kworb": 87
+        },
+        "movement": 5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 9,
+        "peak_rank": 1,
+        "rank_history": [
+          8,
+          8,
+          14,
+          17,
+          19,
+          23,
           12,
-          11,
-          22,
-          26,
-          null,
-          null,
-          14
+          14,
+          17,
+          21,
+          21,
+          16
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -627,22 +715,178 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 4.0,
-        "apple_shazam_gap": -11,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": -9,
         "_synthetic": false
       },
       {
-        "rank": 15,
+        "rank": 17,
+        "song_id": "s16",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "blended_score": 0.59,
+        "source_ranks": {
+          "apple": 62,
+          "shazam": 14,
+          "kworb": null
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 11,
+        "peak_rank": 3,
+        "rank_history": [
+          16,
+          17,
+          17,
+          16,
+          20,
+          17,
+          13,
+          15,
+          18,
+          17,
+          19,
+          17
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 48,
+        "_synthetic": false
+      },
+      {
+        "rank": 18,
+        "song_id": "s31770",
+        "title": "Марш",
+        "artist": "Alisia & Emanuela",
+        "blended_score": 0.59,
+        "source_ranks": {
+          "apple": 2,
+          "shazam": 74,
+          "kworb": null
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 9,
+        "rank_history": [
+          11,
+          11,
+          9,
+          12,
+          14,
+          13,
+          11,
+          17,
+          15,
+          18,
+          18,
+          18
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": -72,
+        "_synthetic": false
+      },
+      {
+        "rank": 19,
+        "song_id": "s5",
+        "title": "BbY WOW",
+        "artist": "KAROL G, Judeline & rusowsky",
+        "blended_score": 0.593333,
+        "source_ranks": {
+          "apple": 74,
+          "shazam": 3,
+          "kworb": null
+        },
+        "movement": 3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 13,
+        "rank_history": [
+          35,
+          35,
+          34,
+          32,
+          36,
+          21,
+          17,
+          23,
+          21,
+          22,
+          22,
+          19
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": 71,
+        "_synthetic": false
+      },
+      {
+        "rank": 20,
+        "song_id": "s1970",
+        "title": "Катинара",
+        "artist": "SIMONA",
+        "blended_score": 0.603333,
+        "source_ranks": {
+          "apple": 50,
+          "shazam": null,
+          "kworb": 30
+        },
+        "movement": 3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 11,
+        "peak_rank": 5,
+        "rank_history": [
+          22,
+          23,
+          21,
+          25,
+          27,
+          26,
+          23,
+          20,
+          19,
+          24,
+          23,
+          20
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 21,
         "song_id": "s24915",
         "title": "All I Want for Christmas Is You",
         "artist": "Mariah Carey",
-        "blended_score": 0.536667,
+        "blended_score": 0.606667,
         "source_ranks": {
-          "apple": 33,
-          "shazam": 110,
-          "kworb": 18
+          "apple": 57,
+          "shazam": 109,
+          "kworb": 16
         },
-        "movement": 22,
+        "movement": -6,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -654,226 +898,7 @@
           null,
           null,
           37,
-          15
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": -77,
-        "_synthetic": false
-      },
-      {
-        "rank": 16,
-        "song_id": "s1964",
-        "title": "Кеш, кеш",
-        "artist": "Selina",
-        "blended_score": 0.55,
-        "source_ranks": {
-          "apple": 17,
-          "shazam": null,
-          "kworb": 47
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 11,
-        "peak_rank": 6,
-        "rank_history": [
-          16,
-          21,
-          18,
-          19,
-          18,
-          24,
-          27,
-          14,
-          13,
-          11,
-          14,
-          16
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 17,
-        "song_id": "s25247",
-        "title": "Jingle Bell Rock",
-        "artist": "Bobby Helms",
-        "blended_score": 0.553333,
-        "source_ranks": {
-          "apple": 40,
-          "shazam": null,
-          "kworb": 25
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 2,
-        "peak_rank": 13,
-        "rank_history": [
-          13,
-          14,
-          28,
-          null,
-          null,
-          null,
-          17
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 18,
-        "song_id": "s31770",
-        "title": "Марш",
-        "artist": "Alisia & Emanuela",
-        "blended_score": 0.56,
-        "source_ranks": {
-          "apple": 2,
-          "shazam": 65,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 9,
-        "rank_history": [
-          13,
-          11,
-          11,
-          9,
-          12,
-          14,
-          13,
-          11,
-          17,
           15,
-          18,
-          18
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -63,
-        "_synthetic": false
-      },
-      {
-        "rank": 19,
-        "song_id": "s16",
-        "title": "Movin' To The Sun",
-        "artist": "HUGEL, Imael Angel & Ultra Naté",
-        "blended_score": 0.563333,
-        "source_ranks": {
-          "apple": 54,
-          "shazam": 14,
-          "kworb": null
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 11,
-        "peak_rank": 3,
-        "rank_history": [
-          15,
-          16,
-          17,
-          17,
-          16,
-          20,
-          17,
-          13,
-          15,
-          18,
-          17,
-          19
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": 40,
-        "_synthetic": false
-      },
-      {
-        "rank": 20,
-        "song_id": "s35322",
-        "title": "VOGUE (feat. FKA twigs & Tame Impala)",
-        "artist": "Don Toliver",
-        "blended_score": 0.566667,
-        "source_ranks": {
-          "apple": 14,
-          "shazam": null,
-          "kworb": 55
-        },
-        "movement": -11,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 9,
-        "rank_history": [
-          9,
-          20
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -11.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 21,
-        "song_id": "s19278",
-        "title": "Housewife",
-        "artist": "Tate McRae",
-        "blended_score": 0.606667,
-        "source_ranks": {
-          "apple": 39,
-          "shazam": 52,
-          "kworb": 91
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 9,
-        "peak_rank": 1,
-        "rank_history": [
-          9,
-          8,
-          8,
-          14,
-          17,
-          19,
-          23,
-          12,
-          14,
-          17,
-          21,
           21
         ],
         "source_overlap": 3,
@@ -882,146 +907,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -2.333,
-        "apple_shazam_gap": -13,
+        "rise_velocity": null,
+        "apple_shazam_gap": -52,
         "_synthetic": false
       },
       {
         "rank": 22,
-        "song_id": "s5",
-        "title": "BbY WOW",
-        "artist": "KAROL G, Judeline & rusowsky",
-        "blended_score": 0.61,
-        "source_ranks": {
-          "apple": 78,
-          "shazam": 4,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 8,
-        "peak_rank": 13,
-        "rank_history": [
-          33,
-          35,
-          35,
-          34,
-          32,
-          36,
-          21,
-          17,
-          23,
-          21,
-          22,
-          22
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": 74,
-        "_synthetic": false
-      },
-      {
-        "rank": 23,
-        "song_id": "s1970",
-        "title": "Катинара",
-        "artist": "SIMONA",
-        "blended_score": 0.613333,
-        "source_ranks": {
-          "apple": 55,
-          "shazam": null,
-          "kworb": 28
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 11,
-        "peak_rank": 5,
-        "rank_history": [
-          24,
-          22,
-          23,
-          21,
-          25,
-          27,
-          26,
-          23,
-          20,
-          19,
-          24,
-          23
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 24,
-        "song_id": "s20533",
-        "title": "Сама ще си говориш (Remake 2026)",
-        "artist": "Djordan",
-        "blended_score": 0.63,
-        "source_ranks": {
-          "apple": 15,
-          "shazam": 168,
-          "kworb": 6
-        },
-        "movement": -5,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 8,
-        "peak_rank": 1,
-        "rank_history": [
-          10,
-          10,
-          10,
-          12,
-          9,
-          15,
-          16,
-          15,
-          11,
-          16,
-          19,
-          24
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -4.333,
-        "apple_shazam_gap": -153,
-        "_synthetic": false
-      },
-      {
-        "rank": 25,
         "song_id": "s1959",
         "title": "Забранените игри",
         "artist": "Kiara",
-        "blended_score": 0.633333,
+        "blended_score": 0.62,
         "source_ranks": {
-          "apple": 60,
+          "apple": 56,
           "shazam": null,
           "kworb": 29
         },
-        "movement": -5,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 11,
         "peak_rank": 1,
         "rank_history": [
-          17,
           17,
           22,
           23,
@@ -1032,45 +938,151 @@
           18,
           20,
           20,
-          25
+          25,
+          22
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -2.333,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 23,
+        "song_id": "s35322",
+        "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+        "artist": "Don Toliver",
+        "blended_score": 0.623333,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": null,
+          "kworb": 73
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 9,
+        "rank_history": [
+          9,
+          20,
+          23
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -7.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 24,
+        "song_id": "s21431",
+        "title": "Изневяра",
+        "artist": "Emanuela",
+        "blended_score": 0.633333,
+        "source_ranks": {
+          "apple": 14,
+          "shazam": 169,
+          "kworb": 7
+        },
+        "movement": 5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 2,
+        "rank_history": [
+          4,
+          5,
+          5,
+          4,
+          3,
+          5,
+          7,
+          8,
+          13,
+          26,
+          29,
+          24
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -3.667,
+        "apple_shazam_gap": -155,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
+        "song_id": "s21245",
+        "title": "Last Christmas (Single Version)",
+        "artist": "Wham!",
+        "blended_score": 0.636667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 75,
+          "kworb": 15
+        },
+        "movement": -11,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 11,
+        "rank_history": [
+          12,
+          11,
+          22,
+          26,
+          null,
+          null,
+          14,
+          25
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 26,
-        "song_id": "s1988",
-        "title": "Охрана",
-        "artist": "Lidia",
+        "song_id": "s1976",
+        "title": "И на всички като тебе",
+        "artist": "Desi Slava",
         "blended_score": 0.636667,
         "source_ranks": {
-          "apple": 63,
+          "apple": 25,
           "shazam": null,
-          "kworb": 27
+          "kworb": 65
         },
-        "movement": -1,
+        "movement": 24,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 11,
-        "peak_rank": 11,
+        "peak_rank": 10,
         "rank_history": [
-          25,
-          20,
-          26,
-          24,
-          22,
-          34,
-          35,
+          37,
+          30,
+          27,
           null,
-          22,
-          22,
-          25,
+          41,
+          39,
+          40,
+          null,
+          null,
+          null,
+          50,
           26
         ],
         "source_overlap": 2,
@@ -1078,47 +1090,37 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.333,
+        "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 27,
-        "song_id": "s22895",
-        "title": "BEGESTAN",
-        "artist": "Bandata Na Ruba & MOMO RECORDS",
-        "blended_score": 0.65,
+        "song_id": "s12358",
+        "title": "Snowman",
+        "artist": "Sia",
+        "blended_score": 0.64,
         "source_ranks": {
-          "apple": 23,
-          "shazam": 71,
-          "kworb": null
+          "apple": null,
+          "shazam": 65,
+          "kworb": 26
         },
         "movement": 7,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 11,
+        "weeks_on_chart": 1,
+        "peak_rank": 27,
         "rank_history": [
-          20,
-          23,
-          25,
-          28,
-          24,
-          25,
-          29,
-          34,
-          33,
-          48,
           34,
           27
         ],
         "source_overlap": 2,
         "sources_present": [
-          "apple",
-          "shazam"
+          "shazam",
+          "kworb"
         ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": -48,
+        "rise_velocity": 7.0,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
@@ -1132,13 +1134,12 @@
           "shazam": null,
           "kworb": 1
         },
-        "movement": -1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
         "peak_rank": 24,
         "rank_history": [
-          29,
           30,
           28,
           30,
@@ -1149,54 +1150,54 @@
           30,
           26,
           27,
+          28,
           28
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 0.667,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 29,
-        "song_id": "s21431",
-        "title": "Изневяра",
-        "artist": "Emanuela",
-        "blended_score": 0.676667,
+        "song_id": "s18",
+        "title": "Jamaican (Bam Bam)",
+        "artist": "HUGEL & SOLTO (FR)",
+        "blended_score": 0.68,
         "source_ranks": {
-          "apple": 13,
-          "shazam": 180,
-          "kworb": 10
+          "apple": 80,
+          "shazam": 23,
+          "kworb": null
         },
-        "movement": -3,
+        "movement": 4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 8,
-        "peak_rank": 2,
+        "weeks_on_chart": 11,
+        "peak_rank": 7,
         "rank_history": [
-          5,
-          4,
-          5,
-          5,
-          4,
-          3,
-          5,
-          7,
-          8,
-          13,
-          26,
+          null,
+          27,
+          null,
+          null,
+          49,
+          45,
+          27,
+          24,
+          46,
+          42,
+          33,
           29
         ],
-        "source_overlap": 3,
+        "source_overlap": 2,
         "sources_present": [
           "apple",
-          "shazam",
-          "kworb"
+          "shazam"
         ],
-        "rise_velocity": -7.0,
-        "apple_shazam_gap": -167,
+        "rise_velocity": 5.667,
+        "apple_shazam_gap": 57,
         "_synthetic": false
       },
       {
@@ -1210,13 +1211,12 @@
           "shazam": 2,
           "kworb": null
         },
-        "movement": -1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 7,
         "peak_rank": 23,
         "rank_history": [
-          30,
           31,
           29,
           31,
@@ -1227,57 +1227,29 @@
           31,
           28,
           29,
+          30,
           30
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 0.333,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 31,
-        "song_id": "s35417",
-        "title": "Резил (w/ Gabriella )",
-        "artist": "Selina",
+        "song_id": "s34805",
+        "title": "ЗВЪНЯ (w/ SISS )",
+        "artist": "KSIOR",
         "blended_score": 0.68,
         "source_ranks": {
           "apple": null,
           "shazam": null,
           "kworb": 2
         },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 31,
-        "rank_history": [
-          42,
-          33,
-          31
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": 5.5,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 32,
-        "song_id": "s34805",
-        "title": "ЗВЪНЯ (w/ SISS )",
-        "artist": "KSIOR",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 3
-        },
-        "movement": -2,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -1287,101 +1259,34 @@
           29,
           29,
           30,
-          32
+          32,
+          31
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 33,
-        "song_id": "s18",
-        "title": "Jamaican (Bam Bam)",
-        "artist": "HUGEL & SOLTO (FR)",
-        "blended_score": 0.686667,
-        "source_ranks": {
-          "apple": 81,
-          "shazam": 24,
-          "kworb": null
-        },
-        "movement": 9,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 11,
-        "peak_rank": 7,
-        "rank_history": [
-          null,
-          null,
-          27,
-          null,
-          null,
-          49,
-          45,
-          27,
-          24,
-          46,
-          42,
-          33
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -3.0,
-        "apple_shazam_gap": 57,
-        "_synthetic": false
-      },
-      {
-        "rank": 34,
-        "song_id": "s12358",
-        "title": "Snowman",
-        "artist": "Sia",
-        "blended_score": 0.686667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 72,
-          "kworb": 33
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 34,
-        "rank_history": [
-          34
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 35,
+        "rank": 32,
         "song_id": "s13775",
         "title": "Voayor (w/ Silver )",
         "artist": "Diona",
-        "blended_score": 0.686667,
+        "blended_score": 0.683333,
         "source_ranks": {
           "apple": null,
           "shazam": null,
-          "kworb": 4
+          "kworb": 3
         },
-        "movement": -4,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 11,
         "peak_rank": 21,
         "rank_history": [
-          34,
           34,
           31,
           32,
@@ -1392,18 +1297,58 @@
           32,
           31,
           31,
-          35
+          35,
+          32
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": -0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 36,
+        "rank": 33,
+        "song_id": "s1988",
+        "title": "Охрана",
+        "artist": "Lidia",
+        "blended_score": 0.69,
+        "source_ranks": {
+          "apple": 65,
+          "shazam": null,
+          "kworb": 41
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 11,
+        "peak_rank": 11,
+        "rank_history": [
+          20,
+          26,
+          24,
+          22,
+          34,
+          35,
+          null,
+          22,
+          22,
+          25,
+          26,
+          33
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -3.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 34,
         "song_id": "s2006",
         "title": "ΜΗ ΜΕ ΚΡΊΝΕΙΣ",
         "artist": "PakelDj",
@@ -1413,13 +1358,12 @@
           "shazam": 5,
           "kworb": null
         },
-        "movement": -4,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 11,
         "peak_rank": 13,
         "rank_history": [
-          37,
           39,
           40,
           39,
@@ -1430,13 +1374,82 @@
           37,
           32,
           32,
-          36
+          36,
+          34
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 0.333,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 35,
+        "song_id": "s35417",
+        "title": "Резил (w/ Gabriella )",
+        "artist": "Selina",
+        "blended_score": 0.69,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 5
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 31,
+        "rank_history": [
+          42,
+          33,
+          31,
+          35
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 2.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 36,
+        "song_id": "s23815",
+        "title": "OTKRADNI ME (w/ SISS )",
+        "artist": "KSIOR",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 6
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 21,
+        "rank_history": [
+          38,
+          39,
+          36,
+          33,
+          35,
+          37,
+          38,
+          38,
+          36,
+          39,
+          38,
+          36
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1451,13 +1464,12 @@
           "shazam": 6,
           "kworb": null
         },
-        "movement": -2,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 3,
         "peak_rank": 34,
         "rank_history": [
-          47,
           42,
           42,
           41,
@@ -1468,209 +1480,99 @@
           35,
           34,
           35,
+          37,
           37
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": -0.667,
+        "rise_velocity": -1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 38,
-        "song_id": "s23815",
-        "title": "OTKRADNI ME (w/ SISS )",
-        "artist": "KSIOR",
-        "blended_score": 0.696667,
+        "song_id": "s20533",
+        "title": "Сама ще си говориш (Remake 2026)",
+        "artist": "Djordan",
+        "blended_score": 0.7,
         "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 7
+          "apple": 18,
+          "shazam": 184,
+          "kworb": 8
         },
-        "movement": 1,
+        "movement": -14,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 21,
+        "weeks_on_chart": 8,
+        "peak_rank": 1,
         "rank_history": [
-          36,
-          38,
-          39,
-          36,
-          33,
-          35,
-          37,
-          38,
-          38,
-          36,
-          39,
+          10,
+          10,
+          12,
+          9,
+          15,
+          16,
+          15,
+          11,
+          16,
+          19,
+          24,
           38
         ],
-        "source_overlap": 1,
+        "source_overlap": 3,
         "sources_present": [
+          "apple",
+          "shazam",
           "kworb"
         ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
+        "rise_velocity": -7.333,
+        "apple_shazam_gap": -166,
         "_synthetic": false
       },
       {
         "rank": 39,
-        "song_id": "s103",
-        "title": "Rise Slow",
-        "artist": "Kimo Sounds",
+        "song_id": "s34067",
+        "title": "Minutite broya",
+        "artist": "Yanitsa & Leo",
         "blended_score": 0.7,
         "source_ranks": {
           "apple": null,
           "shazam": 8,
           "kworb": null
         },
-        "movement": -1,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 34,
+        "weeks_on_chart": 2,
+        "peak_rank": 39,
         "rank_history": [
-          35,
-          36,
-          38,
-          37,
-          35,
-          40,
+          45,
           41,
-          41,
-          40,
-          35,
-          38,
+          42,
           39
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 0.333,
+        "rise_velocity": 2.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 40,
-        "song_id": "s2145",
-        "title": "БОМ-БОК (w/ Tedi Aleksandrova )",
-        "artist": "Konstantin",
-        "blended_score": 0.7,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 8
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 11,
-        "peak_rank": 23,
-        "rank_history": [
-          42,
-          40,
-          37,
-          38,
-          39,
-          38,
-          40,
-          44,
-          39,
-          38,
-          null,
-          40
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 41,
-        "song_id": "s32070",
-        "title": "Марш (w/ Emanuela )",
-        "artist": "Alisia",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 9
-        },
-        "movement": -5,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 31,
-        "rank_history": [
-          32,
-          33,
-          34,
-          35,
-          31,
-          37,
-          42,
-          37,
-          36,
-          33,
-          36,
-          41
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 42,
-        "song_id": "s34067",
-        "title": "Minutite broya",
-        "artist": "Yanitsa & Leo",
+        "song_id": "s953",
+        "title": "DIGIDI DIGIDI",
+        "artist": "DJ.ILHAM & DJ MIRO",
         "blended_score": 0.703333,
         "source_ranks": {
           "apple": null,
           "shazam": 9,
           "kworb": null
         },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 41,
-        "rank_history": [
-          45,
-          41,
-          42
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 1.5,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 43,
-        "song_id": "s953",
-        "title": "DIGIDI DIGIDI",
-        "artist": "DJ.ILHAM & DJ MIRO",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 10,
-          "kworb": null
-        },
-        "movement": 0,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
@@ -1682,166 +1584,12 @@
           null,
           null,
           null,
-          null,
           43,
           41,
           37,
           43,
-          43
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 44,
-        "song_id": "s1967",
-        "title": "Мамиш (feat. Azis)",
-        "artist": "Galin",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": 10,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 11,
-        "peak_rank": 25,
-        "rank_history": [
-          45,
-          49,
-          49,
-          42,
           43,
-          46,
-          47,
-          50,
-          42,
-          39,
-          44,
-          44
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 45,
-        "song_id": "s47",
-        "title": "Nicole Kidman",
-        "artist": "ADÉLA",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": 85,
-          "shazam": 23,
-          "kworb": 105
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 11,
-        "peak_rank": 1,
-        "rank_history": [
-          14,
-          14,
-          15,
-          25,
-          28,
-          null,
-          28,
-          25,
-          27,
-          27,
-          null,
-          45
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -6.0,
-        "apple_shazam_gap": 62,
-        "_synthetic": false
-      },
-      {
-        "rank": 46,
-        "song_id": "s1969",
-        "title": "100 живота",
-        "artist": "Galena",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": 11,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": -1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 11,
-        "peak_rank": 27,
-        "rank_history": [
-          48,
-          47,
-          43,
-          48,
-          41,
-          44,
-          49,
-          46,
-          47,
-          40,
-          45,
-          46
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 47,
-        "song_id": "s2047",
-        "title": "Wo, man (Edit)",
-        "artist": "Peggy Gou & Ayra Starr",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 11,
-          "kworb": null
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 11,
-        "peak_rank": 28,
-        "rank_history": [
-          49,
-          null,
-          null,
-          null,
-          50,
-          null,
-          null,
-          47,
-          44,
-          41,
-          49,
-          47
+          40
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1852,86 +1600,15 @@
         "_synthetic": false
       },
       {
-        "rank": 48,
-        "song_id": "s18078",
-        "title": "Наказани",
-        "artist": "Dessita",
-        "blended_score": 0.71,
+        "rank": 41,
+        "song_id": "s1979",
+        "title": "Играчка",
+        "artist": "DJORDAN & Emanuela",
+        "blended_score": 0.703333,
         "source_ranks": {
-          "apple": 74,
-          "shazam": 102,
-          "kworb": 37
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 9,
-        "peak_rank": 1,
-        "rank_history": [
-          23,
-          24,
-          24,
-          29,
-          23,
-          17,
-          24,
-          16,
-          21,
-          23,
-          null,
-          48
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -9.0,
-        "apple_shazam_gap": -28,
-        "_synthetic": false
-      },
-      {
-        "rank": 49,
-        "song_id": "s31370",
-        "title": "Не виновен (w/ A-THIS 52 )",
-        "artist": "Icegergert",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 12
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 43,
-        "rank_history": [
-          45,
-          43,
-          44,
-          50,
-          49
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 50,
-        "song_id": "s1976",
-        "title": "И на всички като тебе",
-        "artist": "Desi Slava",
-        "blended_score": 0.716667,
-        "source_ranks": {
-          "apple": 25,
-          "shazam": null,
-          "kworb": 89
+          "apple": 52,
+          "shazam": 58,
+          "kworb": null
         },
         "movement": null,
         "is_new": false,
@@ -1939,116 +1616,42 @@
         "weeks_on_chart": 11,
         "peak_rank": 10,
         "rank_history": [
-          50,
-          37,
-          30,
-          27,
+          19,
+          19,
+          18,
+          21,
+          29,
+          43,
+          31,
+          34,
           null,
-          41,
-          39,
-          40,
           null,
           null,
-          null,
-          50
+          41
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
-          "kworb"
+          "shazam"
         ],
         "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      }
-    ]
-  },
-  "hero": {
-    "rank": 15,
-    "song_id": "s24915",
-    "title": "All I Want for Christmas Is You",
-    "artist": "Mariah Carey",
-    "blended_score": 0.536667,
-    "source_ranks": {
-      "apple": 33,
-      "shazam": 110,
-      "kworb": 18
-    },
-    "movement": 22,
-    "is_new": false,
-    "is_reentry": false,
-    "weeks_on_chart": 2,
-    "peak_rank": 8,
-    "rank_history": [
-      9,
-      8,
-      null,
-      null,
-      null,
-      37,
-      15
-    ],
-    "source_overlap": 3,
-    "sources_present": [
-      "apple",
-      "shazam",
-      "kworb"
-    ],
-    "rise_velocity": null,
-    "apple_shazam_gap": -77,
-    "_synthetic": false
-  },
-  "sections": {
-    "newcomers": [
-      {
-        "rank": 14,
-        "song_id": "s21245",
-        "title": "Last Christmas (Single Version)",
-        "artist": "Wham!",
-        "blended_score": 0.533333,
-        "source_ranks": {
-          "apple": 66,
-          "shazam": 77,
-          "kworb": 17
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 2,
-        "peak_rank": 11,
-        "rank_history": [
-          12,
-          11,
-          22,
-          26,
-          null,
-          null,
-          14
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 4.0,
-        "apple_shazam_gap": -11,
+        "apple_shazam_gap": -6,
         "_synthetic": false
       },
       {
-        "rank": 17,
+        "rank": 42,
         "song_id": "s25247",
         "title": "Jingle Bell Rock",
         "artist": "Bobby Helms",
-        "blended_score": 0.553333,
+        "blended_score": 0.703333,
         "source_ranks": {
-          "apple": 40,
+          "apple": 86,
           "shazam": null,
-          "kworb": 25
+          "kworb": 24
         },
-        "movement": null,
+        "movement": -25,
         "is_new": false,
-        "is_reentry": true,
+        "is_reentry": false,
         "weeks_on_chart": 2,
         "peak_rank": 13,
         "rank_history": [
@@ -2058,7 +1661,8 @@
           null,
           null,
           null,
-          17
+          17,
+          42
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -2070,302 +1674,7 @@
         "_synthetic": false
       },
       {
-        "rank": 34,
-        "song_id": "s12358",
-        "title": "Snowman",
-        "artist": "Sia",
-        "blended_score": 0.686667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 72,
-          "kworb": 33
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 34,
-        "rank_history": [
-          34
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 40,
-        "song_id": "s2145",
-        "title": "БОМ-БОК (w/ Tedi Aleksandrova )",
-        "artist": "Konstantin",
-        "blended_score": 0.7,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 8
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 11,
-        "peak_rank": 23,
-        "rank_history": [
-          42,
-          40,
-          37,
-          38,
-          39,
-          38,
-          40,
-          44,
-          39,
-          38,
-          null,
-          40
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 45,
-        "song_id": "s47",
-        "title": "Nicole Kidman",
-        "artist": "ADÉLA",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": 85,
-          "shazam": 23,
-          "kworb": 105
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 11,
-        "peak_rank": 1,
-        "rank_history": [
-          14,
-          14,
-          15,
-          25,
-          28,
-          null,
-          28,
-          25,
-          27,
-          27,
-          null,
-          45
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -6.0,
-        "apple_shazam_gap": 62,
-        "_synthetic": false
-      },
-      {
-        "rank": 48,
-        "song_id": "s18078",
-        "title": "Наказани",
-        "artist": "Dessita",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": 74,
-          "shazam": 102,
-          "kworb": 37
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 9,
-        "peak_rank": 1,
-        "rank_history": [
-          23,
-          24,
-          24,
-          29,
-          23,
-          17,
-          24,
-          16,
-          21,
-          23,
-          null,
-          48
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -9.0,
-        "apple_shazam_gap": -28,
-        "_synthetic": false
-      },
-      {
-        "rank": 50,
-        "song_id": "s1976",
-        "title": "И на всички като тебе",
-        "artist": "Desi Slava",
-        "blended_score": 0.716667,
-        "source_ranks": {
-          "apple": 25,
-          "shazam": null,
-          "kworb": 89
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 11,
-        "peak_rank": 10,
-        "rank_history": [
-          50,
-          37,
-          30,
-          27,
-          null,
-          41,
-          39,
-          40,
-          null,
-          null,
-          null,
-          50
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      }
-    ],
-    "droppers": [
-      {
-        "rank": 20,
-        "song_id": "s35322",
-        "title": "VOGUE (feat. FKA twigs & Tame Impala)",
-        "artist": "Don Toliver",
-        "blended_score": 0.566667,
-        "source_ranks": {
-          "apple": 14,
-          "shazam": null,
-          "kworb": 55
-        },
-        "movement": -11,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 9,
-        "rank_history": [
-          9,
-          20
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -11.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 24,
-        "song_id": "s20533",
-        "title": "Сама ще си говориш (Remake 2026)",
-        "artist": "Djordan",
-        "blended_score": 0.63,
-        "source_ranks": {
-          "apple": 15,
-          "shazam": 168,
-          "kworb": 6
-        },
-        "movement": -5,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 8,
-        "peak_rank": 1,
-        "rank_history": [
-          10,
-          10,
-          10,
-          12,
-          9,
-          15,
-          16,
-          15,
-          11,
-          16,
-          19,
-          24
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -4.333,
-        "apple_shazam_gap": -153,
-        "_synthetic": false
-      },
-      {
-        "rank": 25,
-        "song_id": "s1959",
-        "title": "Забранените игри",
-        "artist": "Kiara",
-        "blended_score": 0.633333,
-        "source_ranks": {
-          "apple": 60,
-          "shazam": null,
-          "kworb": 29
-        },
-        "movement": -5,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 11,
-        "peak_rank": 1,
-        "rank_history": [
-          17,
-          17,
-          22,
-          23,
-          19,
-          22,
-          19,
-          20,
-          18,
-          20,
-          20,
-          25
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -2.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 41,
+        "rank": 43,
         "song_id": "s32070",
         "title": "Марш (w/ Emanuela )",
         "artist": "Alisia",
@@ -2375,13 +1684,12 @@
           "shazam": null,
           "kworb": 9
         },
-        "movement": -5,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 3,
         "peak_rank": 31,
         "rank_history": [
-          32,
           33,
           34,
           35,
@@ -2392,43 +1700,643 @@
           36,
           33,
           36,
-          41
+          41,
+          43
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -1.667,
+        "rise_velocity": -3.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 35,
-        "song_id": "s13775",
-        "title": "Voayor (w/ Silver )",
-        "artist": "Diona",
-        "blended_score": 0.686667,
+        "rank": 44,
+        "song_id": "s47",
+        "title": "Nicole Kidman",
+        "artist": "ADÉLA",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": 87,
+          "shazam": 21,
+          "kworb": 104
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 11,
+        "peak_rank": 1,
+        "rank_history": [
+          14,
+          15,
+          25,
+          28,
+          null,
+          28,
+          25,
+          27,
+          27,
+          null,
+          45,
+          44
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -5.667,
+        "apple_shazam_gap": 66,
+        "_synthetic": false
+      },
+      {
+        "rank": 45,
+        "song_id": "s103",
+        "title": "Rise Slow",
+        "artist": "Kimo Sounds",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 10,
+          "kworb": null
+        },
+        "movement": -6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 34,
+        "rank_history": [
+          36,
+          38,
+          37,
+          35,
+          40,
+          41,
+          41,
+          40,
+          35,
+          38,
+          39,
+          45
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -3.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 46,
+        "song_id": "s31370",
+        "title": "Не виновен (w/ A-THIS 52 )",
+        "artist": "Icegergert",
+        "blended_score": 0.706667,
         "source_ranks": {
           "apple": null,
           "shazam": null,
-          "kworb": 4
+          "kworb": 10
+        },
+        "movement": 3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 43,
+        "rank_history": [
+          45,
+          43,
+          44,
+          50,
+          49,
+          46
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 47,
+        "song_id": "s1967",
+        "title": "Мамиш (feat. Azis)",
+        "artist": "Galin",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": 11,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 11,
+        "peak_rank": 25,
+        "rank_history": [
+          49,
+          49,
+          42,
+          43,
+          46,
+          47,
+          50,
+          42,
+          39,
+          44,
+          44,
+          47
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -2.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s2047",
+        "title": "Wo, man (Edit)",
+        "artist": "Peggy Gou & Ayra Starr",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 11,
+          "kworb": null
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 11,
+        "peak_rank": 28,
+        "rank_history": [
+          null,
+          null,
+          null,
+          50,
+          null,
+          null,
+          47,
+          44,
+          41,
+          49,
+          47,
+          48
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s2145",
+        "title": "БОМ-БОК (w/ Tedi Aleksandrova )",
+        "artist": "Konstantin",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 11
+        },
+        "movement": -9,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 11,
+        "peak_rank": 23,
+        "rank_history": [
+          40,
+          37,
+          38,
+          39,
+          38,
+          40,
+          44,
+          39,
+          38,
+          null,
+          40,
+          49
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -3.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 50,
+        "song_id": "s1969",
+        "title": "100 живота",
+        "artist": "Galena",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": null,
+          "kworb": null
         },
         "movement": -4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 11,
-        "peak_rank": 21,
+        "peak_rank": 27,
         "rank_history": [
-          34,
-          34,
-          31,
-          32,
+          47,
+          43,
+          48,
+          41,
+          44,
+          49,
+          46,
+          47,
+          40,
+          45,
+          46,
+          50
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -3.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      }
+    ]
+  },
+  "hero": {
+    "rank": 26,
+    "song_id": "s1976",
+    "title": "И на всички като тебе",
+    "artist": "Desi Slava",
+    "blended_score": 0.636667,
+    "source_ranks": {
+      "apple": 25,
+      "shazam": null,
+      "kworb": 65
+    },
+    "movement": 24,
+    "is_new": false,
+    "is_reentry": false,
+    "weeks_on_chart": 11,
+    "peak_rank": 10,
+    "rank_history": [
+      37,
+      30,
+      27,
+      null,
+      41,
+      39,
+      40,
+      null,
+      null,
+      null,
+      50,
+      26
+    ],
+    "source_overlap": 2,
+    "sources_present": [
+      "apple",
+      "kworb"
+    ],
+    "rise_velocity": null,
+    "apple_shazam_gap": null,
+    "_synthetic": false
+  },
+  "sections": {
+    "newcomers": [
+      {
+        "rank": 41,
+        "song_id": "s1979",
+        "title": "Играчка",
+        "artist": "DJORDAN & Emanuela",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": 52,
+          "shazam": 58,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 11,
+        "peak_rank": 10,
+        "rank_history": [
+          19,
+          19,
+          18,
+          21,
           29,
-          32,
-          33,
-          35,
-          32,
+          43,
           31,
+          34,
+          null,
+          null,
+          null,
+          41
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -6,
+        "_synthetic": false
+      }
+    ],
+    "droppers": [
+      {
+        "rank": 42,
+        "song_id": "s25247",
+        "title": "Jingle Bell Rock",
+        "artist": "Bobby Helms",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": 86,
+          "shazam": null,
+          "kworb": 24
+        },
+        "movement": -25,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 13,
+        "rank_history": [
+          13,
+          14,
+          28,
+          null,
+          null,
+          null,
+          17,
+          42
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
+        "song_id": "s20533",
+        "title": "Сама ще си говориш (Remake 2026)",
+        "artist": "Djordan",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": 18,
+          "shazam": 184,
+          "kworb": 8
+        },
+        "movement": -14,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 1,
+        "rank_history": [
+          10,
+          10,
+          12,
+          9,
+          15,
+          16,
+          15,
+          11,
+          16,
+          19,
+          24,
+          38
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -7.333,
+        "apple_shazam_gap": -166,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
+        "song_id": "s21245",
+        "title": "Last Christmas (Single Version)",
+        "artist": "Wham!",
+        "blended_score": 0.636667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 75,
+          "kworb": 15
+        },
+        "movement": -11,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 11,
+        "rank_history": [
+          12,
+          11,
+          22,
+          26,
+          null,
+          null,
+          14,
+          25
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s2145",
+        "title": "БОМ-БОК (w/ Tedi Aleksandrova )",
+        "artist": "Konstantin",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 11
+        },
+        "movement": -9,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 11,
+        "peak_rank": 23,
+        "rank_history": [
+          40,
+          37,
+          38,
+          39,
+          38,
+          40,
+          44,
+          39,
+          38,
+          null,
+          40,
+          49
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -3.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 33,
+        "song_id": "s1988",
+        "title": "Охрана",
+        "artist": "Lidia",
+        "blended_score": 0.69,
+        "source_ranks": {
+          "apple": 65,
+          "shazam": null,
+          "kworb": 41
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 11,
+        "peak_rank": 11,
+        "rank_history": [
+          20,
+          26,
+          24,
+          22,
+          34,
+          35,
+          null,
+          22,
+          22,
+          25,
+          26,
+          33
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -3.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 21,
+        "song_id": "s24915",
+        "title": "All I Want for Christmas Is You",
+        "artist": "Mariah Carey",
+        "blended_score": 0.606667,
+        "source_ranks": {
+          "apple": 57,
+          "shazam": 109,
+          "kworb": 16
+        },
+        "movement": -6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 8,
+        "rank_history": [
+          9,
+          8,
+          null,
+          null,
+          null,
+          37,
+          15,
+          21
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -52,
+        "_synthetic": false
+      },
+      {
+        "rank": 45,
+        "song_id": "s103",
+        "title": "Rise Slow",
+        "artist": "Kimo Sounds",
+        "blended_score": 0.706667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 10,
+          "kworb": null
+        },
+        "movement": -6,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 34,
+        "rank_history": [
+          36,
+          38,
+          37,
+          35,
+          40,
+          41,
+          41,
+          40,
+          35,
+          38,
+          39,
+          45
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -3.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 35,
+        "song_id": "s35417",
+        "title": "Резил (w/ Gabriella )",
+        "artist": "Selina",
+        "blended_score": 0.69,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 5
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 31,
+        "rank_history": [
+          42,
+          33,
           31,
           35
         ],
@@ -2436,126 +2344,8 @@
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": 2.333,
         "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 36,
-        "song_id": "s2006",
-        "title": "ΜΗ ΜΕ ΚΡΊΝΕΙΣ",
-        "artist": "PakelDj",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 5,
-          "kworb": null
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 11,
-        "peak_rank": 13,
-        "rank_history": [
-          37,
-          39,
-          40,
-          39,
-          36,
-          42,
-          44,
-          39,
-          37,
-          32,
-          32,
-          36
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 7,
-        "song_id": "s24928",
-        "title": "Мацурана",
-        "artist": "Selina",
-        "blended_score": 0.416667,
-        "source_ranks": {
-          "apple": 6,
-          "shazam": 108,
-          "kworb": 11
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 2,
-        "rank_history": [
-          3,
-          3,
-          2,
-          2,
-          2,
-          2,
-          2,
-          3,
-          3,
-          3,
-          4,
-          7
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": -102,
-        "_synthetic": false
-      },
-      {
-        "rank": 29,
-        "song_id": "s21431",
-        "title": "Изневяра",
-        "artist": "Emanuela",
-        "blended_score": 0.676667,
-        "source_ranks": {
-          "apple": 13,
-          "shazam": 180,
-          "kworb": 10
-        },
-        "movement": -3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 8,
-        "peak_rank": 2,
-        "rank_history": [
-          5,
-          4,
-          5,
-          5,
-          4,
-          3,
-          5,
-          7,
-          8,
-          13,
-          26,
-          29
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -7.0,
-        "apple_shazam_gap": -167,
         "_synthetic": false
       }
     ],
@@ -2565,19 +2355,18 @@
         "song_id": "s13159",
         "title": "Voayor",
         "artist": "Diona & Silver",
-        "blended_score": 0.476667,
+        "blended_score": 0.473333,
         "source_ranks": {
           "apple": 7,
-          "shazam": 35,
+          "shazam": 34,
           "kworb": null
         },
-        "movement": -1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 11,
         "peak_rank": 5,
         "rank_history": [
-          11,
           9,
           12,
           10,
@@ -2588,6 +2377,7 @@
           10,
           9,
           10,
+          11,
           11
         ],
         "source_overlap": 2,
@@ -2595,8 +2385,47 @@
           "apple",
           "shazam"
         ],
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -27,
+        "_synthetic": false
+      },
+      {
+        "rank": 12,
+        "song_id": "s1964",
+        "title": "Кеш, кеш",
+        "artist": "Selina",
+        "blended_score": 0.49,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": null,
+          "kworb": 27
+        },
+        "movement": 4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 11,
+        "peak_rank": 6,
+        "rank_history": [
+          21,
+          18,
+          19,
+          18,
+          24,
+          27,
+          14,
+          13,
+          11,
+          14,
+          16,
+          12
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
         "rise_velocity": -0.333,
-        "apple_shazam_gap": -28,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
@@ -2604,9 +2433,9 @@
         "song_id": "s10",
         "title": "Beni Al (Ta Ki Seni Görene Kadar) [Afro House Remix]",
         "artist": "Ankara Echoes",
-        "blended_score": 0.526667,
+        "blended_score": 0.516667,
         "source_ranks": {
-          "apple": 50,
+          "apple": 47,
           "shazam": 7,
           "kworb": null
         },
@@ -2616,7 +2445,6 @@
         "weeks_on_chart": 11,
         "peak_rank": 2,
         "rank_history": [
-          12,
           15,
           13,
           15,
@@ -2626,6 +2454,7 @@
           18,
           12,
           14,
+          13,
           13,
           13
         ],
@@ -2634,67 +2463,27 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": 43,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 40,
         "_synthetic": false
       },
       {
-        "rank": 16,
-        "song_id": "s1964",
-        "title": "Кеш, кеш",
-        "artist": "Selina",
-        "blended_score": 0.55,
-        "source_ranks": {
-          "apple": 17,
-          "shazam": null,
-          "kworb": 47
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 11,
-        "peak_rank": 6,
-        "rank_history": [
-          16,
-          21,
-          18,
-          19,
-          18,
-          24,
-          27,
-          14,
-          13,
-          11,
-          14,
-          16
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 19,
+        "rank": 17,
         "song_id": "s16",
         "title": "Movin' To The Sun",
         "artist": "HUGEL, Imael Angel & Ultra Naté",
-        "blended_score": 0.563333,
+        "blended_score": 0.59,
         "source_ranks": {
-          "apple": 54,
+          "apple": 62,
           "shazam": 14,
           "kworb": null
         },
-        "movement": -2,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 11,
         "peak_rank": 3,
         "rank_history": [
-          15,
           16,
           17,
           17,
@@ -2705,35 +2494,35 @@
           15,
           18,
           17,
-          19
+          19,
+          17
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": 40,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": 48,
         "_synthetic": false
       },
       {
-        "rank": 23,
+        "rank": 20,
         "song_id": "s1970",
         "title": "Катинара",
         "artist": "SIMONA",
-        "blended_score": 0.613333,
+        "blended_score": 0.603333,
         "source_ranks": {
-          "apple": 55,
+          "apple": 50,
           "shazam": null,
-          "kworb": 28
+          "kworb": 30
         },
-        "movement": 1,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 11,
         "peak_rank": 5,
         "rank_history": [
-          24,
           22,
           23,
           21,
@@ -2744,35 +2533,35 @@
           20,
           19,
           24,
-          23
+          23,
+          20
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": -0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 25,
+        "rank": 22,
         "song_id": "s1959",
         "title": "Забранените игри",
         "artist": "Kiara",
-        "blended_score": 0.633333,
+        "blended_score": 0.62,
         "source_ranks": {
-          "apple": 60,
+          "apple": 56,
           "shazam": null,
           "kworb": 29
         },
-        "movement": -5,
+        "movement": 3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 11,
         "peak_rank": 1,
         "rank_history": [
-          17,
           17,
           22,
           23,
@@ -2783,45 +2572,46 @@
           18,
           20,
           20,
-          25
+          25,
+          22
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -2.333,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 26,
-        "song_id": "s1988",
-        "title": "Охрана",
-        "artist": "Lidia",
+        "song_id": "s1976",
+        "title": "И на всички като тебе",
+        "artist": "Desi Slava",
         "blended_score": 0.636667,
         "source_ranks": {
-          "apple": 63,
+          "apple": 25,
           "shazam": null,
-          "kworb": 27
+          "kworb": 65
         },
-        "movement": -1,
+        "movement": 24,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 11,
-        "peak_rank": 11,
+        "peak_rank": 10,
         "rank_history": [
-          25,
-          20,
-          26,
-          24,
-          22,
-          34,
-          35,
+          37,
+          30,
+          27,
           null,
-          22,
-          22,
-          25,
+          41,
+          39,
+          40,
+          null,
+          null,
+          null,
+          50,
           26
         ],
         "source_overlap": 2,
@@ -2829,28 +2619,27 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.333,
+        "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 33,
+        "rank": 29,
         "song_id": "s18",
         "title": "Jamaican (Bam Bam)",
         "artist": "HUGEL & SOLTO (FR)",
-        "blended_score": 0.686667,
+        "blended_score": 0.68,
         "source_ranks": {
-          "apple": 81,
-          "shazam": 24,
+          "apple": 80,
+          "shazam": 23,
           "kworb": null
         },
-        "movement": 9,
+        "movement": 4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 11,
         "peak_rank": 7,
         "rank_history": [
-          null,
           null,
           27,
           null,
@@ -2861,14 +2650,15 @@
           24,
           46,
           42,
-          33
+          33,
+          29
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": -3.0,
+        "rise_velocity": 5.667,
         "apple_shazam_gap": 57,
         "_synthetic": false
       }
@@ -2877,7 +2667,7 @@
       {
         "artist": "Selina",
         "song_count": 3,
-        "best_rank": 7
+        "best_rank": 10
       },
       {
         "artist": "KSIOR & SISS",
@@ -2887,7 +2677,7 @@
       {
         "artist": "KSIOR",
         "song_count": 2,
-        "best_rank": 32
+        "best_rank": 31
       },
       {
         "artist": "VAYA",
@@ -2900,7 +2690,7 @@
         "best_rank": 2
       },
       {
-        "artist": "Preslava",
+        "artist": "Mirela",
         "song_count": 1,
         "best_rank": 3
       }
@@ -2974,7 +2764,7 @@
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
           "rank": 1
         }
       ],
@@ -2989,12 +2779,12 @@
       "latest_rank": 2,
       "rank_history": [
         2,
-        2,
         3,
         3,
         5,
         5,
         4,
+        2,
         2,
         2,
         2,
@@ -3035,8 +2825,36 @@
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
           "rank": 2
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s35403",
+      "title": "Лакома",
+      "artist": "Mirela",
+      "weeks_on_chart": 2,
+      "peak_rank": 3,
+      "latest_rank": 3,
+      "rank_history": [
+        15,
+        8,
+        3
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 3
         }
       ],
       "_synthetic": false
@@ -3047,9 +2865,8 @@
       "artist": "Preslava",
       "weeks_on_chart": 4,
       "peak_rank": 3,
-      "latest_rank": 3,
+      "latest_rank": 4,
       "rank_history": [
-        4,
         5,
         4,
         4,
@@ -3060,7 +2877,8 @@
         5,
         5,
         5,
-        3
+        3,
+        4
       ],
       "appearances": [
         {
@@ -3096,9 +2914,8 @@
       "artist": "Icegergert & A-THIS 52",
       "weeks_on_chart": 3,
       "peak_rank": 3,
-      "latest_rank": 4,
+      "latest_rank": 5,
       "rank_history": [
-        18,
         12,
         9,
         8,
@@ -3109,7 +2926,8 @@
         4,
         4,
         3,
-        4
+        4,
+        5
       ],
       "appearances": [
         {
@@ -3139,9 +2957,8 @@
       "artist": "Ayshenur & Monkey",
       "weeks_on_chart": 8,
       "peak_rank": 4,
-      "latest_rank": 5,
+      "latest_rank": 6,
       "rank_history": [
-        7,
         7,
         7,
         6,
@@ -3152,7 +2969,8 @@
         6,
         6,
         6,
-        5
+        5,
+        6
       ],
       "appearances": [
         {
@@ -3216,12 +3034,12 @@
       "rank_history": [
         6,
         6,
-        6,
         7,
         7,
         8,
         7,
         6,
+        null,
         null,
         null,
         null,
@@ -3255,12 +3073,13 @@
       "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
       "weeks_on_chart": 2,
       "peak_rank": 6,
-      "latest_rank": 6,
+      "latest_rank": 7,
       "rank_history": [
         7,
         7,
         7,
-        6
+        6,
+        7
       ],
       "appearances": [
         {
@@ -3279,75 +3098,16 @@
       "_synthetic": false
     },
     {
-      "song_id": "s24928",
-      "title": "Мацурана",
-      "artist": "Selina",
-      "weeks_on_chart": 6,
-      "peak_rank": 2,
-      "latest_rank": 7,
-      "rank_history": [
-        3,
-        3,
-        2,
-        2,
-        2,
-        2,
-        2,
-        3,
-        3,
-        3,
-        4,
-        7
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-22",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-01",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 7
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s35403",
-      "title": "Лакома",
-      "artist": "Mirela",
+      "song_id": "s35064",
+      "title": "Резил",
+      "artist": "Selina & Gabriella",
       "weeks_on_chart": 2,
       "peak_rank": 8,
       "latest_rank": 8,
       "rank_history": [
-        15,
+        12,
+        12,
+        10,
         8
       ],
       "appearances": [
@@ -3355,12 +3115,12 @@
           "year": 2026,
           "week": 49,
           "chart_date": "2026-12-06",
-          "rank": 15
+          "rank": 12
         },
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
           "rank": 8
         }
       ],
@@ -3374,7 +3134,6 @@
       "peak_rank": 5,
       "latest_rank": 9,
       "rank_history": [
-        39,
         null,
         20,
         16,
@@ -3385,6 +3144,7 @@
         9,
         8,
         8,
+        9,
         9
       ],
       "appearances": [
@@ -3427,36 +3187,69 @@
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
           "rank": 9
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s35064",
-      "title": "Резил",
-      "artist": "Selina & Gabriella",
-      "weeks_on_chart": 2,
-      "peak_rank": 10,
+      "song_id": "s24928",
+      "title": "Мацурана",
+      "artist": "Selina",
+      "weeks_on_chart": 6,
+      "peak_rank": 2,
       "latest_rank": 10,
       "rank_history": [
-        12,
-        12,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        7,
         10
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-22",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 2
+        },
+        {
+          "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 12
+          "chart_date": "2026-12-01",
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 50,
           "chart_date": "2026-12-07",
-          "rank": 10
+          "rank": 7
         }
       ],
       "_synthetic": false
@@ -3469,7 +3262,6 @@
       "peak_rank": 5,
       "latest_rank": 11,
       "rank_history": [
-        11,
         9,
         12,
         10,
@@ -3480,6 +3272,7 @@
         10,
         9,
         10,
+        11,
         11
       ],
       "appearances": [
@@ -3546,37 +3339,98 @@
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
           "rank": 11
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s34468",
-      "title": "ЗВЪНЯ",
-      "artist": "KSIOR & SISS",
-      "weeks_on_chart": 2,
-      "peak_rank": 10,
+      "song_id": "s1964",
+      "title": "Кеш, кеш",
+      "artist": "Selina",
+      "weeks_on_chart": 11,
+      "peak_rank": 6,
       "latest_rank": 12,
       "rank_history": [
-        24,
+        21,
+        18,
         19,
-        10,
+        18,
+        24,
+        27,
+        14,
+        13,
         11,
+        14,
+        16,
         12
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-09",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-21",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-03",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
           "rank": 10
         },
         {
           "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-17",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-24",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 11
+        },
+        {
+          "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
           "rank": 12
         }
       ],
@@ -3590,7 +3444,6 @@
       "peak_rank": 2,
       "latest_rank": 13,
       "rank_history": [
-        12,
         15,
         13,
         15,
@@ -3600,6 +3453,7 @@
         18,
         12,
         14,
+        13,
         13,
         13
       ],
@@ -3667,40 +3521,8 @@
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
           "rank": 13
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s21245",
-      "title": "Last Christmas (Single Version)",
-      "artist": "Wham!",
-      "weeks_on_chart": 2,
-      "peak_rank": 11,
-      "latest_rank": 14,
-      "rank_history": [
-        12,
-        11,
-        22,
-        26,
-        null,
-        null,
-        14
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-01",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 14
         }
       ],
       "_synthetic": false
@@ -3737,123 +3559,177 @@
       "_synthetic": false
     },
     {
-      "song_id": "s24915",
-      "title": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey",
+      "song_id": "s34468",
+      "title": "ЗВЪНЯ",
+      "artist": "KSIOR & SISS",
       "weeks_on_chart": 2,
-      "peak_rank": 8,
-      "latest_rank": 15,
+      "peak_rank": 10,
+      "latest_rank": 14,
       "rank_history": [
-        9,
-        8,
-        null,
-        null,
-        null,
-        37,
-        15
+        24,
+        19,
+        10,
+        11,
+        12,
+        14
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-01",
-          "rank": 8
+          "chart_date": "2026-12-05",
+          "rank": 10
         },
         {
           "year": 2026,
           "week": 50,
           "chart_date": "2026-12-07",
+          "rank": 12
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s22895",
+      "title": "BEGESTAN",
+      "artist": "Bandata Na Ruba & MOMO RECORDS",
+      "weeks_on_chart": 7,
+      "peak_rank": 11,
+      "latest_rank": 15,
+      "rank_history": [
+        23,
+        25,
+        28,
+        24,
+        25,
+        29,
+        34,
+        33,
+        48,
+        34,
+        27,
+        15
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-04",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-19",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-23",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-11-30",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
           "rank": 15
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s1964",
-      "title": "Кеш, кеш",
-      "artist": "Selina",
-      "weeks_on_chart": 11,
-      "peak_rank": 6,
+      "song_id": "s19278",
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "weeks_on_chart": 9,
+      "peak_rank": 1,
       "latest_rank": 16,
       "rank_history": [
-        16,
-        21,
-        18,
+        8,
+        8,
+        14,
+        17,
         19,
-        18,
-        24,
-        27,
+        23,
+        12,
         14,
-        13,
-        11,
-        14,
+        17,
+        21,
+        21,
         16
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-09",
-          "rank": 7
-        },
-        {
-          "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 9
+          "chart_date": "2026-10-18",
+          "rank": 8
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 9
+          "chart_date": "2026-10-25",
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 12
+          "chart_date": "2026-10-28",
+          "rank": 3
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-03",
-          "rank": 14
+          "chart_date": "2026-11-08",
+          "rank": 1
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 10
+          "chart_date": "2026-11-09",
+          "rank": 1
         },
         {
           "year": 2026,
           "week": 47,
           "chart_date": "2026-11-17",
-          "rank": 11
+          "rank": 5
         },
         {
           "year": 2026,
           "week": 48,
-          "chart_date": "2026-11-24",
-          "rank": 13
+          "chart_date": "2026-11-27",
+          "rank": 8
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 11
+          "chart_date": "2026-12-03",
+          "rank": 12
         },
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
           "rank": 16
         }
       ],
@@ -3868,6 +3744,7 @@
       "latest_rank": 16,
       "rank_history": [
         16,
+        null,
         null
       ],
       "appearances": [
@@ -3881,152 +3758,13 @@
       "_synthetic": false
     },
     {
-      "song_id": "s25247",
-      "title": "Jingle Bell Rock",
-      "artist": "Bobby Helms",
-      "weeks_on_chart": 2,
-      "peak_rank": 13,
-      "latest_rank": 17,
-      "rank_history": [
-        13,
-        14,
-        28,
-        null,
-        null,
-        null,
-        17
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 17
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s2182",
-      "title": "Papi",
-      "artist": "KSIOR",
-      "weeks_on_chart": 2,
-      "peak_rank": 18,
-      "latest_rank": 18,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 18
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s25025",
-      "title": "Underneath the Tree",
-      "artist": "Kelly Clarkson",
-      "weeks_on_chart": 1,
-      "peak_rank": 18,
-      "latest_rank": 18,
-      "rank_history": [
-        26,
-        18,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-01",
-          "rank": 18
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s31770",
-      "title": "Марш",
-      "artist": "Alisia & Emanuela",
-      "weeks_on_chart": 3,
-      "peak_rank": 9,
-      "latest_rank": 18,
-      "rank_history": [
-        13,
-        11,
-        11,
-        9,
-        12,
-        14,
-        13,
-        11,
-        17,
-        15,
-        18,
-        18
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-03",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 18
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s16",
       "title": "Movin' To The Sun",
       "artist": "HUGEL, Imael Angel & Ultra Naté",
       "weeks_on_chart": 11,
       "peak_rank": 3,
-      "latest_rank": 19,
+      "latest_rank": 17,
       "rank_history": [
-        15,
         16,
         17,
         17,
@@ -4037,7 +3775,8 @@
         15,
         18,
         17,
-        19
+        19,
+        17
       ],
       "appearances": [
         {
@@ -4103,156 +3842,19 @@
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 19
+          "chart_date": "2026-12-08",
+          "rank": 17
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s35322",
-      "title": "VOGUE (feat. FKA twigs & Tame Impala)",
-      "artist": "Don Toliver",
+      "song_id": "s2182",
+      "title": "Papi",
+      "artist": "KSIOR",
       "weeks_on_chart": 2,
-      "peak_rank": 9,
-      "latest_rank": 20,
-      "rank_history": [
-        9,
-        20
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 20
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s19278",
-      "title": "Housewife",
-      "artist": "Tate McRae",
-      "weeks_on_chart": 9,
-      "peak_rank": 1,
-      "latest_rank": 21,
-      "rank_history": [
-        9,
-        8,
-        8,
-        14,
-        17,
-        19,
-        23,
-        12,
-        14,
-        17,
-        21,
-        21
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-17",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-27",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-03",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 21
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s17109",
-      "title": "HELICOPTER",
-      "artist": "A$AP Rocky",
-      "weeks_on_chart": 1,
-      "peak_rank": 22,
-      "latest_rank": 22,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 22
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s2001",
-      "title": "Рана",
-      "artist": "Medi",
-      "weeks_on_chart": 1,
-      "peak_rank": 22,
-      "latest_rank": 22,
+      "peak_rank": 18,
+      "latest_rank": 18,
       "rank_history": [
         null,
         null,
@@ -4272,7 +3874,83 @@
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-07",
-          "rank": 22
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 18
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s25025",
+      "title": "Underneath the Tree",
+      "artist": "Kelly Clarkson",
+      "weeks_on_chart": 1,
+      "peak_rank": 18,
+      "latest_rank": 18,
+      "rank_history": [
+        26,
+        18,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-01",
+          "rank": 18
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s31770",
+      "title": "Марш",
+      "artist": "Alisia & Emanuela",
+      "weeks_on_chart": 3,
+      "peak_rank": 9,
+      "latest_rank": 18,
+      "rank_history": [
+        11,
+        11,
+        9,
+        12,
+        14,
+        13,
+        11,
+        17,
+        15,
+        18,
+        18,
+        18
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-28",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-03",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 18
         }
       ],
       "_synthetic": false
@@ -4283,9 +3961,8 @@
       "artist": "KAROL G, Judeline & rusowsky",
       "weeks_on_chart": 8,
       "peak_rank": 13,
-      "latest_rank": 22,
+      "latest_rank": 19,
       "rank_history": [
-        33,
         35,
         35,
         34,
@@ -4296,7 +3973,8 @@
         23,
         21,
         22,
-        22
+        22,
+        19
       ],
       "appearances": [
         {
@@ -4344,8 +4022,8 @@
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 22
+          "chart_date": "2026-12-08",
+          "rank": 19
         }
       ],
       "_synthetic": false
@@ -4356,9 +4034,8 @@
       "artist": "SIMONA",
       "weeks_on_chart": 11,
       "peak_rank": 5,
-      "latest_rank": 23,
+      "latest_rank": 20,
       "rank_history": [
-        24,
         22,
         23,
         21,
@@ -4369,7 +4046,8 @@
         20,
         19,
         24,
-        23
+        23,
+        20
       ],
       "appearances": [
         {
@@ -4435,8 +4113,194 @@
         {
           "year": 2026,
           "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 20
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s24915",
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "weeks_on_chart": 2,
+      "peak_rank": 8,
+      "latest_rank": 21,
+      "rank_history": [
+        9,
+        8,
+        null,
+        null,
+        null,
+        37,
+        15,
+        21
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-01",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 50,
           "chart_date": "2026-12-07",
-          "rank": 23
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s17109",
+      "title": "HELICOPTER",
+      "artist": "A$AP Rocky",
+      "weeks_on_chart": 1,
+      "peak_rank": 22,
+      "latest_rank": 22,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1959",
+      "title": "Забранените игри",
+      "artist": "Kiara",
+      "weeks_on_chart": 11,
+      "peak_rank": 1,
+      "latest_rank": 22,
+      "rank_history": [
+        17,
+        22,
+        23,
+        19,
+        22,
+        19,
+        20,
+        18,
+        20,
+        20,
+        25,
+        22
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-28",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-05",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-18",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-24",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2001",
+      "title": "Рана",
+      "artist": "Medi",
+      "weeks_on_chart": 1,
+      "peak_rank": 22,
+      "latest_rank": 22,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 22
         }
       ],
       "_synthetic": false
@@ -4504,12 +4368,12 @@
       "peak_rank": 8,
       "latest_rank": 23,
       "rank_history": [
-        8,
         13,
         14,
         11,
         15,
         23,
+        null,
         null,
         null,
         null,
@@ -4540,6 +4404,34 @@
       "_synthetic": false
     },
     {
+      "song_id": "s35322",
+      "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+      "artist": "Don Toliver",
+      "weeks_on_chart": 2,
+      "peak_rank": 9,
+      "latest_rank": 23,
+      "rank_history": [
+        9,
+        20,
+        23
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-07",
+          "rank": 20
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s35323",
       "title": "CENTERSTAGE",
       "artist": "Don Toliver",
@@ -4548,6 +4440,7 @@
       "latest_rank": 23,
       "rank_history": [
         23,
+        null,
         null
       ],
       "appearances": [
@@ -4629,24 +4522,24 @@
       "_synthetic": false
     },
     {
-      "song_id": "s20533",
-      "title": "Сама ще си говориш (Remake 2026)",
-      "artist": "Djordan",
+      "song_id": "s21431",
+      "title": "Изневяра",
+      "artist": "Emanuela",
       "weeks_on_chart": 8,
-      "peak_rank": 1,
+      "peak_rank": 2,
       "latest_rank": 24,
       "rank_history": [
-        10,
-        10,
-        10,
-        12,
-        9,
-        15,
-        16,
-        15,
-        11,
-        16,
-        19,
+        4,
+        5,
+        5,
+        4,
+        3,
+        5,
+        7,
+        8,
+        13,
+        26,
+        29,
         24
       ],
       "appearances": [
@@ -4654,48 +4547,48 @@
           "year": 2026,
           "week": 43,
           "chart_date": "2026-10-25",
-          "rank": 1
+          "rank": 13
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-26",
+          "chart_date": "2026-11-01",
           "rank": 2
         },
         {
           "year": 2026,
           "week": 45,
           "chart_date": "2026-11-06",
-          "rank": 3
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-10",
-          "rank": 5
+          "chart_date": "2026-11-15",
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 47,
-          "chart_date": "2026-11-21",
-          "rank": 10
+          "chart_date": "2026-11-16",
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 48,
           "chart_date": "2026-11-29",
-          "rank": 9
+          "rank": 4
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 11
+          "chart_date": "2026-11-30",
+          "rank": 3
         },
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
           "rank": 24
         }
       ],
@@ -4739,97 +4632,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1959",
-      "title": "Забранените игри",
-      "artist": "Kiara",
-      "weeks_on_chart": 11,
-      "peak_rank": 1,
-      "latest_rank": 25,
-      "rank_history": [
-        17,
-        17,
-        22,
-        23,
-        19,
-        22,
-        19,
-        20,
-        18,
-        20,
-        20,
-        25
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 7
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 7
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-18",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-24",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 25
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s1961",
       "title": "Прахосмукачка",
       "artist": "SIMONA",
@@ -4838,7 +4640,6 @@
       "latest_rank": 25,
       "rank_history": [
         28,
-        28,
         36,
         20,
         20,
@@ -4846,6 +4647,7 @@
         22,
         19,
         25,
+        null,
         null,
         null,
         null
@@ -4915,6 +4717,39 @@
       "_synthetic": false
     },
     {
+      "song_id": "s21245",
+      "title": "Last Christmas (Single Version)",
+      "artist": "Wham!",
+      "weeks_on_chart": 2,
+      "peak_rank": 11,
+      "latest_rank": 25,
+      "rank_history": [
+        12,
+        11,
+        22,
+        26,
+        null,
+        null,
+        14,
+        25
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-01",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-07",
+          "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s25227",
       "title": "It's Beginning to Look a Lot like Christmas",
       "artist": "Michael Bublé",
@@ -4924,6 +4759,7 @@
       "rank_history": [
         28,
         25,
+        null,
         null,
         null,
         null,
@@ -4941,91 +4777,91 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1988",
-      "title": "Охрана",
-      "artist": "Lidia",
+      "song_id": "s1976",
+      "title": "И на всички като тебе",
+      "artist": "Desi Slava",
       "weeks_on_chart": 11,
-      "peak_rank": 11,
+      "peak_rank": 10,
       "latest_rank": 26,
       "rank_history": [
-        25,
-        20,
-        26,
-        24,
-        22,
-        34,
-        35,
+        37,
+        30,
+        27,
         null,
-        22,
-        22,
-        25,
+        41,
+        39,
+        40,
+        null,
+        null,
+        null,
+        50,
         26
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 11
+          "chart_date": "2026-10-01",
+          "rank": 10
         },
         {
           "year": 2026,
           "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 12
+          "chart_date": "2026-10-06",
+          "rank": 21
         },
         {
           "year": 2026,
           "week": 42,
-          "chart_date": "2026-10-16",
-          "rank": 14
+          "chart_date": "2026-10-14",
+          "rank": 21
         },
         {
           "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-20",
+          "chart_date": "2026-10-22",
           "rank": 19
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 17
+          "chart_date": "2026-10-31",
+          "rank": 32
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 17
+          "chart_date": "2026-11-05",
+          "rank": 31
         },
         {
           "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 22
+          "chart_date": "2026-11-09",
+          "rank": 30
         },
         {
           "year": 2026,
           "week": 47,
-          "chart_date": "2026-11-17",
-          "rank": 19
+          "chart_date": "2026-11-18",
+          "rank": 24
         },
         {
           "year": 2026,
           "week": 48,
-          "chart_date": "2026-11-26",
-          "rank": 20
+          "chart_date": "2026-11-28",
+          "rank": 27
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 22
+          "chart_date": "2026-12-01",
+          "rank": 39
         },
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
           "rank": 26
         }
       ],
@@ -5039,8 +4875,8 @@
       "peak_rank": 9,
       "latest_rank": 26,
       "rank_history": [
-        22,
         26,
+        null,
         null,
         null,
         null,
@@ -5106,6 +4942,27 @@
           "week": 48,
           "chart_date": "2026-11-25",
           "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s12358",
+      "title": "Snowman",
+      "artist": "Sia",
+      "weeks_on_chart": 1,
+      "peak_rank": 27,
+      "latest_rank": 27,
+      "rank_history": [
+        34,
+        27
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 27
         }
       ],
       "_synthetic": false
@@ -5186,7 +5043,7 @@
       "latest_rank": 27,
       "rank_history": [
         27,
-        27,
+        null,
         null,
         null,
         null,
@@ -5233,73 +5090,6 @@
           "year": 2026,
           "week": 48,
           "chart_date": "2026-11-26",
-          "rank": 27
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s22895",
-      "title": "BEGESTAN",
-      "artist": "Bandata Na Ruba & MOMO RECORDS",
-      "weeks_on_chart": 7,
-      "peak_rank": 11,
-      "latest_rank": 27,
-      "rank_history": [
-        20,
-        23,
-        25,
-        28,
-        24,
-        25,
-        29,
-        34,
-        33,
-        48,
-        34,
-        27
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-04",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-19",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-23",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
           "rank": 27
         }
       ],
@@ -5399,7 +5189,6 @@
       "peak_rank": 24,
       "latest_rank": 28,
       "rank_history": [
-        29,
         30,
         28,
         30,
@@ -5410,6 +5199,7 @@
         30,
         26,
         27,
+        28,
         28
       ],
       "appearances": [
@@ -5446,7 +5236,7 @@
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
           "rank": 28
         }
       ],
@@ -5517,9 +5307,9 @@
         null,
         null,
         null,
-        null,
         30,
         28,
+        null,
         null
       ],
       "appearances": [
@@ -5569,328 +5359,13 @@
       "_synthetic": false
     },
     {
-      "song_id": "s21431",
-      "title": "Изневяра",
-      "artist": "Emanuela",
-      "weeks_on_chart": 8,
-      "peak_rank": 2,
-      "latest_rank": 29,
-      "rank_history": [
-        5,
-        4,
-        5,
-        5,
-        4,
-        3,
-        5,
-        7,
-        8,
-        13,
-        26,
-        29
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-06",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-16",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 29
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s32230",
-      "title": "Burn This Shit Down (from GTAVI: The Album)",
-      "artist": "Travis Scott",
-      "weeks_on_chart": 2,
-      "peak_rank": 26,
-      "latest_rank": 29,
-      "rank_history": [
-        29,
-        null,
-        26,
-        null,
-        null,
-        36,
-        29,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 26
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-03",
-          "rank": 29
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s19729",
-      "title": "Kraljica ledena",
-      "artist": "Radmilo",
-      "weeks_on_chart": 7,
-      "peak_rank": 23,
-      "latest_rank": 30,
-      "rank_history": [
-        30,
-        31,
-        29,
-        31,
-        27,
-        31,
-        32,
-        33,
-        31,
-        28,
-        29,
-        30
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-20",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 30
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s23205",
-      "title": "Мръсотия",
-      "artist": "VANE$$A",
-      "weeks_on_chart": 1,
-      "peak_rank": 31,
-      "latest_rank": 31,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-13",
-          "rank": 31
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s35417",
-      "title": "Резил (w/ Gabriella )",
-      "artist": "Selina",
-      "weeks_on_chart": 2,
-      "peak_rank": 31,
-      "latest_rank": 31,
-      "rank_history": [
-        42,
-        33,
-        31
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 31
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s21430",
-      "title": "Добро не ти желая",
-      "artist": "Medi",
-      "weeks_on_chart": 4,
-      "peak_rank": 10,
-      "latest_rank": 32,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-04",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-10",
-          "rank": 20
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s34805",
-      "title": "ЗВЪНЯ (w/ SISS )",
-      "artist": "KSIOR",
-      "weeks_on_chart": 2,
-      "peak_rank": 29,
-      "latest_rank": 32,
-      "rank_history": [
-        30,
-        29,
-        29,
-        30,
-        32
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 32
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s18",
       "title": "Jamaican (Bam Bam)",
       "artist": "HUGEL & SOLTO (FR)",
       "weeks_on_chart": 11,
       "peak_rank": 7,
-      "latest_rank": 33,
+      "latest_rank": 29,
       "rank_history": [
-        null,
         null,
         27,
         null,
@@ -5901,7 +5376,8 @@
         24,
         46,
         42,
-        33
+        33,
+        29
       ],
       "appearances": [
         {
@@ -5967,27 +5443,27 @@
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 33
+          "chart_date": "2026-12-08",
+          "rank": 29
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s2203",
-      "title": "Kasay",
-      "artist": "Emanuela",
-      "weeks_on_chart": 4,
-      "peak_rank": 22,
-      "latest_rank": 33,
+      "song_id": "s32230",
+      "title": "Burn This Shit Down (from GTAVI: The Album)",
+      "artist": "Travis Scott",
+      "weeks_on_chart": 2,
+      "peak_rank": 26,
+      "latest_rank": 29,
       "rank_history": [
+        29,
+        null,
+        26,
         null,
         null,
-        33,
-        null,
-        null,
-        null,
-        null,
+        36,
+        29,
         null,
         null,
         null,
@@ -5997,198 +5473,99 @@
       "appearances": [
         {
           "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-28",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-03",
+          "rank": 29
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s19729",
+      "title": "Kraljica ledena",
+      "artist": "Radmilo",
+      "weeks_on_chart": 7,
+      "peak_rank": 23,
+      "latest_rank": 30,
+      "rank_history": [
+        31,
+        29,
+        31,
+        27,
+        31,
+        32,
+        33,
+        31,
+        28,
+        29,
+        30,
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 35
+        },
+        {
+          "year": 2026,
           "week": 45,
           "chart_date": "2026-11-08",
-          "rank": 47
+          "rank": 23
         },
         {
           "year": 2026,
           "week": 46,
           "chart_date": "2026-11-09",
-          "rank": 22
+          "rank": 24
         },
         {
           "year": 2026,
           "week": 47,
-          "chart_date": "2026-11-19",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-27",
-          "rank": 33
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s12358",
-      "title": "Snowman",
-      "artist": "Sia",
-      "weeks_on_chart": 1,
-      "peak_rank": 34,
-      "latest_rank": 34,
-      "rank_history": [
-        34
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 34
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s1979",
-      "title": "Играчка",
-      "artist": "DJORDAN & Emanuela",
-      "weeks_on_chart": 10,
-      "peak_rank": 10,
-      "latest_rank": 34,
-      "rank_history": [
-        21,
-        19,
-        19,
-        18,
-        21,
-        29,
-        43,
-        31,
-        34,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-06",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-19",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 29
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s25780",
-      "title": "BAD TIMES (Long Version)",
-      "artist": "Imael Angel & Cali Bee",
-      "weeks_on_chart": 4,
-      "peak_rank": 27,
-      "latest_rank": 34,
-      "rank_history": [
-        31,
-        32,
-        32,
-        33,
-        30,
-        33,
-        34,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-11",
-          "rank": 29
+          "chart_date": "2026-11-20",
+          "rank": 25
         },
         {
           "year": 2026,
           "week": 48,
           "chart_date": "2026-11-29",
-          "rank": 30
+          "rank": 27
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 33
+          "chart_date": "2026-12-05",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 30
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s26468",
-      "title": "Крушката",
-      "artist": "Galin",
-      "weeks_on_chart": 4,
-      "peak_rank": 6,
-      "latest_rank": 34,
+      "song_id": "s23205",
+      "title": "Мръсотия",
+      "artist": "VANE$$A",
+      "weeks_on_chart": 1,
+      "peak_rank": 31,
+      "latest_rank": 31,
       "rank_history": [
-        26,
-        25,
-        16,
-        22,
-        34,
+        null,
+        null,
+        null,
+        null,
+        null,
         null,
         null,
         null,
@@ -6200,27 +5577,40 @@
       "appearances": [
         {
           "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 8
-        },
-        {
-          "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 6
+          "chart_date": "2026-11-13",
+          "rank": 31
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s34805",
+      "title": "ЗВЪНЯ (w/ SISS )",
+      "artist": "KSIOR",
+      "weeks_on_chart": 2,
+      "peak_rank": 29,
+      "latest_rank": 31,
+      "rank_history": [
+        30,
+        29,
+        29,
+        30,
+        32,
+        31
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 29
         },
         {
           "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-22",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-27",
-          "rank": 16
+          "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 31
         }
       ],
       "_synthetic": false
@@ -6231,9 +5621,8 @@
       "artist": "Diona",
       "weeks_on_chart": 11,
       "peak_rank": 21,
-      "latest_rank": 35,
+      "latest_rank": 32,
       "rank_history": [
-        34,
         34,
         31,
         32,
@@ -6244,7 +5633,8 @@
         32,
         31,
         31,
-        35
+        35,
+        32
       ],
       "appearances": [
         {
@@ -6310,19 +5700,19 @@
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 35
+          "chart_date": "2026-12-08",
+          "rank": 32
         }
       ],
       "_synthetic": false
     },
     {
-      "song_id": "s1968",
-      "title": "Върколакът",
-      "artist": "Galin, Dessita & Mirela",
-      "weeks_on_chart": 1,
-      "peak_rank": 36,
-      "latest_rank": 36,
+      "song_id": "s21430",
+      "title": "Добро не ти желая",
+      "artist": "Medi",
+      "weeks_on_chart": 4,
+      "peak_rank": 10,
+      "latest_rank": 32,
       "rank_history": [
         null,
         null,
@@ -6340,9 +5730,167 @@
       "appearances": [
         {
           "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-04",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 20
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1988",
+      "title": "Охрана",
+      "artist": "Lidia",
+      "weeks_on_chart": 11,
+      "peak_rank": 11,
+      "latest_rank": 33,
+      "rank_history": [
+        20,
+        26,
+        24,
+        22,
+        34,
+        35,
+        null,
+        22,
+        22,
+        25,
+        26,
+        33
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-05",
+          "rank": 12
+        },
+        {
+          "year": 2026,
           "week": 42,
           "chart_date": "2026-10-16",
-          "rank": 36
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-17",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-26",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-07",
+          "rank": 26
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s2203",
+      "title": "Kasay",
+      "artist": "Emanuela",
+      "weeks_on_chart": 4,
+      "peak_rank": 22,
+      "latest_rank": 33,
+      "rank_history": [
+        null,
+        33,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-19",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-27",
+          "rank": 33
         }
       ],
       "_synthetic": false
@@ -6353,9 +5901,8 @@
       "artist": "PakelDj",
       "weeks_on_chart": 11,
       "peak_rank": 13,
-      "latest_rank": 36,
+      "latest_rank": 34,
       "rank_history": [
-        37,
         39,
         40,
         39,
@@ -6366,7 +5913,8 @@
         37,
         32,
         32,
-        36
+        36,
+        34
       ],
       "appearances": [
         {
@@ -6432,7 +5980,165 @@
         {
           "year": 2026,
           "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 34
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s25780",
+      "title": "BAD TIMES (Long Version)",
+      "artist": "Imael Angel & Cali Bee",
+      "weeks_on_chart": 4,
+      "peak_rank": 27,
+      "latest_rank": 34,
+      "rank_history": [
+        32,
+        32,
+        33,
+        30,
+        33,
+        34,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-05",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-11",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-11-30",
+          "rank": 33
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s26468",
+      "title": "Крушката",
+      "artist": "Galin",
+      "weeks_on_chart": 4,
+      "peak_rank": 6,
+      "latest_rank": 34,
+      "rank_history": [
+        25,
+        16,
+        22,
+        34,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-22",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-27",
+          "rank": 16
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s35417",
+      "title": "Резил (w/ Gabriella )",
+      "artist": "Selina",
+      "weeks_on_chart": 2,
+      "peak_rank": 31,
+      "latest_rank": 35,
+      "rank_history": [
+        42,
+        33,
+        31,
+        35
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 50,
           "chart_date": "2026-12-07",
+          "rank": 31
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1968",
+      "title": "Върколакът",
+      "artist": "Galin, Dessita & Mirela",
+      "weeks_on_chart": 1,
+      "peak_rank": 36,
+      "latest_rank": 36,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-16",
           "rank": 36
         }
       ],
@@ -6470,6 +6176,73 @@
       "_synthetic": false
     },
     {
+      "song_id": "s23815",
+      "title": "OTKRADNI ME (w/ SISS )",
+      "artist": "KSIOR",
+      "weeks_on_chart": 7,
+      "peak_rank": 21,
+      "latest_rank": 36,
+      "rank_history": [
+        38,
+        39,
+        36,
+        33,
+        35,
+        37,
+        38,
+        38,
+        36,
+        39,
+        38,
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-17",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-11-30",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 36
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s30768",
       "title": "Погледът ти в мен",
       "artist": "Miro & Elizabet",
@@ -6477,7 +6250,6 @@
       "peak_rank": 34,
       "latest_rank": 37,
       "rank_history": [
-        47,
         42,
         42,
         41,
@@ -6488,6 +6260,7 @@
         35,
         34,
         35,
+        37,
         37
       ],
       "appearances": [
@@ -6506,7 +6279,7 @@
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
           "rank": 37
         }
       ],
@@ -6643,6 +6416,79 @@
       "_synthetic": false
     },
     {
+      "song_id": "s20533",
+      "title": "Сама ще си говориш (Remake 2026)",
+      "artist": "Djordan",
+      "weeks_on_chart": 8,
+      "peak_rank": 1,
+      "latest_rank": 38,
+      "rank_history": [
+        10,
+        10,
+        12,
+        9,
+        15,
+        16,
+        15,
+        11,
+        16,
+        19,
+        24,
+        38
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-06",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-21",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-07",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s2075",
       "title": "Dobra",
       "artist": "MOMO RECORDS",
@@ -6698,73 +6544,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s23815",
-      "title": "OTKRADNI ME (w/ SISS )",
-      "artist": "KSIOR",
-      "weeks_on_chart": 7,
-      "peak_rank": 21,
-      "latest_rank": 38,
-      "rank_history": [
-        36,
-        38,
-        39,
-        36,
-        33,
-        35,
-        37,
-        38,
-        38,
-        36,
-        39,
-        38
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-17",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 38
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s30805",
       "title": "Bad Time",
       "artist": "Paramveer Singh katoch",
@@ -6791,73 +6570,6 @@
           "week": 48,
           "chart_date": "2026-11-24",
           "rank": 38
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s103",
-      "title": "Rise Slow",
-      "artist": "Kimo Sounds",
-      "weeks_on_chart": 7,
-      "peak_rank": 34,
-      "latest_rank": 39,
-      "rank_history": [
-        35,
-        36,
-        38,
-        37,
-        35,
-        40,
-        41,
-        41,
-        40,
-        35,
-        38,
-        39
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 49
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 43
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-17",
-          "rank": 34
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 39
         }
       ],
       "_synthetic": false
@@ -6912,6 +6624,35 @@
       "_synthetic": false
     },
     {
+      "song_id": "s34067",
+      "title": "Minutite broya",
+      "artist": "Yanitsa & Leo",
+      "weeks_on_chart": 2,
+      "peak_rank": 39,
+      "latest_rank": 39,
+      "rank_history": [
+        45,
+        41,
+        42,
+        39
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 39
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s161",
       "title": "Ain't In LA",
       "artist": "ADÉLA",
@@ -6937,97 +6678,6 @@
           "year": 2026,
           "week": 43,
           "chart_date": "2026-10-19",
-          "rank": 40
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s2145",
-      "title": "БОМ-БОК (w/ Tedi Aleksandrova )",
-      "artist": "Konstantin",
-      "weeks_on_chart": 11,
-      "peak_rank": 23,
-      "latest_rank": 40,
-      "rank_history": [
-        42,
-        40,
-        37,
-        38,
-        39,
-        38,
-        40,
-        44,
-        39,
-        38,
-        null,
-        40
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 34
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-04",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-12",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-20",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-24",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 38
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
           "rank": 40
         }
       ],
@@ -7077,6 +6727,7 @@
         28,
         25,
         40,
+        null,
         null
       ],
       "appearances": [
@@ -7090,43 +6741,152 @@
       "_synthetic": false
     },
     {
-      "song_id": "s32070",
-      "title": "Марш (w/ Emanuela )",
-      "artist": "Alisia",
-      "weeks_on_chart": 3,
-      "peak_rank": 31,
-      "latest_rank": 41,
+      "song_id": "s953",
+      "title": "DIGIDI DIGIDI",
+      "artist": "DJ.ILHAM & DJ MIRO",
+      "weeks_on_chart": 6,
+      "peak_rank": 24,
+      "latest_rank": 40,
       "rank_history": [
-        32,
-        33,
-        34,
-        35,
-        31,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        43,
+        41,
         37,
-        42,
-        37,
-        36,
-        33,
-        36,
-        41
+        43,
+        43,
+        40
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
           "rank": 31
         },
         {
           "year": 2026,
           "week": 49,
           "chart_date": "2026-12-05",
-          "rank": 33
+          "rank": 37
         },
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-07",
+          "chart_date": "2026-12-08",
+          "rank": 40
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1979",
+      "title": "Играчка",
+      "artist": "DJORDAN & Emanuela",
+      "weeks_on_chart": 11,
+      "peak_rank": 10,
+      "latest_rank": 41,
+      "rank_history": [
+        19,
+        19,
+        18,
+        21,
+        29,
+        43,
+        31,
+        34,
+        null,
+        null,
+        null,
+        41
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-21",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-06",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-19",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-28",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-11-30",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
           "rank": 41
         }
       ],
@@ -7262,29 +7022,34 @@
       "_synthetic": false
     },
     {
-      "song_id": "s34067",
-      "title": "Minutite broya",
-      "artist": "Yanitsa & Leo",
+      "song_id": "s25247",
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
       "weeks_on_chart": 2,
-      "peak_rank": 41,
+      "peak_rank": 13,
       "latest_rank": 42,
       "rank_history": [
-        45,
-        41,
+        13,
+        14,
+        28,
+        null,
+        null,
+        null,
+        17,
         42
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 41
+          "chart_date": "2026-11-30",
+          "rank": 13
         },
         {
           "year": 2026,
           "week": 50,
           "chart_date": "2026-12-07",
-          "rank": 42
+          "rank": 17
         }
       ],
       "_synthetic": false
@@ -7389,153 +7154,44 @@
       "_synthetic": false
     },
     {
-      "song_id": "s953",
-      "title": "DIGIDI DIGIDI",
-      "artist": "DJ.ILHAM & DJ MIRO",
-      "weeks_on_chart": 6,
-      "peak_rank": 24,
+      "song_id": "s32070",
+      "title": "Марш (w/ Emanuela )",
+      "artist": "Alisia",
+      "weeks_on_chart": 3,
+      "peak_rank": 31,
       "latest_rank": 43,
       "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        43,
-        41,
+        33,
+        34,
+        35,
+        31,
         37,
-        43,
+        42,
+        37,
+        36,
+        33,
+        36,
+        41,
         43
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
           "rank": 33
         },
         {
           "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 37
-        },
-        {
-          "year": 2026,
           "week": 50,
           "chart_date": "2026-12-07",
-          "rank": 43
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s1967",
-      "title": "Мамиш (feat. Azis)",
-      "artist": "Galin",
-      "weeks_on_chart": 11,
-      "peak_rank": 25,
-      "latest_rank": 44,
-      "rank_history": [
-        45,
-        49,
-        49,
-        42,
-        43,
-        46,
-        47,
-        50,
-        42,
-        39,
-        44,
-        44
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 30
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-09",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-17",
-          "rank": 38
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 44
+          "rank": 41
         }
       ],
       "_synthetic": false
@@ -7756,6 +7412,164 @@
       "_synthetic": false
     },
     {
+      "song_id": "s47",
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
+      "weeks_on_chart": 11,
+      "peak_rank": 1,
+      "latest_rank": 44,
+      "rank_history": [
+        14,
+        15,
+        25,
+        28,
+        null,
+        28,
+        25,
+        27,
+        27,
+        null,
+        45,
+        44
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-17",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-26",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-03",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 44
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s103",
+      "title": "Rise Slow",
+      "artist": "Kimo Sounds",
+      "weeks_on_chart": 7,
+      "peak_rank": 34,
+      "latest_rank": 45,
+      "rank_history": [
+        36,
+        38,
+        37,
+        35,
+        40,
+        41,
+        41,
+        40,
+        35,
+        38,
+        39,
+        45
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-17",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-07",
+          "rank": 39
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s16396",
       "title": "Запали (w/ Pashata , Anelia )",
       "artist": "Torino",
@@ -7936,6 +7750,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -7949,97 +7764,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s47",
-      "title": "Nicole Kidman",
-      "artist": "ADÉLA",
-      "weeks_on_chart": 11,
-      "peak_rank": 1,
-      "latest_rank": 45,
-      "rank_history": [
-        14,
-        14,
-        15,
-        25,
-        28,
-        null,
-        28,
-        25,
-        27,
-        27,
-        null,
-        45
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-17",
-          "rank": 7
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-26",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-03",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 45
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s122",
       "title": "Digidi Digidi",
       "artist": "DJ ILHAM",
@@ -8047,13 +7771,13 @@
       "peak_rank": 34,
       "latest_rank": 46,
       "rank_history": [
-        43,
         48,
         46,
         45,
         40,
         43,
         46,
+        null,
         null,
         null,
         null,
@@ -8174,97 +7898,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1969",
-      "title": "100 живота",
-      "artist": "Galena",
-      "weeks_on_chart": 11,
-      "peak_rank": 27,
-      "latest_rank": 46,
-      "rank_history": [
-        48,
-        47,
-        43,
-        48,
-        41,
-        44,
-        49,
-        46,
-        47,
-        40,
-        45,
-        46
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 40
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-16",
-          "rank": 44
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 38
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-17",
-          "rank": 43
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 40
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 46
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s1989",
       "title": "AJ",
       "artist": "Tedi Aleksandrova",
@@ -8272,7 +7905,6 @@
       "peak_rank": 12,
       "latest_rank": 46,
       "rank_history": [
-        19,
         18,
         21,
         13,
@@ -8283,6 +7915,7 @@
         16,
         24,
         46,
+        null,
         null
       ],
       "appearances": [
@@ -8510,6 +8143,128 @@
       "_synthetic": false
     },
     {
+      "song_id": "s31370",
+      "title": "Не виновен (w/ A-THIS 52 )",
+      "artist": "Icegergert",
+      "weeks_on_chart": 2,
+      "peak_rank": 43,
+      "latest_rank": 46,
+      "rank_history": [
+        45,
+        43,
+        44,
+        50,
+        49,
+        46
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 46
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1967",
+      "title": "Мамиш (feat. Azis)",
+      "artist": "Galin",
+      "weeks_on_chart": 11,
+      "peak_rank": 25,
+      "latest_rank": 47,
+      "rank_history": [
+        49,
+        49,
+        42,
+        43,
+        46,
+        47,
+        50,
+        42,
+        39,
+        44,
+        44,
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-09",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-28",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-17",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-28",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-07",
+          "rank": 44
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s19706",
       "title": "Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
       "artist": "Justice",
@@ -8517,9 +8272,9 @@
       "peak_rank": 46,
       "latest_rank": 47,
       "rank_history": [
-        46,
         50,
         47,
+        null,
         null,
         null,
         null,
@@ -8542,97 +8297,6 @@
           "week": 48,
           "chart_date": "2026-11-25",
           "rank": 46
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s2047",
-      "title": "Wo, man (Edit)",
-      "artist": "Peggy Gou & Ayra Starr",
-      "weeks_on_chart": 11,
-      "peak_rank": 28,
-      "latest_rank": 47,
-      "rank_history": [
-        49,
-        null,
-        null,
-        null,
-        50,
-        null,
-        null,
-        47,
-        44,
-        41,
-        49,
-        47
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 37
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 38
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-17",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-24",
-          "rank": 46
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 47
         }
       ],
       "_synthetic": false
@@ -8682,7 +8346,6 @@
       "peak_rank": 22,
       "latest_rank": 47,
       "rank_history": [
-        44,
         43,
         44,
         46,
@@ -8692,6 +8355,7 @@
         48,
         45,
         47,
+        null,
         null,
         null
       ],
@@ -8835,7 +8499,6 @@
       "peak_rank": 26,
       "latest_rank": 47,
       "rank_history": [
-        38,
         41,
         41,
         40,
@@ -8846,6 +8509,7 @@
         48,
         43,
         47,
+        null,
         null
       ],
       "appearances": [
@@ -8927,7 +8591,6 @@
       "peak_rank": 1,
       "latest_rank": 48,
       "rank_history": [
-        23,
         24,
         24,
         29,
@@ -8938,7 +8601,8 @@
         21,
         23,
         null,
-        48
+        48,
+        null
       ],
       "appearances": [
         {
@@ -9287,6 +8951,97 @@
       "_synthetic": false
     },
     {
+      "song_id": "s2047",
+      "title": "Wo, man (Edit)",
+      "artist": "Peggy Gou & Ayra Starr",
+      "weeks_on_chart": 11,
+      "peak_rank": 28,
+      "latest_rank": 48,
+      "rank_history": [
+        null,
+        null,
+        null,
+        50,
+        null,
+        null,
+        47,
+        44,
+        41,
+        49,
+        47,
+        48
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-14",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-17",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-24",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-07",
+          "rank": 47
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s2148",
       "title": "BMW (w/ SISS )",
       "artist": "KSIOR",
@@ -9403,6 +9158,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -9460,12 +9216,12 @@
       "peak_rank": 38,
       "latest_rank": 48,
       "rank_history": [
-        40,
         44,
         45,
         44,
         44,
         48,
+        null,
         null,
         null,
         null,
@@ -9504,6 +9260,7 @@
       "latest_rank": 48,
       "rank_history": [
         48,
+        null,
         null
       ],
       "appearances": [
@@ -9717,8 +9474,8 @@
         null,
         null,
         null,
-        null,
         49,
+        null,
         null,
         null,
         null,
@@ -9982,6 +9739,97 @@
       "_synthetic": false
     },
     {
+      "song_id": "s2145",
+      "title": "БОМ-БОК (w/ Tedi Aleksandrova )",
+      "artist": "Konstantin",
+      "weeks_on_chart": 11,
+      "peak_rank": 23,
+      "latest_rank": 49,
+      "rank_history": [
+        40,
+        37,
+        38,
+        39,
+        38,
+        40,
+        44,
+        39,
+        38,
+        null,
+        40,
+        49
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-04",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-12",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-20",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-24",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-07",
+          "rank": 40
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s2147",
       "title": "Върколакът (w/ Dessita , Mirela )",
       "artist": "Galin",
@@ -9991,8 +9839,8 @@
       "rank_history": [
         null,
         null,
-        null,
         49,
+        null,
         null,
         null,
         null,
@@ -10172,7 +10020,6 @@
       "peak_rank": 28,
       "latest_rank": 49,
       "rank_history": [
-        null,
         45,
         50,
         43,
@@ -10181,6 +10028,7 @@
         null,
         null,
         49,
+        null,
         null,
         null,
         null
@@ -10293,36 +10141,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s31370",
-      "title": "Не виновен (w/ A-THIS 52 )",
-      "artist": "Icegergert",
-      "weeks_on_chart": 2,
-      "peak_rank": 43,
-      "latest_rank": 49,
-      "rank_history": [
-        45,
-        43,
-        44,
-        50,
-        49
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 43
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 49
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s70",
       "title": "Take Me There",
       "artist": "DA TI",
@@ -10330,7 +10148,6 @@
       "peak_rank": 19,
       "latest_rank": 49,
       "rank_history": [
-        41,
         46,
         48,
         47,
@@ -10340,6 +10157,7 @@
         49,
         46,
         49,
+        null,
         null,
         null
       ],
@@ -10506,6 +10324,97 @@
       "_synthetic": false
     },
     {
+      "song_id": "s1969",
+      "title": "100 живота",
+      "artist": "Galena",
+      "weeks_on_chart": 11,
+      "peak_rank": 27,
+      "latest_rank": 50,
+      "rank_history": [
+        47,
+        43,
+        48,
+        41,
+        44,
+        49,
+        46,
+        47,
+        40,
+        45,
+        46,
+        50
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-16",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-17",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-07",
+          "rank": 46
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s1971",
       "title": "Ustnite ti mrasni",
       "artist": "Emanuela",
@@ -10515,10 +10424,10 @@
       "rank_history": [
         null,
         null,
-        null,
         50,
         46,
         50,
+        null,
         null,
         null,
         null,
@@ -10591,97 +10500,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s1976",
-      "title": "И на всички като тебе",
-      "artist": "Desi Slava",
-      "weeks_on_chart": 11,
-      "peak_rank": 10,
-      "latest_rank": 50,
-      "rank_history": [
-        50,
-        37,
-        30,
-        27,
-        null,
-        41,
-        39,
-        40,
-        null,
-        null,
-        null,
-        50
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-06",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-14",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-22",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 30
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-18",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-01",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 50
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s1982",
       "title": "Луда жена",
       "artist": "DJORDAN",
@@ -10696,9 +10514,9 @@
         null,
         null,
         null,
+        50,
+        50,
         null,
-        50,
-        50,
         null,
         null
       ],
