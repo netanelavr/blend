@@ -5,7 +5,7 @@
   "manifest": {
     "_synthetic": false,
     "_label": "Live FI manifest from SQLite",
-    "generated_at": "2026-12-18T06:08:39+00:00",
+    "generated_at": "2026-12-19T05:58:04+00:00",
     "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
     "gate": "LIVE_SQLITE",
     "country": "FI",
@@ -87,13 +87,14 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "latest": {
       "year": 2026,
       "week": 51,
-      "chart_date": "2026-12-18",
-      "hero_song_id": "s28698"
+      "chart_date": "2026-12-19",
+      "hero_song_id": "s26542"
     },
     "blend_formula": {
       "name": "avg_normalized_ranks",
@@ -110,13 +111,13 @@
   },
   "latest_week": {
     "_synthetic": false,
-    "_label": "Live FI chart from SQLite (2026-12-18)",
+    "_label": "Live FI chart from SQLite (2026-12-19)",
     "country": "FI",
     "week": 51,
     "year": 2026,
     "week_label": "Week 51",
-    "chart_date": "2026-12-18",
-    "chart_date_display": "18.12.2026",
+    "chart_date": "2026-12-19",
+    "chart_date_display": "19.12.2026",
     "sources": [
       "apple",
       "shazam",
@@ -131,56 +132,16 @@
     "chart": [
       {
         "rank": 1,
-        "song_id": "s12358",
-        "title": "Snowman",
-        "artist": "Sia",
-        "blended_score": 0.19,
-        "source_ranks": {
-          "apple": 10,
-          "shazam": 40,
-          "kworb": 7
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 1,
-        "rank_history": [
-          3,
-          6,
-          7,
-          3,
-          4,
-          2,
-          2,
-          2,
-          1,
-          2,
-          2,
-          1
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": -30,
-        "_synthetic": false
-      },
-      {
-        "rank": 2,
         "song_id": "s21245",
         "title": "Last Christmas (Single Version)",
         "artist": "Wham!",
-        "blended_score": 0.19,
+        "blended_score": 0.176667,
         "source_ranks": {
-          "apple": 8,
-          "shazam": 45,
+          "apple": 6,
+          "shazam": 43,
           "kworb": 4
         },
-        "movement": -1,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 6,
@@ -193,11 +154,11 @@
           1,
           1,
           1,
-          1,
           2,
           1,
           1,
-          2
+          2,
+          1
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -210,14 +171,54 @@
         "_synthetic": false
       },
       {
+        "rank": 2,
+        "song_id": "s12358",
+        "title": "Snowman",
+        "artist": "Sia",
+        "blended_score": 0.18,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": 39,
+          "kworb": 7
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
+        "peak_rank": 1,
+        "rank_history": [
+          6,
+          7,
+          3,
+          4,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": -31,
+        "_synthetic": false
+      },
+      {
         "rank": 3,
         "song_id": "s24915",
         "title": "All I Want for Christmas Is You",
         "artist": "Mariah Carey",
-        "blended_score": 0.263333,
+        "blended_score": 0.236667,
         "source_ranks": {
-          "apple": 3,
-          "shazam": 70,
+          "apple": 1,
+          "shazam": 64,
           "kworb": 6
         },
         "movement": 0,
@@ -226,7 +227,6 @@
         "weeks_on_chart": 7,
         "peak_rank": 3,
         "rank_history": [
-          13,
           14,
           20,
           17,
@@ -234,6 +234,7 @@
           13,
           8,
           5,
+          3,
           3,
           3,
           3,
@@ -246,7 +247,7 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": -67,
+        "apple_shazam_gap": -63,
         "_synthetic": false
       },
       {
@@ -254,19 +255,18 @@
         "song_id": "s25329",
         "title": "Joulun kanssas jaan (w/ Cantores Minores )",
         "artist": "Haloo Helsinki!",
-        "blended_score": 0.266667,
+        "blended_score": 0.236667,
         "source_ranks": {
-          "apple": 6,
-          "shazam": 69,
+          "apple": 5,
+          "shazam": 61,
           "kworb": 5
         },
-        "movement": 2,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 4,
         "peak_rank": 4,
         "rank_history": [
-          10,
           9,
           null,
           48,
@@ -277,6 +277,7 @@
           13,
           13,
           6,
+          4,
           4
         ],
         "source_overlap": 3,
@@ -286,37 +287,37 @@
           "kworb"
         ],
         "rise_velocity": 3.0,
-        "apple_shazam_gap": -63,
+        "apple_shazam_gap": -56,
         "_synthetic": false
       },
       {
         "rank": 5,
-        "song_id": "s13215",
-        "title": "Shotta's.",
-        "artist": "Season 25",
-        "blended_score": 0.3,
+        "song_id": "s4925",
+        "title": "Väärä nainen",
+        "artist": "Ida",
+        "blended_score": 0.326667,
         "source_ranks": {
-          "apple": 28,
-          "shazam": 7,
-          "kworb": 55
+          "apple": 26,
+          "shazam": 62,
+          "kworb": 10
         },
-        "movement": -1,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 2,
+        "weeks_on_chart": 12,
+        "peak_rank": 1,
         "rank_history": [
           4,
-          2,
-          2,
-          2,
-          2,
-          3,
-          3,
+          5,
+          8,
+          6,
+          6,
           4,
-          4,
+          3,
           5,
           4,
+          5,
+          6,
           5
         ],
         "source_overlap": 3,
@@ -326,34 +327,34 @@
           "kworb"
         ],
         "rise_velocity": -0.333,
-        "apple_shazam_gap": 21,
+        "apple_shazam_gap": -36,
         "_synthetic": false
       },
       {
         "rank": 6,
-        "song_id": "s4925",
-        "title": "Väärä nainen",
-        "artist": "Ida",
-        "blended_score": 0.316667,
+        "song_id": "s13215",
+        "title": "Shotta's.",
+        "artist": "Season 25",
+        "blended_score": 0.33,
         "source_ranks": {
-          "apple": 21,
-          "shazam": 64,
-          "kworb": 10
+          "apple": 36,
+          "shazam": 7,
+          "kworb": 56
         },
         "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 12,
-        "peak_rank": 1,
+        "weeks_on_chart": 6,
+        "peak_rank": 2,
         "rank_history": [
-          5,
-          4,
-          5,
-          8,
-          6,
-          6,
-          4,
+          2,
+          2,
+          2,
+          2,
           3,
+          3,
+          4,
+          4,
           5,
           4,
           5,
@@ -366,7 +367,7 @@
           "kworb"
         ],
         "rise_velocity": -0.333,
-        "apple_shazam_gap": -43,
+        "apple_shazam_gap": 29,
         "_synthetic": false
       },
       {
@@ -374,10 +375,10 @@
         "song_id": "s19278",
         "title": "Housewife",
         "artist": "Tate McRae",
-        "blended_score": 0.323333,
+        "blended_score": 0.356667,
         "source_ranks": {
-          "apple": 11,
-          "shazam": 66,
+          "apple": 14,
+          "shazam": 73,
           "kworb": 20
         },
         "movement": 0,
@@ -386,7 +387,6 @@
         "weeks_on_chart": 10,
         "peak_rank": 1,
         "rank_history": [
-          6,
           5,
           4,
           5,
@@ -394,6 +394,7 @@
           4,
           5,
           6,
+          7,
           7,
           7,
           7,
@@ -406,7 +407,7 @@
           "kworb"
         ],
         "rise_velocity": 0.0,
-        "apple_shazam_gap": -55,
+        "apple_shazam_gap": -59,
         "_synthetic": false
       },
       {
@@ -414,9 +415,9 @@
         "song_id": "s30242",
         "title": "Flower In A Hurricane",
         "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-        "blended_score": 0.36,
+        "blended_score": 0.366667,
         "source_ranks": {
-          "apple": 5,
+          "apple": 7,
           "shazam": 2,
           "kworb": null
         },
@@ -426,7 +427,6 @@
         "weeks_on_chart": 3,
         "peak_rank": 4,
         "rank_history": [
-          8,
           7,
           8,
           9,
@@ -436,6 +436,7 @@
           8,
           6,
           6,
+          8,
           8,
           8
         ],
@@ -445,7 +446,7 @@
           "shazam"
         ],
         "rise_velocity": -0.667,
-        "apple_shazam_gap": 3,
+        "apple_shazam_gap": 5,
         "_synthetic": false
       },
       {
@@ -453,11 +454,11 @@
         "song_id": "s4931",
         "title": "Mannerheim (w/ Turisti )",
         "artist": "Isac Elliot",
-        "blended_score": 0.403333,
+        "blended_score": 0.41,
         "source_ranks": {
-          "apple": 9,
+          "apple": 10,
           "shazam": null,
-          "kworb": 11
+          "kworb": 12
         },
         "movement": 0,
         "is_new": false,
@@ -465,7 +466,6 @@
         "weeks_on_chart": 12,
         "peak_rank": 5,
         "rank_history": [
-          9,
           10,
           9,
           11,
@@ -476,6 +476,7 @@
           11,
           12,
           9,
+          9,
           9
         ],
         "source_overlap": 2,
@@ -483,38 +484,38 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": 0.667,
+        "rise_velocity": 1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 10,
-        "song_id": "s4924",
-        "title": "Ei riidellä enää",
-        "artist": "Cledos",
-        "blended_score": 0.413333,
+        "song_id": "s25227",
+        "title": "It's Beginning to Look a Lot like Christmas",
+        "artist": "Michael Bublé",
+        "blended_score": 0.41,
         "source_ranks": {
-          "apple": 15,
+          "apple": 4,
           "shazam": null,
-          "kworb": 8
+          "kworb": 18
         },
-        "movement": 1,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 12,
-        "peak_rank": 4,
+        "weeks_on_chart": 4,
+        "peak_rank": 8,
         "rank_history": [
-          12,
-          11,
-          10,
+          15,
+          21,
+          15,
+          17,
+          14,
           10,
           10,
           8,
-          9,
-          15,
+          8,
+          10,
           12,
-          11,
-          11,
           10
         ],
         "source_overlap": 2,
@@ -522,7 +523,7 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": 0.667,
+        "rise_velocity": -0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -533,17 +534,16 @@
         "artist": "Isac Elliot",
         "blended_score": 0.416667,
         "source_ranks": {
-          "apple": 12,
+          "apple": 13,
           "shazam": null,
-          "kworb": 12
+          "kworb": 11
         },
-        "movement": 1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 12,
         "peak_rank": 6,
         "rank_history": [
-          11,
           12,
           12,
           12,
@@ -554,6 +554,7 @@
           14,
           14,
           12,
+          11,
           11
         ],
         "source_overlap": 2,
@@ -567,31 +568,31 @@
       },
       {
         "rank": 12,
-        "song_id": "s25227",
-        "title": "It's Beginning to Look a Lot like Christmas",
-        "artist": "Michael Bublé",
-        "blended_score": 0.42,
+        "song_id": "s4924",
+        "title": "Ei riidellä enää",
+        "artist": "Cledos",
+        "blended_score": 0.43,
         "source_ranks": {
-          "apple": 4,
+          "apple": 19,
           "shazam": null,
-          "kworb": 21
+          "kworb": 9
         },
         "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 8,
+        "weeks_on_chart": 12,
+        "peak_rank": 4,
         "rank_history": [
-          14,
-          15,
-          21,
-          15,
-          17,
-          14,
+          11,
+          10,
           10,
           10,
           8,
-          8,
+          9,
+          15,
+          12,
+          11,
+          11,
           10,
           12
         ],
@@ -600,7 +601,7 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.333,
+        "rise_velocity": -0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -609,11 +610,11 @@
         "song_id": "s4926",
         "title": "PALOKUNTA",
         "artist": "Dw",
-        "blended_score": 0.426667,
+        "blended_score": 0.43,
         "source_ranks": {
-          "apple": 18,
+          "apple": 20,
           "shazam": null,
-          "kworb": 9
+          "kworb": 8
         },
         "movement": 0,
         "is_new": false,
@@ -621,7 +622,6 @@
         "weeks_on_chart": 12,
         "peak_rank": 3,
         "rank_history": [
-          15,
           13,
           13,
           13,
@@ -631,6 +631,7 @@
           14,
           10,
           10,
+          13,
           13,
           13
         ],
@@ -648,19 +649,18 @@
         "song_id": "s29142",
         "title": "Tulkoon joulu",
         "artist": "Suvi Teräsniska",
-        "blended_score": 0.446667,
+        "blended_score": 0.433333,
         "source_ranks": {
-          "apple": 17,
+          "apple": 16,
           "shazam": null,
-          "kworb": 16
+          "kworb": 13
         },
-        "movement": 1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 3,
         "peak_rank": 14,
         "rank_history": [
-          19,
           25,
           27,
           27,
@@ -671,6 +671,7 @@
           16,
           16,
           15,
+          14,
           14
         ],
         "source_overlap": 2,
@@ -684,14 +685,53 @@
       },
       {
         "rank": 15,
+        "song_id": "s25025",
+        "title": "Underneath the Tree",
+        "artist": "Kelly Clarkson",
+        "blended_score": 0.453333,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": null,
+          "kworb": 23
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 15,
+        "rank_history": [
+          22,
+          26,
+          24,
+          21,
+          18,
+          16,
+          16,
+          15,
+          15,
+          16,
+          16,
+          15
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 16,
         "song_id": "s4934",
         "title": "Kaiken Varalta",
         "artist": "Isac Elliot",
-        "blended_score": 0.456667,
+        "blended_score": 0.47,
         "source_ranks": {
-          "apple": 47,
-          "shazam": 72,
-          "kworb": 18
+          "apple": 56,
+          "shazam": 68,
+          "kworb": 17
         },
         "movement": -1,
         "is_new": false,
@@ -699,7 +739,6 @@
         "weeks_on_chart": 12,
         "peak_rank": 6,
         "rank_history": [
-          7,
           8,
           6,
           6,
@@ -710,7 +749,8 @@
           18,
           18,
           14,
-          15
+          15,
+          16
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -718,67 +758,66 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": -25,
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": -12,
         "_synthetic": false
       },
       {
-        "rank": 16,
-        "song_id": "s25025",
-        "title": "Underneath the Tree",
-        "artist": "Kelly Clarkson",
-        "blended_score": 0.456667,
+        "rank": 17,
+        "song_id": "s24916",
+        "title": "Santa Tell Me",
+        "artist": "Ariana Grande",
+        "blended_score": 0.473333,
         "source_ranks": {
-          "apple": 14,
+          "apple": 11,
           "shazam": null,
-          "kworb": 22
+          "kworb": 30
         },
-        "movement": 0,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 15,
+        "weeks_on_chart": 4,
+        "peak_rank": 17,
         "rank_history": [
-          17,
-          22,
-          26,
+          19,
+          25,
+          23,
           24,
-          21,
+          20,
+          17,
+          17,
+          17,
+          17,
+          17,
           18,
-          16,
-          16,
-          15,
-          15,
-          16,
-          16
+          17
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -0.333,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 17,
+        "rank": 18,
         "song_id": "s13895",
         "title": "Sydän (w/ Elastinen )",
         "artist": "VIIVI",
-        "blended_score": 0.463333,
+        "blended_score": 0.48,
         "source_ranks": {
-          "apple": 70,
-          "shazam": 31,
-          "kworb": 38
+          "apple": 76,
+          "shazam": 29,
+          "kworb": 39
         },
-        "movement": 2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 12,
         "peak_rank": 1,
         "rank_history": [
-          16,
           16,
           11,
           7,
@@ -789,7 +828,8 @@
           20,
           20,
           19,
-          17
+          17,
+          18
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -797,39 +837,78 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": 39,
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": 47,
         "_synthetic": false
       },
       {
-        "rank": 18,
-        "song_id": "s24916",
-        "title": "Santa Tell Me",
-        "artist": "Ariana Grande",
-        "blended_score": 0.483333,
+        "rank": 19,
+        "song_id": "s25247",
+        "title": "Jingle Bell Rock",
+        "artist": "Bobby Helms",
+        "blended_score": 0.496667,
         "source_ranks": {
-          "apple": 13,
+          "apple": 21,
           "shazam": null,
-          "kworb": 31
+          "kworb": 27
         },
-        "movement": -1,
+        "movement": 5,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 17,
+        "weeks_on_chart": 3,
+        "peak_rank": 19,
         "rank_history": [
-          18,
-          19,
-          25,
-          23,
-          24,
+          null,
+          null,
+          null,
+          45,
+          29,
+          26,
           20,
-          17,
-          17,
-          17,
-          17,
-          17,
-          18
+          23,
+          21,
+          22,
+          24,
+          19
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 20,
+        "song_id": "s25249",
+        "title": "Feliz Navidad",
+        "artist": "José Feliciano",
+        "blended_score": 0.503333,
+        "source_ranks": {
+          "apple": 17,
+          "shazam": null,
+          "kworb": 33
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 19,
+        "rank_history": [
+          33,
+          null,
+          null,
+          37,
+          26,
+          23,
+          19,
+          19,
+          19,
+          26,
+          21,
+          20
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -841,62 +920,22 @@
         "_synthetic": false
       },
       {
-        "rank": 19,
-        "song_id": "s4936",
-        "title": "m0ti0n",
-        "artist": "louna0nline",
-        "blended_score": 0.526667,
-        "source_ranks": {
-          "apple": 23,
-          "shazam": null,
-          "kworb": 34
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 12,
-        "peak_rank": 8,
-        "rank_history": [
-          22,
-          18,
-          16,
-          16,
-          16,
-          15,
-          20,
-          25,
-          25,
-          26,
-          21,
-          19
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 20,
+        "rank": 21,
         "song_id": "s30831",
         "title": "Linnut muuttaa pois",
         "artist": "pehmoaino",
-        "blended_score": 0.533333,
+        "blended_score": 0.516667,
         "source_ranks": {
-          "apple": 1,
-          "shazam": 158,
+          "apple": 2,
+          "shazam": 152,
           "kworb": 1
         },
-        "movement": -2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 5,
         "peak_rank": 1,
         "rank_history": [
-          2,
           3,
           3,
           4,
@@ -907,7 +946,8 @@
           9,
           9,
           18,
-          20
+          20,
+          21
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -915,39 +955,338 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -3.667,
-        "apple_shazam_gap": -157,
+        "rise_velocity": -4.0,
+        "apple_shazam_gap": -150,
         "_synthetic": false
       },
       {
-        "rank": 21,
-        "song_id": "s25249",
-        "title": "Feliz Navidad",
-        "artist": "José Feliciano",
+        "rank": 22,
+        "song_id": "s4936",
+        "title": "m0ti0n",
+        "artist": "louna0nline",
+        "blended_score": 0.533333,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": null,
+          "kworb": 34
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 12,
+        "peak_rank": 8,
+        "rank_history": [
+          18,
+          16,
+          16,
+          16,
+          15,
+          20,
+          25,
+          25,
+          26,
+          21,
+          19,
+          22
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 23,
+        "song_id": "s4937",
+        "title": "Menestys on paras tapa kostaa",
+        "artist": "Ares",
         "blended_score": 0.536667,
         "source_ranks": {
-          "apple": 24,
+          "apple": 23,
           "shazam": null,
-          "kworb": 36
+          "kworb": 37
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 12,
+        "peak_rank": 10,
+        "rank_history": [
+          24,
+          17,
+          22,
+          20,
+          22,
+          21,
+          26,
+          22,
+          24,
+          20,
+          22,
+          23
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 24,
+        "song_id": "s29554",
+        "title": "Joulumaa",
+        "artist": "Katri Helena",
+        "blended_score": 0.54,
+        "source_ranks": {
+          "apple": 29,
+          "shazam": null,
+          "kworb": 32
         },
         "movement": 5,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 19,
+        "weeks_on_chart": 2,
+        "peak_rank": 24,
         "rank_history": [
-          27,
+          null,
+          null,
+          null,
+          null,
+          32,
+          28,
+          24,
+          28,
+          25,
+          30,
+          29,
+          24
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 25,
+        "song_id": "s38200",
+        "title": "Jenny (I Wanna Ruin Our Friendship)",
+        "artist": "Studio Killers",
+        "blended_score": 0.54,
+        "source_ranks": {
+          "apple": 54,
+          "shazam": 38,
+          "kworb": 70
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 25,
+        "rank_history": [
           33,
-          null,
-          null,
+          25,
+          25
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 4.0,
+        "apple_shazam_gap": 16,
+        "_synthetic": false
+      },
+      {
+        "rank": 26,
+        "song_id": "s25246",
+        "title": "Rockin' Around The Christmas Tree",
+        "artist": "Brenda Lee",
+        "blended_score": 0.553333,
+        "source_ranks": {
+          "apple": 41,
+          "shazam": null,
+          "kworb": 24
+        },
+        "movement": 10,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 26,
+        "rank_history": [
+          32,
+          31,
+          33,
+          31,
+          36,
+          36,
+          26
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 1.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 27,
+        "song_id": "s25251",
+        "title": "Mistletoe",
+        "artist": "Justin Bieber",
+        "blended_score": 0.553333,
+        "source_ranks": {
+          "apple": 15,
+          "shazam": null,
+          "kworb": 50
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 23,
+        "rank_history": [
           37,
-          26,
+          null,
+          null,
+          32,
+          28,
+          27,
           23,
+          24,
+          23,
+          25,
+          27,
+          27
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 28,
+        "song_id": "s28698",
+        "title": "Alas",
+        "artist": "Mirella",
+        "blended_score": 0.563333,
+        "source_ranks": {
+          "apple": 49,
+          "shazam": null,
+          "kworb": 19
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 3,
+        "rank_history": [
+          20,
           19,
           19,
-          19,
+          23,
+          23,
+          33,
+          33,
+          36,
+          35,
+          32,
+          23,
+          28
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 2.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
+        "song_id": "s25361",
+        "title": "It's the Most Wonderful Time of the Year",
+        "artist": "Andy Williams",
+        "blended_score": 0.566667,
+        "source_ranks": {
+          "apple": 18,
+          "shazam": null,
+          "kworb": 51
+        },
+        "movement": 1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 21,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          31,
+          29,
+          22,
+          21,
+          22,
+          28,
+          30,
+          29
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 30,
+        "song_id": "s4935",
+        "title": "+-0 (w/ Turisti , Averagekidluke )",
+        "artist": "Ares",
+        "blended_score": 0.573333,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": null,
+          "kworb": 41
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 12,
+        "peak_rank": 14,
+        "rank_history": [
+          23,
+          18,
+          20,
+          25,
+          25,
+          24,
+          27,
           26,
-          21
+          28,
+          24,
+          26,
+          30
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -959,365 +1298,22 @@
         "_synthetic": false
       },
       {
-        "rank": 22,
-        "song_id": "s4937",
-        "title": "Menestys on paras tapa kostaa",
-        "artist": "Ares",
-        "blended_score": 0.536667,
-        "source_ranks": {
-          "apple": 20,
-          "shazam": null,
-          "kworb": 40
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 12,
-        "peak_rank": 10,
-        "rank_history": [
-          26,
-          24,
-          17,
-          22,
-          20,
-          22,
-          21,
-          26,
-          22,
-          24,
-          20,
-          22
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 23,
-        "song_id": "s28698",
-        "title": "Alas",
-        "artist": "Mirella",
-        "blended_score": 0.536667,
-        "source_ranks": {
-          "apple": 43,
-          "shazam": null,
-          "kworb": 17
-        },
-        "movement": 9,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 3,
-        "rank_history": [
-          24,
-          20,
-          19,
-          19,
-          23,
-          23,
-          33,
-          33,
-          36,
-          35,
-          32,
-          23
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 4.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 24,
-        "song_id": "s25247",
-        "title": "Jingle Bell Rock",
-        "artist": "Bobby Helms",
-        "blended_score": 0.54,
-        "source_ranks": {
-          "apple": 31,
-          "shazam": null,
-          "kworb": 30
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 20,
-        "rank_history": [
-          28,
-          null,
-          null,
-          null,
-          45,
-          29,
-          26,
-          20,
-          23,
-          21,
-          22,
-          24
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 25,
-        "song_id": "s38200",
-        "title": "Jenny (I Wanna Ruin Our Friendship)",
-        "artist": "Studio Killers",
-        "blended_score": 0.54,
-        "source_ranks": {
-          "apple": 45,
-          "shazam": 44,
-          "kworb": 73
-        },
-        "movement": 8,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 25,
-        "rank_history": [
-          33,
-          25
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 8.0,
-        "apple_shazam_gap": 1,
-        "_synthetic": false
-      },
-      {
-        "rank": 26,
-        "song_id": "s4935",
-        "title": "+-0 (w/ Turisti , Averagekidluke )",
-        "artist": "Ares",
-        "blended_score": 0.55,
-        "source_ranks": {
-          "apple": 25,
-          "shazam": null,
-          "kworb": 39
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 12,
-        "peak_rank": 14,
-        "rank_history": [
-          21,
-          23,
-          18,
-          20,
-          25,
-          25,
-          24,
-          27,
-          26,
-          28,
-          24,
-          26
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 27,
-        "song_id": "s25251",
-        "title": "Mistletoe",
-        "artist": "Justin Bieber",
-        "blended_score": 0.553333,
-        "source_ranks": {
-          "apple": 16,
-          "shazam": null,
-          "kworb": 49
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 23,
-        "rank_history": [
-          29,
-          37,
-          null,
-          null,
-          32,
-          28,
-          27,
-          23,
-          24,
-          23,
-          25,
-          27
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 28,
-        "song_id": "s4945",
-        "title": "Sinfoniaa",
-        "artist": "Isac Elliot",
-        "blended_score": 0.573333,
-        "source_ranks": {
-          "apple": 34,
-          "shazam": null,
-          "kworb": 37
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 12,
-        "peak_rank": 14,
-        "rank_history": [
-          25,
-          26,
-          23,
-          25,
-          27,
-          27,
-          34,
-          32,
-          34,
-          34,
-          31,
-          28
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 29,
-        "song_id": "s29554",
-        "title": "Joulumaa",
-        "artist": "Katri Helena",
-        "blended_score": 0.58,
-        "source_ranks": {
-          "apple": 38,
-          "shazam": null,
-          "kworb": 35
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 24,
-        "rank_history": [
-          32,
-          null,
-          null,
-          null,
-          null,
-          32,
-          28,
-          24,
-          28,
-          25,
-          30,
-          29
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 30,
-        "song_id": "s25361",
-        "title": "It's the Most Wonderful Time of the Year",
-        "artist": "Andy Williams",
-        "blended_score": 0.59,
-        "source_ranks": {
-          "apple": 22,
-          "shazam": null,
-          "kworb": 54
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 21,
-        "rank_history": [
-          31,
-          null,
-          null,
-          null,
-          null,
-          31,
-          29,
-          22,
-          21,
-          22,
-          28,
-          30
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -3.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
         "rank": 31,
         "song_id": "s24134",
         "title": "Aamuisin (Vain elämää kausi 17)",
         "artist": "Ares",
         "blended_score": 0.593333,
         "source_ranks": {
-          "apple": 62,
+          "apple": 61,
           "shazam": null,
-          "kworb": 15
+          "kworb": 16
         },
-        "movement": -4,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 8,
         "peak_rank": 4,
         "rank_history": [
-          20,
           17,
           14,
           14,
@@ -1328,6 +1324,7 @@
           29,
           29,
           27,
+          31,
           31
         ],
         "source_overlap": 2,
@@ -1341,167 +1338,67 @@
       },
       {
         "rank": 32,
-        "song_id": "s639",
-        "title": "Stop The Wedding!",
-        "artist": "Ashe",
-        "blended_score": 0.62,
+        "song_id": "s4945",
+        "title": "Sinfoniaa",
+        "artist": "Isac Elliot",
+        "blended_score": 0.596667,
         "source_ranks": {
-          "apple": 50,
-          "shazam": 62,
-          "kworb": 74
+          "apple": 40,
+          "shazam": null,
+          "kworb": 38
         },
-        "movement": -9,
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 9,
-        "peak_rank": 10,
+        "weeks_on_chart": 12,
+        "peak_rank": 14,
         "rank_history": [
+          26,
           23,
-          21,
-          15,
-          21,
-          18,
-          17,
-          30,
-          40,
+          25,
           27,
           27,
-          23,
+          34,
+          32,
+          34,
+          34,
+          31,
+          28,
           32
         ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": -12,
-        "_synthetic": false
-      },
-      {
-        "rank": 33,
-        "song_id": "s37779",
-        "title": "My Only Vice",
-        "artist": "Justice & The Weeknd",
-        "blended_score": 0.64,
-        "source_ranks": {
-          "apple": 37,
-          "shazam": 54,
-          "kworb": null
-        },
-        "movement": 2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 33,
-        "rank_history": [
-          37,
-          36,
-          35,
-          33
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 1.333,
-        "apple_shazam_gap": -17,
-        "_synthetic": false
-      },
-      {
-        "rank": 34,
-        "song_id": "s1347",
-        "title": "Don't Speak",
-        "artist": "No Doubt",
-        "blended_score": 0.66,
-        "source_ranks": {
-          "apple": 95,
-          "shazam": 17,
-          "kworb": 86
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 34,
-        "rank_history": [
-          34,
-          34
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": 78,
-        "_synthetic": false
-      },
-      {
-        "rank": 35,
-        "song_id": "s4988",
-        "title": "Totuus sattuu (w/ pehmoaino )",
-        "artist": "Ares",
-        "blended_score": 0.66,
-        "source_ranks": {
-          "apple": 52,
-          "shazam": null,
-          "kworb": 45
-        },
-        "movement": -6,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 10,
-        "peak_rank": 12,
-        "rank_history": [
-          30,
-          27,
-          24,
-          26,
-          26,
-          30,
-          39,
-          36,
-          31,
-          32,
-          29,
-          35
-        ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.333,
+        "rise_velocity": 0.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 36,
-        "song_id": "s25246",
-        "title": "Rockin' Around The Christmas Tree",
-        "artist": "Brenda Lee",
-        "blended_score": 0.663333,
+        "rank": 33,
+        "song_id": "s25248",
+        "title": "Let It Snow! Let It Snow! Let It Snow!",
+        "artist": "Dean Martin",
+        "blended_score": 0.596667,
         "source_ranks": {
-          "apple": 72,
+          "apple": 31,
           "shazam": null,
-          "kworb": 26
+          "kworb": 47
         },
-        "movement": 0,
+        "movement": 4,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
-        "peak_rank": 31,
+        "peak_rank": 29,
         "rank_history": [
-          32,
-          31,
-          33,
-          31,
-          36,
-          36
+          41,
+          29,
+          30,
+          30,
+          37,
+          37,
+          33
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -1513,40 +1410,79 @@
         "_synthetic": false
       },
       {
-        "rank": 37,
-        "song_id": "s25248",
-        "title": "Let It Snow! Let It Snow! Let It Snow!",
-        "artist": "Dean Martin",
-        "blended_score": 0.666667,
+        "rank": 34,
+        "song_id": "s639",
+        "title": "Stop The Wedding!",
+        "artist": "Ashe",
+        "blended_score": 0.6,
         "source_ranks": {
-          "apple": 53,
-          "shazam": null,
-          "kworb": 46
+          "apple": 47,
+          "shazam": 58,
+          "kworb": 75
         },
-        "movement": 0,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 29,
+        "weeks_on_chart": 9,
+        "peak_rank": 10,
         "rank_history": [
-          41,
-          29,
+          21,
+          15,
+          21,
+          18,
+          17,
           30,
-          30,
+          40,
+          27,
+          27,
+          23,
+          32,
+          34
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": -11,
+        "_synthetic": false
+      },
+      {
+        "rank": 35,
+        "song_id": "s37779",
+        "title": "My Only Vice",
+        "artist": "Justice & The Weeknd",
+        "blended_score": 0.626667,
+        "source_ranks": {
+          "apple": 43,
+          "shazam": 44,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 33,
+        "rank_history": [
           37,
-          37
+          36,
+          35,
+          33,
+          35
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
-          "kworb"
+          "shazam"
         ],
-        "rise_velocity": -2.333,
-        "apple_shazam_gap": null,
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": -1,
         "_synthetic": false
       },
       {
-        "rank": 38,
+        "rank": 36,
         "song_id": "s30095",
         "title": "Не виновен",
         "artist": "Icegergert & A-THIS 52",
@@ -1556,13 +1492,12 @@
           "shazam": 1,
           "kworb": null
         },
-        "movement": 0,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 5,
         "peak_rank": 31,
         "rank_history": [
-          34,
           31,
           33,
           32,
@@ -1573,18 +1508,58 @@
           38,
           37,
           38,
-          38
+          38,
+          36
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 0.0,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 39,
+        "rank": 37,
+        "song_id": "s26542",
+        "title": "Kaksi lensi yli käenpesän (feat. Jaakko Kulta) [Vain elämää kausi 17]",
+        "artist": "Nelli Matula",
+        "blended_score": 0.68,
+        "source_ranks": {
+          "apple": 34,
+          "shazam": 69,
+          "kworb": null
+        },
+        "movement": 12,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 28,
+        "rank_history": [
+          28,
+          29,
+          30,
+          48,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          49,
+          37
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": -35,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
         "song_id": "s26548",
         "title": "Lucky Me (w/ Mikael Gabriel )",
         "artist": "Isac Elliot",
@@ -1600,7 +1575,6 @@
         "weeks_on_chart": 7,
         "peak_rank": 11,
         "rank_history": [
-          36,
           34,
           35,
           34,
@@ -1611,7 +1585,8 @@
           40,
           39,
           40,
-          39
+          39,
+          38
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1622,7 +1597,7 @@
         "_synthetic": false
       },
       {
-        "rank": 40,
+        "rank": 39,
         "song_id": "s21891",
         "title": "Pimeä onni (Vain elämää kausi 17) (w/ pehmoaino )",
         "artist": "Ares",
@@ -1638,7 +1613,6 @@
         "weeks_on_chart": 9,
         "peak_rank": 13,
         "rank_history": [
-          37,
           36,
           36,
           35,
@@ -1649,18 +1623,19 @@
           41,
           42,
           41,
-          40
+          40,
+          39
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": 0.333,
+        "rise_velocity": 1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 41,
+        "rank": 40,
         "song_id": "s26145",
         "title": "Международная",
         "artist": "Weeka",
@@ -1670,13 +1645,12 @@
           "shazam": 3,
           "kworb": null
         },
-        "movement": -2,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 5,
         "peak_rank": 32,
         "rank_history": [
-          35,
           32,
           34,
           33,
@@ -1687,7 +1661,8 @@
           39,
           38,
           39,
-          41
+          41,
+          40
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1695,6 +1670,37 @@
         ],
         "rise_velocity": -0.667,
         "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 41,
+        "song_id": "s1347",
+        "title": "Don't Speak",
+        "artist": "No Doubt",
+        "blended_score": 0.686667,
+        "source_ranks": {
+          "apple": 100,
+          "shazam": 17,
+          "kworb": 89
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 34,
+        "rank_history": [
+          34,
+          34,
+          41
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -3.5,
+        "apple_shazam_gap": 83,
         "_synthetic": false
       },
       {
@@ -1720,45 +1726,8 @@
           42,
           43,
           42,
+          42,
           42
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 43,
-        "song_id": "s33094",
-        "title": "Detroit and Square's Mod (Radio Edit)",
-        "artist": "VIILLAR",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 5,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 37,
-        "rank_history": [
-          39,
-          38,
-          38,
-          37,
-          44,
-          44,
-          44,
-          48,
-          44,
-          44,
-          43,
-          43
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1769,24 +1738,25 @@
         "_synthetic": false
       },
       {
-        "rank": 44,
+        "rank": 43,
         "song_id": "s37278",
         "title": "Нравишься",
         "artist": "Чёрный капитал & Елена Народная",
-        "blended_score": 0.693333,
+        "blended_score": 0.69,
         "source_ranks": {
           "apple": null,
-          "shazam": 6,
+          "shazam": 5,
           "kworb": null
         },
         "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 1,
-        "peak_rank": 44,
+        "peak_rank": 43,
         "rank_history": [
           45,
-          44
+          44,
+          43
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1797,84 +1767,84 @@
         "_synthetic": false
       },
       {
-        "rank": 45,
-        "song_id": "s21884",
-        "title": "Pimeä onni (Vain elämää kausi 17)",
-        "artist": "Ares & Pehmoaino",
-        "blended_score": 0.696667,
+        "rank": 44,
+        "song_id": "s4988",
+        "title": "Totuus sattuu (w/ pehmoaino )",
+        "artist": "Ares",
+        "blended_score": 0.693333,
         "source_ranks": {
-          "apple": 7,
+          "apple": 59,
           "shazam": null,
-          "kworb": null
+          "kworb": 48
         },
-        "movement": 1,
+        "movement": -9,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 9,
-        "peak_rank": 25,
+        "weeks_on_chart": 10,
+        "peak_rank": 12,
         "rank_history": [
-          40,
+          27,
+          24,
+          26,
+          26,
+          30,
+          39,
+          36,
+          31,
+          32,
+          29,
           35,
-          37,
-          36,
-          36,
-          42,
-          48,
-          47,
-          45,
-          46,
-          46,
-          45
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 46,
-        "song_id": "s4952",
-        "title": "Beyonce",
-        "artist": "Turisti",
-        "blended_score": 0.7,
-        "source_ranks": {
-          "apple": 41,
-          "shazam": null,
-          "kworb": 68
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 29,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          37,
-          null,
-          null,
-          44,
-          46
+          44
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": null,
+        "rise_velocity": -4.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 47,
+        "rank": 45,
+        "song_id": "s33094",
+        "title": "Detroit and Square's Mod (Radio Edit)",
+        "artist": "VIILLAR",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 6,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
+        "peak_rank": 37,
+        "rank_history": [
+          38,
+          38,
+          37,
+          44,
+          44,
+          44,
+          48,
+          44,
+          44,
+          43,
+          43,
+          45
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 46,
         "song_id": "s35451",
         "title": "Sofia Coppola",
         "artist": "YASMI & MACAN",
@@ -1884,7 +1854,7 @@
           "shazam": 8,
           "kworb": null
         },
-        "movement": 0,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -1899,7 +1869,8 @@
           46,
           45,
           47,
-          47
+          47,
+          46
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1910,39 +1881,65 @@
         "_synthetic": false
       },
       {
-        "rank": 48,
-        "song_id": "s4943",
-        "title": "Sydän on rikki",
-        "artist": "Aliisa Syrjä",
+        "rank": 47,
+        "song_id": "s21884",
+        "title": "Pimeä onni (Vain elämää kausi 17)",
+        "artist": "Ares & Pehmoaino",
         "blended_score": 0.703333,
         "source_ranks": {
-          "apple": 83,
+          "apple": 9,
           "shazam": null,
-          "kworb": 27
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 9,
+        "peak_rank": 25,
+        "rank_history": [
+          35,
+          37,
+          36,
+          36,
+          42,
+          48,
+          47,
+          45,
+          46,
+          46,
+          45,
+          47
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 48,
+        "song_id": "s39214",
+        "title": "НА НА НА (SLOW VERSION)",
+        "artist": "Tato & 3 КИТА",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 9,
+          "kworb": null
         },
         "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 11,
-        "peak_rank": 5,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 48,
         "rank_history": [
-          null,
-          null,
-          30,
-          31,
-          null,
-          33,
-          null,
-          null,
-          null,
-          null,
-          null,
           48
         ],
-        "source_overlap": 2,
+        "source_overlap": 1,
         "sources_present": [
-          "apple",
-          "kworb"
+          "shazam"
         ],
         "rise_velocity": null,
         "apple_shazam_gap": null,
@@ -1950,55 +1947,16 @@
       },
       {
         "rank": 49,
-        "song_id": "s26542",
-        "title": "Kaksi lensi yli käenpesän (feat. Jaakko Kulta) [Vain elämää kausi 17]",
-        "artist": "Nelli Matula",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": 32,
-          "shazam": 78,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 5,
-        "peak_rank": 28,
-        "rank_history": [
-          33,
-          28,
-          29,
-          30,
-          48,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          49
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": -46,
-        "_synthetic": false
-      },
-      {
-        "rank": 50,
         "song_id": "s35453",
         "title": "МАТРИАРХАТ",
         "artist": "Остап Парфёнов",
-        "blended_score": 0.703333,
+        "blended_score": 0.706667,
         "source_ranks": {
           "apple": null,
-          "shazam": 9,
+          "shazam": 10,
           "kworb": null
         },
-        "movement": -2,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
@@ -2012,77 +1970,34 @@
           50,
           50,
           48,
-          50
+          50,
+          49
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 0.0,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
-      }
-    ]
-  },
-  "hero": {
-    "rank": 23,
-    "song_id": "s28698",
-    "title": "Alas",
-    "artist": "Mirella",
-    "blended_score": 0.536667,
-    "source_ranks": {
-      "apple": 43,
-      "shazam": null,
-      "kworb": 17
-    },
-    "movement": 9,
-    "is_new": false,
-    "is_reentry": false,
-    "weeks_on_chart": 6,
-    "peak_rank": 3,
-    "rank_history": [
-      24,
-      20,
-      19,
-      19,
-      23,
-      23,
-      33,
-      33,
-      36,
-      35,
-      32,
-      23
-    ],
-    "source_overlap": 2,
-    "sources_present": [
-      "apple",
-      "kworb"
-    ],
-    "rise_velocity": 4.333,
-    "apple_shazam_gap": null,
-    "_synthetic": false
-  },
-  "sections": {
-    "newcomers": [
+      },
       {
-        "rank": 48,
+        "rank": 50,
         "song_id": "s4943",
         "title": "Sydän on rikki",
         "artist": "Aliisa Syrjä",
-        "blended_score": 0.703333,
+        "blended_score": 0.71,
         "source_ranks": {
-          "apple": 83,
+          "apple": 84,
           "shazam": null,
-          "kworb": 27
+          "kworb": 28
         },
-        "movement": null,
+        "movement": -2,
         "is_new": false,
-        "is_reentry": true,
+        "is_reentry": false,
         "weeks_on_chart": 11,
         "peak_rank": 5,
         "rank_history": [
-          null,
           null,
           30,
           31,
@@ -2093,7 +2008,8 @@
           null,
           null,
           null,
-          48
+          48,
+          50
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -2103,106 +2019,96 @@
         "rise_velocity": null,
         "apple_shazam_gap": null,
         "_synthetic": false
-      },
+      }
+    ]
+  },
+  "hero": {
+    "rank": 37,
+    "song_id": "s26542",
+    "title": "Kaksi lensi yli käenpesän (feat. Jaakko Kulta) [Vain elämää kausi 17]",
+    "artist": "Nelli Matula",
+    "blended_score": 0.68,
+    "source_ranks": {
+      "apple": 34,
+      "shazam": 69,
+      "kworb": null
+    },
+    "movement": 12,
+    "is_new": false,
+    "is_reentry": false,
+    "weeks_on_chart": 5,
+    "peak_rank": 28,
+    "rank_history": [
+      28,
+      29,
+      30,
+      48,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      49,
+      37
+    ],
+    "source_overlap": 2,
+    "sources_present": [
+      "apple",
+      "shazam"
+    ],
+    "rise_velocity": null,
+    "apple_shazam_gap": -35,
+    "_synthetic": false
+  },
+  "sections": {
+    "newcomers": [
       {
-        "rank": 49,
-        "song_id": "s26542",
-        "title": "Kaksi lensi yli käenpesän (feat. Jaakko Kulta) [Vain elämää kausi 17]",
-        "artist": "Nelli Matula",
+        "rank": 48,
+        "song_id": "s39214",
+        "title": "НА НА НА (SLOW VERSION)",
+        "artist": "Tato & 3 КИТА",
         "blended_score": 0.703333,
         "source_ranks": {
-          "apple": 32,
-          "shazam": 78,
+          "apple": null,
+          "shazam": 9,
           "kworb": null
         },
         "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 5,
-        "peak_rank": 28,
+        "is_new": true,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 48,
         "rank_history": [
-          33,
-          28,
-          29,
-          30,
-          48,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          49
+          48
         ],
-        "source_overlap": 2,
+        "source_overlap": 1,
         "sources_present": [
-          "apple",
           "shazam"
         ],
         "rise_velocity": null,
-        "apple_shazam_gap": -46,
+        "apple_shazam_gap": null,
         "_synthetic": false
       }
     ],
     "droppers": [
       {
-        "rank": 32,
-        "song_id": "s639",
-        "title": "Stop The Wedding!",
-        "artist": "Ashe",
-        "blended_score": 0.62,
-        "source_ranks": {
-          "apple": 50,
-          "shazam": 62,
-          "kworb": 74
-        },
-        "movement": -9,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 9,
-        "peak_rank": 10,
-        "rank_history": [
-          23,
-          21,
-          15,
-          21,
-          18,
-          17,
-          30,
-          40,
-          27,
-          27,
-          23,
-          32
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.667,
-        "apple_shazam_gap": -12,
-        "_synthetic": false
-      },
-      {
-        "rank": 35,
+        "rank": 44,
         "song_id": "s4988",
         "title": "Totuus sattuu (w/ pehmoaino )",
         "artist": "Ares",
-        "blended_score": 0.66,
+        "blended_score": 0.693333,
         "source_ranks": {
-          "apple": 52,
+          "apple": 59,
           "shazam": null,
-          "kworb": 45
+          "kworb": 48
         },
-        "movement": -6,
+        "movement": -9,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 10,
         "peak_rank": 12,
         "rank_history": [
-          30,
           27,
           24,
           26,
@@ -2213,46 +2119,117 @@
           31,
           32,
           29,
-          35
+          35,
+          44
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.333,
+        "rise_velocity": -4.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 31,
-        "song_id": "s24134",
-        "title": "Aamuisin (Vain elämää kausi 17)",
-        "artist": "Ares",
-        "blended_score": 0.593333,
+        "rank": 41,
+        "song_id": "s1347",
+        "title": "Don't Speak",
+        "artist": "No Doubt",
+        "blended_score": 0.686667,
         "source_ranks": {
-          "apple": 62,
+          "apple": 100,
+          "shazam": 17,
+          "kworb": 89
+        },
+        "movement": -7,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 1,
+        "peak_rank": 34,
+        "rank_history": [
+          34,
+          34,
+          41
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -3.5,
+        "apple_shazam_gap": 83,
+        "_synthetic": false
+      },
+      {
+        "rank": 28,
+        "song_id": "s28698",
+        "title": "Alas",
+        "artist": "Mirella",
+        "blended_score": 0.563333,
+        "source_ranks": {
+          "apple": 49,
           "shazam": null,
-          "kworb": 15
+          "kworb": 19
+        },
+        "movement": -5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 6,
+        "peak_rank": 3,
+        "rank_history": [
+          20,
+          19,
+          19,
+          23,
+          23,
+          33,
+          33,
+          36,
+          35,
+          32,
+          23,
+          28
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 2.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 30,
+        "song_id": "s4935",
+        "title": "+-0 (w/ Turisti , Averagekidluke )",
+        "artist": "Ares",
+        "blended_score": 0.573333,
+        "source_ranks": {
+          "apple": 30,
+          "shazam": null,
+          "kworb": 41
         },
         "movement": -4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 8,
-        "peak_rank": 4,
+        "weeks_on_chart": 12,
+        "peak_rank": 14,
         "rank_history": [
+          23,
+          18,
           20,
-          17,
-          14,
-          14,
-          19,
-          21,
           25,
-          28,
-          29,
-          29,
+          25,
+          24,
           27,
-          31
+          26,
+          28,
+          24,
+          26,
+          30
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -2264,32 +2241,110 @@
         "_synthetic": false
       },
       {
-        "rank": 12,
-        "song_id": "s25227",
-        "title": "It's Beginning to Look a Lot like Christmas",
-        "artist": "Michael Bublé",
-        "blended_score": 0.42,
+        "rank": 32,
+        "song_id": "s4945",
+        "title": "Sinfoniaa",
+        "artist": "Isac Elliot",
+        "blended_score": 0.596667,
         "source_ranks": {
-          "apple": 4,
+          "apple": 40,
           "shazam": null,
-          "kworb": 21
+          "kworb": 38
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 12,
+        "peak_rank": 14,
+        "rank_history": [
+          26,
+          23,
+          25,
+          27,
+          27,
+          34,
+          32,
+          34,
+          34,
+          31,
+          28,
+          32
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 22,
+        "song_id": "s4936",
+        "title": "m0ti0n",
+        "artist": "louna0nline",
+        "blended_score": 0.533333,
+        "source_ranks": {
+          "apple": 25,
+          "shazam": null,
+          "kworb": 34
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 12,
+        "peak_rank": 8,
+        "rank_history": [
+          18,
+          16,
+          16,
+          16,
+          15,
+          20,
+          25,
+          25,
+          26,
+          21,
+          19,
+          22
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 1.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 12,
+        "song_id": "s4924",
+        "title": "Ei riidellä enää",
+        "artist": "Cledos",
+        "blended_score": 0.43,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": null,
+          "kworb": 9
         },
         "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 8,
+        "weeks_on_chart": 12,
+        "peak_rank": 4,
         "rank_history": [
-          14,
-          15,
-          21,
-          15,
-          17,
-          14,
+          11,
+          10,
           10,
           10,
           8,
-          8,
+          9,
+          15,
+          12,
+          11,
+          11,
           10,
           12
         ],
@@ -2298,39 +2353,39 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.333,
+        "rise_velocity": -0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 20,
-        "song_id": "s30831",
-        "title": "Linnut muuttaa pois",
-        "artist": "pehmoaino",
-        "blended_score": 0.533333,
+        "rank": 34,
+        "song_id": "s639",
+        "title": "Stop The Wedding!",
+        "artist": "Ashe",
+        "blended_score": 0.6,
         "source_ranks": {
-          "apple": 1,
-          "shazam": 158,
-          "kworb": 1
+          "apple": 47,
+          "shazam": 58,
+          "kworb": 75
         },
         "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
-        "peak_rank": 1,
+        "weeks_on_chart": 9,
+        "peak_rank": 10,
         "rank_history": [
-          2,
-          3,
-          3,
-          4,
-          3,
-          5,
-          7,
-          7,
-          9,
-          9,
+          21,
+          15,
+          21,
           18,
-          20
+          17,
+          30,
+          40,
+          27,
+          27,
+          23,
+          32,
+          34
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2338,147 +2393,29 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -3.667,
-        "apple_shazam_gap": -157,
-        "_synthetic": false
-      },
-      {
-        "rank": 22,
-        "song_id": "s4937",
-        "title": "Menestys on paras tapa kostaa",
-        "artist": "Ares",
-        "blended_score": 0.536667,
-        "source_ranks": {
-          "apple": 20,
-          "shazam": null,
-          "kworb": 40
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 12,
-        "peak_rank": 10,
-        "rank_history": [
-          26,
-          24,
-          17,
-          22,
-          20,
-          22,
-          21,
-          26,
-          22,
-          24,
-          20,
-          22
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 24,
-        "song_id": "s25247",
-        "title": "Jingle Bell Rock",
-        "artist": "Bobby Helms",
-        "blended_score": 0.54,
-        "source_ranks": {
-          "apple": 31,
-          "shazam": null,
-          "kworb": 30
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 20,
-        "rank_history": [
-          28,
-          null,
-          null,
-          null,
-          45,
-          29,
-          26,
-          20,
-          23,
-          21,
-          22,
-          24
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 26,
-        "song_id": "s4935",
-        "title": "+-0 (w/ Turisti , Averagekidluke )",
-        "artist": "Ares",
-        "blended_score": 0.55,
-        "source_ranks": {
-          "apple": 25,
-          "shazam": null,
-          "kworb": 39
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 12,
-        "peak_rank": 14,
-        "rank_history": [
-          21,
-          23,
-          18,
-          20,
-          25,
-          25,
-          24,
-          27,
-          26,
-          28,
-          24,
-          26
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
+        "rise_velocity": -2.333,
+        "apple_shazam_gap": -11,
         "_synthetic": false
       }
     ],
     "long_runners": [
       {
-        "rank": 6,
+        "rank": 5,
         "song_id": "s4925",
         "title": "Väärä nainen",
         "artist": "Ida",
-        "blended_score": 0.316667,
+        "blended_score": 0.326667,
         "source_ranks": {
-          "apple": 21,
-          "shazam": 64,
+          "apple": 26,
+          "shazam": 62,
           "kworb": 10
         },
-        "movement": -1,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 12,
         "peak_rank": 1,
         "rank_history": [
-          5,
           4,
           5,
           8,
@@ -2489,7 +2426,8 @@
           5,
           4,
           5,
-          6
+          6,
+          5
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2498,7 +2436,7 @@
           "kworb"
         ],
         "rise_velocity": -0.333,
-        "apple_shazam_gap": -43,
+        "apple_shazam_gap": -36,
         "_synthetic": false
       },
       {
@@ -2506,11 +2444,11 @@
         "song_id": "s4931",
         "title": "Mannerheim (w/ Turisti )",
         "artist": "Isac Elliot",
-        "blended_score": 0.403333,
+        "blended_score": 0.41,
         "source_ranks": {
-          "apple": 9,
+          "apple": 10,
           "shazam": null,
-          "kworb": 11
+          "kworb": 12
         },
         "movement": 0,
         "is_new": false,
@@ -2518,7 +2456,6 @@
         "weeks_on_chart": 12,
         "peak_rank": 5,
         "rank_history": [
-          9,
           10,
           9,
           11,
@@ -2529,6 +2466,7 @@
           11,
           12,
           9,
+          9,
           9
         ],
         "source_overlap": 2,
@@ -2536,46 +2474,7 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": 0.667,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 10,
-        "song_id": "s4924",
-        "title": "Ei riidellä enää",
-        "artist": "Cledos",
-        "blended_score": 0.413333,
-        "source_ranks": {
-          "apple": 15,
-          "shazam": null,
-          "kworb": 8
-        },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 12,
-        "peak_rank": 4,
-        "rank_history": [
-          12,
-          11,
-          10,
-          10,
-          10,
-          8,
-          9,
-          15,
-          12,
-          11,
-          11,
-          10
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 0.667,
+        "rise_velocity": 1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -2586,17 +2485,16 @@
         "artist": "Isac Elliot",
         "blended_score": 0.416667,
         "source_ranks": {
-          "apple": 12,
+          "apple": 13,
           "shazam": null,
-          "kworb": 12
+          "kworb": 11
         },
-        "movement": 1,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 12,
         "peak_rank": 6,
         "rank_history": [
-          11,
           12,
           12,
           12,
@@ -2607,6 +2505,7 @@
           14,
           14,
           12,
+          11,
           11
         ],
         "source_overlap": 2,
@@ -2619,15 +2518,54 @@
         "_synthetic": false
       },
       {
+        "rank": 12,
+        "song_id": "s4924",
+        "title": "Ei riidellä enää",
+        "artist": "Cledos",
+        "blended_score": 0.43,
+        "source_ranks": {
+          "apple": 19,
+          "shazam": null,
+          "kworb": 9
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 12,
+        "peak_rank": 4,
+        "rank_history": [
+          11,
+          10,
+          10,
+          10,
+          8,
+          9,
+          15,
+          12,
+          11,
+          11,
+          10,
+          12
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
         "rank": 13,
         "song_id": "s4926",
         "title": "PALOKUNTA",
         "artist": "Dw",
-        "blended_score": 0.426667,
+        "blended_score": 0.43,
         "source_ranks": {
-          "apple": 18,
+          "apple": 20,
           "shazam": null,
-          "kworb": 9
+          "kworb": 8
         },
         "movement": 0,
         "is_new": false,
@@ -2635,7 +2573,6 @@
         "weeks_on_chart": 12,
         "peak_rank": 3,
         "rank_history": [
-          15,
           13,
           13,
           13,
@@ -2645,6 +2582,7 @@
           14,
           10,
           10,
+          13,
           13,
           13
         ],
@@ -2658,15 +2596,15 @@
         "_synthetic": false
       },
       {
-        "rank": 15,
+        "rank": 16,
         "song_id": "s4934",
         "title": "Kaiken Varalta",
         "artist": "Isac Elliot",
-        "blended_score": 0.456667,
+        "blended_score": 0.47,
         "source_ranks": {
-          "apple": 47,
-          "shazam": 72,
-          "kworb": 18
+          "apple": 56,
+          "shazam": 68,
+          "kworb": 17
         },
         "movement": -1,
         "is_new": false,
@@ -2674,7 +2612,6 @@
         "weeks_on_chart": 12,
         "peak_rank": 6,
         "rank_history": [
-          7,
           8,
           6,
           6,
@@ -2685,7 +2622,8 @@
           18,
           18,
           14,
-          15
+          15,
+          16
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2693,28 +2631,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": -25,
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": -12,
         "_synthetic": false
       },
       {
-        "rank": 17,
+        "rank": 18,
         "song_id": "s13895",
         "title": "Sydän (w/ Elastinen )",
         "artist": "VIIVI",
-        "blended_score": 0.463333,
+        "blended_score": 0.48,
         "source_ranks": {
-          "apple": 70,
-          "shazam": 31,
-          "kworb": 38
+          "apple": 76,
+          "shazam": 29,
+          "kworb": 39
         },
-        "movement": 2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 12,
         "peak_rank": 1,
         "rank_history": [
-          16,
           16,
           11,
           7,
@@ -2725,7 +2662,8 @@
           20,
           20,
           19,
-          17
+          17,
+          18
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2733,28 +2671,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": 39,
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": 47,
         "_synthetic": false
       },
       {
-        "rank": 19,
+        "rank": 22,
         "song_id": "s4936",
         "title": "m0ti0n",
         "artist": "louna0nline",
-        "blended_score": 0.526667,
+        "blended_score": 0.533333,
         "source_ranks": {
-          "apple": 23,
+          "apple": 25,
           "shazam": null,
           "kworb": 34
         },
-        "movement": 2,
+        "movement": -3,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 12,
         "peak_rank": 8,
         "rank_history": [
-          22,
           18,
           16,
           16,
@@ -2765,14 +2702,15 @@
           25,
           26,
           21,
-          19
+          19,
+          22
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": 2.0,
+        "rise_velocity": 1.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       }
@@ -2786,15 +2724,15 @@
       {
         "artist": "Ares",
         "song_count": 5,
-        "best_rank": 22
+        "best_rank": 23
       },
       {
-        "artist": "Sia",
+        "artist": "Wham!",
         "song_count": 1,
         "best_rank": 1
       },
       {
-        "artist": "Wham!",
+        "artist": "Sia",
         "song_count": 1,
         "best_rank": 2
       },
@@ -2812,63 +2750,13 @@
   },
   "songs_index": [
     {
-      "song_id": "s12358",
-      "title": "Snowman",
-      "artist": "Sia",
-      "weeks_on_chart": 4,
-      "peak_rank": 1,
-      "latest_rank": 1,
-      "rank_history": [
-        3,
-        6,
-        7,
-        3,
-        4,
-        2,
-        2,
-        2,
-        1,
-        2,
-        2,
-        1
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-18",
-          "rank": 1
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s21245",
       "title": "Last Christmas (Single Version)",
       "artist": "Wham!",
       "weeks_on_chart": 6,
       "peak_rank": 1,
-      "latest_rank": 2,
+      "latest_rank": 1,
       "rank_history": [
-        1,
         1,
         1,
         1,
@@ -2879,7 +2767,8 @@
         2,
         1,
         1,
-        2
+        2,
+        1
       ],
       "appearances": [
         {
@@ -2915,7 +2804,56 @@
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-17",
+          "chart_date": "2026-12-19",
+          "rank": 1
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s12358",
+      "title": "Snowman",
+      "artist": "Sia",
+      "weeks_on_chart": 4,
+      "peak_rank": 1,
+      "latest_rank": 2,
+      "rank_history": [
+        6,
+        7,
+        3,
+        4,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-18",
           "rank": 1
         }
       ],
@@ -2929,7 +2867,6 @@
       "peak_rank": 3,
       "latest_rank": 3,
       "rank_history": [
-        13,
         14,
         20,
         17,
@@ -2937,6 +2874,7 @@
         13,
         8,
         5,
+        3,
         3,
         3,
         3,
@@ -2982,7 +2920,7 @@
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-18",
+          "chart_date": "2026-12-19",
           "rank": 3
         }
       ],
@@ -3069,7 +3007,6 @@
       "peak_rank": 4,
       "latest_rank": 4,
       "rank_history": [
-        10,
         9,
         null,
         48,
@@ -3080,6 +3017,7 @@
         13,
         13,
         6,
+        4,
         4
       ],
       "appearances": [
@@ -3104,68 +3042,7 @@
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-18",
-          "rank": 4
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s13215",
-      "title": "Shotta's.",
-      "artist": "Season 25",
-      "weeks_on_chart": 6,
-      "peak_rank": 2,
-      "latest_rank": 5,
-      "rank_history": [
-        4,
-        2,
-        2,
-        2,
-        2,
-        3,
-        3,
-        4,
-        4,
-        5,
-        4,
-        5
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-22",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-25",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-11",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-17",
+          "chart_date": "2026-12-19",
           "rank": 4
         }
       ],
@@ -3177,9 +3054,8 @@
       "artist": "Ida",
       "weeks_on_chart": 12,
       "peak_rank": 1,
-      "latest_rank": 6,
+      "latest_rank": 5,
       "rank_history": [
-        5,
         4,
         5,
         8,
@@ -3190,7 +3066,8 @@
         5,
         4,
         5,
-        6
+        6,
+        5
       ],
       "appearances": [
         {
@@ -3269,6 +3146,67 @@
       "_synthetic": false
     },
     {
+      "song_id": "s13215",
+      "title": "Shotta's.",
+      "artist": "Season 25",
+      "weeks_on_chart": 6,
+      "peak_rank": 2,
+      "latest_rank": 6,
+      "rank_history": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        4,
+        5,
+        6
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-14",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-22",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-25",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-11",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-17",
+          "rank": 4
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s19278",
       "title": "Housewife",
       "artist": "Tate McRae",
@@ -3276,7 +3214,6 @@
       "peak_rank": 1,
       "latest_rank": 7,
       "rank_history": [
-        6,
         5,
         4,
         5,
@@ -3284,6 +3221,7 @@
         4,
         5,
         6,
+        7,
         7,
         7,
         7,
@@ -3392,7 +3330,6 @@
       "peak_rank": 4,
       "latest_rank": 8,
       "rank_history": [
-        8,
         7,
         8,
         9,
@@ -3402,6 +3339,7 @@
         8,
         6,
         6,
+        8,
         8,
         8
       ],
@@ -3478,7 +3416,6 @@
       "peak_rank": 5,
       "latest_rank": 9,
       "rank_history": [
-        9,
         10,
         9,
         11,
@@ -3488,6 +3425,7 @@
         11,
         11,
         12,
+        9,
         9,
         9
       ],
@@ -3561,8 +3499,185 @@
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-18",
+          "chart_date": "2026-12-19",
           "rank": 9
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s25227",
+      "title": "It's Beginning to Look a Lot like Christmas",
+      "artist": "Michael Bublé",
+      "weeks_on_chart": 4,
+      "peak_rank": 8,
+      "latest_rank": 10,
+      "rank_history": [
+        15,
+        21,
+        15,
+        17,
+        14,
+        10,
+        10,
+        8,
+        8,
+        10,
+        12,
+        10
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-11-30",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-16",
+          "rank": 8
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s4932",
+      "title": "Ai Että",
+      "artist": "Isac Elliot",
+      "weeks_on_chart": 12,
+      "peak_rank": 6,
+      "latest_rank": 11,
+      "rank_history": [
+        12,
+        12,
+        12,
+        13,
+        11,
+        12,
+        13,
+        14,
+        14,
+        12,
+        11,
+        11
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-13",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-17",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-24",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-12",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-19",
+          "rank": 11
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s27621",
+      "title": "Delight Extra Realize (2021 remaster)",
+      "artist": "YO-HEI",
+      "weeks_on_chart": 1,
+      "peak_rank": 12,
+      "latest_rank": 12,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 12
         }
       ],
       "_synthetic": false
@@ -3573,9 +3688,8 @@
       "artist": "Cledos",
       "weeks_on_chart": 12,
       "peak_rank": 4,
-      "latest_rank": 10,
+      "latest_rank": 12,
       "rank_history": [
-        12,
         11,
         10,
         10,
@@ -3586,7 +3700,8 @@
         12,
         11,
         11,
-        10
+        10,
+        12
       ],
       "appearances": [
         {
@@ -3665,183 +3780,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s4932",
-      "title": "Ai Että",
-      "artist": "Isac Elliot",
-      "weeks_on_chart": 12,
-      "peak_rank": 6,
-      "latest_rank": 11,
-      "rank_history": [
-        11,
-        12,
-        12,
-        12,
-        13,
-        11,
-        12,
-        13,
-        14,
-        14,
-        12,
-        11
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-13",
-          "rank": 7
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-17",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-24",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-12",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-18",
-          "rank": 11
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s25227",
-      "title": "It's Beginning to Look a Lot like Christmas",
-      "artist": "Michael Bublé",
-      "weeks_on_chart": 4,
-      "peak_rank": 8,
-      "latest_rank": 12,
-      "rank_history": [
-        14,
-        15,
-        21,
-        15,
-        17,
-        14,
-        10,
-        10,
-        8,
-        8,
-        10,
-        12
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-16",
-          "rank": 8
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s27621",
-      "title": "Delight Extra Realize (2021 remaster)",
-      "artist": "YO-HEI",
-      "weeks_on_chart": 1,
-      "peak_rank": 12,
-      "latest_rank": 12,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-10",
-          "rank": 12
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s4926",
       "title": "PALOKUNTA",
       "artist": "Dw",
@@ -3849,7 +3787,6 @@
       "peak_rank": 3,
       "latest_rank": 13,
       "rank_history": [
-        15,
         13,
         13,
         13,
@@ -3859,6 +3796,7 @@
         14,
         10,
         10,
+        13,
         13,
         13
       ],
@@ -3946,7 +3884,6 @@
       "peak_rank": 14,
       "latest_rank": 14,
       "rank_history": [
-        19,
         25,
         27,
         27,
@@ -3957,6 +3894,7 @@
         16,
         16,
         15,
+        14,
         14
       ],
       "appearances": [
@@ -3975,8 +3913,88 @@
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-18",
+          "chart_date": "2026-12-19",
           "rank": 14
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s25025",
+      "title": "Underneath the Tree",
+      "artist": "Kelly Clarkson",
+      "weeks_on_chart": 3,
+      "peak_rank": 15,
+      "latest_rank": 15,
+      "rank_history": [
+        22,
+        26,
+        24,
+        21,
+        18,
+        16,
+        16,
+        15,
+        15,
+        16,
+        16,
+        15
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-19",
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s13955",
+      "title": "Thriller",
+      "artist": "Michael Jackson",
+      "weeks_on_chart": 2,
+      "peak_rank": 16,
+      "latest_rank": 16,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 16
         }
       ],
       "_synthetic": false
@@ -3987,9 +4005,8 @@
       "artist": "Isac Elliot",
       "weeks_on_chart": 12,
       "peak_rank": 6,
-      "latest_rank": 15,
+      "latest_rank": 16,
       "rank_history": [
-        7,
         8,
         6,
         6,
@@ -4000,7 +4017,8 @@
         18,
         18,
         14,
-        15
+        15,
+        16
       ],
       "appearances": [
         {
@@ -4079,12 +4097,61 @@
       "_synthetic": false
     },
     {
-      "song_id": "s13955",
-      "title": "Thriller",
-      "artist": "Michael Jackson",
-      "weeks_on_chart": 2,
-      "peak_rank": 16,
-      "latest_rank": 16,
+      "song_id": "s24916",
+      "title": "Santa Tell Me",
+      "artist": "Ariana Grande",
+      "weeks_on_chart": 4,
+      "peak_rank": 17,
+      "latest_rank": 17,
+      "rank_history": [
+        19,
+        25,
+        23,
+        24,
+        20,
+        17,
+        17,
+        17,
+        17,
+        17,
+        18,
+        17
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-03",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-19",
+          "rank": 17
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s27622",
+      "title": "Light On",
+      "artist": "Maggie Rogers",
+      "weeks_on_chart": 1,
+      "peak_rank": 17,
+      "latest_rank": 17,
       "rank_history": [
         null,
         null,
@@ -4102,58 +4169,9 @@
       "appearances": [
         {
           "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 16
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s25025",
-      "title": "Underneath the Tree",
-      "artist": "Kelly Clarkson",
-      "weeks_on_chart": 3,
-      "peak_rank": 15,
-      "latest_rank": 16,
-      "rank_history": [
-        17,
-        22,
-        26,
-        24,
-        21,
-        18,
-        16,
-        16,
-        15,
-        15,
-        16,
-        16
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-16",
-          "rank": 15
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 17
         }
       ],
       "_synthetic": false
@@ -4164,9 +4182,8 @@
       "artist": "VIIVI",
       "weeks_on_chart": 12,
       "peak_rank": 1,
-      "latest_rank": 17,
+      "latest_rank": 18,
       "rank_history": [
-        16,
         16,
         11,
         7,
@@ -4177,7 +4194,8 @@
         20,
         20,
         19,
-        17
+        17,
+        18
       ],
       "appearances": [
         {
@@ -4256,86 +4274,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s27622",
-      "title": "Light On",
-      "artist": "Maggie Rogers",
-      "weeks_on_chart": 1,
-      "peak_rank": 17,
-      "latest_rank": 17,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-10",
-          "rank": 17
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s24916",
-      "title": "Santa Tell Me",
-      "artist": "Ariana Grande",
-      "weeks_on_chart": 4,
-      "peak_rank": 17,
-      "latest_rank": 18,
-      "rank_history": [
-        18,
-        19,
-        25,
-        23,
-        24,
-        20,
-        17,
-        17,
-        17,
-        17,
-        17,
-        18
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-03",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-17",
-          "rank": 17
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s31122",
       "title": "Väritä mut",
       "artist": "Lauri Haav",
@@ -4344,9 +4282,9 @@
       "latest_rank": 18,
       "rank_history": [
         null,
-        null,
         22,
         18,
+        null,
         null,
         null,
         null,
@@ -4416,97 +4354,86 @@
       "_synthetic": false
     },
     {
-      "song_id": "s4936",
-      "title": "m0ti0n",
-      "artist": "louna0nline",
-      "weeks_on_chart": 12,
-      "peak_rank": 8,
+      "song_id": "s25247",
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "weeks_on_chart": 3,
+      "peak_rank": 19,
       "latest_rank": 19,
       "rank_history": [
-        22,
-        18,
-        16,
-        16,
-        16,
-        15,
-        20,
-        25,
-        25,
+        null,
+        null,
+        null,
+        45,
+        29,
         26,
+        20,
+        23,
         21,
+        22,
+        24,
         19
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-21",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-27",
-          "rank": 25
-        },
-        {
-          "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 14
+          "chart_date": "2026-11-30",
+          "rank": 37
         },
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-12",
-          "rank": 15
+          "chart_date": "2026-12-13",
+          "rank": 26
         },
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-18",
+          "chart_date": "2026-12-19",
+          "rank": 19
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s25249",
+      "title": "Feliz Navidad",
+      "artist": "José Feliciano",
+      "weeks_on_chart": 3,
+      "peak_rank": 19,
+      "latest_rank": 20,
+      "rank_history": [
+        33,
+        null,
+        null,
+        37,
+        26,
+        23,
+        19,
+        19,
+        19,
+        26,
+        21,
+        20
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-11-30",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-16",
           "rank": 19
         }
       ],
@@ -4544,61 +4471,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s30831",
-      "title": "Linnut muuttaa pois",
-      "artist": "pehmoaino",
-      "weeks_on_chart": 5,
-      "peak_rank": 1,
-      "latest_rank": 20,
-      "rank_history": [
-        2,
-        3,
-        3,
-        4,
-        3,
-        5,
-        7,
-        7,
-        9,
-        9,
-        18,
-        20
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-22",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 1
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-07",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 7
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s24138",
       "title": "katana",
       "artist": "louna0nline",
@@ -4630,44 +4502,56 @@
       "_synthetic": false
     },
     {
-      "song_id": "s25249",
-      "title": "Feliz Navidad",
-      "artist": "José Feliciano",
-      "weeks_on_chart": 3,
-      "peak_rank": 19,
+      "song_id": "s30831",
+      "title": "Linnut muuttaa pois",
+      "artist": "pehmoaino",
+      "weeks_on_chart": 5,
+      "peak_rank": 1,
       "latest_rank": 21,
       "rank_history": [
-        27,
-        33,
-        null,
-        null,
-        37,
-        26,
-        23,
-        19,
-        19,
-        19,
-        26,
+        3,
+        3,
+        4,
+        3,
+        5,
+        7,
+        7,
+        9,
+        9,
+        18,
+        20,
         21
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-22",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 1
+        },
+        {
+          "year": 2026,
           "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 36
+          "chart_date": "2026-12-05",
+          "rank": 1
         },
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 23
+          "chart_date": "2026-12-07",
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-16",
-          "rank": 19
+          "chart_date": "2026-12-14",
+          "rank": 7
         }
       ],
       "_synthetic": false
@@ -4814,14 +4698,178 @@
       "_synthetic": false
     },
     {
+      "song_id": "s4936",
+      "title": "m0ti0n",
+      "artist": "louna0nline",
+      "weeks_on_chart": 12,
+      "peak_rank": 8,
+      "latest_rank": 22,
+      "rank_history": [
+        18,
+        16,
+        16,
+        16,
+        15,
+        20,
+        25,
+        25,
+        26,
+        21,
+        19,
+        22
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-21",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-21",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-27",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-12",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-18",
+          "rank": 19
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s27624",
+      "title": "Maison",
+      "artist": "Emilio Piano & Lucie",
+      "weeks_on_chart": 1,
+      "peak_rank": 23,
+      "latest_rank": 23,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 23
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s28700",
+      "title": "Luonnonlapsi",
+      "artist": "Mirella",
+      "weeks_on_chart": 2,
+      "peak_rank": 9,
+      "latest_rank": 23,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-16",
+          "rank": 12
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s4937",
       "title": "Menestys on paras tapa kostaa",
       "artist": "Ares",
       "weeks_on_chart": 12,
       "peak_rank": 10,
-      "latest_rank": 22,
+      "latest_rank": 23,
       "rank_history": [
-        26,
         24,
         17,
         22,
@@ -4832,7 +4880,8 @@
         22,
         24,
         20,
-        22
+        22,
+        23
       ],
       "appearances": [
         {
@@ -4911,135 +4960,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s27624",
-      "title": "Maison",
-      "artist": "Emilio Piano & Lucie",
-      "weeks_on_chart": 1,
-      "peak_rank": 23,
-      "latest_rank": 23,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-10",
-          "rank": 23
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s28698",
-      "title": "Alas",
-      "artist": "Mirella",
-      "weeks_on_chart": 6,
-      "peak_rank": 3,
-      "latest_rank": 23,
-      "rank_history": [
-        24,
-        20,
-        19,
-        19,
-        23,
-        23,
-        33,
-        33,
-        36,
-        35,
-        32,
-        23
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-18",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-25",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-01",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-10",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-18",
-          "rank": 23
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s28700",
-      "title": "Luonnonlapsi",
-      "artist": "Mirella",
-      "weeks_on_chart": 2,
-      "peak_rank": 9,
-      "latest_rank": 23,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-16",
-          "rank": 12
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s2",
       "title": "Bad Times",
       "artist": "Imael Angel",
@@ -5107,44 +5027,38 @@
       "_synthetic": false
     },
     {
-      "song_id": "s25247",
-      "title": "Jingle Bell Rock",
-      "artist": "Bobby Helms",
-      "weeks_on_chart": 3,
-      "peak_rank": 20,
+      "song_id": "s29554",
+      "title": "Joulumaa",
+      "artist": "Katri Helena",
+      "weeks_on_chart": 2,
+      "peak_rank": 24,
       "latest_rank": 24,
       "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        32,
         28,
-        null,
-        null,
-        null,
-        45,
+        24,
+        28,
+        25,
+        30,
         29,
-        26,
-        20,
-        23,
-        21,
-        22,
         24
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 37
-        },
-        {
-          "year": 2026,
           "week": 50,
           "chart_date": "2026-12-13",
-          "rank": 26
+          "rank": 28
         },
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 20
+          "chart_date": "2026-12-19",
+          "rank": 24
         }
       ],
       "_synthetic": false
@@ -5195,13 +5109,14 @@
       "latest_rank": 25,
       "rank_history": [
         33,
+        25,
         25
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-18",
+          "chart_date": "2026-12-19",
           "rank": 25
         }
       ],
@@ -5240,6 +5155,38 @@
           "week": 44,
           "chart_date": "2026-10-27",
           "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s25246",
+      "title": "Rockin' Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "weeks_on_chart": 2,
+      "peak_rank": 26,
+      "latest_rank": 26,
+      "rank_history": [
+        32,
+        31,
+        33,
+        31,
+        36,
+        36,
+        26
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-19",
+          "rank": 26
         }
       ],
       "_synthetic": false
@@ -5308,103 +5255,6 @@
           "week": 47,
           "chart_date": "2026-11-20",
           "rank": 26
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s4935",
-      "title": "+-0 (w/ Turisti , Averagekidluke )",
-      "artist": "Ares",
-      "weeks_on_chart": 12,
-      "peak_rank": 14,
-      "latest_rank": 26,
-      "rank_history": [
-        21,
-        23,
-        18,
-        20,
-        25,
-        25,
-        24,
-        27,
-        26,
-        28,
-        24,
-        26
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-27",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-19",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-23",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-09",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-17",
-          "rank": 24
         }
       ],
       "_synthetic": false
@@ -5509,7 +5359,6 @@
       "peak_rank": 23,
       "latest_rank": 27,
       "rank_history": [
-        29,
         37,
         null,
         null,
@@ -5520,6 +5369,7 @@
         24,
         23,
         25,
+        27,
         27
       ],
       "appearances": [
@@ -5612,6 +5462,67 @@
       "_synthetic": false
     },
     {
+      "song_id": "s28698",
+      "title": "Alas",
+      "artist": "Mirella",
+      "weeks_on_chart": 6,
+      "peak_rank": 3,
+      "latest_rank": 28,
+      "rank_history": [
+        20,
+        19,
+        19,
+        23,
+        23,
+        33,
+        33,
+        36,
+        35,
+        32,
+        23,
+        28
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-18",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-25",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-01",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-10",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-18",
+          "rank": 23
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s4940",
       "title": "Älä kato mua noin",
       "artist": "helmi marleena",
@@ -5667,103 +5578,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s4945",
-      "title": "Sinfoniaa",
-      "artist": "Isac Elliot",
-      "weeks_on_chart": 12,
-      "peak_rank": 14,
-      "latest_rank": 28,
-      "rank_history": [
-        25,
-        26,
-        23,
-        25,
-        27,
-        27,
-        34,
-        32,
-        34,
-        34,
-        31,
-        28
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-09",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-17",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-21",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-19",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-24",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-09",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-18",
-          "rank": 28
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s5103",
       "title": "valssi",
       "artist": "pehmoaino",
@@ -5771,11 +5585,11 @@
       "peak_rank": 18,
       "latest_rank": 28,
       "rank_history": [
-        null,
         29,
         28,
         28,
         28,
+        null,
         null,
         null,
         null,
@@ -5912,6 +5726,49 @@
       "_synthetic": false
     },
     {
+      "song_id": "s25361",
+      "title": "It's the Most Wonderful Time of the Year",
+      "artist": "Andy Williams",
+      "weeks_on_chart": 3,
+      "peak_rank": 21,
+      "latest_rank": 29,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        31,
+        29,
+        22,
+        21,
+        22,
+        28,
+        30,
+        29
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-11-30",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-15",
+          "rank": 21
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s27626",
       "title": "Navigator",
       "artist": "Can-D-Music",
@@ -5938,43 +5795,6 @@
           "week": 46,
           "chart_date": "2026-11-10",
           "rank": 29
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s29554",
-      "title": "Joulumaa",
-      "artist": "Katri Helena",
-      "weeks_on_chart": 2,
-      "peak_rank": 24,
-      "latest_rank": 29,
-      "rank_history": [
-        32,
-        null,
-        null,
-        null,
-        null,
-        32,
-        28,
-        24,
-        28,
-        25,
-        30,
-        29
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 24
         }
       ],
       "_synthetic": false
@@ -6024,11 +5844,11 @@
       "peak_rank": 19,
       "latest_rank": 29,
       "rank_history": [
-        47,
         48,
         32,
         29,
         29,
+        null,
         null,
         null,
         null,
@@ -6256,49 +6076,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s25361",
-      "title": "It's the Most Wonderful Time of the Year",
-      "artist": "Andy Williams",
-      "weeks_on_chart": 3,
-      "peak_rank": 21,
-      "latest_rank": 30,
-      "rank_history": [
-        31,
-        null,
-        null,
-        null,
-        null,
-        31,
-        29,
-        22,
-        21,
-        22,
-        28,
-        30
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 44
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-15",
-          "rank": 21
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s282",
       "title": "Patient Zero",
       "artist": "Taylor Swift",
@@ -6344,6 +6121,7 @@
       "latest_rank": 30,
       "rank_history": [
         30,
+        null,
         null,
         null,
         null,
@@ -6433,6 +6211,103 @@
       "_synthetic": false
     },
     {
+      "song_id": "s4935",
+      "title": "+-0 (w/ Turisti , Averagekidluke )",
+      "artist": "Ares",
+      "weeks_on_chart": 12,
+      "peak_rank": 14,
+      "latest_rank": 30,
+      "rank_history": [
+        23,
+        18,
+        20,
+        25,
+        25,
+        24,
+        27,
+        26,
+        28,
+        24,
+        26,
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-05",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-21",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-27",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-14",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-19",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-23",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-09",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-17",
+          "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s13900",
       "title": "Paperilla täydellinen",
       "artist": "VIIVI",
@@ -6477,7 +6352,6 @@
       "peak_rank": 4,
       "latest_rank": 31,
       "rank_history": [
-        20,
         17,
         14,
         14,
@@ -6488,6 +6362,7 @@
         29,
         29,
         27,
+        31,
         31
       ],
       "appearances": [
@@ -6582,6 +6457,7 @@
       "latest_rank": 31,
       "rank_history": [
         31,
+        null,
         null,
         null,
         null,
@@ -6956,80 +6832,98 @@
       "_synthetic": false
     },
     {
-      "song_id": "s639",
-      "title": "Stop The Wedding!",
-      "artist": "Ashe",
-      "weeks_on_chart": 9,
-      "peak_rank": 10,
+      "song_id": "s4945",
+      "title": "Sinfoniaa",
+      "artist": "Isac Elliot",
+      "weeks_on_chart": 12,
+      "peak_rank": 14,
       "latest_rank": 32,
       "rank_history": [
+        26,
         23,
-        21,
-        15,
-        21,
-        18,
-        17,
-        30,
-        40,
+        25,
         27,
         27,
-        23,
+        34,
+        32,
+        34,
+        34,
+        31,
+        28,
         32
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-09",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-17",
+          "rank": 17
+        },
+        {
+          "year": 2026,
           "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 27
+          "chart_date": "2026-10-21",
+          "rank": 22
         },
         {
           "year": 2026,
           "week": 44,
-          "chart_date": "2026-10-30",
-          "rank": 10
+          "chart_date": "2026-10-31",
+          "rank": 24
         },
         {
           "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-04",
-          "rank": 10
+          "chart_date": "2026-11-08",
+          "rank": 18
         },
         {
           "year": 2026,
           "week": 46,
           "chart_date": "2026-11-14",
-          "rank": 10
+          "rank": 17
         },
         {
           "year": 2026,
           "week": 47,
-          "chart_date": "2026-11-21",
-          "rank": 13
+          "chart_date": "2026-11-19",
+          "rank": 14
         },
         {
           "year": 2026,
           "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 12
+          "chart_date": "2026-11-24",
+          "rank": 19
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-01",
-          "rank": 11
+          "chart_date": "2026-12-05",
+          "rank": 18
         },
         {
           "year": 2026,
           "week": 50,
           "chart_date": "2026-12-09",
-          "rank": 15
+          "rank": 23
         },
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-17",
-          "rank": 23
+          "chart_date": "2026-12-18",
+          "rank": 28
         }
       ],
       "_synthetic": false
@@ -7110,6 +7004,7 @@
         32,
         33,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -7129,24 +7024,33 @@
       "_synthetic": false
     },
     {
-      "song_id": "s37779",
-      "title": "My Only Vice",
-      "artist": "Justice & The Weeknd",
-      "weeks_on_chart": 1,
-      "peak_rank": 33,
+      "song_id": "s25248",
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Dean Martin",
+      "weeks_on_chart": 2,
+      "peak_rank": 29,
       "latest_rank": 33,
       "rank_history": [
+        41,
+        29,
+        30,
+        30,
         37,
-        36,
-        35,
+        37,
         33
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 41
+        },
+        {
+          "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-18",
-          "rank": 33
+          "chart_date": "2026-12-14",
+          "rank": 29
         }
       ],
       "_synthetic": false
@@ -7258,27 +7162,6 @@
           "week": 47,
           "chart_date": "2026-11-17",
           "rank": 21
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s1347",
-      "title": "Don't Speak",
-      "artist": "No Doubt",
-      "weeks_on_chart": 1,
-      "peak_rank": 34,
-      "latest_rank": 34,
-      "rank_history": [
-        34,
-        34
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-18",
-          "rank": 34
         }
       ],
       "_synthetic": false
@@ -7426,6 +7309,85 @@
       "_synthetic": false
     },
     {
+      "song_id": "s639",
+      "title": "Stop The Wedding!",
+      "artist": "Ashe",
+      "weeks_on_chart": 9,
+      "peak_rank": 10,
+      "latest_rank": 34,
+      "rank_history": [
+        21,
+        15,
+        21,
+        18,
+        17,
+        30,
+        40,
+        27,
+        27,
+        23,
+        32,
+        34
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-30",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-04",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-14",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-21",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-28",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-01",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-09",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-17",
+          "rank": 23
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s161",
       "title": "Ain't In LA",
       "artist": "ADÉLA",
@@ -7536,6 +7498,30 @@
       "_synthetic": false
     },
     {
+      "song_id": "s37779",
+      "title": "My Only Vice",
+      "artist": "Justice & The Weeknd",
+      "weeks_on_chart": 1,
+      "peak_rank": 33,
+      "latest_rank": 35,
+      "rank_history": [
+        37,
+        36,
+        35,
+        33,
+        35
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-18",
+          "rank": 33
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s4942",
       "title": "Juhannusvalssi",
       "artist": "helmi marleena",
@@ -7591,91 +7577,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s4988",
-      "title": "Totuus sattuu (w/ pehmoaino )",
-      "artist": "Ares",
-      "weeks_on_chart": 10,
-      "peak_rank": 12,
-      "latest_rank": 35,
-      "rank_history": [
-        30,
-        27,
-        24,
-        26,
-        26,
-        30,
-        39,
-        36,
-        31,
-        32,
-        29,
-        35
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-16",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-28",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-11",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-22",
-          "rank": 26
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-25",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-09",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-17",
-          "rank": 29
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s13899",
       "title": "vaikka se veis multa hengen",
       "artist": "keiju",
@@ -7714,37 +7615,6 @@
           "week": 42,
           "chart_date": "2026-10-15",
           "rank": 35
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s25246",
-      "title": "Rockin' Around The Christmas Tree",
-      "artist": "Brenda Lee",
-      "weeks_on_chart": 2,
-      "peak_rank": 31,
-      "latest_rank": 36,
-      "rank_history": [
-        32,
-        31,
-        33,
-        31,
-        36,
-        36
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-16",
-          "rank": 31
         }
       ],
       "_synthetic": false
@@ -7813,6 +7683,61 @@
           "week": 47,
           "chart_date": "2026-11-16",
           "rank": 24
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s30095",
+      "title": "Не виновен",
+      "artist": "Icegergert & A-THIS 52",
+      "weeks_on_chart": 5,
+      "peak_rank": 31,
+      "latest_rank": 36,
+      "rank_history": [
+        31,
+        33,
+        32,
+        31,
+        34,
+        35,
+        35,
+        38,
+        37,
+        38,
+        38,
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-22",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-24",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-11",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-14",
+          "rank": 35
         }
       ],
       "_synthetic": false
@@ -7991,32 +7916,56 @@
       "_synthetic": false
     },
     {
-      "song_id": "s25248",
-      "title": "Let It Snow! Let It Snow! Let It Snow!",
-      "artist": "Dean Martin",
-      "weeks_on_chart": 2,
-      "peak_rank": 29,
+      "song_id": "s26542",
+      "title": "Kaksi lensi yli käenpesän (feat. Jaakko Kulta) [Vain elämää kausi 17]",
+      "artist": "Nelli Matula",
+      "weeks_on_chart": 5,
+      "peak_rank": 28,
       "latest_rank": 37,
       "rank_history": [
-        41,
+        28,
         29,
         30,
-        30,
-        37,
+        48,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        49,
         37
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-11",
           "rank": 41
         },
         {
           "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 28
+        },
+        {
+          "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 29
+          "chart_date": "2026-12-19",
+          "rank": 37
         }
       ],
       "_synthetic": false
@@ -8030,11 +7979,11 @@
       "latest_rank": 37,
       "rank_history": [
         null,
-        null,
         40,
         41,
         41,
         37,
+        null,
         null,
         null,
         null,
@@ -8188,56 +8137,68 @@
       "_synthetic": false
     },
     {
-      "song_id": "s30095",
-      "title": "Не виновен",
-      "artist": "Icegergert & A-THIS 52",
-      "weeks_on_chart": 5,
-      "peak_rank": 31,
+      "song_id": "s26548",
+      "title": "Lucky Me (w/ Mikael Gabriel )",
+      "artist": "Isac Elliot",
+      "weeks_on_chart": 7,
+      "peak_rank": 11,
       "latest_rank": 38,
       "rank_history": [
         34,
-        31,
-        33,
-        32,
-        31,
+        35,
         34,
-        35,
-        35,
-        38,
+        34,
+        36,
         37,
-        38,
+        39,
+        40,
+        39,
+        40,
+        39,
         38
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 11
+        },
+        {
+          "year": 2026,
           "week": 47,
           "chart_date": "2026-11-22",
-          "rank": 32
+          "rank": 31
         },
         {
           "year": 2026,
           "week": 48,
           "chart_date": "2026-11-24",
-          "rank": 32
+          "rank": 34
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 34
+          "chart_date": "2026-12-01",
+          "rank": 36
         },
         {
           "year": 2026,
           "week": 50,
           "chart_date": "2026-12-11",
-          "rank": 31
+          "rank": 34
         },
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 35
+          "chart_date": "2026-12-19",
+          "rank": 38
         }
       ],
       "_synthetic": false
@@ -8446,67 +8407,79 @@
       "_synthetic": false
     },
     {
-      "song_id": "s26548",
-      "title": "Lucky Me (w/ Mikael Gabriel )",
-      "artist": "Isac Elliot",
-      "weeks_on_chart": 7,
-      "peak_rank": 11,
+      "song_id": "s21891",
+      "title": "Pimeä onni (Vain elämää kausi 17) (w/ pehmoaino )",
+      "artist": "Ares",
+      "weeks_on_chart": 9,
+      "peak_rank": 13,
       "latest_rank": 39,
       "rank_history": [
         36,
-        34,
-        35,
-        34,
-        34,
         36,
-        37,
-        39,
-        40,
-        39,
+        35,
+        35,
+        38,
+        38,
+        41,
+        41,
+        42,
+        41,
         40,
         39
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-25",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 30
+        },
+        {
+          "year": 2026,
           "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 31
+          "chart_date": "2026-11-06",
+          "rank": 30
         },
         {
           "year": 2026,
           "week": 46,
           "chart_date": "2026-11-10",
-          "rank": 11
+          "rank": 13
         },
         {
           "year": 2026,
           "week": 47,
-          "chart_date": "2026-11-22",
-          "rank": 31
+          "chart_date": "2026-11-21",
+          "rank": 34
         },
         {
           "year": 2026,
           "week": 48,
-          "chart_date": "2026-11-24",
-          "rank": 34
+          "chart_date": "2026-11-27",
+          "rank": 38
         },
         {
           "year": 2026,
           "week": 49,
           "chart_date": "2026-12-01",
-          "rank": 36
+          "rank": 37
         },
         {
           "year": 2026,
           "week": 50,
           "chart_date": "2026-12-11",
-          "rank": 34
+          "rank": 35
         },
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-18",
+          "chart_date": "2026-12-19",
           "rank": 39
         }
       ],
@@ -8655,80 +8628,56 @@
       "_synthetic": false
     },
     {
-      "song_id": "s21891",
-      "title": "Pimeä onni (Vain elämää kausi 17) (w/ pehmoaino )",
-      "artist": "Ares",
-      "weeks_on_chart": 9,
-      "peak_rank": 13,
+      "song_id": "s26145",
+      "title": "Международная",
+      "artist": "Weeka",
+      "weeks_on_chart": 5,
+      "peak_rank": 32,
       "latest_rank": 40,
       "rank_history": [
-        37,
-        36,
-        36,
+        32,
+        34,
+        33,
+        33,
         35,
-        35,
+        36,
         38,
+        39,
         38,
-        41,
-        41,
-        42,
+        39,
         41,
         40
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-25",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 30
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-06",
-          "rank": 30
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-10",
-          "rank": 13
-        },
-        {
-          "year": 2026,
           "week": 47,
-          "chart_date": "2026-11-21",
-          "rank": 34
+          "chart_date": "2026-11-22",
+          "rank": 36
         },
         {
           "year": 2026,
           "week": 48,
-          "chart_date": "2026-11-27",
-          "rank": 38
+          "chart_date": "2026-11-24",
+          "rank": 42
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-01",
-          "rank": 37
+          "chart_date": "2026-12-06",
+          "rank": 36
         },
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-11",
-          "rank": 35
+          "chart_date": "2026-12-08",
+          "rank": 32
         },
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-18",
-          "rank": 40
+          "chart_date": "2026-12-16",
+          "rank": 38
         }
       ],
       "_synthetic": false
@@ -8746,6 +8695,7 @@
         35,
         40,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -8759,6 +8709,28 @@
           "year": 2026,
           "week": 51,
           "chart_date": "2026-12-14",
+          "rank": 34
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s1347",
+      "title": "Don't Speak",
+      "artist": "No Doubt",
+      "weeks_on_chart": 1,
+      "peak_rank": 34,
+      "latest_rank": 41,
+      "rank_history": [
+        34,
+        34,
+        41
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-18",
           "rank": 34
         }
       ],
@@ -8791,61 +8763,6 @@
           "week": 46,
           "chart_date": "2026-11-10",
           "rank": 41
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s26145",
-      "title": "Международная",
-      "artist": "Weeka",
-      "weeks_on_chart": 5,
-      "peak_rank": 32,
-      "latest_rank": 41,
-      "rank_history": [
-        35,
-        32,
-        34,
-        33,
-        33,
-        35,
-        36,
-        38,
-        39,
-        38,
-        39,
-        41
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-22",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-24",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-08",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-16",
-          "rank": 38
         }
       ],
       "_synthetic": false
@@ -8913,7 +8830,6 @@
       "peak_rank": 24,
       "latest_rank": 41,
       "rank_history": [
-        null,
         44,
         null,
         null,
@@ -8923,6 +8839,7 @@
         42,
         43,
         41,
+        null,
         null,
         null
       ],
@@ -9211,8 +9128,8 @@
         null,
         null,
         null,
-        null,
         42,
+        null,
         null,
         null,
         null,
@@ -9269,6 +9186,7 @@
         42,
         43,
         42,
+        42,
         42
       ],
       "appearances": [
@@ -9281,7 +9199,7 @@
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-18",
+          "chart_date": "2026-12-19",
           "rank": 42
         }
       ],
@@ -9363,11 +9281,11 @@
       "peak_rank": 42,
       "latest_rank": 43,
       "rank_history": [
-        44,
         null,
         42,
         43,
         43,
+        null,
         null,
         null,
         null,
@@ -9436,49 +9354,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s33094",
-      "title": "Detroit and Square's Mod (Radio Edit)",
-      "artist": "VIILLAR",
-      "weeks_on_chart": 3,
-      "peak_rank": 37,
-      "latest_rank": 43,
-      "rank_history": [
-        39,
-        38,
-        38,
-        37,
-        44,
-        44,
-        44,
-        48,
-        44,
-        44,
-        43,
-        43
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-10",
-          "rank": 37
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-18",
-          "rank": 43
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s36786",
       "title": "Finlandia-Hymni (w/ Polyteknikkojen Kuoro )",
       "artist": "Jean Sibelius",
@@ -9496,6 +9371,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -9503,6 +9379,28 @@
           "year": 2026,
           "week": 50,
           "chart_date": "2026-12-08",
+          "rank": 43
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s37278",
+      "title": "Нравишься",
+      "artist": "Чёрный капитал & Елена Народная",
+      "weeks_on_chart": 1,
+      "peak_rank": 43,
+      "latest_rank": 43,
+      "rank_history": [
+        45,
+        44,
+        43
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-19",
           "rank": 43
         }
       ],
@@ -9883,27 +9781,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s37278",
-      "title": "Нравишься",
-      "artist": "Чёрный капитал & Елена Народная",
-      "weeks_on_chart": 1,
-      "peak_rank": 44,
-      "latest_rank": 44,
-      "rank_history": [
-        45,
-        44
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-18",
-          "rank": 44
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s4964",
       "title": "Toisessa elämässä",
       "artist": "Lauri Haav",
@@ -9978,6 +9855,91 @@
       "_synthetic": false
     },
     {
+      "song_id": "s4988",
+      "title": "Totuus sattuu (w/ pehmoaino )",
+      "artist": "Ares",
+      "weeks_on_chart": 10,
+      "peak_rank": 12,
+      "latest_rank": 44,
+      "rank_history": [
+        27,
+        24,
+        26,
+        26,
+        30,
+        39,
+        36,
+        31,
+        32,
+        29,
+        35,
+        44
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-16",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-28",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-05",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-11",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-22",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-25",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-09",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-17",
+          "rank": 29
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s94",
       "title": "Dai Dai",
       "artist": "Shakira & Burna Boy",
@@ -10040,85 +10002,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s21884",
-      "title": "Pimeä onni (Vain elämää kausi 17)",
-      "artist": "Ares & Pehmoaino",
-      "weeks_on_chart": 9,
-      "peak_rank": 25,
-      "latest_rank": 45,
-      "rank_history": [
-        40,
-        35,
-        37,
-        36,
-        36,
-        42,
-        48,
-        47,
-        45,
-        46,
-        46,
-        45
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 33
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-11-01",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-02",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 30
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-22",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-24",
-          "rank": 37
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-01",
-          "rank": 39
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-08",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-18",
-          "rank": 45
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s23232",
       "title": "DOOMSDAY HOLIDAY",
       "artist": "NOT A TOY",
@@ -10126,10 +10009,10 @@
       "peak_rank": 45,
       "latest_rank": 45,
       "rank_history": [
-        48,
         47,
         45,
         45,
+        null,
         null,
         null,
         null,
@@ -10335,6 +10218,49 @@
       "_synthetic": false
     },
     {
+      "song_id": "s33094",
+      "title": "Detroit and Square's Mod (Radio Edit)",
+      "artist": "VIILLAR",
+      "weeks_on_chart": 3,
+      "peak_rank": 37,
+      "latest_rank": 45,
+      "rank_history": [
+        38,
+        38,
+        37,
+        44,
+        44,
+        44,
+        48,
+        44,
+        44,
+        43,
+        43,
+        45
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-10",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-18",
+          "rank": 43
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s5",
       "title": "BbY WOW",
       "artist": "KAROL G, Judeline & rusowsky",
@@ -10342,7 +10268,7 @@
       "peak_rank": 21,
       "latest_rank": 45,
       "rank_history": [
-        45,
+        null,
         null,
         null,
         null,
@@ -10728,8 +10654,8 @@
       "peak_rank": 5,
       "latest_rank": 46,
       "rank_history": [
-        null,
         46,
+        null,
         null,
         null,
         null,
@@ -10771,9 +10697,9 @@
       "peak_rank": 42,
       "latest_rank": 46,
       "rank_history": [
-        42,
         45,
         46,
+        null,
         null,
         null,
         null,
@@ -10801,6 +10727,42 @@
       "_synthetic": false
     },
     {
+      "song_id": "s35451",
+      "title": "Sofia Coppola",
+      "artist": "YASMI & MACAN",
+      "weeks_on_chart": 2,
+      "peak_rank": 38,
+      "latest_rank": 46,
+      "rank_history": [
+        47,
+        44,
+        38,
+        39,
+        40,
+        44,
+        46,
+        45,
+        47,
+        47,
+        46
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-11",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-14",
+          "rank": 44
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s4952",
       "title": "Beyonce",
       "artist": "Turisti",
@@ -10814,12 +10776,12 @@
         null,
         null,
         null,
-        null,
         37,
         null,
         null,
         44,
-        46
+        46,
+        null
       ],
       "appearances": [
         {
@@ -11010,6 +10972,85 @@
       "_synthetic": false
     },
     {
+      "song_id": "s21884",
+      "title": "Pimeä onni (Vain elämää kausi 17)",
+      "artist": "Ares & Pehmoaino",
+      "weeks_on_chart": 9,
+      "peak_rank": 25,
+      "latest_rank": 47,
+      "rank_history": [
+        35,
+        37,
+        36,
+        36,
+        42,
+        48,
+        47,
+        45,
+        46,
+        46,
+        45,
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-11-01",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-02",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-14",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-22",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-24",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-01",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-08",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-18",
+          "rank": 45
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s24086",
       "title": "КИС Ю",
       "artist": "NEXTIME & Даник",
@@ -11018,9 +11059,9 @@
       "latest_rank": 47,
       "rank_history": [
         41,
-        41,
         44,
         47,
+        null,
         null,
         null,
         null,
@@ -11176,11 +11217,11 @@
       "peak_rank": 33,
       "latest_rank": 47,
       "rank_history": [
-        38,
         39,
         41,
         40,
         47,
+        null,
         null,
         null,
         null,
@@ -11218,41 +11259,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s35451",
-      "title": "Sofia Coppola",
-      "artist": "YASMI & MACAN",
-      "weeks_on_chart": 2,
-      "peak_rank": 38,
-      "latest_rank": 47,
-      "rank_history": [
-        47,
-        44,
-        38,
-        39,
-        40,
-        44,
-        46,
-        45,
-        47,
-        47
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-11",
-          "rank": 38
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 44
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s38258",
       "title": "Kaikel Rakkaudel (w/ Costi )",
       "artist": "Roosa",
@@ -11261,6 +11267,7 @@
       "latest_rank": 47,
       "rank_history": [
         47,
+        null,
         null,
         null,
         null,
@@ -11968,12 +11975,12 @@
       "peak_rank": 38,
       "latest_rank": 48,
       "rank_history": [
-        null,
         50,
         48,
         null,
         null,
         48,
+        null,
         null,
         null,
         null,
@@ -11998,91 +12005,20 @@
       "_synthetic": false
     },
     {
-      "song_id": "s4943",
-      "title": "Sydän on rikki",
-      "artist": "Aliisa Syrjä",
-      "weeks_on_chart": 11,
-      "peak_rank": 5,
+      "song_id": "s39214",
+      "title": "НА НА НА (SLOW VERSION)",
+      "artist": "Tato & 3 КИТА",
+      "weeks_on_chart": 1,
+      "peak_rank": 48,
       "latest_rank": 48,
       "rank_history": [
-        null,
-        null,
-        30,
-        31,
-        null,
-        33,
-        null,
-        null,
-        null,
-        null,
-        null,
         48
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-03",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-15",
-          "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-04",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-20",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-03",
-          "rank": 44
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-09",
-          "rank": 30
-        },
-        {
-          "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-18",
+          "chart_date": "2026-12-19",
           "rank": 48
         }
       ],
@@ -12099,7 +12035,6 @@
         null,
         null,
         null,
-        null,
         49,
         45,
         46,
@@ -12107,6 +12042,7 @@
         48,
         48,
         49,
+        null,
         null
       ],
       "appearances": [
@@ -12446,13 +12382,13 @@
     },
     {
       "song_id": "s22923",
-      "title": "Всё Что Нас Не Убивает (Extended Club Mix)",
+      "title": "Всё что нас не убивает (extended club mix)",
       "artist": "Pimp Schwab",
       "weeks_on_chart": 7,
       "peak_rank": 10,
       "latest_rank": 49,
       "rank_history": [
-        49,
+        null,
         null,
         null,
         null,
@@ -12561,61 +12497,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s26542",
-      "title": "Kaksi lensi yli käenpesän (feat. Jaakko Kulta) [Vain elämää kausi 17]",
-      "artist": "Nelli Matula",
-      "weeks_on_chart": 5,
-      "peak_rank": 28,
-      "latest_rank": 49,
-      "rank_history": [
-        33,
-        28,
-        29,
-        30,
-        48,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        49
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 45
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-11",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-08",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-18",
-          "rank": 49
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s2682",
       "title": "Земляк",
       "artist": "Koss & ПЛУТТО",
@@ -12623,7 +12504,6 @@
       "peak_rank": 31,
       "latest_rank": 49,
       "rank_history": [
-        43,
         42,
         39,
         39,
@@ -12633,6 +12513,7 @@
         46,
         49,
         49,
+        null,
         null,
         null
       ],
@@ -12880,8 +12761,8 @@
       "peak_rank": 49,
       "latest_rank": 49,
       "rank_history": [
-        50,
         49,
+        null,
         null,
         null,
         null,
@@ -12899,6 +12780,41 @@
           "week": 50,
           "chart_date": "2026-12-08",
           "rank": 49
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s35453",
+      "title": "МАТРИАРХАТ",
+      "artist": "Остап Парфёнов",
+      "weeks_on_chart": 2,
+      "peak_rank": 43,
+      "latest_rank": 49,
+      "rank_history": [
+        49,
+        46,
+        43,
+        45,
+        null,
+        50,
+        50,
+        48,
+        50,
+        49
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-12",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-17",
+          "rank": 48
         }
       ],
       "_synthetic": false
@@ -13268,11 +13184,11 @@
       "peak_rank": 15,
       "latest_rank": 50,
       "rank_history": [
-        46,
         40,
         43,
         46,
         50,
+        null,
         null,
         null,
         null,
@@ -13598,6 +13514,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -13662,11 +13579,11 @@
       "latest_rank": 50,
       "rank_history": [
         null,
-        null,
         31,
         38,
         30,
         50,
+        null,
         null,
         null,
         null,
@@ -13719,6 +13636,7 @@
         47,
         47,
         50,
+        null,
         null
       ],
       "appearances": [
@@ -13738,40 +13656,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s35453",
-      "title": "МАТРИАРХАТ",
-      "artist": "Остап Парфёнов",
-      "weeks_on_chart": 2,
-      "peak_rank": 43,
-      "latest_rank": 50,
-      "rank_history": [
-        49,
-        46,
-        43,
-        45,
-        null,
-        50,
-        50,
-        48,
-        50
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-12",
-          "rank": 43
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-17",
-          "rank": 48
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s35520",
       "title": "Yksin et oo",
       "artist": "Averagekidluke & Vesala",
@@ -13780,8 +13664,8 @@
       "latest_rank": 50,
       "rank_history": [
         null,
-        null,
         50,
+        null,
         null,
         null,
         null,
@@ -13818,8 +13702,8 @@
       "rank_history": [
         null,
         null,
-        null,
         50,
+        null,
         null,
         null,
         null,
@@ -13877,6 +13761,97 @@
           "week": 50,
           "chart_date": "2026-12-10",
           "rank": 50
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s4943",
+      "title": "Sydän on rikki",
+      "artist": "Aliisa Syrjä",
+      "weeks_on_chart": 11,
+      "peak_rank": 5,
+      "latest_rank": 50,
+      "rank_history": [
+        null,
+        30,
+        31,
+        null,
+        33,
+        null,
+        null,
+        null,
+        null,
+        null,
+        48,
+        50
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-03",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-15",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-04",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-20",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-03",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-09",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-18",
+          "rank": 48
         }
       ],
       "_synthetic": false
