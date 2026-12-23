@@ -1,14 +1,24 @@
 import { formatChartDate, usePreferences } from "../i18n";
 import { CountryPicker } from "./CountryPicker";
+import { ShareButton } from "./ShareButton";
 
 interface Props {
   weekNumber?: number;
   year?: number;
   chartDate?: string;
   onHome: () => void;
+  shareSongTitle?: string;
+  shareSongArtist?: string;
 }
 
-export function Header({ weekNumber, year, chartDate, onHome }: Props) {
+export function Header({
+  weekNumber,
+  year,
+  chartDate,
+  onHome,
+  shareSongTitle,
+  shareSongArtist,
+}: Props) {
   const { locale, theme, toggleLocale, toggleTheme, t, countryName, country } = usePreferences();
 
   return (
@@ -22,6 +32,7 @@ export function Header({ weekNumber, year, chartDate, onHome }: Props) {
           </span>
         </button>
         <div className="header-controls" aria-label={t("displaySettings")}>
+          <ShareButton songTitle={shareSongTitle} songArtist={shareSongArtist} />
           <button
             type="button"
             className="control-btn"

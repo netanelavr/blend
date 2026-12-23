@@ -206,6 +206,8 @@ export default function App() {
           year={bundle?.latest_week.year}
           chartDate={bundle?.latest_week.chart_date}
           onHome={goHome}
+          shareSongTitle={view.kind === "song" ? song?.title : undefined}
+          shareSongArtist={view.kind === "song" ? song?.artist : undefined}
         />
 
         <main className="main-content">

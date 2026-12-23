@@ -2,9 +2,9 @@
 
 **the real weekly chart**
 
-[![Blend](web/public/og.png)](https://blend-music-charts.vercel.app/)
+[![Blend](web/public/og.png)](https://blendbeat.vercel.app/)
 
-**[Live → blend-music-charts.vercel.app](https://blend-music-charts.vercel.app/)**
+**[Live → blendbeat.vercel.app](https://blendbeat.vercel.app/)**
 
 Nightly archive of what people actually listen to — blended into one Top-50 story from **Apple Music × Shazam × Spotify**.
 
@@ -64,7 +64,7 @@ Repo: [github.com/netanelavr/blend](https://github.com/netanelavr/blend)
 
 ## Discoverability
 
-Site ships `robots.txt` + `sitemap.xml` and indexable meta/OG. Manual: verify the property in [Google Search Console](https://search.google.com/search-console) and submit `https://blend-music-charts.vercel.app/sitemap.xml`.
+Site ships `robots.txt` + `sitemap.xml` and indexable meta/OG. Manual: verify the property in [Google Search Console](https://search.google.com/search-console) and submit `https://blendbeat.vercel.app/sitemap.xml`.
 
 ## License
 

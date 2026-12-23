@@ -308,6 +308,7 @@ button {
 .btn-pill:active,
 .story-tab:active,
 .control-btn:active,
+.share-btn:active,
 .source-filter-btn:active,
 .how-calculated-summary:active {
   transform: scale(0.96);
@@ -323,6 +324,7 @@ button {
 }
 .btn-pill:focus-visible,
 .control-btn:focus-visible,
+.share-btn:focus-visible,
 .country-trigger:focus-visible,
 .story-tab:focus-visible,
 .chart-row:focus-visible,
@@ -504,6 +506,32 @@ button {
 }
 .control-label {
   display: none;
+}
+
+.share-btn .share-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.share-btn[data-share-status="copied"] {
+  color: var(--up);
+}
+
+.share-btn[data-share-status="failed"] {
+  color: var(--down);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 @media (min-width: 640px) {
