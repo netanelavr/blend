@@ -514,26 +514,6 @@ button {
   justify-content: center;
 }
 
-.share-label {
-  display: none;
-}
-
-@media (min-width: 640px) {
-  .control-label.share-label {
-    display: inline-grid;
-    justify-items: start;
-  }
-
-  .share-label > span {
-    grid-area: 1 / 1;
-    visibility: hidden;
-  }
-
-  .share-label > span.is-visible {
-    visibility: visible;
-  }
-}
-
 .share-btn[data-share-status="copied"] {
   color: var(--up);
 }
@@ -2589,6 +2569,14 @@ button {
   .control-btn:hover {
     background: var(--hover);
     color: var(--ink);
+  }
+
+  .share-btn[data-share-status="copied"]:hover {
+    color: var(--up);
+  }
+
+  .share-btn[data-share-status="failed"]:hover {
+    color: var(--down);
   }
 
   .country-trigger:hover {

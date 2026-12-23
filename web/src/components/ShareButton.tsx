@@ -49,8 +49,8 @@ export function ShareButton({ songTitle, songArtist }: Props) {
         type="button"
         className="control-btn share-btn"
         onClick={() => void onShare()}
-        aria-label={ariaLabel}
-        title={ariaLabel}
+        aria-label={statusLabel || ariaLabel}
+        title={statusLabel || ariaLabel}
         data-share-status={status}
         lang={locale === "he" ? "he" : "en"}
       >
@@ -79,12 +79,7 @@ export function ShareButton({ songTitle, songArtist }: Props) {
             </svg>
           )}
         </span>
-        <span className="control-label share-label">
-          <span className={status === "idle" ? "is-visible" : undefined}>{t("share")}</span>
-          <span className={status !== "idle" ? "is-visible" : undefined}>
-            {statusLabel || t("linkCopied")}
-          </span>
-        </span>
+        <span className="control-label">{t("share")}</span>
       </button>
       <span className="sr-only" role="status" aria-live="polite">
         {statusLabel}
