@@ -118,6 +118,11 @@ type Messages = {
   sourceRankLabel: string;
   sourceOnChart: string;
   sourceNotOnChart: string;
+  share: string;
+  shareChart: string;
+  shareSong: string;
+  linkCopied: string;
+  copyFailed: string;
 };
 
 const messages: Record<Locale, Messages> = {
@@ -235,6 +240,11 @@ const messages: Record<Locale, Messages> = {
     sourceRankLabel: "{source} #{rank}",
     sourceOnChart: "{source} on chart",
     sourceNotOnChart: "{source} not on chart",
+    share: "Share",
+    shareChart: "Share this chart",
+    shareSong: "Share this song",
+    linkCopied: "Link copied",
+    copyFailed: "Couldn’t copy the link",
   },
   he: {
     pageTitle: "Blend — המצעד השבועי האמיתי",
@@ -350,6 +360,11 @@ const messages: Record<Locale, Messages> = {
     sourceRankLabel: "{source} #{rank}",
     sourceOnChart: "{source} במצעד",
     sourceNotOnChart: "{source} לא במצעד",
+    share: "שיתוף",
+    shareChart: "שיתוף המצעד",
+    shareSong: "שיתוף השיר",
+    linkCopied: "הקישור הועתק",
+    copyFailed: "לא ניתן להעתיק את הקישור",
   },
 };
 
