@@ -19,8 +19,8 @@ export function ShareButton({ songTitle, songArtist }: Props) {
     };
   }, []);
 
-  const label =
-    status === "copied" ? t("linkCopied") : status === "failed" ? t("copyFailed") : t("share");
+  const statusLabel =
+    status === "copied" ? t("linkCopied") : status === "failed" ? t("copyFailed") : "";
   const ariaLabel = isSong ? t("shareSong") : t("shareChart");
 
   const onShare = async () => {
@@ -79,10 +79,15 @@ export function ShareButton({ songTitle, songArtist }: Props) {
             </svg>
           )}
         </span>
-        <span className="control-label">{label}</span>
+        <span className="control-label share-label">
+          <span className={status === "idle" ? "is-visible" : undefined}>{t("share")}</span>
+          <span className={status !== "idle" ? "is-visible" : undefined}>
+            {statusLabel || t("linkCopied")}
+          </span>
+        </span>
       </button>
       <span className="sr-only" role="status" aria-live="polite">
-        {status === "idle" ? "" : label}
+        {statusLabel}
       </span>
     </>
   );
