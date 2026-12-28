@@ -5,7 +5,7 @@
   "manifest": {
     "_synthetic": false,
     "_label": "Live RO manifest from SQLite",
-    "generated_at": "2026-12-27T06:52:24+00:00",
+    "generated_at": "2026-12-28T07:42:08+00:00",
     "purpose": "Static PageBundle for Vite — regenerated after nightly sync.",
     "gate": "LIVE_SQLITE",
     "country": "RO",
@@ -96,13 +96,14 @@
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ],
     "latest": {
       "year": 2026,
-      "week": 52,
-      "chart_date": "2026-12-27",
-      "hero_song_id": "s41596"
+      "week": 53,
+      "chart_date": "2026-12-28",
+      "hero_song_id": "s42740"
     },
     "blend_formula": {
       "name": "avg_normalized_ranks",
@@ -119,13 +120,13 @@
   },
   "latest_week": {
     "_synthetic": false,
-    "_label": "Live RO chart from SQLite (2026-12-27)",
+    "_label": "Live RO chart from SQLite (2026-12-28)",
     "country": "RO",
-    "week": 52,
+    "week": 53,
     "year": 2026,
-    "week_label": "Week 52",
-    "chart_date": "2026-12-27",
-    "chart_date_display": "27.12.2026",
+    "week_label": "Week 53",
+    "chart_date": "2026-12-28",
+    "chart_date_display": "28.12.2026",
     "sources": [
       "apple",
       "shazam",
@@ -140,22 +141,61 @@
     "chart": [
       {
         "rank": 1,
+        "song_id": "s13215",
+        "title": "Shotta's.",
+        "artist": "Season 25",
+        "blended_score": 0.103333,
+        "source_ranks": {
+          "apple": 16,
+          "shazam": 7,
+          "kworb": 8
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 13,
+        "peak_rank": 1,
+        "rank_history": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          1
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 9,
+        "_synthetic": false
+      },
+      {
+        "rank": 2,
         "song_id": "s21245",
         "title": "Last Christmas",
         "artist": "Wham!",
-        "blended_score": 0.15,
+        "blended_score": 0.216667,
         "source_ranks": {
-          "apple": 16,
-          "shazam": 27,
-          "kworb": 2
+          "apple": 21,
+          "shazam": 26,
+          "kworb": 18
         },
-        "movement": 0,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 1,
         "rank_history": [
-          4,
           3,
           4,
           4,
@@ -166,46 +206,7 @@
           4,
           3,
           1,
-          1
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": -11,
-        "_synthetic": false
-      },
-      {
-        "rank": 2,
-        "song_id": "s12358",
-        "title": "Snowman",
-        "artist": "Sia",
-        "blended_score": 0.19,
-        "source_ranks": {
-          "apple": 26,
-          "shazam": 15,
-          "kworb": 16
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 2,
-        "rank_history": [
-          3,
-          4,
-          3,
-          3,
-          2,
-          2,
-          3,
-          3,
-          3,
-          2,
-          2,
+          1,
           2
         ],
         "source_overlap": 3,
@@ -215,64 +216,24 @@
           "kworb"
         ],
         "rise_velocity": 0.333,
-        "apple_shazam_gap": 11,
+        "apple_shazam_gap": -5,
         "_synthetic": false
       },
       {
         "rank": 3,
-        "song_id": "s13215",
-        "title": "Shotta's.",
-        "artist": "Season 25",
-        "blended_score": 0.203333,
-        "source_ranks": {
-          "apple": 19,
-          "shazam": 11,
-          "kworb": 31
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 12,
-        "peak_rank": 1,
-        "rank_history": [
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          3,
-          3
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": 8,
-        "_synthetic": false
-      },
-      {
-        "rank": 4,
         "song_id": "s39359",
         "title": "Și ce dacă sunt țigan",
         "artist": "Ursaru",
-        "blended_score": 0.206667,
+        "blended_score": 0.233333,
         "source_ranks": {
           "apple": 15,
-          "shazam": 44,
-          "kworb": 3
+          "shazam": 54,
+          "kworb": 1
         },
-        "movement": 0,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 2,
+        "weeks_on_chart": 3,
         "peak_rank": 2,
         "rank_history": [
           14,
@@ -285,47 +246,8 @@
           2,
           4,
           4,
-          4
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": -29,
-        "_synthetic": false
-      },
-      {
-        "rank": 5,
-        "song_id": "s24915",
-        "title": "All I Want for Christmas Is You",
-        "artist": "Mariah Carey",
-        "blended_score": 0.273333,
-        "source_ranks": {
-          "apple": 17,
-          "shazam": 57,
-          "kworb": 8
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 5,
-        "rank_history": [
-          5,
-          5,
-          5,
-          8,
-          6,
-          6,
-          6,
-          6,
-          6,
-          5,
-          5,
-          5
+          4,
+          3
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -334,27 +256,26 @@
           "kworb"
         ],
         "rise_velocity": 0.333,
-        "apple_shazam_gap": -40,
+        "apple_shazam_gap": -39,
         "_synthetic": false
       },
       {
-        "rank": 6,
+        "rank": 4,
         "song_id": "s22854",
         "title": "PA PA IUBIRE",
         "artist": "Denisa",
-        "blended_score": 0.293333,
+        "blended_score": 0.323333,
         "source_ranks": {
-          "apple": 64,
-          "shazam": 17,
-          "kworb": 7
+          "apple": 72,
+          "shazam": 22,
+          "kworb": 3
         },
-        "movement": 0,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 5,
+        "weeks_on_chart": 3,
+        "peak_rank": 4,
         "rank_history": [
-          23,
           21,
           16,
           16,
@@ -365,7 +286,8 @@
           5,
           7,
           6,
-          6
+          6,
+          4
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -373,69 +295,110 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": 47,
+        "rise_velocity": 1.0,
+        "apple_shazam_gap": 50,
         "_synthetic": false
       },
       {
-        "rank": 7,
+        "rank": 5,
+        "song_id": "s12358",
+        "title": "Snowman",
+        "artist": "Sia",
+        "blended_score": 0.333333,
+        "source_ranks": {
+          "apple": 49,
+          "shazam": 20,
+          "kworb": 31
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 2,
+        "rank_history": [
+          4,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          5
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": 29,
+        "_synthetic": false
+      },
+      {
+        "rank": 6,
         "song_id": "s41583",
         "title": "Vinted/NCSA",
         "artist": "Ian",
-        "blended_score": 0.343333,
+        "blended_score": 0.353333,
         "source_ranks": {
           "apple": 1,
           "shazam": null,
-          "kworb": 1
+          "kworb": 4
         },
-        "movement": 10,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 7,
+        "weeks_on_chart": 2,
+        "peak_rank": 6,
         "rank_history": [
           35,
           17,
-          7
+          7,
+          6
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "kworb"
         ],
-        "rise_velocity": 14.0,
+        "rise_velocity": 9.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 8,
-        "song_id": "s30183",
-        "title": "Aroganta",
-        "artist": "Mariano",
-        "blended_score": 0.386667,
+        "rank": 7,
+        "song_id": "s24915",
+        "title": "All I Want for Christmas Is You",
+        "artist": "Mariah Carey",
+        "blended_score": 0.356667,
         "source_ranks": {
-          "apple": 20,
-          "shazam": 92,
-          "kworb": 4
+          "apple": 23,
+          "shazam": 58,
+          "kworb": 26
         },
-        "movement": -1,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 6,
-        "peak_rank": 2,
+        "weeks_on_chart": 7,
+        "peak_rank": 5,
         "rank_history": [
-          2,
-          2,
-          2,
-          2,
           5,
           5,
-          5,
-          5,
-          7,
+          8,
           6,
-          7,
-          8
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          7
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -443,28 +406,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": -72,
+        "rise_velocity": -0.667,
+        "apple_shazam_gap": -35,
         "_synthetic": false
       },
       {
-        "rank": 9,
+        "rank": 8,
         "song_id": "s30095",
         "title": "Не виновен",
         "artist": "Icegergert & A-THIS 52",
-        "blended_score": 0.413333,
+        "blended_score": 0.4,
         "source_ranks": {
-          "apple": 22,
+          "apple": 18,
           "shazam": 1,
           "kworb": null
         },
-        "movement": -1,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 5,
+        "weeks_on_chart": 6,
         "peak_rank": 6,
         "rank_history": [
-          9,
           7,
           7,
           6,
@@ -475,15 +437,56 @@
           8,
           8,
           8,
-          9
+          9,
+          8
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
           "shazam"
         ],
-        "rise_velocity": -0.333,
-        "apple_shazam_gap": 21,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 17,
+        "_synthetic": false
+      },
+      {
+        "rank": 9,
+        "song_id": "s30183",
+        "title": "Aroganta",
+        "artist": "Mariano",
+        "blended_score": 0.413333,
+        "source_ranks": {
+          "apple": 17,
+          "shazam": 105,
+          "kworb": 2
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 7,
+        "peak_rank": 2,
+        "rank_history": [
+          2,
+          2,
+          2,
+          5,
+          5,
+          5,
+          5,
+          7,
+          6,
+          7,
+          8,
+          9
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": -88,
         "_synthetic": false
       },
       {
@@ -491,19 +494,20 @@
         "song_id": "s41594",
         "title": "De la",
         "artist": "Ian",
-        "blended_score": 0.426667,
+        "blended_score": 0.42,
         "source_ranks": {
-          "apple": 8,
+          "apple": 9,
           "shazam": null,
-          "kworb": 19
+          "kworb": 16
         },
-        "movement": 27,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
+        "weeks_on_chart": 2,
         "peak_rank": 10,
         "rank_history": [
           37,
+          10,
           10
         ],
         "source_overlap": 2,
@@ -511,7 +515,7 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": 27.0,
+        "rise_velocity": 13.5,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -520,19 +524,20 @@
         "song_id": "s41596",
         "title": "Ghici cine s-a-ntors",
         "artist": "Ian",
-        "blended_score": 0.43,
+        "blended_score": 0.42,
         "source_ranks": {
           "apple": 10,
           "shazam": null,
-          "kworb": 18
+          "kworb": 15
         },
-        "movement": 29,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
+        "weeks_on_chart": 2,
         "peak_rank": 11,
         "rank_history": [
           40,
+          11,
           11
         ],
         "source_overlap": 2,
@@ -540,28 +545,67 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": 29.0,
+        "rise_velocity": 14.5,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 12,
+        "song_id": "s28854",
+        "title": "Meduza",
+        "artist": "Aerozen",
+        "blended_score": 0.423333,
+        "source_ranks": {
+          "apple": 12,
+          "shazam": 110,
+          "kworb": 5
+        },
+        "movement": 3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 8,
+        "peak_rank": 3,
+        "rank_history": [
+          9,
+          9,
+          10,
+          10,
+          10,
+          11,
+          11,
+          11,
+          9,
+          11,
+          15,
+          12
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": -98,
+        "_synthetic": false
+      },
+      {
+        "rank": 13,
         "song_id": "s30242",
         "title": "Flower In A Hurricane",
         "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-        "blended_score": 0.433333,
+        "blended_score": 0.43,
         "source_ranks": {
-          "apple": 27,
+          "apple": 26,
           "shazam": 2,
           "kworb": null
         },
-        "movement": -2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
+        "weeks_on_chart": 5,
         "peak_rank": 6,
         "rank_history": [
-          6,
           6,
           6,
           7,
@@ -572,7 +616,8 @@
           9,
           10,
           10,
-          12
+          12,
+          13
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -580,24 +625,103 @@
           "shazam"
         ],
         "rise_velocity": -1.0,
-        "apple_shazam_gap": 25,
+        "apple_shazam_gap": 24,
         "_synthetic": false
       },
       {
-        "rank": 13,
-        "song_id": "s39360",
-        "title": "Se distreaza sefele (Live)",
-        "artist": "Costel Biju",
-        "blended_score": 0.483333,
+        "rank": 14,
+        "song_id": "s5",
+        "title": "BbY WOW",
+        "artist": "KAROL G, Judeline & rusowsky",
+        "blended_score": 0.446667,
         "source_ranks": {
-          "apple": 31,
-          "shazam": 13,
+          "apple": 30,
+          "shazam": 3,
           "kworb": null
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 14,
+        "peak_rank": 2,
+        "rank_history": [
+          8,
+          8,
+          9,
+          8,
+          9,
+          9,
+          10,
+          10,
+          11,
+          12,
+          14,
+          14
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": 27,
+        "_synthetic": false
+      },
+      {
+        "rank": 15,
+        "song_id": "s10075",
+        "title": "M-as Certa Iar Cu Tine",
+        "artist": "Florin Salam",
+        "blended_score": 0.493333,
+        "source_ranks": {
+          "apple": 56,
+          "shazam": 40,
+          "kworb": 52
         },
         "movement": 2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 2,
+        "weeks_on_chart": 13,
+        "peak_rank": 12,
+        "rank_history": [
+          24,
+          null,
+          null,
+          null,
+          null,
+          35,
+          22,
+          24,
+          null,
+          null,
+          17,
+          15
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 16,
+        "_synthetic": false
+      },
+      {
+        "rank": 16,
+        "song_id": "s39360",
+        "title": "Se distreaza sefele (Live)",
+        "artist": "Costel Biju",
+        "blended_score": 0.5,
+        "source_ranks": {
+          "apple": 36,
+          "shazam": 13,
+          "kworb": null
+        },
+        "movement": -3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 3,
         "peak_rank": 13,
         "rank_history": [
           49,
@@ -608,156 +732,44 @@
           16,
           18,
           15,
-          13
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": 18,
-        "_synthetic": false
-      },
-      {
-        "rank": 14,
-        "song_id": "s5",
-        "title": "BbY WOW",
-        "artist": "KAROL G, Judeline & rusowsky",
-        "blended_score": 0.486667,
-        "source_ranks": {
-          "apple": 42,
-          "shazam": 3,
-          "kworb": null
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 13,
-        "peak_rank": 2,
-        "rank_history": [
-          8,
-          8,
-          8,
-          9,
-          8,
-          9,
-          9,
-          10,
-          10,
-          11,
-          12,
-          14
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "shazam"
-        ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": 39,
-        "_synthetic": false
-      },
-      {
-        "rank": 15,
-        "song_id": "s28854",
-        "title": "Meduza",
-        "artist": "Aerozen",
-        "blended_score": 0.496667,
-        "source_ranks": {
-          "apple": 13,
-          "shazam": 119,
-          "kworb": 17
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 3,
-        "rank_history": [
-          7,
-          9,
-          9,
-          10,
-          10,
-          10,
-          11,
-          11,
-          11,
-          9,
-          11,
-          15
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": -106,
-        "_synthetic": false
-      },
-      {
-        "rank": 16,
-        "song_id": "s25361",
-        "title": "It's the Most Wonderful Time of the Year",
-        "artist": "Andy Williams",
-        "blended_score": 0.52,
-        "source_ranks": {
-          "apple": 29,
-          "shazam": null,
-          "kworb": 26
-        },
-        "movement": -7,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 9,
-        "rank_history": [
-          24,
-          45,
-          37,
-          20,
-          12,
-          9,
+          13,
           16
         ],
         "source_overlap": 2,
         "sources_present": [
           "apple",
-          "kworb"
+          "shazam"
         ],
-        "rise_velocity": 1.333,
-        "apple_shazam_gap": null,
+        "rise_velocity": 0.667,
+        "apple_shazam_gap": 23,
         "_synthetic": false
       },
       {
         "rank": 17,
-        "song_id": "s10075",
-        "title": "M-as Certa Iar Cu Tine",
-        "artist": "Florin Salam",
-        "blended_score": 0.556667,
+        "song_id": "s30608",
+        "title": "Înapoi",
+        "artist": "Carla's Dreams",
+        "blended_score": 0.543333,
         "source_ranks": {
-          "apple": 51,
-          "shazam": 47,
-          "kworb": 69
+          "apple": 47,
+          "shazam": 61,
+          "kworb": 55
         },
         "movement": null,
         "is_new": false,
         "is_reentry": true,
-        "weeks_on_chart": 12,
-        "peak_rank": 12,
+        "weeks_on_chart": 4,
+        "peak_rank": 3,
         "rank_history": [
-          27,
-          24,
           null,
           null,
           null,
           null,
-          35,
-          22,
-          24,
+          null,
+          null,
+          null,
+          null,
+          null,
           null,
           null,
           17
@@ -768,8 +780,8 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 2.333,
-        "apple_shazam_gap": 4,
+        "rise_velocity": null,
+        "apple_shazam_gap": -14,
         "_synthetic": false
       },
       {
@@ -777,19 +789,18 @@
         "song_id": "s10032",
         "title": "Te juri ca vrei",
         "artist": "Mariano",
-        "blended_score": 0.616667,
+        "blended_score": 0.553333,
         "source_ranks": {
-          "apple": 32,
+          "apple": 31,
           "shazam": null,
-          "kworb": 52
+          "kworb": 34
         },
-        "movement": 2,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 13,
+        "weeks_on_chart": 14,
         "peak_rank": 5,
         "rank_history": [
-          11,
           12,
           13,
           13,
@@ -800,6 +811,7 @@
           14,
           15,
           20,
+          18,
           18
         ],
         "source_overlap": 2,
@@ -807,7 +819,7 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.333,
+        "rise_velocity": -1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -816,19 +828,18 @@
         "song_id": "s10079",
         "title": "Vb Frumos",
         "artist": "Aerozen",
-        "blended_score": 0.633333,
+        "blended_score": 0.583333,
         "source_ranks": {
-          "apple": 36,
+          "apple": 37,
           "shazam": null,
-          "kworb": 53
+          "kworb": 37
         },
-        "movement": 3,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 12,
+        "weeks_on_chart": 13,
         "peak_rank": 4,
         "rank_history": [
-          10,
           10,
           10,
           11,
@@ -839,6 +850,7 @@
           12,
           14,
           22,
+          19,
           19
         ],
         "source_overlap": 2,
@@ -846,7 +858,7 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": -2.333,
+        "rise_velocity": -1.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -855,19 +867,18 @@
         "song_id": "s10017",
         "title": "Ți-am furat femeia",
         "artist": "MADATORRICELLI",
-        "blended_score": 0.656667,
+        "blended_score": 0.62,
         "source_ranks": {
           "apple": 52,
           "shazam": null,
-          "kworb": 44
+          "kworb": 33
         },
-        "movement": null,
+        "movement": 0,
         "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 13,
+        "is_reentry": false,
+        "weeks_on_chart": 14,
         "peak_rank": 2,
         "rank_history": [
-          18,
           15,
           14,
           14,
@@ -878,6 +889,7 @@
           17,
           21,
           null,
+          20,
           20
         ],
         "source_overlap": 2,
@@ -885,80 +897,129 @@
           "apple",
           "kworb"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": 0.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 21,
-        "song_id": "s39119",
-        "title": "VINOVAT",
-        "artist": "VANILLA",
-        "blended_score": 0.663333,
+        "song_id": "s32467",
+        "title": "Poza Ta Nu Ma Saruta",
+        "artist": "Florin Salam",
+        "blended_score": 0.623333,
         "source_ranks": {
-          "apple": 28,
-          "shazam": 138,
-          "kworb": 33
+          "apple": 65,
+          "shazam": null,
+          "kworb": 21
         },
-        "movement": -5,
+        "movement": null,
         "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 2,
-        "peak_rank": 11,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 7,
         "rank_history": [
-          16,
-          11,
-          12,
-          13,
-          12,
-          12,
           20,
-          18,
-          13,
-          16,
+          25,
+          46,
+          39,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
           21
         ],
-        "source_overlap": 3,
+        "source_overlap": 2,
         "sources_present": [
           "apple",
-          "shazam",
           "kworb"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": -110,
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 22,
-        "song_id": "s24917",
-        "title": "Merry Christmas Everyone",
-        "artist": "Shakin' Stevens",
-        "blended_score": 0.67,
+        "song_id": "s10040",
+        "title": "Mă sună nebunele",
+        "artist": "Lazy Ed",
+        "blended_score": 0.626667,
         "source_ranks": {
-          "apple": null,
-          "shazam": 45,
-          "kworb": 55
+          "apple": 44,
+          "shazam": null,
+          "kworb": 43
         },
-        "movement": -4,
+        "movement": null,
         "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 18,
+        "is_reentry": true,
+        "weeks_on_chart": 14,
+        "peak_rank": 8,
         "rank_history": [
           18,
+          18,
+          17,
+          17,
+          16,
+          19,
+          18,
+          19,
+          19,
+          null,
+          null,
           22
         ],
         "source_overlap": 2,
         "sources_present": [
-          "shazam",
+          "apple",
           "kworb"
         ],
-        "rise_velocity": -4.0,
+        "rise_velocity": -1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 23,
+        "song_id": "s10016",
+        "title": "TRECI PESTE",
+        "artist": "VANILLA",
+        "blended_score": 0.643333,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": null,
+          "kworb": 64
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 14,
+        "peak_rank": 3,
+        "rank_history": [
+          11,
+          15,
+          15,
+          16,
+          19,
+          20,
+          19,
+          21,
+          20,
+          null,
+          null,
+          23
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 24,
         "song_id": "s41588",
         "title": "Ce-i un sclav",
         "artist": "Ian, Amuly & Azteca",
@@ -968,41 +1029,13 @@
           "shazam": null,
           "kworb": null
         },
-        "movement": 1,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 23,
-        "rank_history": [
-          24,
-          23
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": 1.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 24,
-        "song_id": "s41584",
-        "title": "Facem Cashu",
-        "artist": "Ian & Oscar",
-        "blended_score": 0.683333,
-        "source_ranks": {
-          "apple": 3,
-          "shazam": null,
-          "kworb": null
-        },
         "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
+        "weeks_on_chart": 2,
         "peak_rank": 23,
         "rank_history": [
-          47,
+          24,
           23,
           24
         ],
@@ -1010,52 +1043,119 @@
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": 11.5,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 25,
-        "song_id": "s25227",
-        "title": "It's Beginning to Look a Lot like Christmas",
-        "artist": "Michael Bublé",
-        "blended_score": 0.686667,
+        "song_id": "s41590",
+        "title": "Semnale mixte",
+        "artist": "Ian, Oscar & NOUA UNSPE",
+        "blended_score": 0.683333,
         "source_ranks": {
-          "apple": 18,
-          "shazam": 160,
-          "kworb": 28
+          "apple": 3,
+          "shazam": null,
+          "kworb": null
         },
-        "movement": 0,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 11,
+        "weeks_on_chart": 2,
+        "peak_rank": 25,
         "rank_history": [
-          12,
-          22,
-          19,
-          19,
-          18,
-          11,
-          14,
-          15,
-          13,
-          null,
-          25,
+          34,
+          27,
           25
         ],
-        "source_overlap": 3,
+        "source_overlap": 1,
         "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
+          "apple"
         ],
-        "rise_velocity": -4.0,
-        "apple_shazam_gap": -142,
+        "rise_velocity": 4.5,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 26,
+        "song_id": "s9926",
+        "title": "Life Is Real",
+        "artist": "Dj Johnny By",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 93,
+          "shazam": 11,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 8,
+        "peak_rank": 18,
+        "rank_history": [
+          40,
+          41,
+          null,
+          50,
+          null,
+          32,
+          28,
+          38,
+          41,
+          46,
+          null,
+          26
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 5.0,
+        "apple_shazam_gap": 82,
+        "_synthetic": false
+      },
+      {
+        "rank": 27,
+        "song_id": "s10060",
+        "title": "Cum arde tigara (w/ Costel Biju )",
+        "artist": "Mariano",
+        "blended_score": 0.686667,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": null,
+          "kworb": 70
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 20,
+        "rank_history": [
+          47,
+          28,
+          23,
+          23,
+          26,
+          24,
+          21,
+          33,
+          null,
+          47,
+          null,
+          27
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 28,
         "song_id": "s25780",
         "title": "BAD TIMES",
         "artist": "Imael Angel & Cali Bee",
@@ -1065,13 +1165,12 @@
           "shazam": 4,
           "kworb": null
         },
-        "movement": 1,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 8,
+        "weeks_on_chart": 9,
         "peak_rank": 3,
         "rank_history": [
-          25,
           28,
           26,
           27,
@@ -1082,46 +1181,49 @@
           25,
           23,
           27,
-          26
+          26,
+          28
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": -0.333,
+        "rise_velocity": -1.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 27,
-        "song_id": "s41590",
-        "title": "Semnale mixte",
-        "artist": "Ian, Oscar & NOUA UNSPE",
+        "rank": 29,
+        "song_id": "s41584",
+        "title": "Facem Cashu",
+        "artist": "Ian & Oscar",
         "blended_score": 0.686667,
         "source_ranks": {
           "apple": 4,
           "shazam": null,
           "kworb": null
         },
-        "movement": 7,
+        "movement": -5,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 27,
+        "weeks_on_chart": 2,
+        "peak_rank": 23,
         "rank_history": [
-          34,
-          27
+          47,
+          23,
+          24,
+          29
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": 7.0,
+        "rise_velocity": 6.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 28,
+        "rank": 30,
         "song_id": "s27001",
         "title": "Orice zi, Crăciun",
         "artist": "Voltaj",
@@ -1131,13 +1233,12 @@
           "shazam": 5,
           "kworb": null
         },
-        "movement": 0,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 6,
+        "weeks_on_chart": 7,
         "peak_rank": 24,
         "rank_history": [
-          28,
           32,
           29,
           32,
@@ -1148,73 +1249,48 @@
           37,
           24,
           28,
-          28
+          28,
+          30
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": 3.0,
+        "rise_velocity": -2.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 29,
-        "song_id": "s41587",
-        "title": "Visu lucid",
-        "artist": "Ian & Petre Stefan",
+        "rank": 31,
+        "song_id": "s41595",
+        "title": "TNT",
+        "artist": "Ian & Amuly",
         "blended_score": 0.69,
         "source_ranks": {
           "apple": 5,
           "shazam": null,
           "kworb": null
         },
-        "movement": 2,
+        "movement": 1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 29,
+        "weeks_on_chart": 2,
+        "peak_rank": 31,
         "rank_history": [
-          31,
-          29
+          36,
+          32,
+          31
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": 2.0,
+        "rise_velocity": 2.5,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 30,
-        "song_id": "s42256",
-        "title": "Ce-i un sclav (w/ Amuly , Azteca )",
-        "artist": "Ian",
-        "blended_score": 0.69,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 5
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 30,
-        "rank_history": [
-          30
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 31,
+        "rank": 32,
         "song_id": "s70",
         "title": "Take Me There",
         "artist": "DA TI",
@@ -1224,13 +1300,12 @@
           "shazam": 6,
           "kworb": null
         },
-        "movement": -2,
+        "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 4,
+        "weeks_on_chart": 5,
         "peak_rank": 25,
         "rank_history": [
-          32,
           35,
           33,
           33,
@@ -1241,48 +1316,50 @@
           28,
           25,
           29,
-          31
+          31,
+          32
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": -2.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 32,
-        "song_id": "s41595",
-        "title": "TNT",
-        "artist": "Ian & Amuly",
+        "rank": 33,
+        "song_id": "s41587",
+        "title": "Visu lucid",
+        "artist": "Ian & Petre Stefan",
         "blended_score": 0.693333,
         "source_ranks": {
           "apple": 6,
           "shazam": null,
           "kworb": null
         },
-        "movement": 4,
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 32,
+        "weeks_on_chart": 2,
+        "peak_rank": 29,
         "rank_history": [
-          36,
-          32
+          31,
+          29,
+          33
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": 4.0,
+        "rise_velocity": -1.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 33,
-        "song_id": "s42250",
-        "title": "Facem Cashu (w/ Oscar )",
+        "rank": 34,
+        "song_id": "s42256",
+        "title": "Ce-i un sclav (w/ Amuly , Azteca )",
         "artist": "Ian",
         "blended_score": 0.693333,
         "source_ranks": {
@@ -1290,57 +1367,20 @@
           "shazam": null,
           "kworb": 6
         },
-        "movement": null,
-        "is_new": true,
+        "movement": -4,
+        "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 33,
+        "weeks_on_chart": 2,
+        "peak_rank": 30,
         "rank_history": [
-          33
+          30,
+          34
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 34,
-        "song_id": "s34308",
-        "title": "FOC ȘI JAR, RESPIR! (feat. EchoAI)",
-        "artist": "Hai La Dans",
-        "blended_score": 0.696667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 7,
-          "kworb": null
-        },
-        "movement": -2,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 4,
-        "peak_rank": 25,
-        "rank_history": [
-          26,
-          29,
-          27,
-          28,
-          27,
-          29,
-          27,
-          29,
-          26,
-          28,
-          32,
-          34
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": -2.667,
+        "rise_velocity": -4.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
@@ -1355,41 +1395,176 @@
           "shazam": null,
           "kworb": null
         },
-        "movement": 4,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
+        "weeks_on_chart": 2,
         "peak_rank": 35,
         "rank_history": [
           39,
+          35,
           35
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": 4.0,
+        "rise_velocity": 2.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 36,
-        "song_id": "s34175",
-        "title": "Lonely This Christmas",
-        "artist": "Mud",
+        "song_id": "s42258",
+        "title": "Semnale mixte (w/ Oscar , NOUA UNSPE )",
+        "artist": "Ian",
+        "blended_score": 0.696667,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 7
+        },
+        "movement": 3,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 36,
+        "rank_history": [
+          39,
+          36
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 3.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s10043",
+        "title": "Doar Pentru Tine Amore (w/ Antonia Cercel )",
+        "artist": "Florin Cercel",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": 58,
+          "shazam": 46,
+          "kworb": 106
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 8,
+        "peak_rank": 8,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          37
+        ],
+        "source_overlap": 3,
+        "sources_present": [
+          "apple",
+          "shazam",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": 12,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
+        "song_id": "s34308",
+        "title": "FOC ȘI JAR, RESPIR! (feat. EchoAI)",
+        "artist": "Hai La Dans",
         "blended_score": 0.7,
         "source_ranks": {
           "apple": null,
           "shazam": 8,
           "kworb": null
         },
-        "movement": 8,
+        "movement": -4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
+        "weeks_on_chart": 5,
+        "peak_rank": 25,
+        "rank_history": [
+          29,
+          27,
+          28,
+          27,
+          29,
+          27,
+          29,
+          26,
+          28,
+          32,
+          34,
+          38
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -3.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 39,
+        "song_id": "s41597",
+        "title": "20 de Fapte",
+        "artist": "Ian & geeko!",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": 8,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": -1,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 38,
+        "rank_history": [
+          42,
+          38,
+          39
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": 1.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 40,
+        "song_id": "s34175",
+        "title": "Lonely This Christmas",
+        "artist": "Mud",
+        "blended_score": 0.703333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 9,
+          "kworb": null
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 4,
         "peak_rank": 36,
         "rank_history": [
-          43,
           48,
           46,
           47,
@@ -1400,81 +1575,21 @@
           null,
           40,
           44,
-          36
+          36,
+          40
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": null,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 37,
-        "song_id": "s35712",
-        "title": "The End Of The World (From “Avengers: Doomsday”)",
-        "artist": "SIENNA SPIRO",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 9,
-          "kworb": null
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 27,
-        "rank_history": [
-          42,
-          30,
-          31,
-          27,
-          30,
-          33,
-          37
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": -3.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 38,
-        "song_id": "s41597",
-        "title": "20 de Fapte",
-        "artist": "Ian & geeko!",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": 9,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": 4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 38,
-        "rank_history": [
-          42,
-          38
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": 4.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 39,
-        "song_id": "s42258",
-        "title": "Semnale mixte (w/ Oscar , NOUA UNSPE )",
+        "rank": 41,
+        "song_id": "s42250",
+        "title": "Facem Cashu (w/ Oscar )",
         "artist": "Ian",
         "blended_score": 0.703333,
         "source_ranks": {
@@ -1482,24 +1597,25 @@
           "shazam": null,
           "kworb": 9
         },
-        "movement": null,
-        "is_new": true,
+        "movement": -8,
+        "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 39,
+        "weeks_on_chart": 2,
+        "peak_rank": 33,
         "rank_history": [
-          39
+          33,
+          41
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": null,
+        "rise_velocity": -8.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 40,
+        "rank": 42,
         "song_id": "s10096",
         "title": "Absența Ta",
         "artist": "Vescan & Bianca Mares",
@@ -1509,13 +1625,12 @@
           "shazam": 10,
           "kworb": null
         },
-        "movement": -5,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 13,
+        "weeks_on_chart": 14,
         "peak_rank": 18,
         "rank_history": [
-          31,
           38,
           35,
           35,
@@ -1526,178 +1641,8 @@
           30,
           31,
           35,
-          40
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "shazam"
-        ],
-        "rise_velocity": -3.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 41,
-        "song_id": "s42253",
-        "title": "Visu lucid (w/ Petre Stefan )",
-        "artist": "Ian",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 10
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 41,
-        "rank_history": [
-          41
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 42,
-        "song_id": "s25247",
-        "title": "Jingle Bell Rock",
-        "artist": "Bobby Helms",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 11
-        },
-        "movement": -21,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 21,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          34,
-          37,
-          46,
-          36,
-          33,
-          21,
+          40,
           42
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 43,
-        "song_id": "s41599",
-        "title": "Uuh",
-        "artist": "Ian & Azteca",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": 11,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": 0,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 43,
-        "rank_history": [
-          43,
-          43
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": 0.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 44,
-        "song_id": "s18750",
-        "title": "Condeiul cu cerneala neagra",
-        "artist": "Tzanca Uraganu",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": 66,
-          "shazam": 106,
-          "kworb": 42
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 11,
-        "peak_rank": 1,
-        "rank_history": [
-          17,
-          19,
-          22,
-          21,
-          21,
-          22,
-          22,
-          24,
-          23,
-          26,
-          null,
-          44
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -7.0,
-        "apple_shazam_gap": -40,
-        "_synthetic": false
-      },
-      {
-        "rank": 45,
-        "song_id": "s35258",
-        "title": "Inima De Jar (feat. aigeldeep)",
-        "artist": "Halid",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 12,
-          "kworb": null
-        },
-        "movement": -7,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 27,
-        "rank_history": [
-          30,
-          33,
-          31,
-          29,
-          30,
-          35,
-          34,
-          33,
-          34,
-          34,
-          38,
-          45
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -1708,38 +1653,129 @@
         "_synthetic": false
       },
       {
-        "rank": 46,
-        "song_id": "s41602",
-        "title": "Sticle",
-        "artist": "Ian & werkin",
-        "blended_score": 0.713333,
+        "rank": 43,
+        "song_id": "s42740",
+        "title": "TNT (w/ Amuly )",
+        "artist": "Ian",
+        "blended_score": 0.706667,
         "source_ranks": {
-          "apple": 12,
+          "apple": null,
+          "shazam": null,
+          "kworb": 10
+        },
+        "movement": 5,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 43,
+        "rank_history": [
+          48,
+          43
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 5.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 44,
+        "song_id": "s41599",
+        "title": "Uuh",
+        "artist": "Ian & Azteca",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": 11,
           "shazam": null,
           "kworb": null
         },
         "movement": -1,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 45,
+        "weeks_on_chart": 2,
+        "peak_rank": 43,
         "rank_history": [
-          45,
-          46
+          43,
+          43,
+          44
         ],
         "source_overlap": 1,
         "sources_present": [
           "apple"
         ],
-        "rise_velocity": -1.0,
+        "rise_velocity": -0.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 45,
+        "song_id": "s42739",
+        "title": "Downfall (w/ Oscar )",
+        "artist": "Ian",
+        "blended_score": 0.71,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 11
+        },
+        "movement": 2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 45,
+        "rank_history": [
+          47,
+          45
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": 2.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 46,
+        "song_id": "s35712",
+        "title": "The End Of The World (From “Avengers: Doomsday”)",
+        "artist": "SIENNA SPIRO",
+        "blended_score": 0.713333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 12,
+          "kworb": null
+        },
+        "movement": -9,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 27,
+        "rank_history": [
+          42,
+          30,
+          31,
+          27,
+          30,
+          33,
+          37,
+          46
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "shazam"
+        ],
+        "rise_velocity": -5.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 47,
-        "song_id": "s42739",
-        "title": "Downfall (w/ Oscar )",
-        "artist": "Ian",
+        "song_id": "s36619",
+        "title": "Rujată, botoxată (w/ Bote , Karman , Alex Urs )",
+        "artist": "Edy Mgt",
         "blended_score": 0.713333,
         "source_ranks": {
           "apple": null,
@@ -1747,25 +1783,65 @@
           "kworb": 12
         },
         "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 47,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 29,
         "rank_history": [
+          34,
+          32,
+          30,
+          29,
+          32,
+          31,
+          30,
+          29,
+          29,
+          null,
+          null,
           47
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": null,
+        "rise_velocity": -6.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 48,
-        "song_id": "s42740",
-        "title": "TNT (w/ Amuly )",
+        "song_id": "s41602",
+        "title": "Sticle",
+        "artist": "Ian & werkin",
+        "blended_score": 0.716667,
+        "source_ranks": {
+          "apple": 13,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": -2,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 45,
+        "rank_history": [
+          45,
+          46,
+          48
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -1.5,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 49,
+        "song_id": "s42253",
+        "title": "Visu lucid (w/ Petre Stefan )",
         "artist": "Ian",
         "blended_score": 0.716667,
         "source_ranks": {
@@ -1773,71 +1849,56 @@
           "shazam": null,
           "kworb": 13
         },
-        "movement": null,
-        "is_new": true,
+        "movement": -8,
+        "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 48,
+        "weeks_on_chart": 2,
+        "peak_rank": 41,
         "rank_history": [
-          48
+          41,
+          49
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 49,
-        "song_id": "s42243",
-        "title": "Viitor",
-        "artist": "Ian & Amuly",
-        "blended_score": 0.72,
-        "source_ranks": {
-          "apple": 14,
-          "shazam": null,
-          "kworb": null
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 49,
-        "rank_history": [
-          49
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "apple"
-        ],
-        "rise_velocity": null,
+        "rise_velocity": -8.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
         "rank": 50,
-        "song_id": "s42741",
-        "title": "20 de Fapte (w/ geeko! )",
-        "artist": "Ian",
+        "song_id": "s10119",
+        "title": "Habar n-ai tu",
+        "artist": "Nicole Cherry & Grasu XXL",
         "blended_score": 0.72,
         "source_ranks": {
           "apple": null,
-          "shazam": null,
-          "kworb": 14
+          "shazam": 14,
+          "kworb": null
         },
         "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 50,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 10,
+        "peak_rank": 15,
         "rank_history": [
+          42,
+          40,
+          39,
+          37,
+          43,
+          41,
+          45,
+          46,
+          null,
+          null,
+          null,
           50
         ],
         "source_overlap": 1,
         "sources_present": [
-          "kworb"
+          "shazam"
         ],
         "rise_velocity": null,
         "apple_shazam_gap": null,
@@ -1846,31 +1907,30 @@
     ]
   },
   "hero": {
-    "rank": 11,
-    "song_id": "s41596",
-    "title": "Ghici cine s-a-ntors",
+    "rank": 43,
+    "song_id": "s42740",
+    "title": "TNT (w/ Amuly )",
     "artist": "Ian",
-    "blended_score": 0.43,
+    "blended_score": 0.706667,
     "source_ranks": {
-      "apple": 10,
+      "apple": null,
       "shazam": null,
-      "kworb": 18
+      "kworb": 10
     },
-    "movement": 29,
+    "movement": 5,
     "is_new": false,
     "is_reentry": false,
-    "weeks_on_chart": 1,
-    "peak_rank": 11,
+    "weeks_on_chart": 2,
+    "peak_rank": 43,
     "rank_history": [
-      40,
-      11
+      48,
+      43
     ],
-    "source_overlap": 2,
+    "source_overlap": 1,
     "sources_present": [
-      "apple",
       "kworb"
     ],
-    "rise_velocity": 29.0,
+    "rise_velocity": 5.0,
     "apple_shazam_gap": null,
     "_synthetic": false
   },
@@ -1878,30 +1938,30 @@
     "newcomers": [
       {
         "rank": 17,
-        "song_id": "s10075",
-        "title": "M-as Certa Iar Cu Tine",
-        "artist": "Florin Salam",
-        "blended_score": 0.556667,
+        "song_id": "s30608",
+        "title": "Înapoi",
+        "artist": "Carla's Dreams",
+        "blended_score": 0.543333,
         "source_ranks": {
-          "apple": 51,
-          "shazam": 47,
-          "kworb": 69
+          "apple": 47,
+          "shazam": 61,
+          "kworb": 55
         },
         "movement": null,
         "is_new": false,
         "is_reentry": true,
-        "weeks_on_chart": 12,
-        "peak_rank": 12,
+        "weeks_on_chart": 4,
+        "peak_rank": 3,
         "rank_history": [
-          27,
-          24,
           null,
           null,
           null,
           null,
-          35,
-          22,
-          24,
+          null,
+          null,
+          null,
+          null,
+          null,
           null,
           null,
           17
@@ -1912,39 +1972,78 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": 2.333,
-        "apple_shazam_gap": 4,
+        "rise_velocity": null,
+        "apple_shazam_gap": -14,
         "_synthetic": false
       },
       {
-        "rank": 20,
-        "song_id": "s10017",
-        "title": "Ți-am furat femeia",
-        "artist": "MADATORRICELLI",
-        "blended_score": 0.656667,
+        "rank": 21,
+        "song_id": "s32467",
+        "title": "Poza Ta Nu Ma Saruta",
+        "artist": "Florin Salam",
+        "blended_score": 0.623333,
         "source_ranks": {
-          "apple": 52,
+          "apple": 65,
           "shazam": null,
-          "kworb": 44
+          "kworb": 21
         },
         "movement": null,
         "is_new": false,
         "is_reentry": true,
-        "weeks_on_chart": 13,
-        "peak_rank": 2,
+        "weeks_on_chart": 5,
+        "peak_rank": 7,
+        "rank_history": [
+          20,
+          25,
+          46,
+          39,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          21
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 22,
+        "song_id": "s10040",
+        "title": "Mă sună nebunele",
+        "artist": "Lazy Ed",
+        "blended_score": 0.626667,
+        "source_ranks": {
+          "apple": 44,
+          "shazam": null,
+          "kworb": 43
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 14,
+        "peak_rank": 8,
         "rank_history": [
           18,
-          15,
-          14,
-          14,
-          12,
-          15,
-          15,
-          14,
+          18,
           17,
-          21,
+          17,
+          16,
+          19,
+          18,
+          19,
+          19,
           null,
-          20
+          null,
+          22
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -1956,142 +2055,151 @@
         "_synthetic": false
       },
       {
-        "rank": 30,
-        "song_id": "s42256",
-        "title": "Ce-i un sclav (w/ Amuly , Azteca )",
-        "artist": "Ian",
-        "blended_score": 0.69,
+        "rank": 23,
+        "song_id": "s10016",
+        "title": "TRECI PESTE",
+        "artist": "VANILLA",
+        "blended_score": 0.643333,
         "source_ranks": {
-          "apple": null,
+          "apple": 28,
           "shazam": null,
-          "kworb": 5
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 30,
-        "rank_history": [
-          30
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 33,
-        "song_id": "s42250",
-        "title": "Facem Cashu (w/ Oscar )",
-        "artist": "Ian",
-        "blended_score": 0.693333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 6
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 33,
-        "rank_history": [
-          33
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 39,
-        "song_id": "s42258",
-        "title": "Semnale mixte (w/ Oscar , NOUA UNSPE )",
-        "artist": "Ian",
-        "blended_score": 0.703333,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 9
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 39,
-        "rank_history": [
-          39
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 41,
-        "song_id": "s42253",
-        "title": "Visu lucid (w/ Petre Stefan )",
-        "artist": "Ian",
-        "blended_score": 0.706667,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 10
-        },
-        "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 41,
-        "rank_history": [
-          41
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": null,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 44,
-        "song_id": "s18750",
-        "title": "Condeiul cu cerneala neagra",
-        "artist": "Tzanca Uraganu",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": 66,
-          "shazam": 106,
-          "kworb": 42
+          "kworb": 64
         },
         "movement": null,
         "is_new": false,
         "is_reentry": true,
-        "weeks_on_chart": 11,
-        "peak_rank": 1,
+        "weeks_on_chart": 14,
+        "peak_rank": 3,
         "rank_history": [
-          17,
+          11,
+          15,
+          15,
+          16,
           19,
-          22,
+          20,
+          19,
           21,
-          21,
-          22,
-          22,
-          24,
+          20,
+          null,
+          null,
+          23
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 26,
+        "song_id": "s9926",
+        "title": "Life Is Real",
+        "artist": "Dj Johnny By",
+        "blended_score": 0.683333,
+        "source_ranks": {
+          "apple": 93,
+          "shazam": 11,
+          "kworb": null
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 8,
+        "peak_rank": 18,
+        "rank_history": [
+          40,
+          41,
+          null,
+          50,
+          null,
+          32,
+          28,
+          38,
+          41,
+          46,
+          null,
+          26
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "shazam"
+        ],
+        "rise_velocity": 5.0,
+        "apple_shazam_gap": 82,
+        "_synthetic": false
+      },
+      {
+        "rank": 27,
+        "song_id": "s10060",
+        "title": "Cum arde tigara (w/ Costel Biju )",
+        "artist": "Mariano",
+        "blended_score": 0.686667,
+        "source_ranks": {
+          "apple": 35,
+          "shazam": null,
+          "kworb": 70
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 5,
+        "peak_rank": 20,
+        "rank_history": [
+          47,
+          28,
+          23,
           23,
           26,
+          24,
+          21,
+          33,
           null,
-          44
+          47,
+          null,
+          27
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": null,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 37,
+        "song_id": "s10043",
+        "title": "Doar Pentru Tine Amore (w/ Antonia Cercel )",
+        "artist": "Florin Cercel",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": 58,
+          "shazam": 46,
+          "kworb": 106
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 8,
+        "peak_rank": 8,
+        "rank_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          37
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2099,15 +2207,15 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -7.0,
-        "apple_shazam_gap": -40,
+        "rise_velocity": null,
+        "apple_shazam_gap": 12,
         "_synthetic": false
       },
       {
         "rank": 47,
-        "song_id": "s42739",
-        "title": "Downfall (w/ Oscar )",
-        "artist": "Ian",
+        "song_id": "s36619",
+        "title": "Rujată, botoxată (w/ Bote , Karman , Alex Urs )",
+        "artist": "Edy Mgt",
         "blended_score": 0.713333,
         "source_ranks": {
           "apple": null,
@@ -2115,201 +2223,240 @@
           "kworb": 12
         },
         "movement": null,
-        "is_new": true,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 47,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 3,
+        "peak_rank": 29,
         "rank_history": [
+          34,
+          32,
+          30,
+          29,
+          32,
+          31,
+          30,
+          29,
+          29,
+          null,
+          null,
           47
         ],
         "source_overlap": 1,
         "sources_present": [
           "kworb"
         ],
-        "rise_velocity": null,
+        "rise_velocity": -6.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       }
     ],
     "droppers": [
       {
-        "rank": 42,
-        "song_id": "s25247",
-        "title": "Jingle Bell Rock",
-        "artist": "Bobby Helms",
-        "blended_score": 0.71,
-        "source_ranks": {
-          "apple": null,
-          "shazam": null,
-          "kworb": 11
-        },
-        "movement": -21,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 3,
-        "peak_rank": 21,
-        "rank_history": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          34,
-          37,
-          46,
-          36,
-          33,
-          21,
-          42
-        ],
-        "source_overlap": 1,
-        "sources_present": [
-          "kworb"
-        ],
-        "rise_velocity": -2.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 16,
-        "song_id": "s25361",
-        "title": "It's the Most Wonderful Time of the Year",
-        "artist": "Andy Williams",
-        "blended_score": 0.52,
-        "source_ranks": {
-          "apple": 29,
-          "shazam": null,
-          "kworb": 26
-        },
-        "movement": -7,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 9,
-        "rank_history": [
-          24,
-          45,
-          37,
-          20,
-          12,
-          9,
-          16
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": 1.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 45,
-        "song_id": "s35258",
-        "title": "Inima De Jar (feat. aigeldeep)",
-        "artist": "Halid",
+        "rank": 46,
+        "song_id": "s35712",
+        "title": "The End Of The World (From “Avengers: Doomsday”)",
+        "artist": "SIENNA SPIRO",
         "blended_score": 0.713333,
         "source_ranks": {
           "apple": null,
           "shazam": 12,
           "kworb": null
         },
-        "movement": -7,
+        "movement": -9,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 3,
+        "weeks_on_chart": 2,
         "peak_rank": 27,
         "rank_history": [
+          42,
           30,
-          33,
           31,
-          29,
+          27,
           30,
-          35,
-          34,
           33,
-          34,
-          34,
-          38,
-          45
+          37,
+          46
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": -3.667,
+        "rise_velocity": -5.333,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 21,
-        "song_id": "s39119",
-        "title": "VINOVAT",
-        "artist": "VANILLA",
-        "blended_score": 0.663333,
+        "rank": 41,
+        "song_id": "s42250",
+        "title": "Facem Cashu (w/ Oscar )",
+        "artist": "Ian",
+        "blended_score": 0.703333,
         "source_ranks": {
-          "apple": 28,
-          "shazam": 138,
-          "kworb": 33
+          "apple": null,
+          "shazam": null,
+          "kworb": 9
         },
-        "movement": -5,
+        "movement": -8,
         "is_new": false,
         "is_reentry": false,
         "weeks_on_chart": 2,
-        "peak_rank": 11,
+        "peak_rank": 33,
         "rank_history": [
-          16,
-          11,
-          12,
-          13,
-          12,
-          12,
-          20,
-          18,
-          13,
-          16,
-          21
+          33,
+          41
         ],
-        "source_overlap": 3,
+        "source_overlap": 1,
         "sources_present": [
-          "apple",
-          "shazam",
           "kworb"
         ],
-        "rise_velocity": -1.0,
-        "apple_shazam_gap": -110,
+        "rise_velocity": -8.0,
+        "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 40,
-        "song_id": "s10096",
-        "title": "Absența Ta",
-        "artist": "Vescan & Bianca Mares",
-        "blended_score": 0.706667,
+        "rank": 49,
+        "song_id": "s42253",
+        "title": "Visu lucid (w/ Petre Stefan )",
+        "artist": "Ian",
+        "blended_score": 0.716667,
         "source_ranks": {
           "apple": null,
-          "shazam": 10,
+          "shazam": null,
+          "kworb": 13
+        },
+        "movement": -8,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 41,
+        "rank_history": [
+          41,
+          49
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -8.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 29,
+        "song_id": "s41584",
+        "title": "Facem Cashu",
+        "artist": "Ian & Oscar",
+        "blended_score": 0.686667,
+        "source_ranks": {
+          "apple": 4,
+          "shazam": null,
           "kworb": null
         },
         "movement": -5,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 13,
-        "peak_rank": 18,
+        "weeks_on_chart": 2,
+        "peak_rank": 23,
+        "rank_history": [
+          47,
+          23,
+          24,
+          29
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": 6.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 33,
+        "song_id": "s41587",
+        "title": "Visu lucid",
+        "artist": "Ian & Petre Stefan",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": 6,
+          "shazam": null,
+          "kworb": null
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 29,
         "rank_history": [
           31,
-          38,
-          35,
-          35,
-          28,
-          31,
-          36,
-          35,
+          29,
+          33
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "apple"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 34,
+        "song_id": "s42256",
+        "title": "Ce-i un sclav (w/ Amuly , Azteca )",
+        "artist": "Ian",
+        "blended_score": 0.693333,
+        "source_ranks": {
+          "apple": null,
+          "shazam": null,
+          "kworb": 6
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 2,
+        "peak_rank": 30,
+        "rank_history": [
           30,
-          31,
-          35,
-          40
+          34
+        ],
+        "source_overlap": 1,
+        "sources_present": [
+          "kworb"
+        ],
+        "rise_velocity": -4.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 38,
+        "song_id": "s34308",
+        "title": "FOC ȘI JAR, RESPIR! (feat. EchoAI)",
+        "artist": "Hai La Dans",
+        "blended_score": 0.7,
+        "source_ranks": {
+          "apple": null,
+          "shazam": 8,
+          "kworb": null
+        },
+        "movement": -4,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 5,
+        "peak_rank": 25,
+        "rank_history": [
+          29,
+          27,
+          28,
+          27,
+          29,
+          27,
+          29,
+          26,
+          28,
+          32,
+          34,
+          38
         ],
         "source_overlap": 1,
         "sources_present": [
@@ -2320,79 +2467,10 @@
         "_synthetic": false
       },
       {
-        "rank": 15,
-        "song_id": "s28854",
-        "title": "Meduza",
-        "artist": "Aerozen",
-        "blended_score": 0.496667,
-        "source_ranks": {
-          "apple": 13,
-          "shazam": 119,
-          "kworb": 17
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 7,
-        "peak_rank": 3,
-        "rank_history": [
-          7,
-          9,
-          9,
-          10,
-          10,
-          10,
-          11,
-          11,
-          11,
-          9,
-          11,
-          15
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": -106,
-        "_synthetic": false
-      },
-      {
-        "rank": 22,
-        "song_id": "s24917",
-        "title": "Merry Christmas Everyone",
-        "artist": "Shakin' Stevens",
-        "blended_score": 0.67,
-        "source_ranks": {
-          "apple": null,
-          "shazam": 45,
-          "kworb": 55
-        },
-        "movement": -4,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 18,
-        "rank_history": [
-          18,
-          22
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": -4.0,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 37,
-        "song_id": "s35712",
-        "title": "The End Of The World (From “Avengers: Doomsday”)",
-        "artist": "SIENNA SPIRO",
+        "rank": 40,
+        "song_id": "s34175",
+        "title": "Lonely This Christmas",
+        "artist": "Mud",
         "blended_score": 0.703333,
         "source_ranks": {
           "apple": null,
@@ -2402,22 +2480,27 @@
         "movement": -4,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 1,
-        "peak_rank": 27,
+        "weeks_on_chart": 4,
+        "peak_rank": 36,
         "rank_history": [
-          42,
-          30,
-          31,
-          27,
-          30,
-          33,
-          37
+          48,
+          46,
+          47,
+          null,
+          null,
+          null,
+          null,
+          null,
+          40,
+          44,
+          36,
+          40
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": -3.333,
+        "rise_velocity": 0.0,
         "apple_shazam_gap": null,
         "_synthetic": false
       }
@@ -2428,19 +2511,18 @@
         "song_id": "s5",
         "title": "BbY WOW",
         "artist": "KAROL G, Judeline & rusowsky",
-        "blended_score": 0.486667,
+        "blended_score": 0.446667,
         "source_ranks": {
-          "apple": 42,
+          "apple": 30,
           "shazam": 3,
           "kworb": null
         },
-        "movement": -2,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 13,
+        "weeks_on_chart": 14,
         "peak_rank": 2,
         "rank_history": [
-          8,
           8,
           8,
           9,
@@ -2451,6 +2533,7 @@
           10,
           11,
           12,
+          14,
           14
         ],
         "source_overlap": 2,
@@ -2458,8 +2541,8 @@
           "apple",
           "shazam"
         ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": 39,
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": 27,
         "_synthetic": false
       },
       {
@@ -2467,19 +2550,18 @@
         "song_id": "s10032",
         "title": "Te juri ca vrei",
         "artist": "Mariano",
-        "blended_score": 0.616667,
+        "blended_score": 0.553333,
         "source_ranks": {
-          "apple": 32,
+          "apple": 31,
           "shazam": null,
-          "kworb": 52
+          "kworb": 34
         },
-        "movement": 2,
+        "movement": 0,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 13,
+        "weeks_on_chart": 14,
         "peak_rank": 5,
         "rank_history": [
-          11,
           12,
           13,
           13,
@@ -2490,46 +2572,8 @@
           14,
           15,
           20,
-          18
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -1.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 20,
-        "song_id": "s10017",
-        "title": "Ți-am furat femeia",
-        "artist": "MADATORRICELLI",
-        "blended_score": 0.656667,
-        "source_ranks": {
-          "apple": 52,
-          "shazam": null,
-          "kworb": 44
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 13,
-        "peak_rank": 2,
-        "rank_history": [
           18,
-          15,
-          14,
-          14,
-          12,
-          15,
-          15,
-          14,
-          17,
-          21,
-          null,
-          20
+          18
         ],
         "source_overlap": 2,
         "sources_present": [
@@ -2541,7 +2585,124 @@
         "_synthetic": false
       },
       {
-        "rank": 40,
+        "rank": 20,
+        "song_id": "s10017",
+        "title": "Ți-am furat femeia",
+        "artist": "MADATORRICELLI",
+        "blended_score": 0.62,
+        "source_ranks": {
+          "apple": 52,
+          "shazam": null,
+          "kworb": 33
+        },
+        "movement": 0,
+        "is_new": false,
+        "is_reentry": false,
+        "weeks_on_chart": 14,
+        "peak_rank": 2,
+        "rank_history": [
+          15,
+          14,
+          14,
+          12,
+          15,
+          15,
+          14,
+          17,
+          21,
+          null,
+          20,
+          20
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": 0.333,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 22,
+        "song_id": "s10040",
+        "title": "Mă sună nebunele",
+        "artist": "Lazy Ed",
+        "blended_score": 0.626667,
+        "source_ranks": {
+          "apple": 44,
+          "shazam": null,
+          "kworb": 43
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 14,
+        "peak_rank": 8,
+        "rank_history": [
+          18,
+          18,
+          17,
+          17,
+          16,
+          19,
+          18,
+          19,
+          19,
+          null,
+          null,
+          22
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 23,
+        "song_id": "s10016",
+        "title": "TRECI PESTE",
+        "artist": "VANILLA",
+        "blended_score": 0.643333,
+        "source_ranks": {
+          "apple": 28,
+          "shazam": null,
+          "kworb": 64
+        },
+        "movement": null,
+        "is_new": false,
+        "is_reentry": true,
+        "weeks_on_chart": 14,
+        "peak_rank": 3,
+        "rank_history": [
+          11,
+          15,
+          15,
+          16,
+          19,
+          20,
+          19,
+          21,
+          20,
+          null,
+          null,
+          23
+        ],
+        "source_overlap": 2,
+        "sources_present": [
+          "apple",
+          "kworb"
+        ],
+        "rise_velocity": -1.0,
+        "apple_shazam_gap": null,
+        "_synthetic": false
+      },
+      {
+        "rank": 42,
         "song_id": "s10096",
         "title": "Absența Ta",
         "artist": "Vescan & Bianca Mares",
@@ -2551,13 +2712,12 @@
           "shazam": 10,
           "kworb": null
         },
-        "movement": -5,
+        "movement": -2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 13,
+        "weeks_on_chart": 14,
         "peak_rank": 18,
         "rank_history": [
-          31,
           38,
           35,
           35,
@@ -2568,34 +2728,34 @@
           30,
           31,
           35,
-          40
+          40,
+          42
         ],
         "source_overlap": 1,
         "sources_present": [
           "shazam"
         ],
-        "rise_velocity": -3.333,
+        "rise_velocity": -3.667,
         "apple_shazam_gap": null,
         "_synthetic": false
       },
       {
-        "rank": 3,
+        "rank": 1,
         "song_id": "s13215",
         "title": "Shotta's.",
         "artist": "Season 25",
-        "blended_score": 0.203333,
+        "blended_score": 0.103333,
         "source_ranks": {
-          "apple": 19,
-          "shazam": 11,
-          "kworb": 31
+          "apple": 16,
+          "shazam": 7,
+          "kworb": 8
         },
-        "movement": 0,
+        "movement": 2,
         "is_new": false,
         "is_reentry": false,
-        "weeks_on_chart": 12,
+        "weeks_on_chart": 13,
         "peak_rank": 1,
         "rank_history": [
-          1,
           1,
           1,
           1,
@@ -2606,7 +2766,8 @@
           1,
           1,
           3,
-          3
+          3,
+          1
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2614,28 +2775,27 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -0.667,
-        "apple_shazam_gap": 8,
+        "rise_velocity": 0.0,
+        "apple_shazam_gap": 9,
         "_synthetic": false
       },
       {
-        "rank": 17,
+        "rank": 15,
         "song_id": "s10075",
         "title": "M-as Certa Iar Cu Tine",
         "artist": "Florin Salam",
-        "blended_score": 0.556667,
+        "blended_score": 0.493333,
         "source_ranks": {
-          "apple": 51,
-          "shazam": 47,
-          "kworb": 69
+          "apple": 56,
+          "shazam": 40,
+          "kworb": 52
         },
-        "movement": null,
+        "movement": 2,
         "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 12,
+        "is_reentry": false,
+        "weeks_on_chart": 13,
         "peak_rank": 12,
         "rank_history": [
-          27,
           24,
           null,
           null,
@@ -2646,86 +2806,8 @@
           24,
           null,
           null,
-          17
-        ],
-        "source_overlap": 3,
-        "sources_present": [
-          "apple",
-          "shazam",
-          "kworb"
-        ],
-        "rise_velocity": 2.333,
-        "apple_shazam_gap": 4,
-        "_synthetic": false
-      },
-      {
-        "rank": 19,
-        "song_id": "s10079",
-        "title": "Vb Frumos",
-        "artist": "Aerozen",
-        "blended_score": 0.633333,
-        "source_ranks": {
-          "apple": 36,
-          "shazam": null,
-          "kworb": 53
-        },
-        "movement": 3,
-        "is_new": false,
-        "is_reentry": false,
-        "weeks_on_chart": 12,
-        "peak_rank": 4,
-        "rank_history": [
-          10,
-          10,
-          10,
-          11,
-          11,
-          13,
-          13,
-          12,
-          12,
-          14,
-          22,
-          19
-        ],
-        "source_overlap": 2,
-        "sources_present": [
-          "apple",
-          "kworb"
-        ],
-        "rise_velocity": -2.333,
-        "apple_shazam_gap": null,
-        "_synthetic": false
-      },
-      {
-        "rank": 44,
-        "song_id": "s18750",
-        "title": "Condeiul cu cerneala neagra",
-        "artist": "Tzanca Uraganu",
-        "blended_score": 0.713333,
-        "source_ranks": {
-          "apple": 66,
-          "shazam": 106,
-          "kworb": 42
-        },
-        "movement": null,
-        "is_new": false,
-        "is_reentry": true,
-        "weeks_on_chart": 11,
-        "peak_rank": 1,
-        "rank_history": [
           17,
-          19,
-          22,
-          21,
-          21,
-          22,
-          22,
-          24,
-          23,
-          26,
-          null,
-          44
+          15
         ],
         "source_overlap": 3,
         "sources_present": [
@@ -2733,39 +2815,39 @@
           "shazam",
           "kworb"
         ],
-        "rise_velocity": -7.0,
-        "apple_shazam_gap": -40,
+        "rise_velocity": null,
+        "apple_shazam_gap": 16,
         "_synthetic": false
       }
     ],
     "dominant_artists": [
       {
         "artist": "Ian",
-        "song_count": 10,
-        "best_rank": 7
+        "song_count": 9,
+        "best_rank": 6
       },
       {
         "artist": "Mariano",
-        "song_count": 2,
-        "best_rank": 8
+        "song_count": 3,
+        "best_rank": 9
       },
       {
         "artist": "Aerozen",
+        "song_count": 2,
+        "best_rank": 12
+      },
+      {
+        "artist": "Florin Salam",
         "song_count": 2,
         "best_rank": 15
       },
       {
         "artist": "Ian & Oscar",
         "song_count": 2,
-        "best_rank": 24
+        "best_rank": 29
       },
       {
-        "artist": "Ian & Amuly",
-        "song_count": 2,
-        "best_rank": 32
-      },
-      {
-        "artist": "Wham!",
+        "artist": "Season 25",
         "song_count": 1,
         "best_rank": 1
       }
@@ -2773,116 +2855,12 @@
   },
   "songs_index": [
     {
-      "song_id": "s21245",
-      "title": "Last Christmas",
-      "artist": "Wham!",
-      "weeks_on_chart": 5,
-      "peak_rank": 1,
-      "latest_rank": 1,
-      "rank_history": [
-        4,
-        3,
-        4,
-        4,
-        4,
-        4,
-        4,
-        4,
-        4,
-        3,
-        1,
-        1
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-17",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-27",
-          "rank": 1
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s12358",
-      "title": "Snowman",
-      "artist": "Sia",
-      "weeks_on_chart": 4,
-      "peak_rank": 2,
-      "latest_rank": 2,
-      "rank_history": [
-        3,
-        4,
-        3,
-        3,
-        2,
-        2,
-        3,
-        3,
-        3,
-        2,
-        2,
-        2
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-12",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-20",
-          "rank": 2
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-27",
-          "rank": 2
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s13215",
       "title": "Shotta's.",
       "artist": "Season 25",
-      "weeks_on_chart": 12,
+      "weeks_on_chart": 13,
       "peak_rank": 1,
-      "latest_rank": 3,
+      "latest_rank": 1,
       "rank_history": [
         1,
         1,
@@ -2893,9 +2871,9 @@
         1,
         1,
         1,
-        1,
         3,
-        3
+        3,
+        1
       ],
       "appearances": [
         {
@@ -2969,6 +2947,73 @@
           "week": 52,
           "chart_date": "2026-12-25",
           "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 1
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s21245",
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "weeks_on_chart": 6,
+      "peak_rank": 1,
+      "latest_rank": 2,
+      "rank_history": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        1,
+        1,
+        2
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-17",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-27",
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 2
         }
       ],
       "_synthetic": false
@@ -2977,9 +3022,9 @@
       "song_id": "s39359",
       "title": "Și ce dacă sunt țigan",
       "artist": "Ursaru",
-      "weeks_on_chart": 2,
+      "weeks_on_chart": 3,
       "peak_rank": 2,
-      "latest_rank": 4,
+      "latest_rank": 3,
       "rank_history": [
         14,
         12,
@@ -2991,7 +3036,8 @@
         2,
         4,
         4,
-        4
+        4,
+        3
       ],
       "appearances": [
         {
@@ -3005,6 +3051,139 @@
           "week": 52,
           "chart_date": "2026-12-24",
           "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 3
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s22854",
+      "title": "PA PA IUBIRE",
+      "artist": "Denisa",
+      "weeks_on_chart": 3,
+      "peak_rank": 4,
+      "latest_rank": 4,
+      "rank_history": [
+        21,
+        16,
+        16,
+        15,
+        17,
+        10,
+        7,
+        5,
+        7,
+        6,
+        6,
+        4
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-20",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-24",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 4
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s12358",
+      "title": "Snowman",
+      "artist": "Sia",
+      "weeks_on_chart": 5,
+      "peak_rank": 2,
+      "latest_rank": 5,
+      "rank_history": [
+        4,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        5
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-06",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-12",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-20",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-27",
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 5
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s41583",
+      "title": "Vinted/NCSA",
+      "artist": "Ian",
+      "weeks_on_chart": 2,
+      "peak_rank": 6,
+      "latest_rank": 6,
+      "rank_history": [
+        35,
+        17,
+        7,
+        6
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-27",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 6
         }
       ],
       "_synthetic": false
@@ -3013,11 +3192,10 @@
       "song_id": "s24915",
       "title": "All I Want for Christmas Is You",
       "artist": "Mariah Carey",
-      "weeks_on_chart": 6,
+      "weeks_on_chart": 7,
       "peak_rank": 5,
-      "latest_rank": 5,
+      "latest_rank": 7,
       "rank_history": [
-        5,
         5,
         5,
         8,
@@ -3028,7 +3206,8 @@
         6,
         5,
         5,
-        5
+        5,
+        7
       ],
       "appearances": [
         {
@@ -3066,64 +3245,11 @@
           "week": 52,
           "chart_date": "2026-12-27",
           "rank": 5
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s22854",
-      "title": "PA PA IUBIRE",
-      "artist": "Denisa",
-      "weeks_on_chart": 2,
-      "peak_rank": 5,
-      "latest_rank": 6,
-      "rank_history": [
-        23,
-        21,
-        16,
-        16,
-        15,
-        17,
-        10,
-        7,
-        5,
-        7,
-        6,
-        6
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-20",
-          "rank": 15
         },
         {
           "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-24",
-          "rank": 5
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s41583",
-      "title": "Vinted/NCSA",
-      "artist": "Ian",
-      "weeks_on_chart": 1,
-      "peak_rank": 7,
-      "latest_rank": 7,
-      "rank_history": [
-        35,
-        17,
-        7
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-27",
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 7
         }
       ],
@@ -3179,62 +3305,62 @@
       "_synthetic": false
     },
     {
-      "song_id": "s30183",
-      "title": "Aroganta",
-      "artist": "Mariano",
+      "song_id": "s30095",
+      "title": "Не виновен",
+      "artist": "Icegergert & A-THIS 52",
       "weeks_on_chart": 6,
-      "peak_rank": 2,
+      "peak_rank": 6,
       "latest_rank": 8,
       "rank_history": [
-        2,
-        2,
-        2,
-        2,
-        5,
-        5,
-        5,
-        5,
+        7,
         7,
         6,
         7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        9,
         8
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-22",
-          "rank": 8
-        },
-        {
-          "year": 2026,
           "week": 48,
           "chart_date": "2026-11-29",
-          "rank": 3
+          "rank": 19
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 2
+          "chart_date": "2026-12-04",
+          "rank": 13
         },
         {
           "year": 2026,
           "week": 50,
           "chart_date": "2026-12-13",
-          "rank": 2
+          "rank": 9
         },
         {
           "year": 2026,
           "week": 51,
           "chart_date": "2026-12-19",
-          "rank": 2
+          "rank": 6
         },
         {
           "year": 2026,
           "week": 52,
-          "chart_date": "2026-12-23",
-          "rank": 5
+          "chart_date": "2026-12-22",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 8
         }
       ],
       "_synthetic": false
@@ -3277,123 +3403,68 @@
       "_synthetic": false
     },
     {
-      "song_id": "s30095",
-      "title": "Не виновен",
-      "artist": "Icegergert & A-THIS 52",
-      "weeks_on_chart": 5,
-      "peak_rank": 6,
+      "song_id": "s30183",
+      "title": "Aroganta",
+      "artist": "Mariano",
+      "weeks_on_chart": 7,
+      "peak_rank": 2,
       "latest_rank": 9,
       "rank_history": [
-        9,
-        7,
+        2,
+        2,
+        2,
+        5,
+        5,
+        5,
+        5,
         7,
         6,
         7,
-        7,
-        7,
-        8,
-        8,
-        8,
         8,
         9
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-22",
+          "rank": 8
+        },
+        {
+          "year": 2026,
           "week": 48,
           "chart_date": "2026-11-29",
-          "rank": 19
+          "rank": 3
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 13
+          "chart_date": "2026-12-06",
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 50,
           "chart_date": "2026-12-13",
-          "rank": 9
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 51,
           "chart_date": "2026-12-19",
-          "rank": 6
+          "rank": 2
         },
         {
           "year": 2026,
           "week": 52,
-          "chart_date": "2026-12-22",
-          "rank": 7
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s10043",
-      "title": "Doar Pentru Tine Amore (w/ Antonia Cercel )",
-      "artist": "Florin Cercel",
-      "weeks_on_chart": 7,
-      "peak_rank": 8,
-      "latest_rank": 10,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 11
+          "chart_date": "2026-12-23",
+          "rank": 5
         },
         {
           "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-05",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 14
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-19",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-26",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 9
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 10
         }
       ],
       "_synthetic": false
@@ -3433,11 +3504,12 @@
       "song_id": "s41594",
       "title": "De la",
       "artist": "Ian",
-      "weeks_on_chart": 1,
+      "weeks_on_chart": 2,
       "peak_rank": 10,
       "latest_rank": 10,
       "rank_history": [
         37,
+        10,
         10
       ],
       "appearances": [
@@ -3445,6 +3517,12 @@
           "year": 2026,
           "week": 52,
           "chart_date": "2026-12-27",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 10
         }
       ],
@@ -3509,11 +3587,12 @@
       "song_id": "s41596",
       "title": "Ghici cine s-a-ntors",
       "artist": "Ian",
-      "weeks_on_chart": 1,
+      "weeks_on_chart": 2,
       "peak_rank": 11,
       "latest_rank": 11,
       "rank_history": [
         40,
+        11,
         11
       ],
       "appearances": [
@@ -3521,6 +3600,12 @@
           "year": 2026,
           "week": 52,
           "chart_date": "2026-12-27",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 11
         }
       ],
@@ -3558,50 +3643,74 @@
       "_synthetic": false
     },
     {
-      "song_id": "s30242",
-      "title": "Flower In A Hurricane",
-      "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-      "weeks_on_chart": 4,
-      "peak_rank": 6,
+      "song_id": "s28854",
+      "title": "Meduza",
+      "artist": "Aerozen",
+      "weeks_on_chart": 8,
+      "peak_rank": 3,
       "latest_rank": 12,
       "rank_history": [
-        6,
-        6,
-        6,
-        7,
-        9,
-        8,
-        8,
         9,
         9,
         10,
         10,
+        10,
+        11,
+        11,
+        11,
+        9,
+        11,
+        15,
         12
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-22",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-23",
+          "rank": 4
+        },
+        {
+          "year": 2026,
           "week": 49,
           "chart_date": "2026-12-05",
-          "rank": 8
+          "rank": 5
         },
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-13",
+          "chart_date": "2026-12-12",
           "rank": 6
         },
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-18",
+          "chart_date": "2026-12-14",
           "rank": 6
         },
         {
           "year": 2026,
           "week": 52,
-          "chart_date": "2026-12-22",
-          "rank": 8
+          "chart_date": "2026-12-25",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 12
         }
       ],
       "_synthetic": false
@@ -3645,7 +3754,6 @@
       "peak_rank": 13,
       "latest_rank": 13,
       "rank_history": [
-        50,
         null,
         null,
         null,
@@ -3656,6 +3764,7 @@
         null,
         17,
         13,
+        null,
         null
       ],
       "appearances": [
@@ -3712,6 +3821,61 @@
       "_synthetic": false
     },
     {
+      "song_id": "s30242",
+      "title": "Flower In A Hurricane",
+      "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+      "weeks_on_chart": 5,
+      "peak_rank": 6,
+      "latest_rank": 13,
+      "rank_history": [
+        6,
+        6,
+        7,
+        9,
+        8,
+        8,
+        9,
+        9,
+        10,
+        10,
+        12,
+        13
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-18",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-22",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 13
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s31051",
       "title": "AHH YEA",
       "artist": "Playboi Carti",
@@ -3743,40 +3907,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s39360",
-      "title": "Se distreaza sefele (Live)",
-      "artist": "Costel Biju",
-      "weeks_on_chart": 2,
-      "peak_rank": 13,
-      "latest_rank": 13,
-      "rank_history": [
-        49,
-        36,
-        21,
-        18,
-        16,
-        16,
-        18,
-        15,
-        13
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-20",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-27",
-          "rank": 13
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s25249",
       "title": "Feliz Navidad",
       "artist": "José Feliciano",
@@ -3786,6 +3916,7 @@
       "rank_history": [
         22,
         14,
+        null,
         null
       ],
       "appearances": [
@@ -3839,11 +3970,10 @@
       "song_id": "s5",
       "title": "BbY WOW",
       "artist": "KAROL G, Judeline & rusowsky",
-      "weeks_on_chart": 13,
+      "weeks_on_chart": 14,
       "peak_rank": 2,
       "latest_rank": 14,
       "rank_history": [
-        8,
         8,
         8,
         9,
@@ -3854,6 +3984,7 @@
         10,
         11,
         12,
+        14,
         14
       ],
       "appearances": [
@@ -3934,164 +4065,12 @@
           "week": 52,
           "chart_date": "2026-12-22",
           "rank": 9
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s28854",
-      "title": "Meduza",
-      "artist": "Aerozen",
-      "weeks_on_chart": 7,
-      "peak_rank": 3,
-      "latest_rank": 15,
-      "rank_history": [
-        7,
-        9,
-        9,
-        10,
-        10,
-        10,
-        11,
-        11,
-        11,
-        9,
-        11,
-        15
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 3
         },
         {
           "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-22",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-23",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-12",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-25",
-          "rank": 9
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s25361",
-      "title": "It's the Most Wonderful Time of the Year",
-      "artist": "Andy Williams",
-      "weeks_on_chart": 1,
-      "peak_rank": 9,
-      "latest_rank": 16,
-      "rank_history": [
-        24,
-        45,
-        37,
-        20,
-        12,
-        9,
-        16
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-26",
-          "rank": 9
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s29928",
-      "title": "Dimineata ma trezesc intr-un pat imparatesc",
-      "artist": "Tzanca Uraganu",
-      "weeks_on_chart": 1,
-      "peak_rank": 16,
-      "latest_rank": 16,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-17",
-          "rank": 16
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s38585",
-      "title": "Iubire Mare",
-      "artist": "Bogdan DLP",
-      "weeks_on_chart": 2,
-      "peak_rank": 13,
-      "latest_rank": 16,
-      "rank_history": [
-        26,
-        19,
-        18,
-        17,
-        13,
-        15,
-        16,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-20",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-23",
-          "rank": 13
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 14
         }
       ],
       "_synthetic": false
@@ -4100,11 +4079,10 @@
       "song_id": "s10075",
       "title": "M-as Certa Iar Cu Tine",
       "artist": "Florin Salam",
-      "weeks_on_chart": 12,
+      "weeks_on_chart": 13,
       "peak_rank": 12,
-      "latest_rank": 17,
+      "latest_rank": 15,
       "rank_history": [
-        27,
         24,
         null,
         null,
@@ -4115,7 +4093,8 @@
         24,
         null,
         null,
-        17
+        17,
+        15
       ],
       "appearances": [
         {
@@ -4189,6 +4168,195 @@
           "week": 52,
           "chart_date": "2026-12-27",
           "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 15
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s25361",
+      "title": "It's the Most Wonderful Time of the Year",
+      "artist": "Andy Williams",
+      "weeks_on_chart": 1,
+      "peak_rank": 9,
+      "latest_rank": 16,
+      "rank_history": [
+        24,
+        45,
+        37,
+        20,
+        12,
+        9,
+        16,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-26",
+          "rank": 9
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s29928",
+      "title": "Dimineata ma trezesc intr-un pat imparatesc",
+      "artist": "Tzanca Uraganu",
+      "weeks_on_chart": 1,
+      "peak_rank": 16,
+      "latest_rank": 16,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-17",
+          "rank": 16
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s38585",
+      "title": "Iubire Mare",
+      "artist": "Bogdan DLP",
+      "weeks_on_chart": 2,
+      "peak_rank": 13,
+      "latest_rank": 16,
+      "rank_history": [
+        26,
+        19,
+        18,
+        17,
+        13,
+        15,
+        16,
+        null,
+        null,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-20",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-23",
+          "rank": 13
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s39360",
+      "title": "Se distreaza sefele (Live)",
+      "artist": "Costel Biju",
+      "weeks_on_chart": 3,
+      "peak_rank": 13,
+      "latest_rank": 16,
+      "rank_history": [
+        49,
+        36,
+        21,
+        18,
+        16,
+        16,
+        18,
+        15,
+        13,
+        16
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-20",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-27",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 16
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s30608",
+      "title": "Înapoi",
+      "artist": "Carla's Dreams",
+      "weeks_on_chart": 4,
+      "peak_rank": 3,
+      "latest_rank": 17,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        17
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-10",
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-14",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 17
         }
       ],
       "_synthetic": false
@@ -4240,11 +4408,10 @@
       "song_id": "s10032",
       "title": "Te juri ca vrei",
       "artist": "Mariano",
-      "weeks_on_chart": 13,
+      "weeks_on_chart": 14,
       "peak_rank": 5,
       "latest_rank": 18,
       "rank_history": [
-        11,
         12,
         13,
         13,
@@ -4255,6 +4422,7 @@
         14,
         15,
         20,
+        18,
         18
       ],
       "appearances": [
@@ -4335,6 +4503,12 @@
           "week": 52,
           "chart_date": "2026-12-24",
           "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 18
         }
       ],
       "_synthetic": false
@@ -4542,117 +4716,13 @@
       "_synthetic": false
     },
     {
-      "song_id": "s10040",
-      "title": "Mă sună nebunele",
-      "artist": "Lazy Ed",
-      "weeks_on_chart": 13,
-      "peak_rank": 8,
-      "latest_rank": 19,
-      "rank_history": [
-        20,
-        18,
-        18,
-        17,
-        17,
-        16,
-        19,
-        18,
-        19,
-        19,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-10",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-12",
-          "rank": 13
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-23",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-07",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-09",
-          "rank": 8
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-16",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-23",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 24
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-20",
-          "rank": 17
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-21",
-          "rank": 16
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s10079",
       "title": "Vb Frumos",
       "artist": "Aerozen",
-      "weeks_on_chart": 12,
+      "weeks_on_chart": 13,
       "peak_rank": 4,
       "latest_rank": 19,
       "rank_history": [
-        10,
         10,
         10,
         11,
@@ -4663,6 +4733,7 @@
         12,
         14,
         22,
+        19,
         19
       ],
       "appearances": [
@@ -4737,6 +4808,12 @@
           "week": 52,
           "chart_date": "2026-12-24",
           "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 19
         }
       ],
       "_synthetic": false
@@ -4805,6 +4882,7 @@
       "latest_rank": 19,
       "rank_history": [
         19,
+        null,
         null
       ],
       "appearances": [
@@ -4818,160 +4896,13 @@
       "_synthetic": false
     },
     {
-      "song_id": "s30608",
-      "title": "Înapoi",
-      "artist": "Carla's Dreams",
-      "weeks_on_chart": 3,
-      "peak_rank": 3,
-      "latest_rank": 19,
-      "rank_history": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-10",
-          "rank": 5
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 19
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s10016",
-      "title": "TRECI PESTE",
-      "artist": "VANILLA",
-      "weeks_on_chart": 13,
-      "peak_rank": 3,
-      "latest_rank": 20,
-      "rank_history": [
-        14,
-        11,
-        15,
-        15,
-        16,
-        19,
-        20,
-        19,
-        21,
-        20,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-01",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-07",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-14",
-          "rank": 3
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-20",
-          "rank": 6
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 7
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-11",
-          "rank": 4
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-19",
-          "rank": 7
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-25",
-          "rank": 10
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-17",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-23",
-          "rank": 19
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s10017",
       "title": "Ți-am furat femeia",
       "artist": "MADATORRICELLI",
-      "weeks_on_chart": 13,
+      "weeks_on_chart": 14,
       "peak_rank": 2,
       "latest_rank": 20,
       "rank_history": [
-        18,
         15,
         14,
         14,
@@ -4982,6 +4913,7 @@
         17,
         21,
         null,
+        20,
         20
       ],
       "appearances": [
@@ -5062,6 +4994,12 @@
           "week": 52,
           "chart_date": "2026-12-23",
           "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 20
         }
       ],
       "_synthetic": false
@@ -5209,6 +5147,61 @@
       "_synthetic": false
     },
     {
+      "song_id": "s32467",
+      "title": "Poza Ta Nu Ma Saruta",
+      "artist": "Florin Salam",
+      "weeks_on_chart": 5,
+      "peak_rank": 7,
+      "latest_rank": 21,
+      "rank_history": [
+        20,
+        25,
+        46,
+        39,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        21
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-29",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-14",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 21
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s35326",
       "title": "MSG (w/ SZA )",
       "artist": "Don Toliver",
@@ -5257,7 +5250,8 @@
         18,
         13,
         16,
-        21
+        21,
+        null
       ],
       "appearances": [
         {
@@ -5276,6 +5270,115 @@
       "_synthetic": false
     },
     {
+      "song_id": "s10040",
+      "title": "Mă sună nebunele",
+      "artist": "Lazy Ed",
+      "weeks_on_chart": 14,
+      "peak_rank": 8,
+      "latest_rank": 22,
+      "rank_history": [
+        18,
+        18,
+        17,
+        17,
+        16,
+        19,
+        18,
+        19,
+        19,
+        null,
+        null,
+        22
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-10",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-23",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-07",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-16",
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-23",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-20",
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-21",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s24917",
       "title": "Merry Christmas Everyone",
       "artist": "Shakin' Stevens",
@@ -5284,7 +5387,8 @@
       "latest_rank": 22,
       "rank_history": [
         18,
-        22
+        22,
+        null
       ],
       "appearances": [
         {
@@ -5421,7 +5525,6 @@
       "peak_rank": 8,
       "latest_rank": 22,
       "rank_history": [
-        13,
         17,
         21,
         20,
@@ -5430,6 +5533,7 @@
         21,
         23,
         22,
+        null,
         null,
         null,
         null
@@ -5495,6 +5599,115 @@
           "week": 47,
           "chart_date": "2026-11-17",
           "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s10016",
+      "title": "TRECI PESTE",
+      "artist": "VANILLA",
+      "weeks_on_chart": 14,
+      "peak_rank": 3,
+      "latest_rank": 23,
+      "rank_history": [
+        11,
+        15,
+        15,
+        16,
+        19,
+        20,
+        19,
+        21,
+        20,
+        null,
+        null,
+        23
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-01",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-07",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-14",
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-20",
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-11",
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-19",
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-25",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-17",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-23",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 23
         }
       ],
       "_synthetic": false
@@ -5605,27 +5818,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s41588",
-      "title": "Ce-i un sclav",
-      "artist": "Ian, Amuly & Azteca",
-      "weeks_on_chart": 1,
-      "peak_rank": 23,
-      "latest_rank": 23,
-      "rank_history": [
-        24,
-        23
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-27",
-          "rank": 23
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s10041",
       "title": "Fresh",
       "artist": "Puya",
@@ -5682,10 +5874,10 @@
       "peak_rank": 2,
       "latest_rank": 24,
       "rank_history": [
-        24,
         23,
         20,
         24,
+        null,
         null,
         null,
         null,
@@ -5761,14 +5953,14 @@
       "_synthetic": false
     },
     {
-      "song_id": "s41584",
-      "title": "Facem Cashu",
-      "artist": "Ian & Oscar",
-      "weeks_on_chart": 1,
+      "song_id": "s41588",
+      "title": "Ce-i un sclav",
+      "artist": "Ian, Amuly & Azteca",
+      "weeks_on_chart": 2,
       "peak_rank": 23,
       "latest_rank": 24,
       "rank_history": [
-        47,
+        24,
         23,
         24
       ],
@@ -5776,8 +5968,14 @@
         {
           "year": 2026,
           "week": 52,
-          "chart_date": "2026-12-26",
+          "chart_date": "2026-12-27",
           "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 24
         }
       ],
       "_synthetic": false
@@ -5790,7 +5988,6 @@
       "peak_rank": 11,
       "latest_rank": 25,
       "rank_history": [
-        12,
         22,
         19,
         19,
@@ -5801,7 +5998,8 @@
         13,
         null,
         25,
-        25
+        25,
+        null
       ],
       "appearances": [
         {
@@ -5894,6 +6092,34 @@
           "year": 2026,
           "week": 50,
           "chart_date": "2026-12-07",
+          "rank": 25
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s41590",
+      "title": "Semnale mixte",
+      "artist": "Ian, Oscar & NOUA UNSPE",
+      "weeks_on_chart": 2,
+      "peak_rank": 25,
+      "latest_rank": 25,
+      "rank_history": [
+        34,
+        27,
+        25
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-27",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 25
         }
       ],
@@ -6005,7 +6231,6 @@
       "peak_rank": 18,
       "latest_rank": 26,
       "rank_history": [
-        19,
         27,
         null,
         null,
@@ -6016,6 +6241,7 @@
         null,
         39,
         26,
+        null,
         null
       ],
       "appearances": [
@@ -6047,74 +6273,129 @@
       "_synthetic": false
     },
     {
-      "song_id": "s25780",
-      "title": "BAD TIMES",
-      "artist": "Imael Angel & Cali Bee",
+      "song_id": "s9926",
+      "title": "Life Is Real",
+      "artist": "Dj Johnny By",
       "weeks_on_chart": 8,
-      "peak_rank": 3,
+      "peak_rank": 18,
       "latest_rank": 26,
       "rank_history": [
-        25,
+        40,
+        41,
+        null,
+        50,
+        null,
+        32,
         28,
-        26,
-        27,
-        26,
-        27,
-        26,
-        27,
-        25,
-        23,
-        27,
+        38,
+        41,
+        46,
+        null,
         26
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-05",
-          "rank": 21
-        },
-        {
-          "year": 2026,
           "week": 46,
           "chart_date": "2026-11-15",
-          "rank": 18
+          "rank": 43
         },
         {
           "year": 2026,
           "week": 47,
-          "chart_date": "2026-11-17",
-          "rank": 3
+          "chart_date": "2026-11-16",
+          "rank": 18
         },
         {
           "year": 2026,
           "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 22
+          "chart_date": "2026-11-23",
+          "rank": 19
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-11-30",
-          "rank": 24
+          "chart_date": "2026-12-06",
+          "rank": 31
         },
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 28
+          "chart_date": "2026-12-09",
+          "rank": 21
         },
         {
           "year": 2026,
           "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 24
+          "chart_date": "2026-12-16",
+          "rank": 22
         },
         {
           "year": 2026,
           "week": 52,
-          "chart_date": "2026-12-25",
+          "chart_date": "2026-12-23",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 26
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s10060",
+      "title": "Cum arde tigara (w/ Costel Biju )",
+      "artist": "Mariano",
+      "weeks_on_chart": 5,
+      "peak_rank": 20,
+      "latest_rank": 27,
+      "rank_history": [
+        47,
+        28,
+        23,
+        23,
+        26,
+        24,
+        21,
+        33,
+        null,
+        47,
+        null,
+        27
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-12",
+          "rank": 44
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-25",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-20",
           "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-23",
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 27
         }
       ],
       "_synthetic": false
@@ -6128,6 +6409,7 @@
       "latest_rank": 27,
       "rank_history": [
         27,
+        null,
         null,
         null
       ],
@@ -6198,27 +6480,6 @@
           "year": 2026,
           "week": 49,
           "chart_date": "2026-12-06",
-          "rank": 27
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s41590",
-      "title": "Semnale mixte",
-      "artist": "Ian, Oscar & NOUA UNSPE",
-      "weeks_on_chart": 1,
-      "peak_rank": 27,
-      "latest_rank": 27,
-      "rank_history": [
-        34,
-        27
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-27",
           "rank": 27
         }
       ],
@@ -6354,62 +6615,80 @@
       "_synthetic": false
     },
     {
-      "song_id": "s27001",
-      "title": "Orice zi, Crăciun",
-      "artist": "Voltaj",
-      "weeks_on_chart": 6,
-      "peak_rank": 24,
+      "song_id": "s25780",
+      "title": "BAD TIMES",
+      "artist": "Imael Angel & Cali Bee",
+      "weeks_on_chart": 9,
+      "peak_rank": 3,
       "latest_rank": 28,
       "rank_history": [
         28,
-        32,
-        29,
-        32,
-        33,
-        36,
-        40,
-        43,
-        37,
-        24,
-        28,
+        26,
+        27,
+        26,
+        27,
+        26,
+        27,
+        25,
+        23,
+        27,
+        26,
         28
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-05",
+          "rank": 21
+        },
+        {
+          "year": 2026,
           "week": 46,
-          "chart_date": "2026-11-14",
-          "rank": 35
+          "chart_date": "2026-11-15",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-17",
+          "rank": 3
         },
         {
           "year": 2026,
           "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 45
+          "chart_date": "2026-11-29",
+          "rank": 22
         },
         {
           "year": 2026,
           "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 30
+          "chart_date": "2026-11-30",
+          "rank": 24
         },
         {
           "year": 2026,
           "week": 50,
-          "chart_date": "2026-12-09",
-          "rank": 27
+          "chart_date": "2026-12-13",
+          "rank": 28
         },
         {
           "year": 2026,
           "week": 51,
           "chart_date": "2026-12-14",
-          "rank": 26
+          "rank": 24
         },
         {
           "year": 2026,
           "week": 52,
           "chart_date": "2026-12-25",
-          "rank": 24
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 28
         }
       ],
       "_synthetic": false
@@ -6526,58 +6805,29 @@
       "_synthetic": false
     },
     {
-      "song_id": "s36619",
-      "title": "Rujată, botoxată (w/ Bote , Karman , Alex Urs )",
-      "artist": "Edy Mgt",
+      "song_id": "s41584",
+      "title": "Facem Cashu",
+      "artist": "Ian & Oscar",
       "weeks_on_chart": 2,
-      "peak_rank": 29,
+      "peak_rank": 23,
       "latest_rank": 29,
       "rank_history": [
         47,
-        34,
-        32,
-        30,
-        29,
-        32,
-        31,
-        30,
-        29,
-        29,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-20",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-25",
-          "rank": 29
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s41587",
-      "title": "Visu lucid",
-      "artist": "Ian & Petre Stefan",
-      "weeks_on_chart": 1,
-      "peak_rank": 29,
-      "latest_rank": 29,
-      "rank_history": [
-        31,
+        23,
+        24,
         29
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 52,
-          "chart_date": "2026-12-27",
+          "chart_date": "2026-12-26",
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 29
         }
       ],
@@ -6595,13 +6845,13 @@
         null,
         null,
         null,
-        null,
         28,
         null,
         null,
         null,
         32,
         30,
+        null,
         null
       ],
       "appearances": [
@@ -6616,6 +6866,73 @@
           "week": 52,
           "chart_date": "2026-12-21",
           "rank": 28
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s27001",
+      "title": "Orice zi, Crăciun",
+      "artist": "Voltaj",
+      "weeks_on_chart": 7,
+      "peak_rank": 24,
+      "latest_rank": 30,
+      "rank_history": [
+        32,
+        29,
+        32,
+        33,
+        36,
+        40,
+        43,
+        37,
+        24,
+        28,
+        28,
+        30
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-14",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-28",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-09",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-14",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-25",
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 30
         }
       ],
       "_synthetic": false
@@ -6689,26 +7006,6 @@
           "year": 2026,
           "week": 49,
           "chart_date": "2026-12-06",
-          "rank": 30
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s42256",
-      "title": "Ce-i un sclav (w/ Amuly , Azteca )",
-      "artist": "Ian",
-      "weeks_on_chart": 1,
-      "peak_rank": 30,
-      "latest_rank": 30,
-      "rank_history": [
-        30
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-27",
           "rank": 30
         }
       ],
@@ -6832,7 +7129,6 @@
       "peak_rank": 6,
       "latest_rank": 31,
       "rank_history": [
-        46,
         26,
         24,
         22,
@@ -6841,6 +7137,7 @@
         25,
         25,
         31,
+        null,
         null,
         null,
         null
@@ -6953,50 +7250,29 @@
       "_synthetic": false
     },
     {
-      "song_id": "s70",
-      "title": "Take Me There",
-      "artist": "DA TI",
-      "weeks_on_chart": 4,
-      "peak_rank": 25,
+      "song_id": "s41595",
+      "title": "TNT",
+      "artist": "Ian & Amuly",
+      "weeks_on_chart": 2,
+      "peak_rank": 31,
       "latest_rank": 31,
       "rank_history": [
+        36,
         32,
-        35,
-        33,
-        33,
-        31,
-        30,
-        29,
-        32,
-        28,
-        25,
-        29,
         31
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 48
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 37
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 28
-        },
-        {
-          "year": 2026,
           "week": 52,
-          "chart_date": "2026-12-25",
-          "rank": 25
+          "chart_date": "2026-12-27",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 31
         }
       ],
       "_synthetic": false
@@ -7033,21 +7309,55 @@
       "_synthetic": false
     },
     {
-      "song_id": "s41595",
-      "title": "TNT",
-      "artist": "Ian & Amuly",
-      "weeks_on_chart": 1,
-      "peak_rank": 32,
+      "song_id": "s70",
+      "title": "Take Me There",
+      "artist": "DA TI",
+      "weeks_on_chart": 5,
+      "peak_rank": 25,
       "latest_rank": 32,
       "rank_history": [
-        36,
+        35,
+        33,
+        33,
+        31,
+        30,
+        29,
+        32,
+        28,
+        25,
+        29,
+        31,
         32
       ],
       "appearances": [
         {
           "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-14",
+          "rank": 28
+        },
+        {
+          "year": 2026,
           "week": 52,
-          "chart_date": "2026-12-27",
+          "chart_date": "2026-12-25",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 32
         }
       ],
@@ -7153,13 +7463,15 @@
       "_synthetic": false
     },
     {
-      "song_id": "s42250",
-      "title": "Facem Cashu (w/ Oscar )",
-      "artist": "Ian",
-      "weeks_on_chart": 1,
-      "peak_rank": 33,
+      "song_id": "s41587",
+      "title": "Visu lucid",
+      "artist": "Ian & Petre Stefan",
+      "weeks_on_chart": 2,
+      "peak_rank": 29,
       "latest_rank": 33,
       "rank_history": [
+        31,
+        29,
         33
       ],
       "appearances": [
@@ -7167,6 +7479,12 @@
           "year": 2026,
           "week": 52,
           "chart_date": "2026-12-27",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 33
         }
       ],
@@ -7240,50 +7558,28 @@
       "_synthetic": false
     },
     {
-      "song_id": "s34308",
-      "title": "FOC ȘI JAR, RESPIR! (feat. EchoAI)",
-      "artist": "Hai La Dans",
-      "weeks_on_chart": 4,
-      "peak_rank": 25,
+      "song_id": "s42256",
+      "title": "Ce-i un sclav (w/ Amuly , Azteca )",
+      "artist": "Ian",
+      "weeks_on_chart": 2,
+      "peak_rank": 30,
       "latest_rank": 34,
       "rank_history": [
-        26,
-        29,
-        27,
-        28,
-        27,
-        29,
-        27,
-        29,
-        26,
-        28,
-        32,
+        30,
         34
       ],
       "appearances": [
         {
           "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-05",
-          "rank": 32
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 29
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 25
-        },
-        {
-          "year": 2026,
           "week": 52,
-          "chart_date": "2026-12-24",
-          "rank": 26
+          "chart_date": "2026-12-27",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 34
         }
       ],
       "_synthetic": false
@@ -7391,11 +7687,12 @@
       "song_id": "s41600",
       "title": "Downfall",
       "artist": "Ian & Oscar",
-      "weeks_on_chart": 1,
+      "weeks_on_chart": 2,
       "peak_rank": 35,
       "latest_rank": 35,
       "rank_history": [
         39,
+        35,
         35
       ],
       "appearances": [
@@ -7403,6 +7700,12 @@
           "year": 2026,
           "week": 52,
           "chart_date": "2026-12-27",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 35
         }
       ],
@@ -7508,49 +7811,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s34175",
-      "title": "Lonely This Christmas",
-      "artist": "Mud",
-      "weeks_on_chart": 3,
-      "peak_rank": 36,
-      "latest_rank": 36,
-      "rank_history": [
-        43,
-        48,
-        46,
-        47,
-        null,
-        null,
-        null,
-        null,
-        null,
-        40,
-        44,
-        36
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-11",
-          "rank": 46
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 38
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-27",
-          "rank": 36
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s36613",
       "title": "Have Yourself A Merry Little Christmas (Cover)",
       "artist": "Minelli",
@@ -7559,6 +7819,7 @@
       "latest_rank": 36,
       "rank_history": [
         36,
+        null,
         null,
         null
       ],
@@ -7604,6 +7865,33 @@
       "_synthetic": false
     },
     {
+      "song_id": "s42258",
+      "title": "Semnale mixte (w/ Oscar , NOUA UNSPE )",
+      "artist": "Ian",
+      "weeks_on_chart": 2,
+      "peak_rank": 36,
+      "latest_rank": 36,
+      "rank_history": [
+        39,
+        36
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-27",
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 36
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s10023",
       "title": "Bine Ai Venit in Balcani",
       "artist": "Lele",
@@ -7611,7 +7899,6 @@
       "peak_rank": 29,
       "latest_rank": 37,
       "rank_history": [
-        45,
         50,
         48,
         45,
@@ -7621,6 +7908,7 @@
         40,
         35,
         37,
+        null,
         null,
         null
       ],
@@ -7696,6 +7984,79 @@
           "week": 52,
           "chart_date": "2026-12-24",
           "rank": 35
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s10043",
+      "title": "Doar Pentru Tine Amore (w/ Antonia Cercel )",
+      "artist": "Florin Cercel",
+      "weeks_on_chart": 8,
+      "peak_rank": 8,
+      "latest_rank": 37,
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        37
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-05",
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-12",
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-19",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-26",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-09",
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 37
         }
       ],
       "_synthetic": false
@@ -7830,32 +8191,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s35712",
-      "title": "The End Of The World (From “Avengers: Doomsday”)",
-      "artist": "SIENNA SPIRO",
-      "weeks_on_chart": 1,
-      "peak_rank": 27,
-      "latest_rank": 37,
-      "rank_history": [
-        42,
-        30,
-        31,
-        27,
-        30,
-        33,
-        37
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-24",
-          "rank": 27
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s10042",
       "title": "Parfumul Tau",
       "artist": "Bogdan DLP & Alessio Marco",
@@ -7900,7 +8235,6 @@
       "peak_rank": 15,
       "latest_rank": 38,
       "rank_history": [
-        34,
         31,
         34,
         34,
@@ -7910,6 +8244,7 @@
         36,
         39,
         38,
+        null,
         null,
         null
       ],
@@ -8058,9 +8393,9 @@
       "peak_rank": 16,
       "latest_rank": 38,
       "rank_history": [
-        null,
         37,
         38,
+        null,
         null,
         null,
         null,
@@ -8112,6 +8447,61 @@
       "_synthetic": false
     },
     {
+      "song_id": "s34308",
+      "title": "FOC ȘI JAR, RESPIR! (feat. EchoAI)",
+      "artist": "Hai La Dans",
+      "weeks_on_chart": 5,
+      "peak_rank": 25,
+      "latest_rank": 38,
+      "rank_history": [
+        29,
+        27,
+        28,
+        27,
+        29,
+        27,
+        29,
+        26,
+        28,
+        32,
+        34,
+        38
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-05",
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-13",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-14",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-24",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 38
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s35334",
       "title": "SURREAL (w/ SAILORR )",
       "artist": "Don Toliver",
@@ -8137,27 +8527,6 @@
           "year": 2026,
           "week": 49,
           "chart_date": "2026-12-06",
-          "rank": 38
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s41597",
-      "title": "20 de Fapte",
-      "artist": "Ian & geeko!",
-      "weeks_on_chart": 1,
-      "peak_rank": 38,
-      "latest_rank": 38,
-      "rank_history": [
-        42,
-        38
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-27",
           "rank": 38
         }
       ],
@@ -8447,55 +8816,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s32467",
-      "title": "Poza Ta Nu Ma Saruta",
-      "artist": "Florin Salam",
-      "weeks_on_chart": 4,
-      "peak_rank": 7,
-      "latest_rank": 39,
-      "rank_history": [
-        15,
-        20,
-        25,
-        46,
-        39,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-29",
-          "rank": 12
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 7
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-13",
-          "rank": 11
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 10
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s40979",
       "title": "Toata Viata Am Facut Bani Are Baiatul Vrajeala",
       "artist": "Adryano Shykk Romania",
@@ -8504,6 +8824,7 @@
       "latest_rank": 39,
       "rank_history": [
         39,
+        null,
         null,
         null,
         null,
@@ -8520,13 +8841,15 @@
       "_synthetic": false
     },
     {
-      "song_id": "s42258",
-      "title": "Semnale mixte (w/ Oscar , NOUA UNSPE )",
-      "artist": "Ian",
-      "weeks_on_chart": 1,
-      "peak_rank": 39,
+      "song_id": "s41597",
+      "title": "20 de Fapte",
+      "artist": "Ian & geeko!",
+      "weeks_on_chart": 2,
+      "peak_rank": 38,
       "latest_rank": 39,
       "rank_history": [
+        42,
+        38,
         39
       ],
       "appearances": [
@@ -8534,110 +8857,13 @@
           "year": 2026,
           "week": 52,
           "chart_date": "2026-12-27",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 39
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s10096",
-      "title": "Absența Ta",
-      "artist": "Vescan & Bianca Mares",
-      "weeks_on_chart": 13,
-      "peak_rank": 18,
-      "latest_rank": 40,
-      "rank_history": [
-        31,
-        38,
-        35,
-        35,
-        28,
-        31,
-        36,
-        35,
-        30,
-        31,
-        35,
-        40
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 40,
-          "chart_date": "2026-10-04",
-          "rank": 42
-        },
-        {
-          "year": 2026,
-          "week": 41,
-          "chart_date": "2026-10-11",
-          "rank": 27
-        },
-        {
-          "year": 2026,
-          "week": 42,
-          "chart_date": "2026-10-18",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 43,
-          "chart_date": "2026-10-24",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-29",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-17",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 25
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-03",
-          "rank": 26
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-09",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-20",
-          "rank": 28
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-24",
-          "rank": 30
         }
       ],
       "_synthetic": false
@@ -8796,6 +9022,55 @@
       "_synthetic": false
     },
     {
+      "song_id": "s34175",
+      "title": "Lonely This Christmas",
+      "artist": "Mud",
+      "weeks_on_chart": 4,
+      "peak_rank": 36,
+      "latest_rank": 40,
+      "rank_history": [
+        48,
+        46,
+        47,
+        null,
+        null,
+        null,
+        null,
+        null,
+        40,
+        44,
+        36,
+        40
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-11",
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-14",
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-27",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 40
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s10031",
       "title": "Inima fara noroc",
       "artist": "Haziran & Luis Gabriel",
@@ -8883,7 +9158,7 @@
       "peak_rank": 11,
       "latest_rank": 41,
       "rank_history": [
-        41,
+        null,
         null,
         null,
         null,
@@ -9086,6 +9361,7 @@
       "latest_rank": 41,
       "rank_history": [
         41,
+        null,
         null
       ],
       "appearances": [
@@ -9249,6 +9525,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -9262,13 +9539,14 @@
       "_synthetic": false
     },
     {
-      "song_id": "s42253",
-      "title": "Visu lucid (w/ Petre Stefan )",
+      "song_id": "s42250",
+      "title": "Facem Cashu (w/ Oscar )",
       "artist": "Ian",
-      "weeks_on_chart": 1,
-      "peak_rank": 41,
+      "weeks_on_chart": 2,
+      "peak_rank": 33,
       "latest_rank": 41,
       "rank_history": [
+        33,
         41
       ],
       "appearances": [
@@ -9276,6 +9554,12 @@
           "year": 2026,
           "week": 52,
           "chart_date": "2026-12-27",
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 41
         }
       ],
@@ -9289,7 +9573,6 @@
       "peak_rank": 18,
       "latest_rank": 42,
       "rank_history": [
-        29,
         30,
         30,
         31,
@@ -9299,6 +9582,7 @@
         34,
         32,
         42,
+        null,
         null,
         null
       ],
@@ -9385,6 +9669,115 @@
       "_synthetic": false
     },
     {
+      "song_id": "s10096",
+      "title": "Absența Ta",
+      "artist": "Vescan & Bianca Mares",
+      "weeks_on_chart": 14,
+      "peak_rank": 18,
+      "latest_rank": 42,
+      "rank_history": [
+        38,
+        35,
+        35,
+        28,
+        31,
+        36,
+        35,
+        30,
+        31,
+        35,
+        40,
+        42
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 40,
+          "chart_date": "2026-10-04",
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "week": 41,
+          "chart_date": "2026-10-11",
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "week": 42,
+          "chart_date": "2026-10-18",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 43,
+          "chart_date": "2026-10-24",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-29",
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-15",
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-17",
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-28",
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-03",
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-09",
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-20",
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-24",
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 42
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s25247",
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
@@ -9396,14 +9789,14 @@
         null,
         null,
         null,
-        null,
         34,
         37,
         46,
         36,
         33,
         21,
-        42
+        42,
+        null
       ],
       "appearances": [
         {
@@ -9758,7 +10151,6 @@
       "peak_rank": 24,
       "latest_rank": 43,
       "rank_history": [
-        39,
         36,
         37,
         40,
@@ -9768,6 +10160,7 @@
         42,
         43,
         43,
+        null,
         null,
         null
       ],
@@ -10039,11 +10432,11 @@
       "peak_rank": 33,
       "latest_rank": 43,
       "rank_history": [
-        33,
         39,
         39,
         37,
         43,
+        null,
         null,
         null,
         null,
@@ -10069,14 +10462,14 @@
       "_synthetic": false
     },
     {
-      "song_id": "s41599",
-      "title": "Uuh",
-      "artist": "Ian & Azteca",
-      "weeks_on_chart": 1,
+      "song_id": "s42740",
+      "title": "TNT (w/ Amuly )",
+      "artist": "Ian",
+      "weeks_on_chart": 2,
       "peak_rank": 43,
       "latest_rank": 43,
       "rank_history": [
-        43,
+        48,
         43
       ],
       "appearances": [
@@ -10084,6 +10477,12 @@
           "year": 2026,
           "week": 52,
           "chart_date": "2026-12-27",
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 43
         }
       ],
@@ -10097,7 +10496,6 @@
       "peak_rank": 1,
       "latest_rank": 44,
       "rank_history": [
-        21,
         25,
         23,
         25,
@@ -10107,6 +10505,7 @@
         48,
         40,
         44,
+        null,
         null,
         null
       ],
@@ -10494,7 +10893,6 @@
       "peak_rank": 1,
       "latest_rank": 44,
       "rank_history": [
-        17,
         19,
         22,
         21,
@@ -10505,7 +10903,8 @@
         23,
         26,
         null,
-        44
+        44,
+        null
       ],
       "appearances": [
         {
@@ -10647,7 +11046,6 @@
       "peak_rank": 9,
       "latest_rank": 44,
       "rank_history": [
-        16,
         13,
         17,
         18,
@@ -10656,6 +11054,7 @@
         23,
         26,
         44,
+        null,
         null,
         null,
         null
@@ -10689,6 +11088,34 @@
       "_synthetic": false
     },
     {
+      "song_id": "s41599",
+      "title": "Uuh",
+      "artist": "Ian & Azteca",
+      "weeks_on_chart": 2,
+      "peak_rank": 43,
+      "latest_rank": 44,
+      "rank_history": [
+        43,
+        43,
+        44
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-27",
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 44
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s10014",
       "title": "LA NOI E CEARTA",
       "artist": "Berechet & Cercel",
@@ -10696,7 +11123,6 @@
       "peak_rank": 17,
       "latest_rank": 45,
       "rank_history": [
-        36,
         41,
         36,
         38,
@@ -10705,6 +11131,7 @@
         43,
         49,
         45,
+        null,
         null,
         null,
         null
@@ -10972,7 +11399,6 @@
       "peak_rank": 27,
       "latest_rank": 45,
       "rank_history": [
-        30,
         33,
         31,
         29,
@@ -10983,7 +11409,8 @@
         34,
         34,
         38,
-        45
+        45,
+        null
       ],
       "appearances": [
         {
@@ -11040,6 +11467,33 @@
           "week": 50,
           "chart_date": "2026-12-07",
           "rank": 22
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s42739",
+      "title": "Downfall (w/ Oscar )",
+      "artist": "Ian",
+      "weeks_on_chart": 2,
+      "peak_rank": 45,
+      "latest_rank": 45,
+      "rank_history": [
+        47,
+        45
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-27",
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 45
         }
       ],
       "_synthetic": false
@@ -11120,85 +11574,6 @@
           "week": 41,
           "chart_date": "2026-10-06",
           "rank": 46
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s10119",
-      "title": "Habar n-ai tu",
-      "artist": "Nicole Cherry & Grasu XXL",
-      "weeks_on_chart": 9,
-      "peak_rank": 15,
-      "latest_rank": 46,
-      "rank_history": [
-        37,
-        42,
-        40,
-        39,
-        37,
-        43,
-        41,
-        45,
-        46,
-        null,
-        null,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 44,
-          "chart_date": "2026-10-31",
-          "rank": 36
-        },
-        {
-          "year": 2026,
-          "week": 45,
-          "chart_date": "2026-11-08",
-          "rank": 16
-        },
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-10",
-          "rank": 15
-        },
-        {
-          "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-16",
-          "rank": 41
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-28",
-          "rank": 49
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-04",
-          "rank": 37
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-10",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-14",
-          "rank": 35
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-22",
-          "rank": 41
         }
       ],
       "_synthetic": false
@@ -11342,8 +11717,8 @@
         null,
         null,
         null,
-        null,
         46,
+        null,
         null,
         null
       ],
@@ -11395,89 +11770,34 @@
       "_synthetic": false
     },
     {
-      "song_id": "s41602",
-      "title": "Sticle",
-      "artist": "Ian & werkin",
-      "weeks_on_chart": 1,
-      "peak_rank": 45,
+      "song_id": "s35712",
+      "title": "The End Of The World (From “Avengers: Doomsday”)",
+      "artist": "SIENNA SPIRO",
+      "weeks_on_chart": 2,
+      "peak_rank": 27,
       "latest_rank": 46,
       "rank_history": [
-        45,
+        42,
+        30,
+        31,
+        27,
+        30,
+        33,
+        37,
         46
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 52,
-          "chart_date": "2026-12-26",
-          "rank": 45
-        }
-      ],
-      "_synthetic": false
-    },
-    {
-      "song_id": "s9926",
-      "title": "Life Is Real",
-      "artist": "Dj Johnny By",
-      "weeks_on_chart": 7,
-      "peak_rank": 18,
-      "latest_rank": 46,
-      "rank_history": [
-        22,
-        40,
-        41,
-        null,
-        50,
-        null,
-        32,
-        28,
-        38,
-        41,
-        46,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-15",
-          "rank": 43
+          "chart_date": "2026-12-24",
+          "rank": 27
         },
         {
           "year": 2026,
-          "week": 47,
-          "chart_date": "2026-11-16",
-          "rank": 18
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-23",
-          "rank": 19
-        },
-        {
-          "year": 2026,
-          "week": 49,
-          "chart_date": "2026-12-06",
-          "rank": 31
-        },
-        {
-          "year": 2026,
-          "week": 50,
-          "chart_date": "2026-12-09",
-          "rank": 21
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-16",
-          "rank": 22
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-23",
-          "rank": 28
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 46
         }
       ],
       "_synthetic": false
@@ -11590,13 +11910,13 @@
       "rank_history": [
         null,
         null,
-        null,
         50,
         null,
         null,
         null,
         41,
         47,
+        null,
         null,
         null,
         null
@@ -11879,55 +12199,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s10060",
-      "title": "Cum arde tigara (w/ Costel Biju )",
-      "artist": "Mariano",
-      "weeks_on_chart": 4,
-      "peak_rank": 20,
-      "latest_rank": 47,
-      "rank_history": [
-        null,
-        47,
-        28,
-        23,
-        23,
-        26,
-        24,
-        21,
-        33,
-        null,
-        47,
-        null
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 46,
-          "chart_date": "2026-11-12",
-          "rank": 44
-        },
-        {
-          "year": 2026,
-          "week": 48,
-          "chart_date": "2026-11-25",
-          "rank": 20
-        },
-        {
-          "year": 2026,
-          "week": 51,
-          "chart_date": "2026-12-20",
-          "rank": 23
-        },
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-23",
-          "rank": 21
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s10094",
       "title": "Full Option",
       "artist": "Minelli",
@@ -12167,6 +12438,49 @@
       "_synthetic": false
     },
     {
+      "song_id": "s36619",
+      "title": "Rujată, botoxată (w/ Bote , Karman , Alex Urs )",
+      "artist": "Edy Mgt",
+      "weeks_on_chart": 3,
+      "peak_rank": 29,
+      "latest_rank": 47,
+      "rank_history": [
+        34,
+        32,
+        30,
+        29,
+        32,
+        31,
+        30,
+        29,
+        29,
+        null,
+        null,
+        47
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-20",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-25",
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 47
+        }
+      ],
+      "_synthetic": false
+    },
+    {
       "song_id": "s37779",
       "title": "My Only Vice",
       "artist": "Justice & The Weeknd",
@@ -12174,9 +12488,9 @@
       "peak_rank": 30,
       "latest_rank": 47,
       "rank_history": [
-        48,
         null,
         47,
+        null,
         null,
         null,
         null,
@@ -12204,26 +12518,6 @@
       "_synthetic": false
     },
     {
-      "song_id": "s42739",
-      "title": "Downfall (w/ Oscar )",
-      "artist": "Ian",
-      "weeks_on_chart": 1,
-      "peak_rank": 47,
-      "latest_rank": 47,
-      "rank_history": [
-        47
-      ],
-      "appearances": [
-        {
-          "year": 2026,
-          "week": 52,
-          "chart_date": "2026-12-27",
-          "rank": 47
-        }
-      ],
-      "_synthetic": false
-    },
-    {
       "song_id": "s10026",
       "title": "Obsesia (feat. Zanni)",
       "artist": "Bogdan DLP",
@@ -12233,7 +12527,6 @@
       "rank_history": [
         null,
         null,
-        null,
         48,
         47,
         50,
@@ -12241,6 +12534,7 @@
         44,
         42,
         48,
+        null,
         null,
         null
       ],
@@ -12665,7 +12959,6 @@
       "peak_rank": 29,
       "latest_rank": 48,
       "rank_history": [
-        40,
         45,
         44,
         42,
@@ -12674,6 +12967,7 @@
         47,
         null,
         48,
+        null,
         null,
         null,
         null
@@ -12721,6 +13015,7 @@
       "latest_rank": 48,
       "rank_history": [
         48,
+        null,
         null
       ],
       "appearances": [
@@ -12734,20 +13029,28 @@
       "_synthetic": false
     },
     {
-      "song_id": "s42740",
-      "title": "TNT (w/ Amuly )",
-      "artist": "Ian",
-      "weeks_on_chart": 1,
-      "peak_rank": 48,
+      "song_id": "s41602",
+      "title": "Sticle",
+      "artist": "Ian & werkin",
+      "weeks_on_chart": 2,
+      "peak_rank": 45,
       "latest_rank": 48,
       "rank_history": [
+        45,
+        46,
         48
       ],
       "appearances": [
         {
           "year": 2026,
           "week": 52,
-          "chart_date": "2026-12-27",
+          "chart_date": "2026-12-26",
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 48
         }
       ],
@@ -12762,12 +13065,12 @@
       "latest_rank": 48,
       "rank_history": [
         null,
-        null,
         49,
         null,
         null,
         47,
         48,
+        null,
         null,
         null,
         null,
@@ -12992,7 +13295,6 @@
       "peak_rank": 27,
       "latest_rank": 49,
       "rank_history": [
-        38,
         44,
         42,
         41,
@@ -13003,6 +13305,7 @@
         41,
         45,
         49,
+        null,
         null
       ],
       "appearances": [
@@ -13205,7 +13508,6 @@
       "peak_rank": 19,
       "latest_rank": 49,
       "rank_history": [
-        42,
         43,
         43,
         36,
@@ -13215,6 +13517,7 @@
         null,
         49,
         49,
+        null,
         null,
         null
       ],
@@ -13604,6 +13907,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -13630,6 +13934,28 @@
       "peak_rank": 49,
       "latest_rank": 49,
       "rank_history": [
+        49,
+        null
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-27",
+          "rank": 49
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s42253",
+      "title": "Visu lucid (w/ Petre Stefan )",
+      "artist": "Ian",
+      "weeks_on_chart": 2,
+      "peak_rank": 41,
+      "latest_rank": 49,
+      "rank_history": [
+        41,
         49
       ],
       "appearances": [
@@ -13637,6 +13963,12 @@
           "year": 2026,
           "week": 52,
           "chart_date": "2026-12-27",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
           "rank": 49
         }
       ],
@@ -13650,8 +13982,8 @@
       "peak_rank": 38,
       "latest_rank": 49,
       "rank_history": [
-        44,
         49,
+        null,
         null,
         null,
         null,
@@ -13717,7 +14049,7 @@
       "peak_rank": 41,
       "latest_rank": 49,
       "rank_history": [
-        49,
+        null,
         null,
         null,
         null,
@@ -13846,6 +14178,91 @@
           "week": 47,
           "chart_date": "2026-11-17",
           "rank": 27
+        }
+      ],
+      "_synthetic": false
+    },
+    {
+      "song_id": "s10119",
+      "title": "Habar n-ai tu",
+      "artist": "Nicole Cherry & Grasu XXL",
+      "weeks_on_chart": 10,
+      "peak_rank": 15,
+      "latest_rank": 50,
+      "rank_history": [
+        42,
+        40,
+        39,
+        37,
+        43,
+        41,
+        45,
+        46,
+        null,
+        null,
+        null,
+        50
+      ],
+      "appearances": [
+        {
+          "year": 2026,
+          "week": 44,
+          "chart_date": "2026-10-31",
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "week": 45,
+          "chart_date": "2026-11-08",
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "week": 46,
+          "chart_date": "2026-11-10",
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "week": 47,
+          "chart_date": "2026-11-16",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 48,
+          "chart_date": "2026-11-28",
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "week": 49,
+          "chart_date": "2026-12-04",
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "chart_date": "2026-12-10",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "chart_date": "2026-12-14",
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "week": 52,
+          "chart_date": "2026-12-22",
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "chart_date": "2026-12-28",
+          "rank": 50
         }
       ],
       "_synthetic": false
@@ -13989,8 +14406,8 @@
       "latest_rank": 50,
       "rank_history": [
         null,
-        null,
         50,
+        null,
         null,
         null,
         null,
@@ -14055,7 +14472,6 @@
       "peak_rank": 3,
       "latest_rank": 50,
       "rank_history": [
-        35,
         46,
         45,
         44,
@@ -14063,6 +14479,7 @@
         49,
         50,
         50,
+        null,
         null,
         null,
         null,
@@ -14159,6 +14576,7 @@
       "latest_rank": 50,
       "rank_history": [
         50,
+        null,
         null
       ],
       "appearances": [
@@ -14286,6 +14704,7 @@
       "rank_history": [
         50,
         null,
+        null,
         null
       ],
       "appearances": [
@@ -14309,12 +14728,12 @@
         null,
         null,
         null,
-        null,
         42,
         45,
         42,
         47,
         50,
+        null,
         null,
         null,
         null
@@ -14355,7 +14774,8 @@
       "peak_rank": 50,
       "latest_rank": 50,
       "rank_history": [
-        50
+        50,
+        null
       ],
       "appearances": [
         {
